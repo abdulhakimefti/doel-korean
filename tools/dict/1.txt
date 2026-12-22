@@ -1,0 +1,624 @@
+가게|m|দোকান|shop
+가깝다|q|কাছে হওয়া|to be near
+가끔|t|মাঝে মাঝে|sometimes
+가볍다|q|হালকা হওয়া|to be light
+가수|h|গায়ক, গায়িকা|singer
+가슴|b|বুক|chest
+가운데|p|মাঝখান|middle
+가을|n|শরৎকাল|autumn
+가장|x|সবচেয়ে|most
+가지다|o|সাথে রাখা, থাকা|to have, to hold
+간호사|b|নার্স|nurse
+갈비|f|গালবি (পাঁজরের মাংস)|galbi, ribs
+감사|r|ধন্যবাদ, কৃতজ্ঞতা|thanks
+갑자기|t|হঠাৎ|suddenly
+값|m|দাম|price
+강|n|নদী|river
+같다|q|একই হওয়া|to be the same
+개월|t|মাস (কয় মাস)|months (counter)
+거|x|জিনিস (কথ্য)|thing (spoken)
+거기|p|ওখানে (তোমার কাছে)|there (near you)
+거리|p|রাস্তা, সড়ক|street
+거울|d|আয়না|mirror
+걱정|u|চিন্তা, দুশ্চিন্তা|worry
+건강|b|স্বাস্থ্য|health
+건물|p|দালান|building
+걸다|o|ঝোলানো, (ফোন) করা|to hang, to make (a call)
+걸어가다|o|হেঁটে যাওয়া|to walk there
+걸어오다|o|হেঁটে আসা|to walk here
+검은색|c|কালো রঙ|black
+것|x|জিনিস, যা|thing
+게임|h|খেলা, গেম|game
+결혼|a|বিয়ে|marriage
+결혼식|a|বিয়ের অনুষ্ঠান|wedding
+경복궁|z|গিয়ংবোকগুং প্রাসাদ|Gyeongbokgung Palace
+경주|z|গিয়ংজু শহর|Gyeongju city
+경찰|g|পুলিশ|police
+경찰관|g|পুলিশ অফিসার|police officer
+경찰서|g|থানা|police station
+경치|n|প্রাকৃতিক দৃশ্য|scenery
+계란|f|ডিম|egg
+계시다|r|থাকা, আছেন (সম্মানসূচক)|to be, to stay (honorific)
+계절|n|ঋতু|season
+고등학교|e|হাই স্কুল|high school
+고등학생|e|হাই স্কুলের ছাত্র|high school student
+고맙다|u|কৃতজ্ঞ হওয়া|to be thankful
+고양이|n|বিড়াল|cat
+고프다|b|(পেট) খালি লাগা|to be hungry (stomach)
+고향|p|জন্মস্থান, দেশের বাড়ি|hometown
+곧|t|শিগগির|soon
+곳|p|জায়গা, স্থান|place, spot
+공|h|বল|ball
+공부|e|পড়াশোনা|study
+공중전화|i|পাবলিক ফোন|public phone
+공책|e|খাতা|notebook
+공항|w|বিমানবন্দর|airport
+공휴일|t|সরকারি ছুটির দিন|public holiday
+과|e|অধ্যায়, বিভাগ|lesson, department
+과자|f|বিস্কুট, চিপস|snack, cookie
+괜찮다|q|ঠিক থাকা|to be okay
+교과서|e|পাঠ্যবই|textbook
+교수|e|অধ্যাপক|professor
+교실|e|ক্লাসরুম|classroom
+교통|w|যাতায়াত, ট্রাফিক|traffic, transport
+교회|p|গির্জা|church
+구경|h|ঘুরে দেখা|sightseeing
+구두|c|চামড়ার জুতা|dress shoes
+구름|n|মেঘ|cloud
+구십|k|নব্বই|ninety
+구월|t|সেপ্টেম্বর|September
+군인|j|সৈনিক|soldier
+권|k|টা (বই গোনার শব্দ)|counter for books
+귀|b|কান|ear
+그|x|সে (ছেলে)|he
+그|x|ওই, সেই|that
+그것|x|ওটা|that thing
+그곳|p|ওই জায়গা|that place
+그날|t|সেই দিন|that day
+그동안|t|এই কয়দিন, ততদিন|meanwhile, all this time
+그때|t|তখন, সেই সময়|then, at that time
+그래|l|হ্যাঁ, আচ্ছা (আপন)|yeah, okay
+그래|x|সেইমতো করে|like that, so
+그래서|x|তাই, সেজন্য|so, therefore
+그러나|x|কিন্তু (লেখায়)|but, however (written)
+그러니까|x|তাই তো, কাজেই|so, that's why
+그러면|x|তা হলে|if so, then
+그런데|x|কিন্তু, আচ্ছা শোনো|but, by the way
+그럼|x|তাহলে|then
+그럼|l|অবশ্যই|of course
+그렇다|q|ওরকম হওয়া|to be so
+그렇지만|x|তবে, কিন্তু|but, even so
+그릇|f|বাটি, পাত্র|bowl, dish
+그리다|h|আঁকা|to draw
+그림|h|ছবি (আঁকা)|picture, drawing
+그분|a|উনি|that person (polite)
+그쪽|p|ওই দিক|that way, that side
+극장|h|সিনেমা হল, থিয়েটার|theatre
+근처|p|আশেপাশে|nearby area
+급|k|স্তর, গ্রেড|level, grade
+기분|u|মেজাজ, মন|mood, feeling
+기숙사|e|হোস্টেল|dormitory
+기차|w|ট্রেন|train
+길|p|পথ, রাস্তা|road, way
+길다|q|লম্বা হওয়া|to be long
+김밥|f|কিমবাপ (ভাতের রোল)|gimbap
+김치|f|কিমচি|kimchi
+깎다|o|ছিলা, কাটা, দাম কমানো|to peel, to cut (price)
+꽃|n|ফুল|flower
+끝|p|শেষ, শেষ প্রান্ত|end
+끝내다|o|শেষ করা|to finish
+나|a|আমি (আপন)|I (casual)
+나가다|o|বাইরে যাওয়া|to go out
+나다|y|বের হওয়া, ঘটা|to come out, to occur
+나무|n|গাছ, কাঠ|tree, wood
+나오다|o|বাইরে আসা|to come out
+나이|a|বয়স|age
+나중|t|পরে (সময়)|later time
+날|t|দিন|day
+날다|n|ওড়া|to fly
+날짜|t|তারিখ|date
+남녀|a|নারী-পুরুষ|men and women
+남대문|z|নামদেমুন ফটক|Namdaemun Gate
+남대문시장|z|নামদেমুন বাজার|Namdaemun Market
+남동생|a|ছোট ভাই|younger brother
+남자|a|পুরুষ, ছেলে|man
+남쪽|p|দক্ষিণ দিক|south
+남편|a|স্বামী|husband
+남학생|e|ছাত্র (ছেলে)|male student
+낮|t|দিনের বেলা|daytime
+낮다|q|নিচু হওয়া|to be low
+내년|t|আগামী বছর|next year
+내려가다|o|নিচে যাওয়া|to go down
+내려오다|o|নিচে আসা|to come down
+냉면|f|নেংমিয়ন (ঠান্ডা নুডলস)|cold noodles
+냉장고|d|ফ্রিজ|fridge
+너|a|তুমি, তুই|you (casual)
+넓다|q|চওড়া, প্রশস্ত হওয়া|to be wide, spacious
+넣다|o|ভেতরে রাখা|to put in
+넥타이|c|টাই|necktie
+넷째|k|চতুর্থ|fourth
+년|t|সাল, বছর|year (counter)
+노란색|c|হলুদ রঙ|yellow
+노래|h|গান|song
+노트|e|নোটবুক|notebook, notes
+놀다|h|খেলা, আড্ডা দেওয়া|to play, to hang out
+놀라다|u|চমকে যাওয়া|to be surprised
+높다|q|উঁচু হওয়া|to be high
+놓다|o|রাখা|to put down
+눈물|u|চোখের পানি|tears
+뉴스|i|খবর|news
+다|x|সব, পুরোটা|all
+다녀오다|o|ঘুরে আসা|to go and come back
+다니다|o|নিয়মিত যাওয়া|to attend, to go regularly
+다르다|q|আলাদা হওয়া|to be different
+다른|x|অন্য|other
+다리|b|পা (পুরো)|leg
+다리|w|সেতু|bridge
+다섯째|k|পঞ্চম|fifth
+다음|t|পরের|next
+닦다|d|মোছা, মাজা|to wipe, to brush
+단어|l|শব্দ|word
+달|n|চাঁদ|moon
+달다|f|মিষ্টি হওয়া|to be sweet
+달러|m|ডলার|dollar
+달력|t|ক্যালেন্ডার|calendar
+닭|n|মুরগি (পাখি)|chicken (bird)
+대답|l|উত্তর|answer
+대사관|g|দূতাবাস|embassy
+대학|e|কলেজ, বিশ্ববিদ্যালয়|college
+대학생|e|বিশ্ববিদ্যালয়ের ছাত্র|university student
+대화|l|কথোপকথন|conversation
+댁|a|বাসা (সম্মানসূচক)|home (honorific)
+도시|p|শহর|city
+도와주다|r|সাহায্য করে দেওয়া|to help out
+도착|w|পৌঁছানো (বিশেষ্য)|arrival
+독일|z|জার্মানি|Germany
+돌아가다|o|ফিরে যাওয়া|to go back
+돌아오다|o|ফিরে আসা|to come back
+동물|n|প্রাণী|animal
+동안|t|সময় ধরে|during, for
+동쪽|p|পূর্ব দিক|east
+돼지|n|শূকর|pig
+되다|y|হওয়া|to become
+두|k|দুই (গোনার আগে)|two (before a counter)
+둘째|k|দ্বিতীয়|second
+드리다|r|দেওয়া (সম্মানসূচক)|to give (honorific)
+들다|o|হাতে তোলা, ধরা|to lift, to hold
+들어오다|o|ভেতরে আসা|to come in
+등산|h|পাহাড়ে চড়া|hiking
+딸|a|মেয়ে (সন্তান)|daughter
+딸기|f|স্ট্রবেরি|strawberry
+때|t|সময়, বেলা|time, when
+때문|x|কারণে|because of
+떠나다|w|ছেড়ে যাওয়া|to leave
+떡|f|চালের পিঠা|rice cake
+또|x|আবার, আরও|again, also
+똑같다|q|হুবহু এক হওয়া|to be exactly the same
+똑바로|p|সোজা|straight
+라디오|i|রেডিও|radio
+러시아|z|রাশিয়া|Russia
+마리|k|টা (প্রাণী গোনার শব্দ)|counter for animals
+마음|u|মন|mind, heart
+마지막|t|শেষ, সর্বশেষ|last
+마흔|k|চল্লিশ|forty
+많이|k|অনেক, বেশি করে|a lot
+말|l|কথা|speech, words
+말다|x|না করা (নিষেধ)|to stop, not to do
+말씀|l|কথা (সম্মানসূচক)|words (honorific)
+맑다|n|পরিষ্কার, স্বচ্ছ হওয়া|to be clear
+맛|f|স্বাদ|taste
+맛없다|f|স্বাদহীন হওয়া|to taste bad
+매우|x|অত্যন্ত, খুব|very
+매일|t|প্রতিদিন|every day
+맥주|f|বিয়ার|beer
+먼저|t|আগে, প্রথমে|first, beforehand
+멀다|q|দূরে হওয়া|to be far
+며칠|t|কয়েক দিন, কত তারিখ|a few days, what date
+모두|x|সবাই, সবকিছু|all, everyone
+모든|x|সমস্ত|every
+모르다|v|না জানা|to not know
+모자|c|টুপি|hat
+목|b|গলা, ঘাড়|neck, throat
+목욕|d|গোসল|bath
+몸|b|শরীর|body
+못|x|পারি না (ক্রিয়ার আগে)|cannot
+무엇|x|কী (পূর্ণ রূপ)|what
+문제|v|সমস্যা, প্রশ্ন|problem, question
+묻다|l|জিজ্ঞেস করা|to ask
+물건|m|জিনিসপত্র, পণ্য|things, goods
+물론|x|অবশ্যই, নিঃসন্দেহে|certainly
+물어보다|l|জিজ্ঞেস করে দেখা|to try asking
+미국|z|আমেরিকা|USA
+미안하다|u|দুঃখিত হওয়া|to be sorry
+미터|k|মিটার|metre
+밑|p|তলা, নিচ|bottom, underneath
+바나나|f|কলা|banana
+바다|n|সমুদ্র|sea
+바로|t|এক্ষুনি, ঠিক|right away, exactly
+바지|c|প্যান্ট|trousers
+박물관|h|জাদুঘর|museum
+반갑다|u|দেখা হয়ে খুশি হওয়া|to be glad (to meet)
+받다|r|পাওয়া, গ্রহণ করা|to receive
+발음|l|উচ্চারণ|pronunciation
+밤|t|রাত|night
+방|d|ঘর, রুম|room
+배고프다|b|ক্ষুধা লাগা|to be hungry
+배부르다|b|পেট ভরা|to be full
+백화점|m|ডিপার্টমেন্ট স্টোর|department store
+번|k|বার (কয়বার)|times (counter)
+벌써|t|এরই মধ্যে|already
+벗다|c|(কাপড়) খোলা|to take off (clothes)
+별|n|তারা|star
+병|b|অসুখ|illness
+병|f|বোতল|bottle
+복잡하다|q|জটিল, ভিড় হওয়া|to be complicated, crowded
+볼펜|e|বলপেন|ballpoint pen
+봄|n|বসন্তকাল|spring
+부르다|l|ডাকা, (গান) গাওয়া|to call, to sing
+부모|a|বাবা-মা (সাধারণ)|parents (plain)
+부부|a|স্বামী-স্ত্রী|married couple
+부산|z|বুসান শহর|Busan
+부엌|d|রান্নাঘর|kitchen
+부인|a|স্ত্রী (অন্যের, সম্মানসূচক)|wife (polite)
+북쪽|p|উত্তর দিক|north
+불|d|আগুন, আলো|fire, light
+불고기|f|বুলগোগি (ভাজা গরুর মাংস)|bulgogi
+불다|n|(বাতাস) বওয়া, ফুঁ দেওয়া|to blow
+비누|d|সাবান|soap
+비디오|i|ভিডিও|video
+비슷하다|q|মিল থাকা|to be similar
+비행기|w|বিমান|aeroplane
+빠르다|q|দ্রুত হওয়া|to be fast
+빨간색|c|লাল রঙ|red
+빵|f|পাউরুটি|bread
+사과|f|আপেল|apple
+사랑|u|ভালোবাসা|love
+사무실|j|অফিস ঘর|office
+사십|k|চল্লিশ (চীনা সংখ্যা)|forty (Sino)
+사월|t|এপ্রিল|April
+사이|p|মাঝে, সম্পর্ক|between, relationship
+사장|j|কোম্পানির প্রধান|company president
+사전|l|অভিধান|dictionary
+사진|h|ফটো|photo
+사탕|f|লজেন্স|candy
+산|n|পাহাড়|mountain
+산책|h|হাঁটতে বের হওয়া|a walk
+삼십|k|ত্রিশ (চীনা সংখ্যা)|thirty (Sino)
+삼월|t|মার্চ|March
+새|n|পাখি|bird
+새|q|নতুন|new
+색|c|রং|colour
+색깔|c|রঙ, বর্ণ|colour, shade
+샌드위치|f|স্যান্ডউইচ|sandwich
+생각|v|চিন্তা, ভাবনা|thought
+생기다|y|তৈরি হওয়া, দেখা দেওয়া|to arise, to appear
+생활|d|জীবনযাপন|daily life
+샤워|d|শাওয়ার|shower
+서다|o|দাঁড়ানো|to stand
+서로|r|একে অপরকে|each other
+서른|k|ত্রিশ|thirty
+서울|z|সিউল|Seoul
+서울역|z|সিউল স্টেশন|Seoul Station
+서점|e|বইয়ের দোকান|bookstore
+서쪽|p|পশ্চিম দিক|west
+선물|r|উপহার|gift
+선생|e|শিক্ষক|teacher
+설명|l|ব্যাখ্যা|explanation
+설악산|z|সরাকসান পাহাড়|Seoraksan Mountain
+설탕|f|চিনি|sugar
+세|k|তিন (গোনার আগে)|three (before a counter)
+세|k|বছর বয়স (আনুষ্ঠানিক)|years old (formal)
+세수|d|মুখ ধোয়া|washing one's face
+세탁기|d|ওয়াশিং মেশিন|washing machine
+센티미터|k|সেন্টিমিটার|centimetre
+셋째|k|তৃতীয়|third
+소금|f|লবণ|salt
+소파|d|সোফা|sofa
+소풍|h|পিকনিক|picnic
+속|p|ভেতর|inside
+손가락|b|আঙুল|finger
+손님|m|মেহমান, কাস্টমার|guest, customer
+쇠고기|f|গরুর গোশত|beef (formal)
+쇼핑|m|কেনাকাটা|shopping
+수|x|উপায়, সম্ভাবনা|way, possibility
+수건|d|তোয়ালে|towel
+수박|f|তরমুজ|watermelon
+수업|e|ক্লাস|class
+수영|h|সাঁতার|swimming
+수영장|h|সুইমিং পুল|swimming pool
+숙제|e|বাড়ির কাজ|homework
+숟가락|f|চামচ|spoon
+술|f|মদ|alcohol
+술|k|চামচ (কয় চামচ)|spoonful
+쉰|k|পঞ্চাশ|fifty
+쉽다|q|সহজ হওয়া|to be easy
+슈퍼마켓|m|সুপারমার্কেট|supermarket
+스무|k|বিশ (গোনার আগে)|twenty (before a counter)
+스키|h|স্কি|ski
+스트레스|u|মানসিক চাপ|stress
+스포츠|h|খেলাধুলা|sports
+슬프다|u|দুঃখ পাওয়া|to be sad
+시계|t|ঘড়ি|clock, watch
+시원하다|n|আরামদায়ক ঠান্ডা হওয়া|to be cool, refreshing
+시월|t|অক্টোবর|October
+시작|t|শুরু|start
+식사|f|খাওয়াদাওয়া|meal
+식탁|d|খাবার টেবিল|dining table
+신다|c|(জুতা) পরা|to wear (shoes)
+신문|i|খবরের কাগজ|newspaper
+실례|r|অভদ্রতা, মাফ করবেন|discourtesy, excuse me
+싫다|u|অপছন্দ হওয়া|to be disagreeable
+싫어하다|u|অপছন্দ করা|to dislike
+십이월|t|ডিসেম্বর|December
+십일월|t|নভেম্বর|November
+싶다|u|করতে চাওয়া|to want to
+싸우다|r|ঝগড়া করা, লড়া|to fight
+쓰레기|d|ময়লা, আবর্জনা|rubbish
+씨|a|সাহেব, আপা (নামের পরে)|Mr, Ms (after a name)
+씻다|d|ধোয়া|to wash
+아|l|আহ, ও আচ্ছা|ah, oh
+아기|a|ছোট শিশু|baby
+아내|a|স্ত্রী (নিজের)|wife (one's own)
+아니|l|না (আপন)|no (casual)
+아니다|x|নয়, না হওয়া|to not be
+아들|a|ছেলে (সন্তান)|son
+아름답다|q|সুন্দর, মনোরম হওয়া|to be beautiful
+아무|x|যেকোনো, কোনো|any
+아빠|a|আব্বু|dad
+아이스크림|f|আইসক্রিম|ice cream
+아저씨|a|চাচা (অচেনা পুরুষ)|mister, middle-aged man
+아주|x|খুব|very, quite
+아주머니|a|খালাম্মা (সম্মান করে)|ma'am, middle-aged woman
+아줌마|a|খালা (কথ্য)|middle-aged woman (casual)
+아직|t|এখনো|still, yet
+아파트|d|অ্যাপার্টমেন্ট|apartment
+아흔|k|নব্বই (কোরিয়ান সংখ্যা)|ninety (native)
+안경|c|চশমা|glasses
+안녕|l|হাই, বাই|hi, bye
+안녕하다|l|ভালো থাকা|to be well
+안녕히|l|ভালোভাবে, শান্তিতে|peacefully, well
+안다|o|জড়িয়ে ধরা|to hug
+안되다|y|না হওয়া, ভালো না চলা|to not go well
+앉다|o|বসা|to sit
+않다|x|না করা|to not do
+알다|v|জানা|to know
+야구|h|বেসবল|baseball
+양말|c|মোজা|socks
+양복|c|স্যুট|suit
+얘기|l|গল্প, আলাপ (কথ্য)|talk, story (spoken)
+어|l|হ্যাঁ, আরে|uh, yeah
+어깨|b|কাঁধ|shoulder
+어느|x|কোন|which
+어떠하다|q|কেমন হওয়া (পূর্ণ রূপ)|to be how (full form)
+어떤|x|কী রকম, কোনো এক|what kind of, some
+어떻다|q|কেমন হওয়া|to be how
+어렵다|q|কঠিন হওয়া|to be difficult
+어른|a|বড় মানুষ, মুরব্বি|adult, elder
+어린이|a|বাচ্চা|child
+어서|t|তাড়াতাড়ি, আসুন|quickly, please (do)
+언니|a|বড় বোন (মেয়েদের ডাক)|older sister (said by a woman)
+언제나|t|সবসময়|always, at any time
+얼굴|b|মুখমণ্ডল|face
+얼마나|k|কতটা|how much, how long
+엄마|a|আম্মু|mum
+에어컨|d|এসি|air conditioner
+여동생|a|ছোট বোন|younger sister
+여든|k|আশি|eighty
+여러|k|বিভিন্ন, অনেকগুলো|several, various
+여러분|a|আপনারা সবাই|everyone, you all
+여자|a|নারী, মেয়ে|woman
+여학생|e|ছাত্রী|female student
+여행|w|ভ্রমণ|travel
+역사|e|ইতিহাস|history
+연습|e|চর্চা, অনুশীলন|practice
+연필|e|পেন্সিল|pencil
+영국|z|যুক্তরাজ্য|United Kingdom
+영화|h|সিনেমা|film
+예|l|জি|yes (polite)
+예쁘다|q|সুন্দর (দেখতে) হওয়া|to be pretty
+예순|k|ষাট|sixty
+옛날|t|অনেক আগের দিন|the old days
+오래|t|অনেকক্ষণ|for a long time
+오래간만|t|বহুদিন পর|after a long time
+오랜만|t|অনেক দিন পর|a while since
+오렌지|f|কমলা|orange
+오르다|o|ওঠা, বাড়া|to rise, to climb
+오빠|a|বড় ভাই (মেয়েদের ডাক)|older brother (said by a woman)
+오십|k|পঞ্চাশ (চীনা সংখ্যা)|fifty (Sino)
+오월|t|মে মাস|May
+올라가다|o|উপরে যাওয়া|to go up
+올해|t|এই বছর|this year
+왜|x|কেন|why
+왜냐하면|x|কারণ হলো|because
+외국|z|বিদেশ|foreign country
+외국어|l|বিদেশি ভাষা|foreign language
+요리|f|রান্না|cooking, dish
+요일|t|সপ্তাহের বার|day of the week
+요즈음|t|আজকাল (পূর্ণ রূপ)|these days (full form)
+요즘|t|আজকাল|these days
+우리나라|z|আমাদের দেশ|our country
+우유|f|দুধ|milk
+우체국|p|ডাকঘর|post office
+운동|h|ব্যায়াম|exercise
+운동장|e|খেলার মাঠ|playground, sports field
+운동화|c|কেডস|trainers
+운전|w|গাড়ি চালানো|driving
+울다|u|কাঁদা|to cry
+웃다|u|হাসা|to laugh, to smile
+월|t|মাস (তারিখে)|month (in dates)
+위험|b|বিপদ|danger
+유월|t|জুন|June
+육십|k|ষাট (চীনা সংখ্যা)|sixty (Sino)
+음식|f|খাবার|food
+음악|h|সংগীত|music
+의사|b|ডাক্তার|doctor
+이것|x|এটা|this thing
+이곳|p|এই জায়গা|this place
+이때|t|এই সময়|this moment
+이런|x|এরকম|this kind of
+이렇다|q|এরকম হওয়া|to be like this
+이번|t|এবার, এই|this time
+이분|a|ইনি|this person (polite)
+이십|k|বিশ (চীনা সংখ্যা)|twenty (Sino)
+이야기|l|গল্প, কথা|story, talk
+이월|t|ফেব্রুয়ারি|February
+이제|t|এখন থেকে, এবার|now, from now
+이쪽|p|এই দিক|this way
+인사|g|বিশিষ্ট ব্যক্তি|public figure
+인사|l|সালাম, শুভেচ্ছা|greeting
+인천|z|ইনছন শহর|Incheon
+일본|z|জাপান|Japan
+일본어|l|জাপানি ভাষা|Japanese language
+일월|t|জানুয়ারি|January
+일주일|t|এক সপ্তাহ|one week
+일찍|t|আগেভাগে|early
+일흔|k|সত্তর|seventy
+잃다|y|হারানো|to lose
+잃어버리다|y|হারিয়ে ফেলা|to lose (a thing)
+입|b|মুখ (ঠোঁট)|mouth
+입다|c|(কাপড়) পরা|to wear (clothes)
+있다|x|থাকা, আছে|to exist, to have
+잊다|v|ভোলা|to forget
+잎|n|পাতা|leaf
+자동차|w|মোটরগাড়ি|car
+자리|p|বসার জায়গা|seat, spot
+자장면|f|জাজাংমিয়ন (কালো সসের নুডলস)|black bean noodles
+자전거|w|সাইকেল|bicycle
+자주|t|প্রায়ই|often
+작년|t|গত বছর|last year
+잘|x|ভালো করে|well
+잠|d|ঘুম|sleep
+잠깐|t|একটু সময়|a moment
+잠자다|d|ঘুমিয়ে থাকা|to be asleep
+잡다|o|ধরা|to catch, to grab
+잡수시다|r|খাওয়া (মুরব্বিদের জন্য)|to eat (honorific)
+잡지|i|ম্যাগাজিন|magazine
+장|k|টা (কাগজ গোনার শব্দ)|counter for sheets
+장미|n|গোলাপ|rose
+장소|p|স্থান (নির্দিষ্ট)|place, venue
+재미|u|মজা|fun
+재미없다|u|মজা না লাগা|to be boring
+재미있다|u|মজার হওয়া|to be fun
+저것|x|ঐটা (দূরের)|that thing over there
+저곳|p|ঐ জায়গা (দূরের)|that place over there
+저쪽|p|ঐ দিক (দূরের)|that way over there
+적다|e|লিখে রাখা|to write down
+적다|k|কম হওয়া|to be few, little
+전|t|আগে, পূর্বে|before, ago
+전화|i|ফোন|telephone, call
+전화번호|i|ফোন নম্বর|phone number
+점심|f|দুপুরের খাবার|lunch
+점심시간|t|লাঞ্চের সময়|lunchtime
+젓가락|f|চপস্টিক|chopsticks
+정말|x|সত্যি|really
+제일|x|সবার সেরা, সবচেয়ে (কথ্য)|the most, number one
+제주도|z|জেজু দ্বীপ|Jeju Island
+조용하다|q|চুপচাপ, শান্ত হওয়া|to be quiet
+졸업|e|গ্র্যাজুয়েশন, পাস করে বের হওয়া|graduation
+좀|x|একটু (অনুরোধে)|a little, please
+종이|e|কাগজ|paper
+죄송하다|u|ক্ষমাপ্রার্থী হওয়া|to be very sorry
+주|t|সপ্তাহ|week
+주다|r|দেওয়া|to give
+주스|f|জুস|juice
+주인|m|মালিক|owner
+죽다|y|মারা যাওয়া|to die
+준비|j|প্রস্তুতি|preparation
+중국|z|চীন|China
+중국어|l|চীনা ভাষা|Chinese language
+중학교|e|মিডল স্কুল|middle school
+중학생|e|মিডল স্কুলের ছাত্র|middle school student
+즐겁다|u|আনন্দের হওয়া|to be joyful
+지난달|t|গত মাস|last month
+지내다|d|দিন কাটানো|to spend time, to live
+지도|w|মানচিত্র|map
+지우개|e|রাবার|eraser
+지우다|o|মুছে ফেলা|to erase
+지하|p|মাটির নিচ, বেসমেন্ট|basement, underground
+짜다|f|নোনতা হওয়া|to be salty
+짧다|q|খাটো, ছোট হওয়া (দৈর্ঘ্যে)|to be short
+쪽|p|দিক|side, direction
+찌개|f|জিগে (কোরিয়ান ঘন ঝোল)|stew
+찍다|h|(ছবি) তোলা, ছাপ দেওয়া|to take (a photo), to stamp
+차|w|গাড়ি|car, vehicle
+차|f|চা|tea
+참|x|সত্যিই, খুবই|truly, really
+창문|d|জানালা|window
+책상|e|পড়ার টেবিল|desk
+처음|t|প্রথমবার|first time
+첫째|k|প্রথম|first
+청바지|c|জিন্স|jeans
+청소|d|পরিষ্কার করা (কাজ)|cleaning
+초대|r|দাওয়াত|invitation
+초등학교|e|প্রাইমারি স্কুল|primary school
+초콜릿|f|চকলেট|chocolate
+추다|h|(নাচ) নাচা|to dance (a dance)
+축구|h|ফুটবল|football
+춤|h|নাচ|dance
+춤추다|h|নাচ করা|to dance
+취미|h|শখ|hobby
+치다|o|মারা, বাজানো|to hit, to play (instrument)
+치마|c|স্কার্ট|skirt
+치약|d|টুথপেস্ট|toothpaste
+칠십|k|সত্তর (চীনা সংখ্যা)|seventy (Sino)
+칠월|t|জুলাই|July
+칠판|e|ব্ল্যাকবোর্ড|blackboard
+침대|d|খাট|bed
+칫솔|d|টুথব্রাশ|toothbrush
+카메라|i|ক্যামেরা|camera
+칼|f|ছুরি|knife
+캐나다|z|কানাডা|Canada
+컴퓨터|i|কম্পিউটার|computer
+코|b|নাক|nose
+콜라|f|কোলা|cola
+크리스마스|t|বড়দিন|Christmas
+키|b|উচ্চতা (মানুষের)|height
+태권도|h|তায়কোয়ান্দো|taekwondo
+태어나다|a|জন্ম নেওয়া|to be born
+테니스|h|টেনিস|tennis
+테이블|d|টেবিল|table
+텔레비전|i|টেলিভিশন|television
+티브이|i|টিভি|TV
+팀|h|দল|team
+파란색|c|নীল রঙ|blue
+파티|h|পার্টি|party
+팔십|k|আশি (চীনা সংখ্যা)|eighty (Sino)
+팔월|t|আগস্ট|August
+퍼센트|k|শতাংশ|per cent
+편지|l|চিঠি|letter
+포도|f|আঙুর|grapes
+표|w|টিকিট|ticket
+프랑스|z|ফ্রান্স|France
+피아노|h|পিয়ানো|piano
+피우다|d|(সিগারেট) খাওয়া, (ফুল) ফোটানো|to smoke, to bloom
+피자|f|পিৎজা|pizza
+필요|v|প্রয়োজন|need
+하늘|n|আকাশ|sky
+하지만|x|কিন্তু, তবু|but
+학년|e|শ্রেণি, বর্ষ|school year, grade
+한|k|এক (গোনার আগে)|one (before a counter)
+한강|z|হান নদী|Han River
+한국말|l|কোরিয়ান কথা|Korean (spoken)
+한글|l|হাঙ্গুল বর্ণমালা|Hangul
+한복|c|হানবোক (কোরিয়ান পোশাক)|hanbok
+한자|l|চীনা অক্ষর|Chinese characters
+할머니|a|দাদি, নানি|grandmother
+할아버지|a|দাদা, নানা|grandfather
+함께|r|সাথে মিলে|together (with)
+항상|t|সর্বদা|always
+해|t|বছর (কোরিয়ান গোনা)|year (native counter)
+햄버거|f|বার্গার|hamburger
+호|k|নম্বর (রুম, বাড়ি)|number (room, unit)
+호주|z|অস্ট্রেলিয়া|Australia
+호텔|w|হোটেল|hotel
+화|u|রাগ|anger
+환자|b|রোগী|patient
+회의|j|মিটিং|meeting
+후|t|পরে, পর|after
+휴일|t|ছুটির দিন|day off, holiday
+휴지|d|টিস্যু|tissue
+휴지통|d|ময়লার ঝুড়ি|waste bin
+흰색|c|সাদা রঙ|white
+힘|b|শক্তি|strength
+힘들다|q|কষ্টকর হওয়া|to be hard, tiring
+없다|x|না থাকা, নেই|to not exist, to not have

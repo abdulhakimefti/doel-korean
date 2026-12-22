@@ -1,0 +1,1639 @@
+가구|a|পরিবার (গোনার একক)|household (unit)
+가구|d|আসবাবপত্র|furniture
+가까워지다|r|কাছাকাছি হওয়া, ঘনিষ্ঠ হওয়া|to get closer
+가득하다|k|ভরপুর থাকা|to be full of
+가라앉다|y|ডুবে যাওয়া, শান্ত হওয়া|to sink, to calm down
+가령|x|ধরা যাক|for instance, supposing
+가로|k|আড়াআড়ি, প্রস্থে|width, across
+가루|f|গুঁড়া|powder
+가르침|e|শিক্ষা, উপদেশ|teaching, lesson
+가리다|v|বাছবিচার করা|to distinguish, to be picky
+가슴속|u|বুকের ভেতর|deep in the heart
+가요|h|জনপ্রিয় গান|popular song
+가위|o|কাঁচি|scissors
+가이드|w|গাইড|guide
+가져가다|o|নিয়ে যাওয়া|to take away
+가져다주다|r|এনে দেওয়া|to bring to someone
+가죽|c|চামড়া (জিনিসের)|leather
+가짜|q|নকল|fake
+가치|v|মূল্য, মান|value, worth
+가치관|v|মূল্যবোধ|values
+가하다|o|প্রয়োগ করা (চাপ, আঘাত)|to apply, to inflict
+각국|g|প্রতিটি দেশ|each country
+각기|k|যার যার মতো|each in its own way
+각자|k|প্রত্যেকে নিজে|each person
+간단히|q|সংক্ষেপে|simply, briefly
+간부|j|উচ্চপদস্থ কর্মী|executive, officer
+간식|f|নাস্তা, হালকা খাবার|snack between meals
+간장|f|সয়া সস|soy sauce
+갈다|o|পাল্টানো|to change, to replace
+갈등|r|দ্বন্দ্ব|conflict
+갈비탕|f|পাঁজরের মাংসের স্যুপ|short rib soup
+갈색|c|বাদামি রঙ|brown
+갈아입다|c|কাপড় বদলানো|to change clothes
+감|f|গাব জাতীয় ফল (পার্সিমন)|persimmon
+감각|b|ইন্দ্রিয়বোধ, রুচি|sense
+감독|h|পরিচালক, কোচ|director, coach
+감상|h|উপভোগ (শিল্প)|appreciation (of art)
+감싸다|o|জড়িয়ে ঢাকা, আগলে রাখা|to wrap, to protect
+감자|f|আলু|potato
+감추다|o|লুকিয়ে রাখা|to hide (something)
+강당|e|মিলনায়তন|auditorium
+강도|g|ডাকাত|robber
+강력하다|q|প্রবল হওয়া|to be powerful
+강물|n|নদীর পানি|river water
+강아지|n|কুকুরছানা|puppy
+강원도|z|গ্যাংওয়ন প্রদেশ|Gangwon Province
+강의|e|লেকচার|lecture
+강화하다|y|জোরদার করা|to strengthen
+갖추다|v|থাকা, প্রস্তুত রাখা (যোগ্যতা)|to be equipped with
+개구리|n|ব্যাঙ|frog
+개국|k|টি দেশ (গোনার শব্দ)|counter for countries
+개나리|n|ফরসাইথিয়া (হলুদ ফুল)|forsythia
+개발되다|s|তৈরি/উন্নত হওয়া|to be developed
+개방|g|উন্মুক্তকরণ|opening up
+개선|y|সংস্কার, ভালো করা|improvement
+개성|a|ব্যক্তিত্ব, নিজস্বতা|individuality
+객관적|v|বস্তুনিষ্ঠ|objective
+거꾸로|p|উল্টো করে|upside down
+거대하다|q|বিরাটকায় হওয়া|to be gigantic
+거두다|n|(ফসল, ফল) তোলা|to harvest, to reap
+거리|x|উপাদান, বিষয় (খাবার, কথা)|material, matter for
+거리|p|দূরত্ব|distance
+거부하다|v|প্রত্যাখ্যান করা|to refuse
+거짓|l|মিথ্যা|falsehood
+거치다|w|হয়ে যাওয়া, পেরোনো (ধাপ)|to go through, via
+거칠다|q|রুক্ষ, খসখসে হওয়া|to be rough
+건|k|টি (ঘটনা, কাগজ গোনার শব্দ)|counter for cases
+건너가다|o|পার হয়ে যাওয়া|to go across
+건너오다|o|পার হয়ে আসা|to come across
+건너편|p|রাস্তার ওপার|the opposite side
+건설|s|নির্মাণ|construction
+건지다|o|পানি থেকে তোলা|to scoop out
+걸치다|c|গায়ে চড়ানো, জুড়ে বিস্তৃত হওয়া|to put on loosely, to span
+검사|g|সরকারি কৌঁসুলি|prosecutor
+검정색|c|কুচকুচে কালো|black (colour)
+검토|v|পর্যালোচনা|review
+겨울철|n|শীত মৌসুম|winter season
+겪다|j|ভোগ করা, অভিজ্ঞতা হওয়া|to go through
+견해|v|দৃষ্টিভঙ্গি, মত|view, opinion
+결론|v|উপসংহার|conclusion
+결코|x|কোনোমতেই (না)|by no means
+경계|p|সীমানা, সতর্কতা|boundary, vigilance
+경고|l|সতর্কবার্তা|warning
+경기|m|বাজারের অবস্থা|business conditions
+경기도|z|গিয়ংগি প্রদেশ|Gyeonggi Province
+경기장|h|স্টেডিয়াম|stadium
+경상도|z|গিয়ংসাং অঞ্চল|Gyeongsang region
+경쟁|r|প্রতিযোগিতা (রেষারেষি)|competition
+경쟁력|j|প্রতিযোগিতার ক্ষমতা|competitiveness
+경향|v|প্রবণতা|tendency
+계곡|n|উপত্যকা, পাহাড়ি ঝরনা|valley
+계산기|m|ক্যালকুলেটর|calculator
+계좌|m|ব্যাংক অ্যাকাউন্ট|bank account
+계층|g|সামাজিক স্তর|social class
+고교|e|হাই স্কুল (সংক্ষেপ)|high school (short form)
+고구마|f|মিষ্টি আলু|sweet potato
+고르다|q|সমান হওয়া|to be even
+고모부|a|ফুপা|father's sister's husband
+고속|w|উচ্চগতি|high speed
+고속도로|w|মহাসড়ক|expressway
+고속버스|w|এক্সপ্রেস বাস|express bus
+고작|k|মোটে, সর্বসাকুল্যে|only, at most
+고장|s|নষ্ট হওয়া, বিকল|breakdown
+고전|h|ধ্রুপদী রচনা|classic
+고추장|f|গোচুজাং (মরিচের পেস্ট)|red pepper paste
+고춧가루|f|মরিচের গুঁড়া|chilli powder
+곧바로|t|সোজা, তৎক্ষণাৎ|straight away
+골|h|গোল (খেলায়)|goal (sports)
+골목|p|গলি|alley
+골목길|p|গলিপথ|alleyway
+골프|h|গলফ|golf
+골프장|h|গলফ মাঠ|golf course
+곰|n|ভালুক|bear
+공개|i|প্রকাশ্যে আনা|making public
+공격|g|আক্রমণ|attack
+공급|m|সরবরাহ|supply
+공식|q|সরকারি, আনুষ্ঠানিক; সূত্র|official; formula
+공업|s|শিল্প (কারখানা)|manufacturing industry
+공짜|m|বিনামূল্যে|free of charge
+공포|u|আতঙ্ক|terror
+공항버스|w|বিমানবন্দরের বাস|airport bus
+과|e|ডিপার্টমেন্ট (বিশ্ববিদ্যালয়)|department (university)
+과연|x|সত্যিই কি, আসলেই|indeed, really
+과정|v|প্রক্রিয়া, কোর্স|process, course
+관계자|j|সংশ্লিষ্ট ব্যক্তি|person concerned, staff
+관광객|w|পর্যটক|tourist
+관광지|w|পর্যটন স্থান|tourist spot
+관념|v|ধারণা (মনের)|notion
+관리|g|সরকারি আমলা|government official
+관점|v|দৃষ্টিকোণ|point of view
+관찰|v|পর্যবেক্ষণ|observation
+광주|z|গোয়াংজু শহর|Gwangju
+괴롭다|u|যন্ত্রণাদায়ক হওয়া|to be distressing
+교문|e|স্কুলের গেট|school gate
+교사|e|স্কুল শিক্ষক|school teacher
+교장|e|প্রধান শিক্ষক|principal
+교통사고|w|সড়ক দুর্ঘটনা|traffic accident
+교포|a|প্রবাসী কোরিয়ান|overseas Korean
+교환|m|বদল, বিনিময়|exchange, swap
+구분|v|ভাগ করে আলাদা করা|division, distinction
+구석|p|কোণা (ঘরের)|corner, nook
+구성|v|গঠন|composition
+구속|g|গ্রেপ্তার, বাধা|arrest, restraint
+구역|p|নির্ধারিত এলাকা|zone
+구조|s|কাঠামো, গঠনপ্রণালি|structure
+구하다|b|উদ্ধার করা|to rescue
+국|f|ঝোল, স্যুপ|soup
+국기|g|জাতীয় পতাকা|national flag
+국립|g|জাতীয় (প্রতিষ্ঠান)|national (institution)
+국물|f|ঝোল (তরল অংশ)|broth
+국수|f|নুডলস|noodles
+국어|l|জাতীয় ভাষা (কোরিয়ান)|national language, Korean
+국제화|g|আন্তর্জাতিকীকরণ|internationalisation
+국회|g|সংসদ|National Assembly
+군데|p|জায়গা (গোনার শব্দ)|counter for places
+군사|g|সৈন্য|soldier, troops
+군사|g|সামরিক বিষয়|military affairs
+굳다|y|শক্ত হওয়া, জমাট বাঁধা|to harden
+굳어지다|y|শক্ত হয়ে যাওয়া|to become stiff
+굶다|f|না খেয়ে থাকা|to starve, to skip meals
+굽히다|b|বাঁকানো, নত করা|to bend
+궁극적|v|চূড়ান্ত|ultimate
+권리|g|অধিকার|right
+권위|g|কর্তৃত্ব|authority
+권투|h|মুষ্টিযুদ্ধ|boxing
+귀국|w|দেশে ফেরা|returning to one's country
+귀신|h|ভূত|ghost
+귀하다|q|দুর্লভ, মূল্যবান হওয়া|to be precious, rare
+규모|k|আয়তন, পরিসর|scale
+규정|g|বিধান|regulation
+규칙적|t|নিয়মিত|regular
+균형|v|ভারসাম্য|balance
+그나마|x|তাও ভালো যে|at least, even so
+그녀|a|সে (মেয়ে)|she
+그다음|t|তার পরের|the next after that
+그러다|x|ওরকম করতে করতে|to do so, and then
+그렇게|x|ওভাবে, এত|like that, so
+그렇지|l|ঠিক তাই|that's right
+그려지다|h|আঁকা হওয়া|to be drawn
+그리하여|x|এভাবে, ফলে|and so, thus
+그립다|u|মনে পড়া, অভাব বোধ করা|to miss, to long for
+그만하다|t|থামানো|to stop doing
+그야말로|x|আক্ষরিক অর্থেই|truly, literally
+그이|a|উনি (নিজের স্বামী)|he, my husband
+그저|x|কেবল, এমনি|just, merely
+그토록|x|এতখানি|so much, to that extent
+그해|t|সেই বছর|that year
+극|h|নাটক (মঞ্চ)|play, drama
+극히|x|চরমভাবে|extremely
+근거|v|প্রমাণ, ভিত্তি|basis, grounds
+근본|v|মূল|root, foundation
+근본적|v|মৌলিক|fundamental
+근원|v|উৎস|origin, source
+근육|b|পেশি|muscle
+글쎄요|l|কী জানি, বলতে পারছি না|well, I'm not sure
+글씨|l|হাতের লেখা|handwriting
+금|m|সোনা|gold
+금년|t|চলতি বছর|the current year
+금연|b|ধূমপান নিষেধ|no smoking
+긍정적|v|ইতিবাচক|positive
+기|b|প্রাণশক্তি|energy, vigour
+기관|g|প্রতিষ্ঠান, সংস্থা|institution, agency
+기구|o|সরঞ্জাম|equipment
+기구|g|সংগঠন (আন্তর্জাতিক)|organisation, body
+기기|s|যন্ত্র, ডিভাইস|device
+기능|s|কাজ, ফাংশন|function
+기도|h|প্রার্থনা|prayer
+기록|l|রেকর্ড, নথি|record
+기법|v|কৌশল|technique
+기본적|v|প্রাথমিক, মূলগত|basic
+기뻐하다|u|আনন্দ প্রকাশ করা|to be delighted
+기사|w|চালক, টেকনিশিয়ান|driver, technician
+기억나다|v|স্মরণে আসা|to remember
+기업|j|ব্যবসা প্রতিষ্ঠান|enterprise
+기운|b|বল, তেজ|energy, strength
+기울이다|b|কাত করা, (মন) দেওয়া|to tilt, to devote
+기원전|t|খ্রিস্টপূর্ব|BC
+기침|b|কাশি|cough
+기타|x|অন্যান্য|others, etc.
+기타|h|গিটার|guitar
+기획|j|পরিকল্পনা (প্রকল্প)|planning
+기후|n|জলবায়ু|climate
+긴급|t|জরুরি অবস্থা|emergency, urgent
+길가|p|রাস্তার ধার|roadside
+길거리|p|পথঘাট|street
+김|f|গিম (শুকনা সামুদ্রিক শৈবাল)|dried seaweed
+김치찌개|f|কিমচির ঝোল|kimchi stew
+김포공항|z|গিম্পো বিমানবন্দর|Gimpo Airport
+깊이|q|গভীরভাবে|deeply
+까만색|c|কালো রং (কথ্য)|black (casual)
+까맣다|c|কালো কুচকুচে হওয়া|to be jet black
+깔다|o|বিছানো|to spread, to lay
+깔리다|o|বিছানো থাকা|to be spread
+깜빡|v|হঠাৎ (ভুলে যাওয়া), পিটপিট|(forgetting) in a flash
+깨다|o|ভাঙা|to break
+깨닫다|v|উপলব্ধি করা|to realise
+깨지다|y|ভেঙে যাওয়া|to be broken
+꺼지다|y|নিভে যাওয়া|to go out, to go off
+꺾다|o|মটকে ভাঙা, মোড় নেওয়া|to snap, to turn
+껌|f|চুইংগাম|chewing gum
+꼬리|n|লেজ|tail
+꼭대기|p|চূড়া, একদম উপর|the very top
+꼴|q|অবস্থা (খারাপ অর্থে)|state, look (negative)
+꽃잎|n|পাপড়ি|petal
+꾸다|d|(স্বপ্ন) দেখা|to dream (a dream)
+꾸준히|t|নিয়মিত লেগে থেকে|steadily
+꿀|f|মধু|honey
+꿈꾸다|u|স্বপ্ন দেখা|to dream
+꿈속|d|স্বপ্নের ভেতর|in a dream
+끊어지다|y|ছিঁড়ে যাওয়া, কেটে যাওয়া|to be cut off
+끊임없이|t|অবিরাম|constantly
+끓다|f|ফোটা (পানি)|to boil (by itself)
+끼다|n|(মেঘ, কুয়াশা) জমা|to gather (clouds, fog)
+나란히|p|পাশাপাশি|side by side
+나름|x|নিজের মতো, উপর নির্ভর|depending on, in one's own way
+나물|f|শাক-সবজির পদ|seasoned vegetables
+나뭇가지|n|গাছের ডাল|tree branch
+나뭇잎|n|গাছের পাতা|tree leaf
+나비|n|প্রজাপতি|butterfly
+나빠지다|y|খারাপ হওয়া|to get worse
+나아가다|o|সামনে এগোনো|to advance
+나침반|w|কম্পাস|compass
+나흘|t|চার দিন|four days
+낙엽|n|ঝরা পাতা|fallen leaves
+날아오다|n|উড়ে আসা|to fly in
+남|a|অন্য লোক, পর|others, stranger
+남|a|পুরুষ (ফরমে)|male (on forms)
+남|p|দক্ষিণ|south (short)
+남매|a|ভাই-বোন|brother and sister
+남부|p|দক্ষিণাঞ্চল|southern part
+남산|z|নামসান পাহাড়|Namsan Mountain
+낫다|b|সুস্থ হওয়া|to recover
+내|p|ভেতরে, মধ্যে (সময়, জায়গা)|within
+내다보다|o|বাইরে তাকানো|to look out
+내려놓다|o|নামিয়ে রাখা|to put down
+내려다보다|o|নিচে তাকানো|to look down
+내부|p|অভ্যন্তর|the interior
+냄비|f|হাঁড়ি|pot
+널리|p|ব্যাপকভাবে|widely
+넓어지다|y|চওড়া হওয়া|to widen
+넘기다|o|পার করা, (পাতা) উল্টানো|to pass over, to turn (pages)
+넘어지다|o|হোঁচট খেয়ে পড়া|to fall over
+네거리|p|চৌরাস্তা|crossroads
+년도|t|অর্থবছর, সাল|year (fiscal, school)
+노동|j|শ্রম|labour
+노랗다|c|হলুদ হওয়া|to be yellow
+노래방|h|কারাওকে|karaoke room
+노랫소리|h|গানের আওয়াজ|sound of singing
+녹색|c|সবুজ রঙ|green
+녹음|i|অডিও রেকর্ডিং|audio recording
+녹차|f|সবুজ চা|green tea
+논|n|ধানক্ষেত|rice paddy
+논리|v|যুক্তি|logic
+논의하다|l|আলোচনা করা|to discuss
+논쟁|l|তর্ক|argument, dispute
+놀이터|h|বাচ্চাদের খেলার জায়গা|playground
+놈|a|ব্যাটা (গালি)|guy (rude)
+농구|h|বাস্কেটবল|basketball
+농담|l|ঠাট্টা|joke
+농민|j|কৃষক শ্রেণি|farmers
+농부|j|চাষি|farmer
+농산물|n|কৃষিপণ্য|farm produce
+뇌|b|মস্তিষ্ক|brain
+눈길|b|নজর|gaze, attention
+눈썹|b|ভ্রু|eyebrow
+뉴욕|z|নিউইয়র্ক|New York
+느리다|q|ধীর হওয়া|to be slow
+다녀가다|o|এসে ঘুরে যাওয়া|to drop by and leave
+다루다|j|সামলানো, নিয়ে কাজ করা|to handle, to deal with
+다만|x|তবে, শুধু এটুকু|however, only
+다방|f|পুরোনো ধাঁচের কফির দোকান|old-style coffee house
+다소|k|কমবেশি, কিছুটা|somewhat
+다수|k|সংখ্যাগরিষ্ঠ, অনেক|majority, many
+다이어트|b|ওজন কমানোর চেষ্টা|diet
+다지다|f|কুচানো, মজবুত করা|to mince, to firm up
+다짐하다|v|প্রতিজ্ঞা করা|to resolve, to pledge
+다투다|r|ঝগড়া করা|to quarrel
+단계|v|ধাপ|stage, step
+단맛|f|মিষ্টি স্বাদ|sweetness
+단위|k|একক|unit
+단점|v|দুর্বল দিক|weakness, drawback
+닫히다|y|বন্ধ হয়ে যাওয়া|to be closed
+달다|r|(দিতে) চাওয়া|to ask to be given
+달리|x|ভিন্নভাবে|differently, unlike
+달빛|n|চাঁদের আলো|moonlight
+담그다|f|ভেজানো, (কিমচি) বানানো|to soak, to make (kimchi)
+담당|j|দায়িত্বে থাকা|being in charge
+담요|d|পাতলা কম্বল|blanket (throw)
+담임|e|শ্রেণি শিক্ষকের দায়িত্ব|homeroom teacher
+답장|l|চিঠির/মেসেজের উত্তর|reply
+답하다|l|উত্তর দেওয়া|to answer
+닷새|t|পাঁচ দিন|five days
+당근|f|গাজর|carrot
+당기다|o|নিজের দিকে টানা|to pull
+당시|t|সে সময়ে|at that time
+당하다|y|শিকার হওয়া (খারাপ কিছুর)|to suffer, to undergo
+대|t|দশক/বয়সের ঘর (বিশের ঘরে)|age range, era
+대가|m|বিনিময় মূল্য|price paid, reward
+대구|z|দেগু শহর|Daegu
+대규모|k|বড় আকারে|large-scale
+대기|n|বায়ুমণ্ডল|atmosphere (air)
+대다|o|ঠেকানো, ছোঁয়ানো|to put against, to touch
+대도시|p|মহানগর|big city
+대량|k|বিপুল পরিমাণ|large quantity
+대로|x|মতো, অনুযায়ী|as, according to
+대륙|n|মহাদেশ|continent
+대응|v|মোকাবিলা, সাড়া|response
+대전|z|দেজন শহর|Daejeon
+대중교통|w|গণপরিবহন|public transport
+대책|v|প্রতিকার ব্যবস্থা|countermeasure
+대체로|x|মোটামুটি, সাধারণত|generally, mostly
+대출|m|ঋণ, ধার|loan
+대충|x|দায়সারাভাবে, মোটামুটি|roughly
+대학교수|e|বিশ্ববিদ্যালয়ের অধ্যাপক|university professor
+대학원|e|স্নাতকোত্তর বিভাগ|graduate school
+대한민국|z|কোরিয়া প্রজাতন্ত্র|Republic of Korea
+대합실|w|অপেক্ষাগার|waiting room (station)
+대형|k|বড় সাইজের|large-sized
+더럽다|q|নোংরা হওয়া|to be dirty
+더불다|r|সাথে মিলে থাকা|to join with
+더욱|x|আরও বেশি|even more
+더욱이|x|তার চেয়েও বড় কথা|what is more
+더위|n|গরম|heat
+덕|v|সদ্গুণ|virtue
+덕분|r|কল্যাণে, সুবাদে|thanks to
+덕수궁|z|দেওকসুগুং প্রাসাদ|Deoksugung Palace
+덧붙이다|l|আরও যোগ করে বলা|to add (a remark)
+데려가다|r|(কাউকে) নিয়ে যাওয়া|to take (someone)
+데려오다|r|(কাউকে) নিয়ে আসা|to bring (someone)
+도|n|ডিগ্রি (তাপমাত্রা)|degree (temperature)
+도|v|সঠিক পথ, নীতি|the way, moral path
+도달하다|p|গন্তব্যে পৌঁছানো|to reach, to attain
+도대체|x|আসলে ব্যাপারটা কী|on earth
+도둑|g|চোর|thief
+도로|x|আবার আগের মতো|back again, as before
+도망가다|o|পালিয়ে যাওয়া|to flee
+도시락|f|টিফিন|packed lunch
+도입|y|প্রবর্তন|introduction (of a system)
+도자기|h|চীনামাটির জিনিস|pottery, ceramics
+도저히|x|কিছুতেই (পারি না)|(cannot) possibly
+도중|t|মাঝপথে|in the middle of
+도쿄|z|টোকিও|Tokyo
+독립|g|স্বাধীন হওয়া (দেশ, ব্যক্তি)|independence
+독서|h|বই পড়া|reading books
+독일어|l|জার্মান ভাষা|German language
+독특하다|q|অনন্য হওয়া|to be unique
+돌려주다|r|ফেরত দেওয়া|to give back
+돌보다|r|যত্ন নেওয়া|to look after
+돌아서다|o|ঘুরে দাঁড়ানো|to turn away
+동|x|উক্ত, একই|the same (formal)
+동대문|z|দংদেমুন ফটক|Dongdaemun Gate
+동대문시장|z|দংদেমুন বাজার|Dongdaemun Market
+동료|j|সহকর্মী|colleague
+동물원|n|চিড়িয়াখানা|zoo
+동아리|e|ক্লাব (বিশ্ববিদ্যালয়ের)|student club
+동양|z|প্রাচ্য|the East, Asia
+동일하다|q|অভিন্ন হওয়া|to be identical
+동작|b|নড়াচড়া, অঙ্গভঙ্গি|motion, action
+동전|m|কয়েন|coin
+동창|e|একসাথে পড়া বন্ধু|fellow alumnus
+동포|a|স্বদেশি মানুষ|compatriot
+동행|w|সঙ্গে যাওয়া|going together
+동화|h|শিশুতোষ গল্প|children's story
+되게|x|খুবই (কথ্য)|really (spoken)
+되찾다|y|ফিরে পাওয়া|to regain
+된장|f|দোয়েনজাং (সয়াবিন পেস্ট)|soybean paste
+된장찌개|f|দোয়েনজাং ঝোল|soybean paste stew
+두껍다|q|মোটা হওয়া (কাপড়, বই)|to be thick (flat things)
+두드러지다|q|স্পষ্ট চোখে পড়া|to stand out
+두드리다|o|টোকা দেওয়া|to knock, to tap
+두렵다|u|ভয় করা|to be afraid
+두르다|c|জড়ানো, পেঁচানো|to wrap around
+두부|f|তোফু|tofu
+두세|k|দুই-তিন|two or three
+두통|b|মাথাব্যথা|headache
+둘러싸다|p|ঘিরে থাকা|to surround
+둥지|n|পাখির বাসা|nest
+뒤늦다|t|দেরিতে হওয়া|to be belated
+뒤따르다|o|পেছনে আসা|to follow behind
+뒤지다|o|হাতড়ে খোঁজা|to rummage
+뒤집다|o|উল্টে দেওয়া|to turn over
+뒤쪽|p|পেছন দিক|the back side
+뒷산|n|পেছনের পাহাড়|the hill behind
+드디어|t|শেষ পর্যন্ত (খুশিতে)|finally
+드러나다|y|প্রকাশ পাওয়া|to be revealed
+드물다|t|বিরল হওয়া|to be rare
+들|n|মাঠ|field, plain
+들다|x|জোর করে (করতে) চাওয়া|to be bent on
+들려주다|l|শোনানো|to tell, to let hear
+들이다|o|ভেতরে আনা, (টাকা, শ্রম) ঢালা|to let in, to spend (effort)
+듯|x|যেন, মনে হয়|as if (short)
+듯하다|x|মনে হওয়া|to seem
+등|k|স্থান (১ম, ২য়)|place, rank
+등록|g|নিবন্ধন|registration
+등록금|e|ভর্তি ফি, টিউশন ফি|tuition fee
+등산로|n|পাহাড়ে চড়ার পথ|hiking trail
+등장|h|আবির্ভাব|appearance, entrance
+디스크|b|ডিস্ক, মেরুদণ্ডের সমস্যা|disc, slipped disc
+디자이너|c|ডিজাইনার|designer
+디자인|c|নকশা|design
+따라서|x|সেই অনুযায়ী, সুতরাং|accordingly
+따라오다|o|পেছনে পেছনে আসা|to come along after
+따르다|f|(পানীয়) ঢেলে দেওয়া|to pour (a drink)
+땅콩|f|চিনাবাদাম|peanut
+때때로|t|কখনো কখনো|from time to time
+때로|t|কোনো কোনো সময়|at times
+때리다|r|পেটানো, মারা|to hit, to beat
+땜|x|কারণে (কথ্য)|because of (spoken)
+떡볶이|f|তকবোক্কি (ঝাল চালের পিঠা)|spicy rice cakes
+떼|n|পাল, ঝাঁক|herd, flock
+똑똑하다|a|বুদ্ধিমান হওয়া|to be smart
+뚜껑|d|ঢাকনা|lid
+뚫다|o|ফুটো করা|to pierce
+뚱뚱하다|b|মোটা হওয়া (মানুষ)|to be fat
+뛰어나가다|o|দৌড়ে বের হওয়া|to run out
+뛰어나다|q|অসামান্য দক্ষ হওয়া|to be outstanding
+뛰어다니다|o|ছুটোছুটি করা|to run about
+뛰어오다|o|ছুটে আসা|to come running
+뜻하다|l|মানে হওয়া|to mean
+띄다|b|চোখে পড়া|to catch the eye
+라이터|d|লাইটার|lighter
+런던|z|লন্ডন|London
+레몬|f|লেবু|lemon
+레스토랑|f|রেস্তোরাঁ|restaurant
+렌즈|c|লেন্স|lens
+리듬|h|ছন্দ, তাল|rhythm
+마당|d|উঠান|yard
+마디|l|কথা (একটা), গিঁট|a word, a joint
+마땅하다|v|উপযুক্ত, উচিত হওয়া|to be proper
+마련|j|ব্যবস্থা করা|preparation, arrangement
+마사지|b|ম্যাসাজ|massage
+마음대로|u|ইচ্ছামতো|as one pleases
+마중|w|এগিয়ে আনতে যাওয়া|meeting someone (on arrival)
+막내|a|সবার ছোট সন্তান|the youngest child
+만두|f|মান্দু (ডাম্পলিং)|dumpling
+만하다|x|করার মতো, যোগ্য হওয়া|to be worth doing
+말기|t|শেষ পর্যায়|last stage
+말리다|d|শুকাতে দেওয়া|to dry (something)
+말씀드리다|l|(সম্মানের সাথে) বলা|to tell (humble)
+말없이|l|কথা না বলে|without a word
+맛보다|f|চেখে দেখা|to taste
+망하다|m|দেউলিয়া হওয়া, ধ্বংস হওয়া|to go under, to fail
+맞서다|r|মুখোমুখি রুখে দাঁড়ানো|to confront
+맞은편|p|উল্টো দিক|the opposite side (facing)
+매다|c|বাঁধা (টাই, ফিতা)|to tie (a tie, laces)
+매달리다|o|ঝুলে থাকা, লেগে থাকা|to hang on, to cling
+매장|m|শোরুম, দোকানের ভেতর|store, sales floor
+매체|i|মাধ্যম|medium, media
+맺다|r|(সম্পর্ক, চুক্তি) গড়া|to form (ties)
+머리카락|b|চুল|hair (strand)
+머물다|w|অবস্থান করা (সংক্ষিপ্ত)|to stay (short form)
+먹히다|f|খাওয়া পড়া, কার্যকর হওয়া|to be eaten
+먼지|d|ধুলা|dust
+멀어지다|p|দূরে সরে যাওয়া|to grow distant
+멋|c|স্টাইল, ভাব|style, charm
+멋있다|c|দারুণ দেখানো, স্মার্ট হওয়া|to be cool, stylish
+메다|o|কাঁধে নেওয়া|to carry on the shoulder
+메모|l|নোট, চিরকুট|memo
+메시지|l|বার্তা|message
+메일|i|ই-মেইল|email
+며느리|a|ছেলের বউ|daughter-in-law
+면|k|দিক, পৃষ্ঠা|side, aspect
+명예|r|সম্মান, মর্যাদা|honour
+명절|h|প্রধান উৎসবের দিন|traditional holiday
+명칭|l|নাম (আনুষ্ঠানিক)|name, designation
+명함|j|ভিজিটিং কার্ড|business card
+몇십|k|কয়েক দশ|several tens
+모기|n|মশা|mosquito
+모니터|i|মনিটর|monitor
+모래|n|বালি|sand
+모레|t|পরশু|the day after tomorrow
+모자라다|k|কম পড়া|to be short of
+목걸이|c|গলার হার|necklace
+목숨|b|প্রাণ|one's life
+목욕탕|d|গোসলখানা (পাবলিক)|public bath
+몸무게|b|শরীরের ওজন|body weight
+몸살|b|গা-ব্যথা জ্বর|body aches (from fatigue)
+못지않다|k|কোনো অংশে কম না হওয়া|to be no less than
+무|f|মূলা|radish
+무기|g|অস্ত্র|weapon
+무너지다|y|ধসে পড়া|to collapse
+무늬|c|নকশা, ছাপ|pattern
+무대|h|মঞ্চ|stage
+무더위|n|ভ্যাপসা গরম|sweltering heat
+무덤|a|কবর|grave
+무려|k|এত বেশি (অবাক হয়ে)|as many as
+무리|v|বাড়াবাড়ি, সাধ্যের বাইরে|overdoing, unreasonable
+문득|t|হঠাৎ মনে হলে|suddenly (a thought)
+문서|j|দলিল, ডকুমেন্ট|document
+문장|l|বাক্য|sentence
+문화재|h|সাংস্কৃতিক সম্পদ|cultural heritage
+묻다|o|মাটিতে পোঁতা|to bury
+묻히다|o|চাপা পড়া, কবর হওয়া|to be buried
+물가|m|দ্রব্যমূল্য|prices, cost of living
+물결|n|ছোট ঢেউ|ripple, wave
+물고기|n|মাছ (জীবন্ত)|fish (living)
+물기|n|ভেজাভাব|moisture
+물음|l|প্রশ্ন|question
+물질|s|পদার্থ|substance, matter
+물체|s|বস্তু (পদার্থবিজ্ঞান)|object
+미|h|সৌন্দর্য|beauty
+미루다|t|পিছিয়ে দেওয়া|to postpone
+미술관|h|চিত্রশালা|art gallery
+미워하다|u|ঘৃণা করা|to hate
+미인|a|সুন্দরী|beautiful woman
+미처|t|আগেভাগে (পারিনি)|(not) yet, beforehand
+미팅|j|বৈঠক, ব্লাইন্ড ডেট (গ্রুপ)|meeting, group blind date
+민간|g|বেসরকারি|civilian, private
+민주|g|গণতান্ত্রিক|democratic
+민주주의|g|গণতন্ত্র|democracy
+민주화|g|গণতন্ত্রায়ণ|democratisation
+믿음|u|বিশ্বাস, আস্থা|faith, trust
+밉다|u|ঘৃণ্য লাগা|to be hateful
+바|x|যা (বলা, জানা বিষয়)|thing, what (formal)
+바닷가|n|সমুদ্রের পাড়|seaside
+바닷물|n|সমুদ্রের পানি|seawater
+바람직하다|v|কাম্য হওয়া|to be desirable
+바로잡다|v|সংশোধন করা|to correct
+바이올린|h|বেহালা|violin
+바치다|r|উৎসর্গ করা|to dedicate, to offer
+바탕|v|ভিত, জমিন|basis, ground
+박다|o|গেঁথে দেওয়া (পেরেক)|to hammer in
+박수|h|হাততালি|applause
+박스|o|বাক্স, কার্টন|box
+박히다|o|গেঁথে যাওয়া|to be stuck in
+반면|x|পক্ষান্তরে|on the other hand
+반복하다|t|পুনরাবৃত্তি করা|to repeat
+반영하다|v|প্রতিফলিত করা|to reflect
+반응|v|প্রতিক্রিয়া|reaction
+반지|c|আংটি|ring
+반찬|f|সাইড ডিশ|side dish
+반하다|u|প্রেমে পড়া, মুগ্ধ হওয়া|to fall for
+받침|l|নিচের ব্যঞ্জন, ঠেকনা|final consonant, support
+발가락|b|পায়ের আঙুল|toe
+발견|v|আবিষ্কার, খুঁজে পাওয়া|discovery
+발등|b|পায়ের পাতার উপর|top of the foot
+발목|b|গোড়ালি|ankle
+발휘하다|j|(দক্ষতা) কাজে লাগানো|to display, to exert
+밝다|q|উজ্জ্বল হওয়া|to be bright
+밝혀지다|y|সত্য জানা যাওয়া|to come to light
+밤|f|কাঠবাদাম জাতীয় ফল (চেস্টনাট)|chestnut
+밤낮|t|দিনরাত|day and night
+밤늦다|t|গভীর রাত হওয়া|to be late at night
+밤새다|t|সারারাত জাগা|to stay up all night
+밤중|t|মাঝরাত|middle of the night
+밥그릇|f|ভাতের বাটি|rice bowl
+밥맛|f|খাওয়ার রুচি|appetite
+밥상|f|খাবার সাজানো টেবিল|dining table (set)
+밥솥|f|ভাতের কুকার|rice cooker
+방금|t|এইমাত্র|a moment ago
+방문|d|ঘরের দরজা|room door
+방식|v|ধরন, নিয়ম|way, manner
+방안|v|পরিকল্পনা, উপায়|plan, measure
+배구|h|ভলিবল|volleyball
+배꼽|b|নাভি|belly button
+배달|m|ডেলিভারি|delivery
+배드민턴|h|ব্যাডমিন্টন|badminton
+배추|f|নাপা বাঁধাকপি|napa cabbage
+백성|g|প্রজা|the common people
+뱀|n|সাপ|snake
+뱃사람|j|মাঝি, নাবিক|sailor
+버섯|f|মাশরুম|mushroom
+버터|f|মাখন|butter
+버튼|s|বোতাম (যন্ত্রের)|button
+버티다|u|টিকে থাকা|to hold out
+번역|l|অনুবাদ|translation
+벌레|n|পোকা|insect, bug
+범위|v|সীমা, পরিধি|range, scope
+범인|g|অপরাধী|culprit
+범죄|g|অপরাধ|crime
+법률|g|আইনকানুন|law (statute)
+법원|g|আদালত|court
+법칙|s|সূত্র, নিয়ম (বিজ্ঞান)|law, principle
+베개|d|বালিশ|pillow
+베이징|z|বেইজিং|Beijing
+벨트|c|বেল্ট|belt
+변동|y|ওঠানামা|fluctuation
+변호사|j|আইনজীবী|lawyer
+별도|r|আলাদা, অতিরিক্ত|separate, extra
+병들다|b|অসুখে পড়া|to fall ill
+보고|j|রিপোর্ট দেওয়া|reporting
+보도|i|সংবাদ প্রতিবেদন|news report
+복사|j|ফটোকপি|photocopy
+복습|e|পড়া ঝালাই|review (study)
+볶음밥|f|ফ্রাইড রাইস|fried rice
+본격적|v|পুরোদমে|full-scale, in earnest
+본성|a|আসল স্বভাব|true nature
+본질|v|সারমর্ম|essence
+볼일|j|কাজ, দরকার|business, errand
+봉지|m|প্যাকেট, ঠোঙা|bag, packet
+뵈다|b|দেখা যাওয়া (সংক্ষিপ্ত)|to be seen (short form)
+뵈다|r|(মুরব্বির) দেখা পাওয়া|to see (an elder)
+뵙다|r|(সম্মানের সাথে) দেখা করা|to meet (humble)
+부끄러움|u|লজ্জা|shame, shyness
+부담|u|বোঝা, চাপ|burden
+부대|g|সেনাদল|military unit
+부러워하다|u|ঈর্ষা করা|to envy
+부르다|b|(পেট) ভরা থাকা|to be full (stomach)
+부문|v|শাখা, ক্যাটাগরি|sector, category
+부위|b|শরীরের অংশ|body part
+부자|m|ধনী ব্যক্তি|rich person
+부잣집|m|ধনী পরিবার|rich family
+부정|v|অস্বীকার|denial, negation
+부지런하다|a|পরিশ্রমী হওয়া|to be diligent
+부치다|l|(চিঠি) পাঠানো|to mail, to send
+부탁|r|অনুরোধ|request, favour
+북|p|উত্তর|north (short)
+북한|z|উত্তর কোরিয়া|North Korea
+분노|u|ক্ষোভ|fury
+분명하다|v|সুস্পষ্ট হওয়া|to be clear
+분석|v|বিশ্লেষণ|analysis
+분야|j|ক্ষেত্র (কাজ, জ্ঞান)|field, area
+분포하다|p|ছড়িয়ে থাকা|to be distributed
+불가피하다|v|অনিবার্য হওয়া|to be unavoidable
+불과하다|k|মাত্র হওয়া|to be no more than
+불구하다|x|সত্ত্বেও|despite
+불꽃|n|আগুনের শিখা, আতশবাজি|flame, firework
+불러일으키다|u|(অনুভূতি) জাগানো|to arouse
+불법|g|অবৈধ|illegality
+불쌍하다|u|বেচারা, করুণ হওয়া|to be pitiful
+블라우스|c|ব্লাউজ|blouse
+비극|h|ট্র্যাজেডি|tragedy
+비난|l|নিন্দা|criticism, blame
+비닐|s|পলিথিন|vinyl, plastic
+비닐봉지|m|পলিথিন ব্যাগ|plastic bag
+비다|k|খালি হওয়া|to be empty
+비로소|t|তখনই কেবল|only then
+비롯되다|y|থেকে শুরু হওয়া|to originate from
+비롯하다|x|সহ, থেকে শুরু করে|including, starting with
+비서|j|সচিব, সেক্রেটারি|secretary
+비우다|o|খালি করা|to empty
+비율|k|অনুপাত|ratio
+비중|k|গুরুত্বের অংশ|proportion, weight
+비추다|n|আলো ফেলা|to shine on
+비치다|n|আলো পড়া, প্রতিফলিত হওয়া|to be reflected
+비키다|o|সরে দাঁড়ানো|to step aside
+비타민|b|ভিটামিন|vitamin
+비판|l|সমালোচনা|criticism
+비하다|v|তুলনা করা|to compare
+빌다|h|প্রার্থনা করা, মাফ চাওয়া|to pray, to beg
+빌딩|p|বিল্ডিং|building (tall)
+빗|c|চিরুনি|comb
+빗물|n|বৃষ্টির পানি|rainwater
+빛나다|n|ঝলমল করা|to shine
+빠져나가다|o|বেরিয়ে যাওয়া|to get out, to slip away
+빨다|d|কাচা (কাপড়)|to wash (clothes)
+뺨|b|গাল|cheek
+사건|g|ঘটনা, মামলা|incident, case
+사계절|n|চার ঋতু|four seasons
+사고|v|চিন্তাধারা|thinking
+사귀다|r|বন্ধুত্ব/প্রেম করা|to go out with, to make friends
+사례|v|দৃষ্টান্ত|example, case
+사모님|a|ম্যাডাম (কারো স্ত্রী)|madam (someone's wife)
+사무|j|অফিসের কাজকর্ম|office work
+사설|i|সম্পাদকীয়|editorial
+사실상|v|কার্যত|in effect
+사용자|j|ব্যবহারকারী, নিয়োগকর্তা|user, employer
+사원|j|কোম্পানির কর্মী|employee
+사위|a|মেয়ের জামাই|son-in-law
+사이좋다|r|মিলমিশ থাকা|to be on good terms
+사자|n|সিংহ|lion
+사전|t|আগাম|prior, in advance
+사정|v|অবস্থা, পরিস্থিতি (ব্যক্তিগত)|circumstances
+사진기|i|ক্যামেরা (কোরিয়ান শব্দ)|camera (Korean word)
+사촌|a|চাচাতো/মামাতো ভাইবোন|cousin
+사회주의|g|সমাজতন্ত্র|socialism
+사흘|t|তিন দিন|three days
+산속|n|পাহাড়ের ভেতর|in the mountains
+산업|s|শিল্পখাত|industry
+살아가다|a|বেঁচে চলা|to live on
+살아남다|b|টিকে যাওয়া, বেঁচে যাওয়া|to survive
+살아오다|a|এতদিন বেঁচে আসা|to have lived
+살인|g|হত্যা|murder
+살피다|v|লক্ষ করে দেখা|to observe carefully
+삶|a|জীবন, বেঁচে থাকা|life, living
+삶다|f|সেদ্ধ করা|to boil (food)
+삼국|z|তিন রাজ্য|the Three Kingdoms
+삼다|v|(হিসেবে) গ্রহণ করা|to make into, to regard as
+삼촌|a|চাচা (অবিবাহিত)|uncle (father's brother)
+상|p|উপরের, ক্ষেত্রে|upper, in terms of
+상|h|প্রতিমূর্তি, ছবি|image, statue
+상|e|পুরস্কার|prize
+상대적|v|আপেক্ষিক|relative
+상상력|v|কল্পনাশক্তি|imagination (power)
+상식|v|সাধারণ জ্ঞান|common sense
+상업|m|বাণিজ্য|commerce
+상자|o|বাক্স|box (Korean word)
+상추|f|লেটুস|lettuce
+상태|q|অবস্থা|condition, state
+상표|m|ট্রেডমার্ক, ব্র্যান্ড|trademark, label
+상황|v|পরিস্থিতি|situation
+새|t|মাঝের সময় (সংক্ষিপ্ত)|the time between
+새롭다|q|নতুন হওয়া|to be new
+새소리|n|পাখির ডাক|birdsong
+새우|f|চিংড়ি|prawn
+새해|t|নববর্ষ|New Year
+생명|b|জীবন, প্রাণ|life
+생물|n|জীব|living thing
+생산|s|উৎপাদন|production
+생산력|s|উৎপাদন ক্ষমতা|productivity
+생신|a|জন্মদিন (সম্মানসূচক)|birthday (honorific)
+생활환경|d|বসবাসের পরিবেশ|living environment
+서구|z|পশ্চিম ইউরোপ-আমেরিকা|Western countries
+서너|k|তিন-চার|three or four
+서랍|d|ড্রয়ার|drawer
+서서히|t|আস্তে আস্তে|slowly, gradually
+서클|r|সার্কেল, ক্লাব|circle, club
+서투르다|q|অদক্ষ, কাঁচা হওয়া|to be clumsy
+선|k|রেখা|line
+선거|g|নির্বাচন|election
+선장|j|জাহাজের ক্যাপ্টেন|ship's captain
+선진국|g|উন্নত দেশ|developed country
+선풍기|d|ফ্যান|electric fan
+설거지|d|বাসন মাজা|washing up
+설날|h|সল্লাল (চান্দ্র নববর্ষ)|Lunar New Year's Day
+설렁탕|f|গরুর হাড়ের স্যুপ|ox bone soup
+설치|s|স্থাপন, ইনস্টল|installation
+섭씨|n|সেলসিয়াস|Celsius
+성|a|বংশের পদবি|surname
+성|a|লিঙ্গ|sex, gender
+성립되다|y|কার্যকর/প্রতিষ্ঠিত হওয়া|to be established
+성명|a|পূর্ণ নাম|full name
+성별|a|লিঙ্গভেদ (ফরমে)|gender (on forms)
+성인|a|প্রাপ্তবয়স্ক|adult
+성장|y|বৃদ্ধি|growth
+성질|a|মেজাজ, ধর্ম|temper, property
+성함|a|নাম (সম্মানসূচক)|name (honorific)
+세계관|v|বিশ্বদৃষ্টি|world view
+세다|q|জোরালো হওয়া|to be strong
+세대|a|প্রজন্ম|generation
+세로|k|লম্বালম্বি|length, vertical
+세월|t|কাল, সময়ের স্রোত|time, years
+세탁|d|কাপড় কাচা (আনুষ্ঠানিক)|washing clothes
+세탁소|d|লন্ড্রি|dry cleaner's
+센터|p|কেন্দ্র, সেন্টার|centre (facility)
+셈|m|হিসাব; ধরে নেওয়া যায়|calculation; as good as
+소개|r|পরিচয় করানো|introduction
+소나기|n|হঠাৎ বৃষ্টি|rain shower
+소득|m|উপার্জন|earnings
+소문나다|l|নাম ছড়ানো, গুজব রটা|to be well known, rumoured
+소비|m|ভোগ, ব্যয়|consumption
+소설가|h|ঔপন্যাসিক|novelist
+소속|r|সদস্যপদ, অধীন|affiliation
+소시지|f|সসেজ|sausage
+소용없다|v|কোনো লাভ না হওয়া|to be no use
+소위|x|তথাকথিত|so-called
+소유|m|মালিকানা|ownership
+소유자|m|স্বত্বাধিকারী|owner (legal)
+소음|n|কোলাহল, শব্দদূষণ|noise
+소재|h|উপাদান, বিষয়বস্তু|material, subject
+소주|f|সোজু (কোরিয়ান মদ)|soju
+소중하다|u|মূল্যবান, প্রিয় হওয়া|to be precious
+소포|l|পার্সেল (ডাকে)|parcel
+소프트웨어|i|সফটওয়্যার|software
+속옷|c|অন্তর্বাস|underwear
+손녀|a|নাতনি|granddaughter
+손목|b|কবজি|wrist
+손바닥|b|হাতের তালু|palm
+손발|b|হাত-পা|hands and feet
+손뼉|b|হাততালির তালু|clapping hands
+손수건|c|রুমাল|handkerchief
+손자|a|নাতি|grandson
+손잡이|d|হাতল|handle
+손톱|b|নখ|fingernail
+손해|m|ক্ষতি|loss, damage
+솜씨|j|হাতের দক্ষতা|skill, craftsmanship
+솟다|y|ফুঁড়ে ওঠা|to soar, to gush
+송아지|n|বাছুর|calf
+송이|k|টা (ফুল, আঙুরের থোকা)|counter for flowers, bunches
+송편|f|সংপিয়ন (চুসকের পিঠা)|songpyeon rice cake
+쇼|h|শো, প্রদর্শনী|show
+수|k|সংখ্যা (কত)|number
+수년|t|কয়েক বছর|several years
+수단|v|উপায়, মাধ্যম|means
+수도|p|রাজধানী|capital city
+수도권|z|রাজধানী অঞ্চল|the capital area
+수돗물|d|কলের পানি|tap water
+수석|e|প্রথম স্থান, প্রধান|top student, head
+수십|k|কয়েক দশক, বহু|dozens of
+수염|b|দাড়ি-গোঁফ|beard, moustache
+수요|m|চাহিদা|demand
+수준|v|মান, স্তর|level, standard
+수표|m|চেক (ব্যাংক)|cheque
+수학|e|পড়াশোনা করা (উচ্চশিক্ষা)|pursuing studies
+수학|e|গণিত|mathematics
+수행하다|j|সম্পাদন করা|to carry out
+수화기|i|ফোনের রিসিভার|receiver
+숙소|w|থাকার জায়গা|lodging
+술병|f|মদের বোতল|liquor bottle
+술자리|f|পানের আসর|drinking gathering
+술잔|f|মদের গ্লাস|liquor glass
+숨기다|o|গোপন করা|to conceal
+숨지다|a|মৃত্যুবরণ করা|to pass away
+스님|j|বৌদ্ধ ভিক্ষু|Buddhist monk
+스승|e|গুরু|teacher, mentor
+스웨터|c|সোয়েটার|sweater
+스치다|o|ছুঁয়ে যাওয়া|to brush past
+스케이트|h|স্কেটিং|skates
+스케줄|t|সময়সূচি|schedule
+스키장|h|স্কি করার জায়গা|ski resort
+슬퍼하다|u|দুঃখ করা|to grieve
+슬픔|u|দুঃখ|sadness
+승리|h|বিজয়|victory
+승용차|w|প্রাইভেট কার|passenger car
+시각|v|দেখার ভঙ্গি|perspective
+시기|t|সময়, পর্ব|time, period
+시끄럽다|q|কোলাহলপূর্ণ হওয়া|to be noisy
+시내버스|w|শহরের বাস|city bus
+시부모|a|শ্বশুর-শাশুড়ি (স্বামীর)|parents-in-law
+시선|b|দৃষ্টি|gaze, eyes
+시스템|s|সিস্টেম, ব্যবস্থা|system
+시아버지|a|শ্বশুর (স্বামীর বাবা)|father-in-law (husband's father)
+시어머니|a|শাশুড়ি (স্বামীর মা)|mother-in-law (husband's mother)
+시외|p|শহরের বাইরে|out of town
+시위|g|বিক্ষোভ|demonstration, protest
+시점|t|নির্দিষ্ট সময়বিন্দু|point in time
+시집|a|শ্বশুরবাড়ি|husband's family
+시청|g|সিটি হল|city hall
+식다|f|ঠান্ডা হয়ে যাওয়া|to cool down
+식량|f|খাদ্যশস্য|food, provisions
+식빵|f|স্লাইস পাউরুটি|sliced bread
+식초|f|ভিনেগার|vinegar
+신|h|ঈশ্বর|god
+신경|b|স্নায়ু, মনোযোগ|nerve, attention
+신랑|a|বর|groom
+신문사|i|পত্রিকা অফিস|newspaper company
+신문지|i|পুরোনো খবরের কাগজ|newspaper sheet
+신분|g|পরিচয়, পদমর্যাদা|identity, status
+신입생|e|নতুন ছাত্র|freshman
+신호|w|সংকেত|signal
+신호등|w|ট্রাফিক লাইট|traffic light
+신혼부부|a|নবদম্পতি|newlyweds
+신혼여행|w|হানিমুন|honeymoon
+신화|h|পুরাণ, উপকথা|myth
+실력|j|দক্ষতা, যোগ্যতা|ability, skill
+실로|x|সত্যিকার অর্থে|truly (formal)
+실리다|i|ছাপা হওয়া, বোঝাই হওয়া|to be published, loaded
+실습|e|হাতে-কলমে শিক্ষা|practical training
+실시|g|কার্যকর করা|implementation
+실정|v|বাস্তব অবস্থা|actual circumstances
+실제로|v|বাস্তবে|actually, in practice
+실천|v|কাজে পরিণত করা|putting into practice
+실체|v|আসল রূপ|substance, true form
+실태|v|প্রকৃত চিত্র|actual state
+실패|v|ব্যর্থতা|failure
+실험|s|পরীক্ষা (ল্যাব)|experiment
+싫어지다|u|আর ভালো না লাগা|to come to dislike
+심부름|r|ফরমাশ খাটা|errand
+심장|b|হৃৎপিণ্ড|heart
+심정|u|মনের অবস্থা|one's feelings
+심해지다|y|গুরুতর হয়ে ওঠা|to get severe
+싱겁다|f|লবণ কম হওয়া|to be bland
+썩다|f|পচে যাওয়া|to rot
+쓰러지다|b|ঢলে পড়া, লুটিয়ে পড়া|to collapse, to faint
+쓰레기통|d|ডাস্টবিন|rubbish bin
+쓰이다|l|লেখা থাকা|to be written
+쓰이다|o|ব্যবহৃত হওয়া|to be used
+씨|n|বীজ|seed
+씨름|h|কোরিয়ান কুস্তি|Korean wrestling
+씩씩하다|a|সাহসী, তেজি হওয়া|to be brave, vigorous
+씹다|f|চিবানো|to chew
+아끼다|m|সাশ্রয় করা, যত্নে রাখা|to save, to cherish
+아뇨|l|না তো|no (short, polite)
+아니야|l|না না (আপন)|no, it isn't (casual)
+아니하다|x|না করা (লেখায়)|to not do (written)
+아래쪽|p|নিচের দিক|the lower side
+아래층|p|নিচতলা|downstairs
+아무런|x|কোনো রকম|any (kind of)
+아무렇다|x|যেমন-তেমন|any way, any old how
+아무튼|x|যাহোক|anyway, in any case
+아버님|a|বাবা (সম্মানসূচক)|father (honorific)
+아쉽다|u|আফসোস লাগা, কম মনে হওয়া|to be a shame, to feel the lack
+아시아|z|এশিয়া|Asia
+아아|l|আহা|ah (sigh)
+아예|x|একেবারে শুরু থেকেই|altogether, from the start
+아울러|x|একই সঙ্গে|in addition (formal)
+아유|l|আরে বাবা|oh dear
+아이디어|v|আইডিয়া|idea
+아프리카|z|আফ্রিকা|Africa
+악기|h|বাদ্যযন্ত্র|musical instrument
+악수|r|হাত মেলানো|handshake
+안되다|u|খারাপ লাগা (অন্যের জন্য)|to feel sorry for
+안정|v|স্থিতিশীলতা|stability
+안주|f|মদের সাথে খাবার|snacks with drinks
+안쪽|p|ভেতরের দিক|the inner side
+알아보다|v|খোঁজ নেওয়া, চিনতে পারা|to find out, to recognise
+암|b|ক্যান্সার|cancer
+압력|s|চাপ (পদার্থ, মানসিক)|pressure
+앞길|p|সামনের পথ|the road ahead
+앞두다|t|সামনে থাকা (ঘটনা)|to have ahead
+앞뒤|p|সামনে-পেছনে|front and back
+앞서|t|এর আগে|earlier, previously
+앞장서다|r|নেতৃত্ব দেওয়া|to take the lead
+앞쪽|p|সামনের দিক|the front side
+애쓰다|v|অনেক চেষ্টা করা|to try hard
+애인|a|প্রেমিক, প্রেমিকা|boyfriend, girlfriend
+애정|u|স্নেহ, ভালোবাসা|affection, love
+액세서리|c|গয়না, অনুষঙ্গ|accessory
+액수|m|টাকার পরিমাণ|amount of money
+야외|p|খোলা জায়গা|outdoors
+얇다|q|পাতলা হওয়া|to be thin (flat things)
+양|a|মিস (কমবয়সী মেয়ে)|Miss (young woman)
+양국|g|দুই দেশ|both countries
+양념|f|মসলা|seasoning
+양배추|f|বাঁধাকপি|cabbage
+양식|v|ছক, ধরন|form, style
+얕다|q|অগভীর হওয়া|to be shallow
+얘|a|এই বাচ্চাটা|this kid
+어두워지다|n|অন্ধকার হয়ে আসা|to get dark
+어때|q|কেমন? (আপন)|how is it? (casual)
+어리다|u|(চোখে পানি) জমা|to well up (tears)
+어린아이|a|ছোট বাচ্চা|small child
+어린애|a|ছোট বাচ্চা (কথ্য)|little kid
+어린이날|t|শিশু দিবস|Children's Day
+어머|l|ওমা!|oh my! (said by women)
+어머님|a|মা (সম্মানসূচক)|mother (honorific)
+어색하다|u|অস্বস্তিকর হওয়া|to be awkward
+어젯밤|t|গতরাত|last night
+어쨌든|x|যেভাবেই হোক|anyhow, regardless
+어쩐지|x|তাই তো বলি|no wonder
+어찌|x|কীভাবে, কেন (লেখায়)|how, why (literary)
+억|k|দশ কোটি|hundred million
+언론|i|সংবাদমাধ্যম|the press
+언어|l|ভাষা|language
+얹다|o|উপরে রাখা|to put on top
+얼다|n|জমে বরফ হওয়া|to freeze
+얼음|f|বরফ|ice
+얼핏|b|এক ঝলক|at a glance
+엄격하다|q|কড়া হওয়া|to be strict
+엄청나다|k|প্রচণ্ড, বিপুল হওয়া|to be enormous
+업종|j|ব্যবসার ধরন|type of business
+업체|j|কোম্পানি, প্রতিষ্ঠান|company, firm
+엉덩이|b|নিতম্ব|buttocks
+엉뚱하다|q|উদ্ভট, অপ্রাসঙ্গিক হওয়া|to be odd, off the point
+엊그제|t|পরশু-তরশু, কয়েকদিন আগে|a couple of days ago
+엔|m|ইয়েন|yen
+엘리베이터|p|লিফট|lift, elevator
+여|a|মহিলা (ফরমে)|female (on forms)
+여건|v|পরিবেশ-পরিস্থিতি, শর্ত|conditions
+여겨지다|v|মনে করা হওয়া|to be regarded as
+여고생|e|হাই স্কুলের ছাত্রী|high school girl
+여관|w|সরাইখানা|inn
+여기다|v|মনে করা, ভাবা|to regard as
+여대생|e|বিশ্ববিদ্যালয়ের ছাত্রী|female university student
+여론|g|জনমত|public opinion
+여름철|n|গ্রীষ্ম মৌসুম|summer season
+여보|a|ওগো (স্বামী-স্ত্রীর ডাক)|honey (between spouses)
+여우|n|শিয়াল|fox
+여인|a|নারী (সাহিত্যে)|woman (literary)
+여전히|t|আগের মতোই এখনো|still, as ever
+여직원|j|মহিলা কর্মী|female employee
+여쭈다|l|(মুরব্বিকে) জিজ্ঞেস করা|to ask (humble)
+여행사|w|ট্রাভেল এজেন্সি|travel agency
+연극|h|মঞ্চনাটক|stage play
+연기자|h|অভিনয়শিল্পী|performer
+연락|l|যোগাযোগ|contact
+연락처|l|যোগাযোগের ঠিকানা/নম্বর|contact details
+연말|t|বছরের শেষ|end of the year
+연세|a|বয়স (সম্মানসূচক)|age (honorific)
+연출|h|নির্দেশনা|directing (stage)
+연하다|q|নরম, হালকা (রং) হওয়া|to be tender, light
+연합|g|জোট|union, alliance
+연휴|t|টানা ছুটি|long holiday
+열리다|n|(ফল) ধরা|to bear (fruit)
+열흘|t|দশ দিন|ten days
+엽서|l|পোস্টকার্ড|postcard
+영상|i|ভিডিও, দৃশ্য|video, footage
+영상|n|শূন্যের উপরে (তাপমাত্রা)|above zero
+영양|b|পুষ্টি|nutrition
+영업|j|ব্যবসা চালানো, সেলস|business, sales
+영역|v|পরিসর, এলাকা|domain, area
+영원하다|t|চিরন্তন হওয়া|to be eternal
+영원히|t|চিরকাল|forever
+영하|n|শূন্যের নিচে|below zero
+영향|v|প্রভাব|influence
+영혼|h|আত্মা|soul
+옆방|d|পাশের ঘর|next room
+옆집|d|পাশের বাড়ি|the house next door
+예매하다|w|আগাম টিকিট কাটা|to book tickets in advance
+예산|m|বাজেট|budget
+예약|w|বুকিং|reservation
+예외|v|ব্যতিক্রম|exception
+예컨대|x|যেমন ধরুন|for example (formal)
+옛날이야기|h|রূপকথা|old tale
+오가다|o|আসা-যাওয়া করা|to come and go
+오래도록|t|বহুকাল ধরে|for a very long time
+오래되다|t|অনেক পুরোনো হওয়া|to be old, long-standing
+오른발|b|ডান পা|right foot
+오른손|b|ডান হাত|right hand
+오리|n|হাঁস|duck
+오븐|f|ওভেন|oven
+오염|n|দূষণ|pollution
+오이|f|শসা|cucumber
+오피스텔|d|অফিসতেল (স্টুডিও ফ্ল্যাট)|studio flat (officetel)
+오히려|x|বরং উল্টো|rather, on the contrary
+옥수수|f|ভুট্টা|corn
+온갖|k|সব রকমের|all sorts of
+올려놓다|o|তুলে রাখা|to put up on
+올리다|o|ওঠানো, বাড়ানো|to raise, to upload
+올바르다|v|সঠিক, ন্যায্য হওয়া|to be proper, right
+와|l|ওয়াও|wow
+와인|f|ওয়াইন|wine
+완전|x|পুরাপুরি|complete, totally
+왠지|x|কেন জানি|somehow, for some reason
+외교관|j|কূটনীতিক|diplomat
+외롭다|u|একাকী লাগা|to be lonely
+외면하다|r|মুখ ফিরিয়ে নেওয়া|to look away, to ignore
+외부|p|বাইরের অংশ|the outside
+외삼촌|a|মামা|mother's brother
+외우다|e|মুখস্থ করা|to memorise
+외출|d|বাইরে বের হওয়া|going out
+외치다|l|চেঁচিয়ে বলা|to cry out
+외할머니|a|নানি|maternal grandmother
+왼발|b|বাম পা|left foot
+왼손|b|বাম হাত|left hand
+요구|l|দাবি|demand, requirement
+요새|t|ইদানীং|lately
+요청|l|অনুরোধ (আনুষ্ঠানিক)|request (formal)
+욕실|d|বাথরুম (গোসলের)|bathroom
+욕심|u|লোভ|greed
+용기|u|সাহস|courage
+용어|l|পরিভাষা|term, terminology
+우려|u|আশঙ্কা|concern
+우수하다|q|উৎকৃষ্ট হওয়া|to be superior
+우승|h|চ্যাম্পিয়ন হওয়া|winning (a championship)
+우연히|x|দৈবক্রমে|by chance, accidentally
+우울하다|u|মনমরা হওয়া|to be depressed
+우주|s|মহাকাশ|space, universe
+우표|l|ডাকটিকিট|stamp
+운|v|ভাগ্য|luck
+운동복|c|খেলার পোশাক|sportswear
+운명|v|নিয়তি|fate
+운영하다|j|পরিচালনা করা|to run (a business)
+운전기사|w|গাড়ির ড্রাইভার|driver (hired)
+운전사|w|ড্রাইভার (পেশা)|driver (job)
+운전자|w|গাড়িচালক|motorist
+울산|z|উলসান শহর|Ulsan
+울음|u|কান্না|crying
+움직임|o|নড়াচড়া, গতিবিধি|movement, motion
+웃기다|u|হাসানো, হাস্যকর হওয়া|to be funny, to make laugh
+웃어른|a|গুরুজন|one's elders
+워낙|x|এমনিতেই এত বেশি|by nature, so very
+원고|l|পাণ্ডুলিপি|manuscript
+원숭이|n|বানর|monkey
+원인|v|মূল কারণ|cause
+원피스|c|এক কাপড়ের জামা|dress
+월급|j|মাসিক বেতন|monthly pay
+월드컵|h|বিশ্বকাপ|World Cup
+웨이터|j|ওয়েটার|waiter
+웬|x|কী ধরনের, এ আবার কোন|what (unexpected)
+웬일|x|কী ব্যাপার (অবাক হয়ে)|what matter, what brings
+위기|v|সংকট|crisis
+위대하다|q|মহান হওয়া|to be great
+위아래|p|উপর-নিচ|up and down
+위원|g|কমিটির সদস্য|committee member
+위원장|g|কমিটির প্রধান|committee chair
+위주|v|কেন্দ্রিক, প্রাধান্য|focused on, mainly
+위쪽|p|উপরের দিক|the upper side
+위층|p|উপরতলা|upstairs
+위협|r|হুমকি|threat
+유럽|z|ইউরোপ|Europe
+유리|d|কাচ|glass
+유리창|d|কাচের জানালা|window pane
+유명|h|খ্যাতি|fame
+유지하다|y|বজায় রাখা|to maintain
+유치원|e|কিন্ডারগার্টেন|kindergarten
+유학|e|বিদেশে পড়াশোনা|studying abroad
+유학|h|কনফুসীয় বিদ্যা|Confucian studies
+유학생|e|বিদেশে পড়া ছাত্র|international student
+유행|c|ফ্যাশনের চল, ছড়ানো|trend, going around
+육체|b|দৈহিক শরীর|physical body
+으응|l|উঁহু, হুঁ|uh-huh
+음료수|f|কোমল পানীয়|soft drink
+음악가|h|সংগীতজ্ঞ|musician
+의도|v|অভিপ্রায়|intention
+의무|g|কর্তব্য|duty, obligation
+의문|v|সন্দেহ, প্রশ্ন|doubt, question
+의복|c|পরিধেয় বস্ত্র|clothing (formal)
+의사|v|ইচ্ছা, অভিমত|intention, opinion
+의식|v|চেতনা|consciousness, awareness
+의원|g|আইনসভার সদস্য|assembly member
+의존하다|r|নির্ভর করা|to depend on
+의지|v|ইচ্ছাশক্তি|will, determination
+의학|b|চিকিৎসাবিজ্ঞান|medicine (science)
+이것저것|x|এটা-সেটা|this and that
+이곳저곳|p|এদিক-ওদিক|here and there
+이끌다|r|নেতৃত্ব দিয়ে নেওয়া|to lead
+이념|g|আদর্শ, মতবাদ|ideology
+이달|t|চলতি মাস|this month
+이데올로기|g|ভাবাদর্শ|ideology (loanword)
+이따가|t|একটু পরে|a bit later
+이래|t|তারপর থেকে|since then
+이러다|x|এরকম করতে থাকা|to go on like this
+이렇게|x|এভাবে|like this
+이룩하다|y|গড়ে তোলা (বড় কিছু)|to accomplish, to build up
+이르다|l|বলা, নালিশ করা|to say, to tell on
+이리|p|এদিকে|this way, over here
+이모|a|খালা|mother's sister
+이발소|d|সেলুন|barbershop
+이빨|b|দাঁত (কথ্য)|tooth (casual)
+이어|t|এর পরপরই|following, next
+이어지다|t|চলতে থাকা, যুক্ত হওয়া|to be connected, to go on
+이웃집|d|প্রতিবেশীর বাড়ি|neighbour's house
+이튿날|t|পরদিন|the following day
+이혼|a|তালাক|divorce
+익다|f|পাকা, সেদ্ধ হওয়া|to ripen, to be cooked
+익숙하다|v|অভ্যস্ত হওয়া|to be used to
+익숙해지다|v|অভ্যাস হয়ে যাওয়া|to get used to
+익히다|e|রপ্ত করা|to learn, to master
+인|a|মানুষ, জন (আনুষ্ঠানিক)|person (Sino suffix)
+인격|a|চরিত্র, ব্যক্তিসত্তা|character, personhood
+인류|a|মানবজাতি|humankind
+인물|a|ব্যক্তিত্ব, চরিত্র|figure, character
+인분|f|জনের খাবার (পরিমাণ)|portions
+인사|j|কর্মী ব্যবস্থাপনা|personnel (HR)
+인사말|l|শুভেচ্ছা বাণী|greeting words
+인삼|f|জিনসেং|ginseng
+인삼차|f|জিনসেং চা|ginseng tea
+인상|a|মুখের গড়ন, ভাব|facial look
+인상|m|(দাম, বেতন) বৃদ্ধি|increase (price, pay)
+인식하다|v|চিনতে পারা, উপলব্ধি করা|to recognise, to be aware
+인연|r|ভাগ্যের বন্ধন|tie, fate between people
+인원|k|লোকসংখ্যা|number of people
+인정하다|v|স্বীকার করা|to admit, to acknowledge
+인천공항|z|ইনছন বিমানবন্দর|Incheon Airport
+인체|b|মানবদেহ|human body
+인터뷰|i|সাক্ষাৎকার|interview
+인하다|v|কারণে হওয়া|to be due to
+인형|h|পুতুল|doll
+일기|n|দিনের আবহাওয়া|weather (of the day)
+일기|l|ডায়েরি|diary
+일단|t|আপাতত, আগে|for now, first
+일등|k|প্রথম স্থান|first place
+일부러|v|ইচ্ছা করে|on purpose
+일상생활|d|নিত্যদিনের জীবন|everyday life
+일어서다|o|উঠে দাঁড়ানো|to stand up
+일정|t|সময়সূচি, কর্মসূচি|schedule, itinerary
+일종|k|এক প্রকার|a kind of
+일찍이|t|আগেই, একসময়|early on, once
+일행|w|সফরসঙ্গীরা|party, companions
+일회용|d|একবার ব্যবহারযোগ্য|disposable
+일회용품|d|একবার ব্যবহারের জিনিস|disposable goods
+읽히다|l|পড়ানো, পড়া হওয়া|to be read, to make read
+임시|t|অস্থায়ী|temporary
+입시|e|ভর্তি পরীক্ষা|entrance exam
+입원|b|হাসপাতালে ভর্তি|hospitalisation
+입장|v|অবস্থান, দৃষ্টিকোণ|position, standpoint
+잇다|o|জোড়া দেওয়া|to connect
+잇따르다|t|একের পর এক ঘটা|to happen one after another
+자|l|অক্ষর (গোনার শব্দ)|characters (counter)
+자|a|যে ব্যক্তি|person who (formal)
+자가용|w|নিজের গাড়ি|one's own car
+자극|b|উদ্দীপনা|stimulus
+자꾸만|t|বারবার করে|over and over
+자네|a|তুমি (বয়সে ছোটকে)|you (to someone younger)
+자녀|a|ছেলেমেয়ে|children (sons and daughters)
+자라나다|y|বড় হয়ে ওঠা|to grow up (develop)
+자세|b|ভঙ্গি, মনোভাব|posture, attitude
+자원|s|সম্পদ|resources
+자율|g|স্বনিয়ন্ত্রণ|autonomy
+자존심|u|আত্মসম্মান|pride, self-respect
+자판|i|কিবোর্ড|keyboard
+자판기|m|ভেন্ডিং মেশিন|vending machine
+작아지다|y|ছোট হয়ে যাওয়া|to get smaller
+작업|j|কাজ (হাতে-কলমে)|work, operation
+작용|s|ক্রিয়া, কার্য|action, effect
+작품|h|শিল্পকর্ম|work (of art)
+잔치|h|ভোজ, উৎসব|feast, party
+잘살다|m|সচ্ছলভাবে থাকা|to live well
+잘생기다|b|সুদর্শন হওয়া|to be handsome
+잠기다|o|তালাবদ্ধ হওয়া, ডোবা|to be locked, submerged
+잠옷|c|ঘুমের পোশাক|pyjamas
+장가|a|বিয়ে করা (পুরুষের)|marriage (of a man)
+장갑|c|দস্তানা|gloves
+장관|g|মন্ত্রী|minister
+장난감|h|খেলনা|toy
+장남|a|বড় ছেলে|eldest son
+장르|h|ধারা (শিল্পের)|genre
+장마|n|বর্ষাকাল|rainy season
+장면|h|দৃশ্য|scene
+장비|s|সরঞ্জামাদি|gear, equipment
+장점|v|ভালো দিক|strength, advantage
+장학금|e|বৃত্তি|scholarship
+재작년|t|গত বছরের আগের বছর|the year before last
+재정|m|অর্থসংস্থান|finances
+재채기|b|হাঁচি|sneeze
+재판|g|বিচার (আদালতে)|trial
+쟤|a|ওই বাচ্চাটা (দূরে)|that kid over there
+저고리|c|হানবোকের জ্যাকেট|hanbok jacket
+저녁때|t|সন্ধ্যাবেলা|evening time
+저런|x|ওই রকম (দূরের)|that kind of (over there)
+저런|l|আহারে|oh dear, what a pity
+저렇게|x|ওই ভাবে|like that (over there)
+저렇다|q|ওই রকম হওয়া|to be like that
+저리|p|ওদিকে|that way, over there
+저번|t|গতবার|last time
+저자|h|গ্রন্থকার|author
+저지르다|g|(অপরাধ, ভুল) করে ফেলা|to commit
+저축|m|সঞ্চয়|savings
+적당히|q|পরিমিতভাবে|moderately
+적어지다|y|সংখ্যায় কমা|to become fewer
+적용|v|প্রয়োগ|application
+적절하다|q|যথাযথ হওয়া|to be appropriate
+전|k|পুরো, সমগ্র|entire, all
+전개|v|বিকাশ, বিস্তার|development (of a story)
+전공|e|মূল বিষয় (বিশ্ববিদ্যালয়)|major
+전기|t|প্রথমার্ধ|first half (period)
+전기밥솥|f|ইলেকট্রিক রাইস কুকার|electric rice cooker
+전날|t|আগের দিন|the day before
+전라도|z|জল্লা অঞ্চল|Jeolla region
+전망|v|পূর্বাভাস, দৃশ্য|outlook, view
+전부|k|সবটা|all, the whole
+전철|w|মেট্রো|electric railway
+전화기|i|টেলিফোন সেট|telephone (set)
+전환|y|রূপান্তর|conversion, switch
+절|r|নত হয়ে সম্মান|deep bow
+절대|x|কখনো (না)|absolutely (never)
+절대적|v|পরম, নিরঙ্কুশ|absolute
+절차|j|প্রক্রিয়া, নিয়মকানুন|procedure
+점수|e|নম্বর (পরীক্ষার)|score
+점심때|t|দুপুরবেলা|lunchtime (noon)
+점원|j|দোকানের বিক্রেতা|shop assistant
+접근|p|নিকটে যাওয়া|approach, access
+접시|f|প্লেট|plate
+접촉|b|সংস্পর্শ|contact, touch
+접하다|r|সংস্পর্শে আসা|to come into contact with
+정거장|w|স্টপেজ|stop, station
+정답|e|সঠিক উত্তর|correct answer
+정당|g|রাজনৈতিক দল|political party
+정면|p|সামনাসামনি|the front
+정문|p|প্রধান ফটক|main gate
+정부|g|সরকার|government
+정성|u|আন্তরিক যত্ন|devotion, sincerity
+정원|d|বাগান|garden
+정치권|g|রাজনৈতিক অঙ্গন|political circles
+정치인|g|রাজনীতিবিদ|politician
+정치적|g|রাজনৈতিক|political
+정해지다|v|নির্ধারিত হওয়া|to be decided
+제거하다|o|অপসারণ করা|to remove
+제발|x|দোহাই, প্লিজ|please (begging)
+제법|k|মোটামুটি বেশ|fairly, rather
+제사|h|পূর্বপুরুষের স্মরণ অনুষ্ঠান|ancestral rite
+제약|g|বাধ্যবাধকতা, সীমাবদ্ধতা|restriction
+제외하다|v|বাদ দেওয়া|to exclude
+제자|e|শিষ্য|pupil, disciple
+제작|h|নির্মাণ (ছবি, জিনিস)|production, making
+조|g|ধারা (আইনের)|article (of law)
+조각|k|টুকরো|piece
+조각|h|ভাস্কর্য|sculpture
+조미료|f|স্বাদবর্ধক|flavouring
+조심스럽다|q|সাবধানী হওয়া|to be careful
+조직|j|সংগঠন, কাঠামো|organisation
+조카|a|ভাতিজা, ভাগ্নে|nephew, niece
+존댓말|l|সম্মানসূচক ভাষা|polite speech
+존재|v|অস্তিত্ব|existence
+졸다|d|ঝিমানো|to doze off
+졸업생|e|পাস করা ছাত্র|graduate
+종로|z|জংনো এলাকা|Jongno
+종이컵|f|কাগজের কাপ|paper cup
+종일|t|সারাদিন|all day
+좋아지다|y|ভালো হওয়া|to get better
+좌석|w|আসন|seat (on transport)
+좌우|p|ডান-বাম|left and right
+죄|g|পাপ, অপরাধ|crime, sin
+주|q|মূল, প্রধান (আগে বসে)|main
+주고받다|r|দেওয়া-নেওয়া করা|to exchange
+주무시다|d|ঘুমানো (সম্মানসূচক)|to sleep (honorific)
+주민|a|এলাকাবাসী|resident
+주사|b|ইনজেকশন|injection
+주식|m|শেয়ার|shares, stocks
+주어지다|y|দেওয়া থাকা, পাওয়া|to be given
+주장|l|দাবি, মত|claim, assertion
+주저앉다|o|ধপ করে বসে পড়া|to slump down
+주차|w|পার্কিং|parking
+주차장|w|গাড়ি রাখার জায়গা|car park
+죽|f|জাউ|rice porridge
+준비물|e|প্রয়োজনীয় জিনিসপত্র|things to prepare
+줄곧|t|একটানা|all along
+줄다|y|কমে আসা|to decrease
+줄무늬|c|ডোরাকাটা|stripes
+줄어들다|y|কমে যাওয়া|to shrink, to diminish
+줍다|o|কুড়ানো|to pick up (from the ground)
+중국집|f|চাইনিজ রেস্তোরাঁ|Chinese restaurant
+중반|t|মাঝামাঝি সময়|the middle (period)
+중부|p|মধ্যাঞ্চল|central part
+중세|t|মধ্যযুগ|the Middle Ages
+중소기업|j|ক্ষুদ্র ও মাঝারি প্রতিষ্ঠান|small and medium company
+중앙|p|মধ্যস্থল|the centre
+중요|v|গুরুত্বপূর্ণতা|importance, important
+쥐|n|ইঁদুর|mouse, rat
+즐거움|u|আনন্দ, মজা|pleasure
+즐거워하다|u|আনন্দ পাওয়া|to enjoy, to be happy
+증가|y|বৃদ্ধি (সংখ্যা)|increase
+증거|g|প্রমাণ|evidence
+증권|m|শেয়ার-বন্ড|securities
+증권사|m|শেয়ার ব্রোকার কোম্পানি|securities company
+증세|b|রোগের লক্ষণ|symptoms
+지경|v|দশা, পর্যায় (খারাপ)|(bad) situation, point
+지구|p|নির্ধারিত অঞ্চল|district
+지난번|t|আগের বার|the previous time
+지니다|v|ধারণ করা|to carry, to possess
+지다|h|হেরে যাওয়া|to lose (a game)
+지대|p|অঞ্চল (ভৌগোলিক)|zone, belt
+지도|e|দিকনির্দেশনা|guidance
+지도자|g|নেতা|leader
+지배하다|g|শাসন করা|to rule, to dominate
+지속적|t|টেকসই, লাগাতার|continuous
+지시|j|নির্দেশ|instruction
+지식|e|জ্ঞান|knowledge
+지식인|e|বুদ্ধিজীবী|intellectual
+지원|r|সহায়তা, আবেদন|support, application
+지위|g|পদমর্যাদা|position, status
+지적|l|ভুল ধরিয়ে দেওয়া|pointing out
+지점|p|বিন্দু, স্থান|point, spot
+지지|g|সমর্থন|support
+지출|m|ব্যয়|spending
+지켜보다|b|নজর রাখা|to watch over
+지하도|p|মাটির নিচের পথ|underpass
+지혜|v|প্রজ্ঞা|wisdom
+직전|t|ঠিক আগে|just before
+직접적|v|প্রত্যক্ষ|direct
+직후|t|ঠিক পরে|right after
+진단|b|রোগ নির্ণয়|diagnosis
+진달래|n|আজেলিয়া ফুল|azalea
+진리|v|পরম সত্য|truth
+진실|v|আসল সত্য|the truth
+진지하다|r|গম্ভীর, আন্তরিক হওয়া|to be earnest, serious
+진출|j|(নতুন ক্ষেত্রে) প্রবেশ|advance into (a field)
+진하다|q|কড়া, গাঢ় হওয়া|to be strong, thick
+진행|t|চলমান কাজ, অগ্রগতি|progress, proceeding
+질병|b|রোগব্যাধি|disease
+집단|r|গোষ্ঠী|group, collective
+짚다|o|হাত রাখা, ভর দেওয়া|to put a hand on, to point out
+짜다|v|বোনা, (পরিকল্পনা) করা|to weave, to draw up
+짜증|u|বিরক্তি|irritation
+짝|r|জোড়, সঙ্গী|partner, pair
+짧아지다|y|ছোট হয়ে আসা (দৈর্ঘ্য)|to get shorter
+쪽|l|পৃষ্ঠা|page
+쫓다|o|তাড়া করা|to chase
+찌다|b|(ওজন) বাড়া|to gain (weight)
+차|k|তম বার, দফা|round, -th time
+차|v|ফারাক|difference, gap
+차남|a|মেজো ছেলে|second son
+차다|k|ভরে যাওয়া|to be filled
+차다|n|ঠান্ডা হওয়া (আবহাওয়া)|to be cold
+차라리|x|তার চেয়ে বরং|rather, would sooner
+차량|w|যানবাহন|vehicle
+차별|r|বৈষম্য|discrimination
+찬물|f|ঠান্ডা পানি|cold water
+참기름|f|তিলের তেল|sesame oil
+참새|n|চড়ুই|sparrow
+참여|r|অংশগ্রহণ|participation
+참으로|x|বাস্তবিকই|truly, indeed
+찻잔|f|চায়ের কাপ|teacup
+창고|p|গুদাম|warehouse
+창조|h|সৃষ্টি|creation
+창조적|h|সৃজনশীল|creative
+채|x|অবস্থায় থেকেই|while still, as it is
+채널|i|চ্যানেল|channel
+채소|f|শাক-সবজি|vegetables (greens)
+책가방|e|স্কুলব্যাগ|school bag
+책방|e|বইঘর|bookshop
+챔피언|h|চ্যাম্পিয়ন|champion
+처녀|a|অবিবাহিত মেয়ে|unmarried woman
+처리|j|নিষ্পত্তি, প্রক্রিয়াকরণ|handling, processing
+처벌|g|শাস্তি|punishment
+처지|v|নিজের অবস্থা (কঠিন)|one's (difficult) position
+천장|d|সিলিং|ceiling
+철|n|মৌসুম|season (native word)
+철저하다|q|পুঙ্খানুপুঙ্খ হওয়া|to be thorough
+철학|h|দর্শন|philosophy
+첫날|t|প্রথম দিন|the first day
+청소기|d|ভ্যাকুয়াম ক্লিনার|vacuum cleaner
+체력|b|শারীরিক শক্তি|stamina
+체조|h|জিমন্যাস্টিকস|gymnastics
+체중|b|দেহের ওজন (আনুষ্ঠানিক)|body weight (formal)
+체험|h|হাতে-কলমে অভিজ্ঞতা|hands-on experience
+초기|t|প্রাথমিক পর্যায়|early stage
+초록색|c|সবুজ রং|green (colour)
+초밥|f|সুশি|sushi
+초보|j|নতুন শিক্ষার্থী|beginner level
+초보자|j|নবিশ|beginner
+초원|n|তৃণভূমি|grassland
+초점|v|ফোকাস, মূল বিন্দু|focus
+초청장|r|আমন্ত্রণপত্র|invitation letter
+총|k|মোট|total
+총리|g|প্রধানমন্ত্রী|prime minister
+최대한|k|যতটা সম্ভব|as much as possible
+최종|t|চূড়ান্ত, শেষ|final
+추가|k|বাড়তি যোগ|addition, extra
+추위|n|ঠান্ডা, শীত|the cold
+추진|j|এগিয়ে নেওয়া (কাজ)|pushing forward
+축구공|h|ফুটবল (বল)|football (ball)
+축하|r|অভিনন্দন|congratulations
+출구|p|বের হওয়ার পথ|exit
+출근|j|কাজে যাওয়া|going to work
+출발|w|রওনা|departure
+출산|a|সন্তান জন্মদান|childbirth
+출신|a|কোথাকার, উৎস|origin, being from
+출연|h|(অনুষ্ঠানে) অংশ নেওয়া|appearing (on a show)
+출입|p|আসা-যাওয়া (প্রবেশ)|going in and out
+출입문|p|প্রবেশ দরজা|entrance door
+출장|j|অফিসের কাজে সফর|business trip
+충청도|z|চুংছং অঞ্চল|Chungcheong region
+취소|v|বাতিল|cancellation
+취직|j|চাকরি পাওয়া|getting a job
+치과|b|দাঁতের ডাক্তারখানা|dental clinic
+치다|v|(হিসেবে) ধরা|to count as
+치르다|m|(দাম) দেওয়া, (পরীক্ষা) দেওয়া|to pay, to sit (an exam)
+치우다|d|গুছিয়ে সরানো|to clear away
+친절|r|সদয় ব্যবহার|kindness
+친하다|r|ঘনিষ্ঠ হওয়া|to be close
+침|b|থুতু, লালা|saliva
+침묵|l|নীরবতা|silence
+침실|d|শোবার ঘর|bedroom
+칭찬|r|প্রশংসা|praise
+카레|f|কারি|curry
+카운터|m|কাউন্টার|counter, till
+캠퍼스|e|ক্যাম্পাস|campus
+커튼|d|পর্দা|curtain
+켜지다|y|জ্বলে ওঠা, চালু হওয়া|to be turned on
+코끼리|n|হাতি|elephant
+코드|s|কোড, তার|code, cord
+코피|b|নাক দিয়ে রক্ত|nosebleed
+콘서트|h|কনসার্ট|concert
+콤플렉스|u|হীনম্মন্যতা|complex, insecurity
+콩나물|f|শিমের অঙ্কুর|bean sprouts
+큰길|p|বড় রাস্তা|main road
+큰소리|l|উঁচু গলা, বড়াই|loud voice, big talk
+킬로|k|কেজি, কিমি (সংক্ষিপ্ত)|kilo
+킬로그램|k|কিলোগ্রাম|kilogram
+탓|v|দোষ, (খারাপ) কারণ|fault, blame
+태아|b|গর্ভের শিশু|foetus
+태우다|f|পোড়ানো|to burn
+태우다|w|(গাড়িতে) তোলা|to give a ride
+태풍|n|টাইফুন|typhoon
+택하다|v|বেছে নেওয়া|to choose, to opt for
+터|p|জায়গা, ভিটা|site, ground
+터널|w|সুড়ঙ্গ|tunnel
+터미널|w|টার্মিনাল|terminal
+터지다|y|ফেটে যাওয়া|to burst, to explode
+턱|b|থুতনি|chin, jaw
+털|b|লোম, পশম|hair, fur
+테스트|e|টেস্ট|test
+테이프|o|টেপ|tape
+텍스트|l|পাঠ্যাংশ|text (loanword)
+토끼|n|খরগোশ|rabbit
+토대|v|বুনিয়াদ|foundation, basis
+토마토|f|টমেটো|tomato
+통|d|ড্রাম, পাত্র|container, barrel
+통|l|টি (চিঠি, ফোন গোনার শব্দ)|counter for letters, calls
+통장|m|ব্যাংক বই|bankbook
+통제|g|নিয়ন্ত্রণ|control
+통증|b|ব্যথা (চিকিৎসা)|pain (medical)
+통합|g|একীভূতকরণ|integration
+퇴근|j|কাজ শেষে ফেরা|leaving work
+투자|m|বিনিয়োগ|investment
+트이다|y|খুলে যাওয়া, উন্মুক্ত হওয়া|to open up, to clear
+특성|q|বিশেষ গুণ|trait
+특수|q|বিশেষ ধরনের|special (type)
+특정하다|v|নির্দিষ্ট করা|to specify, to be specific
+튼튼하다|q|মজবুত হওয়া|to be sturdy
+틀|s|ফ্রেম, ছাঁচ|frame, mould
+틈|p|ফাঁক, অবসর|gap, spare moment
+티셔츠|c|টি-শার্ট|T-shirt
+파|f|পেঁয়াজকলি|spring onion
+파다|o|খোঁড়া|to dig
+파랗다|c|নীল হওয়া|to be blue
+파리|z|প্যারিস|Paris
+파리|n|মাছি|fly
+파악하다|v|আয়ত্ত করা, বুঝে নেওয়া|to grasp, to figure out
+파일|i|ফাইল|file
+판결|g|রায়|verdict
+팔리다|m|বিক্রি হওয়া|to be sold
+패션|c|ফ্যাশন|fashion
+팩|f|প্যাক, ফেস মাস্ক|pack, face mask
+팬|h|ভক্ত|fan (admirer)
+팬|f|কড়াই, প্যান|pan
+팬티|c|জাঙ্গিয়া|underpants
+퍼지다|y|ছড়িয়ে পড়া|to spread
+편|p|দিক, পক্ষ|side, party
+편히|q|আরামে|comfortably
+평|k|পিয়ং (৩.৩ বর্গমিটার)|pyeong (3.3 square metres)
+평가|v|মূল্যায়ন|evaluation
+평균|k|গড়|average
+평범하다|q|মামুলি হওয়া|to be ordinary
+포도주|f|আঙুরের মদ|grape wine
+포스터|i|পোস্টার|poster
+포장|m|মোড়ানো, পার্সেল|packing, takeaway
+폭력|g|সহিংসতা|violence
+표|e|ছক, টেবিল|table, chart
+표면|s|উপরিতল|surface
+푹|d|গভীরভাবে (ঘুম, বিশ্রাম)|deeply (rest), thoroughly
+풀|o|আঠা|glue
+품|b|বুক, কোল|arms, bosom
+품다|u|(মনে) পোষণ করা, আগলে রাখা|to harbour, to hold
+품목|m|পণ্যের তালিকাভুক্ত জিনিস|item (goods)
+품질|m|পণ্যের মান|quality (of goods)
+풍부하다|k|প্রচুর হওয়া|to be abundant
+프로|k|শতাংশ (কথ্য)|per cent (spoken)
+플라스틱|s|প্লাস্টিক|plastic
+피로|b|ক্লান্তি|fatigue
+피시|i|পিসি|PC
+피하다|r|এড়ানো|to avoid
+피해|g|ক্ষয়ক্ষতি|damage, harm
+필름|i|ফিল্ম|film (camera)
+필요성|v|প্রয়োজনীয়তা|necessity
+필자|l|এই লেখার লেখক|the writer (of a piece)
+필통|e|পেন্সিল বক্স|pencil case
+하긴|l|তা অবশ্য ঠিক|that's true, come to think of it
+하숙집|d|খাবারসহ মেস|boarding house
+하얀색|c|সাদা রং|white
+하천|n|খাল-নদী|stream, river
+하품|b|হাই তোলা|yawn
+하하|l|হা হা|haha
+학생증|e|ছাত্র পরিচয়পত্র|student ID
+학원|e|কোচিং সেন্টার|private academy
+학자|e|পণ্ডিত|scholar
+한|k|মধ্যে, সীমার ভেতর|limit, as far as
+한계|v|সীমাবদ্ধতা|limitation
+한국적|z|কোরিয়ান ধাঁচের|typically Korean
+한둘|k|এক-দুইজন|one or two (people)
+한때|t|একসময়|at one time
+한라산|z|হাল্লাসান পাহাড়|Hallasan Mountain
+한마디|l|এক কথা|one word
+한잔|f|এক গ্লাস (পান করা)|a drink
+할인|m|ছাড়|discount
+합격|e|পাস করা|passing (an exam)
+합치다|k|একত্র করা|to combine
+항의|l|প্রতিবাদ|protest, complaint
+해당|v|প্রযোজ্য, সংশ্লিষ্ট|relevant, applicable
+해석|s|বিশ্লেষণী ব্যাখ্যা (গণিত)|analysis (mathematical)
+해석|l|অর্থ ব্যাখ্যা|interpretation
+해외여행|w|বিদেশ ভ্রমণ|overseas trip
+핵|s|পরমাণু, কেন্দ্রক|nucleus, nuclear
+핵심|v|মূল কথা|core, key point
+햇볕|n|রোদের তাপ|sun's warmth
+햇빛|n|সূর্যের আলো|sunlight
+행위|g|কর্ম, কার্যকলাপ|act, conduct
+향|n|ঘ্রাণ|scent
+향상|y|মানোন্নয়ন|improvement (of skill)
+향수|c|পারফিউম|perfume
+헌|q|পুরোনো (ব্যবহৃত)|old, used
+헤아리다|v|গোনা, আন্দাজ করা|to count, to fathom
+현|t|বর্তমান (পদের আগে)|current
+현관|d|বাড়ির প্রবেশমুখ|front entrance
+현상|v|ঘটনা, প্রপঞ্চ|phenomenon
+현실|v|বাস্তবতা|reality
+현실적|v|বাস্তবসম্মত|realistic
+현장|j|সাইট, কাজের জায়গা|site, scene
+협력|r|সহযোগিতা|cooperation
+형부|a|দুলাভাই (মেয়েদের বড় বোনের স্বামী)|brother-in-law (older sister's husband)
+형사|g|গোয়েন্দা পুলিশ|detective
+형성|y|গড়ে ওঠা|formation
+형식|v|আনুষ্ঠানিক রূপ|form, format
+형태|q|আকৃতি, রূপ|shape, form
+형편|m|আর্থিক অবস্থা|circumstances (financial)
+호기심|u|কৌতূহল|curiosity
+호선|w|নম্বর লাইন (সাবওয়ে)|line number (subway)
+호수|n|হ্রদ|lake
+호흡|b|শ্বাস-প্রশ্বাস|breathing
+혹시|x|কোনোভাবে, যদি|by any chance
+홈페이지|i|ওয়েবসাইট|website
+홍보|j|প্রচার|publicity, PR
+홍차|f|লাল চা|black tea
+화가|h|চিত্রকর|painter
+화나다|u|রেগে যাওয়া|to get angry
+화면|i|স্ক্রিন|screen
+화분|n|ফুলের টব|flowerpot
+화제|l|আলোচনার বিষয়|topic of conversation
+화학|s|রসায়ন|chemistry
+확보|j|নিশ্চিত করে জোগাড়|securing, obtaining
+확인|v|যাচাই, নিশ্চিত হওয়া|checking, confirmation
+환갑|a|ষাটতম জন্মদিন|60th birthday
+환경오염|n|পরিবেশ দূষণ|environmental pollution
+환영|r|স্বাগত|welcome
+회|k|তম বার, পর্ব|time, episode
+회견|i|সংবাদ সম্মেলন, সাক্ষাৎকার|press conference, interview
+회복|b|আরোগ্য, পুনরুদ্ধার|recovery
+회색|c|ধূসর রঙ|grey
+회화|l|কথ্য ভাষা (চর্চা)|conversation (language)
+횡단보도|w|জেব্রা ক্রসিং|pedestrian crossing
+효과적|v|কার্যকর|effective
+후기|l|রিভিউ, শেষ পর্যায়|review, latter period
+후반|t|শেষার্ধ|second half
+후보|g|প্রার্থী|candidate
+훈련|j|প্রশিক্ষণ|training
+훔치다|g|চুরি করা|to steal
+휴식|d|বিশ্রাম|rest, break
+흐름|n|ধারা, প্রবাহ|flow
+흐리다|n|মেঘলা, ঝাপসা হওয়া|to be cloudy, blurry
+흔들리다|o|দুলে ওঠা, কাঁপা|to shake, to sway
+흔적|g|চিহ্ন, দাগ|trace
+흔하다|t|সাধারণ, সহজলভ্য হওয়া|to be common
+흘러가다|n|বয়ে যাওয়া|to flow away
+흘러나오다|n|ভেসে আসা, বের হওয়া|to flow out
+흥미|u|আগ্রহ, মজা|interest
+흩어지다|y|ছড়িয়ে-ছিটিয়ে পড়া|to scatter
+희곡|h|নাট্যসাহিত্য|play (script)
