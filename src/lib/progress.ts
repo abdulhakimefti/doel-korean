@@ -3,11 +3,11 @@ import type { State } from './store'
 import type { Lesson } from './types'
 
 /** Reviews pile up faster than they fade, so new lessons wait once this many are due. */
-export const REVIEW_GATE = 40
+export const REVIEW_GATE = 60
 export function isOpen(l: Lesson, s: State): boolean {
   if (s.done[l.id]) return true
   if (l.kind === 'main') return l.n === 1 || !!s.done[MAIN[l.n - 2].id]
-  const main = MAIN[Math.min(l.n, MAIN.length) - 1]
+  const main = MAIN[Math.min(l.at, MAIN.length) - 1]
   return !!s.done[main.id] && (l.n === 1 || !!s.done[JOBS[l.n - 2].id])
 }
 /** Main and job lessons take turns. */

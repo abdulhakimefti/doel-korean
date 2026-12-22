@@ -1,4 +1,5 @@
-import { ITEMS, LESSONS } from '../content'
+import { ITEMS, byId } from '../content'
+import { norm } from './korean'
 import type { Item, Lesson, Skill, Tri } from './types'
 
 export type Mode = 'hear' | 'read' | 'recall'
@@ -21,12 +22,18 @@ export function shuffle<T>(a: readonly T[], rnd = Math.random): T[] {
   return b
 }
 const isPhrase = (i: Item) => i.ko.includes(' ')
+const PHRASES = ITEMS.filter(isPhrase), WORDS = ITEMS.filter(i => !isPhrase(i))
+/** The separate senses in "to look, to see" or "দেখা (ছবি)", without the hints in brackets. */
+const senses = (t: string) => t.toLowerCase().replace(/\(.*?\)/g, '').split(/[,;]/).map(x => x.trim().replace(/^(to be|to|the|a|an) /, '')).filter(Boolean)
+const meets = (a: string, b: string) => { const y = senses(b); return senses(a).some(x => y.includes(x)) }
+export const sameMeaning = (a: Item, b: Item) => meets(a.bn, b.bn) || meets(a.en, b.en)
+/** Another Korean word that also fits the meaning asked for, so the learner can be told instead of punished. */
+export const alsoRight = (typed: string, item: Item) => WORDS.some(o => o.id !== item.id && norm(o.ko) === norm(typed) && sameMeaning(o, item))
 export function options(item: Item, n = 4): Item[] {
-  const same = LESSONS.find(l => l.id === item.lesson)?.items ?? []
-  const differs = (o: Item) => o.id !== item.id && o.bn !== item.bn && o.ko !== item.ko && o.en !== item.en
-  const out: Item[] = [item]
-  for (const pool of [shuffle(same), shuffle(ITEMS.filter(i => isPhrase(i) === isPhrase(item)))])
-    for (const o of pool) if (out.length < n && differs(o) && out.every(x => x.bn !== o.bn && x.ko !== o.ko)) out.push(o)
+  const out: Item[] = [item], add = (o: Item) => { if (out.length < n && out.every(x => x.id !== o.id && x.ko !== o.ko && !sameMeaning(x, o))) out.push(o) }
+  shuffle(byId.get(item.lesson)?.items ?? []).forEach(add)
+  const pool = isPhrase(item) ? PHRASES : WORDS
+  while (out.length < n) add(pool[Math.floor(Math.random() * pool.length)])
   return shuffle(out)
 }
 export const pick = (item: Item, mode: Mode): Ex => ({ k: 'pick', mode, item, skill: mode === 'hear' ? 'L' : mode === 'read' ? 'R' : 'W', options: options(item) })
@@ -36,7 +43,11 @@ export const speaking = (item: Item): Ex => ({ k: 'speak', item, skill: 'S', tar
 export function building(item: Item, target: Tri = sentence(item)): Ex {
   const words = target.ko.split(' ')
   if (words.length < 3) return item.ko.length <= 12 ? typing(item) : pick(item, 'recall')
-  const extra = shuffle(ITEMS.flatMap(i => sentence(i).ko.split(' ')).filter(w => !words.includes(w))).slice(0, 2)
+  const extra: string[] = []
+  while (extra.length < 2) {
+    const other = sentence(ITEMS[Math.floor(Math.random() * ITEMS.length)]).ko.split(' '), w = other[Math.floor(Math.random() * other.length)]
+    if (!words.includes(w) && !extra.includes(w)) extra.push(w)
+  }
   return { k: 'build', item, skill: 'W', target, tiles: shuffle([...words, ...extra]) }
 }
 /** A fresh question on the same item, never the kind that was just missed. */
@@ -65,14 +76,15 @@ export function lessonPlan(l: Lesson, known: (id: string) => boolean = () => fal
     }
     if (i === 2 && l.sound) out.push({ k: 'sound', lesson: l })
   }
-  const mix = shuffle(its)
-  const third = Math.ceil(its.length / 3)
+  // Long lessons practise twelve of their words again at the end; reviews bring the rest.
+  const mix = shuffle(its).slice(0, 12)
+  const third = Math.ceil(mix.length / 3)
   out.push(...shuffle([
     ...mix.slice(0, third).map(i => (i.ko.length <= 7 ? typing(i) : building(i))),
     ...mix.slice(third, third * 2).map(speaking),
     ...mix.slice(third * 2).map(i => pick(i, 'recall'))
   ]))
-  out.push({ k: 'dialog', lesson: l, skill: 'L' })
+  out.push({ k: 'dialog', lesson: l, skill: l.kind === 'main' && l.n > 30 && l.n % 2 ? 'R' : 'L' })
   out.push(...mix.slice(0, 3).map(i => building(i)))
   return out
 }

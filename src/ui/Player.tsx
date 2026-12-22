@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Heart, Mic, Turtle, Volume2 as VolumeIcon, X } from 'lucide-react'
 import { canListen, hasKorean, hush, listen, play, speak } from '../lib/audio'
-import { exItem, isGraded, type Ex } from '../lib/exercises'
+import { alsoRight, exItem, isGraded, type Ex } from '../lib/exercises'
 import { distance, norm, pronounce, similarity } from '../lib/korean'
 import { answer, current, go, progress, start, type Outcome, type SessionMode } from '../lib/session'
 import { grade } from '../lib/srs'
@@ -104,7 +104,13 @@ function Teach({ item, next }: { item: Item; next: ExProps['next'] }) {
     <div className="row" style={{ flexWrap: 'nowrap' }}><p className={`word ${item.ko.length > 7 ? 'long' : ''}`} lang="ko">{item.ko}</p><Say text={item.ko} /></div>
     <Said ko={item.ko} /><Both t={item} big />
     {item.ex && <div className="exm"><Say text={item.ex.ko} /><div><p lang="ko">{item.ex.ko}</p><Both t={item.ex} /></div></div>}
+    {item.fam && <Family list={item.fam} />}
     <Foot><button className="btn" autoFocus onClick={() => next('right')}>{tt('বুঝেছি', 'Got it')}</button></Foot></>
+}
+/** Words made from this one. The ending tells you the meaning, so they are shown once here instead of as separate words. */
+const ENDS: [string, string, string][] = [['하다', 'করা', 'do it'], ['되다', 'হওয়া', 'be done, become'], ['시키다', 'করানো', 'make someone do it'], ['스럽다', '-এর মতো হওয়া', 'be like it'], ['스레', 'সেভাবে', 'in that way'], ['히', 'সেভাবে', 'in that way']]
+function Family({ list }: { list: string[] }) {
+  return <div className="fam"><p className="small muted">{tt('একই পরিবারের শব্দ', 'Same word family')}</p><ul>{list.map(x => { const w = x.replace('*', ''), e = ENDS.find(([k]) => w.endsWith(k)), adj = x[0] === '*'; return <li key={w}><Say text={w} /><span><b lang="ko">{w}</b>{e && <span className="small">{adj ? 'সেরকম হওয়া' : e[1]} <span className="en">{adj ? 'be like that' : e[2]}</span></span>}</span></li> })}</ul></div>
 }
 function Grammar({ ex, next }: Of<'grammar'>) {
   const g = ex.lesson.grammar!
@@ -149,13 +155,15 @@ function Pick({ ex, quiet, done, judge, onQuiet }: Of<'pick'>) {
 const SlowSay = ({ text }: { text: string }) => <button type="button" className="icon" aria-label={tt('আস্তে শোনো', 'Listen slowly')} onClick={() => speak(text, { rate: 0.55 })}><Turtle /></button>
 
 function Typing({ ex, quiet, done, judge }: Of<'type'>) {
-  const [val, setVal] = useState(''), [close, setClose] = useState(false)
+  const [val, setVal] = useState(''), [close, setClose] = useState(false), [twin, setTwin] = useState(false)
   const hear = ex.dictation && !quiet && hasKorean()
   useEffect(() => { if (hear) void speak(ex.item.ko) }, [ex, hear])
   const check = () => {
     if (!norm(val) || done) return
     const d = distance(val, ex.item.ko)
     if (d === 0) { void speak(ex.item.ko); return judge('right') }
+    // A different word with the same meaning is not a mistake. Ask for the one from this lesson.
+    if (!twin && !hear && alsoRight(val, ex.item)) { setTwin(true); return }
     // One slip in a word gets a second try without losing a life.
     if (d === 1 && !close && norm(ex.item.ko).length > 1) return setClose(true)
     judge('wrong', <><Answer t={ex.item} /><p className="small" style={{ marginTop: 8 }}>{tt('তুমি লিখেছ', 'You wrote')}: <span lang="ko">{val}</span></p></>)
@@ -164,9 +172,10 @@ function Typing({ ex, quiet, done, judge }: Of<'type'>) {
     <p className="ask">{hear ? tt('যা শুনছ তা লেখো', 'Type what you hear') : tt('কোরিয়ানে লেখো', 'Type it in Korean')}</p>
     {hear ? <div className="row"><Say text={ex.item.ko} big /><SlowSay text={ex.item.ko} /></div> : <Both t={ex.item} big />}
     <form onSubmit={e => { e.preventDefault(); check() }} style={{ marginTop: 20 }}>
-      <input className="field big-ko" style={{ fontSize: 28 }} lang="ko" value={val} readOnly={!!done} onChange={e => { setVal(e.target.value); setClose(false) }} inputMode={matchMedia('(pointer: coarse)').matches ? 'none' : 'text'} autoFocus autoComplete="off" autoCorrect="off" spellCheck={false} aria-label={tt('তোমার উত্তর', 'Your answer')} />
+      <input className="field big-ko" style={{ fontSize: 28 }} lang="ko" value={val} readOnly={!!done} onChange={e => { setVal(e.target.value); setClose(false); setTwin(false) }} inputMode={matchMedia('(pointer: coarse)').matches ? 'none' : 'text'} autoFocus autoComplete="off" autoCorrect="off" spellCheck={false} aria-label={tt('তোমার উত্তর', 'Your answer')} />
       {close && <p className="note small" style={{ marginTop: 10 }}>{tt('খুব কাছাকাছি! একটা অক্ষর দেখো আর আবার চেষ্টা করো।', 'So close! Check one letter and try again.')}</p>}
-      {!done && <><Keyboard value={val} onChange={x => { setVal(x); setClose(false) }} /><Foot><button type="button" className="link" onClick={() => judge('wrong', <Answer t={ex.item} />)}>{tt('জানি না', "I don't know")}</button><button className="btn" disabled={!norm(val)}>{tt('চেক করো', 'Check')}</button></Foot></>}
+      {twin && <p className="note small" role="status" style={{ marginTop: 10 }}>{tt('এটাও ঠিক! তবে এখানে অন্য শব্দটা চাই। শুরু হবে', 'That fits too! Here we want another word. It starts with')} <b lang="ko">{ex.item.ko[0]}</b></p>}
+      {!done && <><Keyboard value={val} onChange={x => { setVal(x); setClose(false); setTwin(false) }} /><Foot><button type="button" className="link" onClick={() => judge('wrong', <Answer t={ex.item} />)}>{tt('জানি না', "I don't know")}</button><button className="btn" disabled={!norm(val)}>{tt('চেক করো', 'Check')}</button></Foot></>}
     </form></>
 }
 
@@ -210,14 +219,16 @@ function Speak({ ex, mute, done, judge, next, onMute }: Of<'speak'>) {
 }
 
 function Dialog({ ex, fix, quiet, done, judge }: Of<'dialog'>) {
-  const d = ex.lesson, [sel, setSel] = useState<number>(), [text, setText] = useState(!!fix || quiet || !hasKorean()), [busy, setBusy] = useState(false)
+  const d = ex.lesson, [sel, setSel] = useState<number>(), [text, setText] = useState(!!fix || quiet || ex.skill === 'R' || !hasKorean()), [busy, setBusy] = useState(false)
   const order = useMemo(() => d.question.options.map((_, i) => i).sort(() => Math.random() - 0.5), [d])
   const alive = useRef(true)
   useEffect(() => { alive.current = true; if (!text) void playAll(); return () => { alive.current = false } }, []) // eslint-disable-line
   async function playAll() { setBusy(true); for (const l of d.dialog) { if (!alive.current) return; await speak(l.ko, { who: l.who }) } if (alive.current) setBusy(false) }
-  const lines = d.dialog.map((l, i) => <div className={`bubble ${l.who === 'B' ? 'me' : ''}`} key={i}><div><p lang="ko">{l.ko}</p>{done && <Both t={l} />}</div><Say text={l.ko} who={l.who} /></div>)
-  const check = () => { if (sel === undefined) return; judge(sel === 0 ? 'right' : 'wrong', sel === 0 ? undefined : <p>{tt('ঠিক উত্তর', 'Right answer')}: <b>{d.question.options[0].bn}</b> ({d.question.options[0].en}). {tt('উপরে পুরো কথাটা অর্থসহ দেখো।', 'See the whole talk with meanings above.')}</p>, text) }
-  return <><p className="ask">{text ? tt('কথাটা পড়ো', 'Read the talk') : tt('কথাটা শোনো', 'Listen to the talk')}</p>
+  // Lines with one speaker are a notice or a short text, not a talk.
+  const solo = d.dialog.every(l => l.who === 'A')
+  const lines = solo ? <div className="passage">{d.dialog.map((l, i) => <div key={i}><p lang="ko">{l.ko}</p>{done && <Both t={l} />}</div>)}<Say text={d.dialog.map(l => l.ko).join(' ')} /></div> : d.dialog.map((l, i) => <div className={`bubble ${l.who === 'B' ? 'me' : ''}`} key={i}><div><p lang="ko">{l.ko}</p>{done && <Both t={l} />}</div><Say text={l.ko} who={l.who} /></div>)
+  const check = () => { if (sel === undefined) return; judge(sel === 0 ? 'right' : 'wrong', sel === 0 ? undefined : <p>{tt('ঠিক উত্তর', 'Right answer')}: <b>{d.question.options[0].bn}</b> ({d.question.options[0].en}). {tt('উপরে পুরো কথাটা অর্থসহ দেখো।', 'See everything with its meaning above.')}</p>, text) }
+  return <><p className="ask">{text ? solo ? tt('লেখাটা পড়ো', 'Read the text') : tt('কথাটা পড়ো', 'Read the talk') : solo ? tt('লেখাটা শোনো', 'Listen to the text') : tt('কথাটা শোনো', 'Listen to the talk')}</p>
     {text || done ? lines : <div className="row" style={{ marginBottom: 22 }}><button type="button" className={`say big ${busy ? 'on' : ''}`} disabled={busy} aria-label={tt('আবার শোনো', 'Play again')} onClick={playAll}><VolumeIcon /></button><button className="link" onClick={() => setText(true)}>{tt('লেখা দেখাও', 'Show the text')}</button></div>}
     <p className="ask" style={{ margin: '18px 0 12px', fontSize: 21 }}><span lang="bn">{d.question.bn}</span> <span className="en small" style={{ fontWeight: 400 }}>{d.question.en}</span></p>
     <div className="opts" role="radiogroup">{order.map(i => <button type="button" role="radio" aria-checked={sel === i} disabled={!!done} key={i} className={`opt${done ? (i === 0 ? ' yes' : i === sel ? ' no' : '') : i === sel ? ' sel' : ''}`} onClick={() => setSel(i)}><b lang="bn">{d.question.options[i].bn}</b><span className="en small">{d.question.options[i].en}</span></button>)}</div>

@@ -22,8 +22,24 @@ export const fresh = (): State => ({
   skill: { L: [0, 0], R: [0, 0], S: [0, 0], W: [0, 0] }, missions: {}, custom: [], shifts: [], limit: 10, checks: {},
   sim: { best: 0, served: 0 }, board: { joined: false, key: '' }
 })
+/** Cards are stored as short number lists, so thousands of words fit in the browser. Older saves with full objects still open. */
+type Packed = [flags: number, miss: number, ...cards: (number[] | 0)[]]
+const SK: Skill[] = ['L', 'R', 'S', 'W'], MIN = 60_000, r2 = (n: number) => Math.round(n * 100) / 100
+export const pack = (items: State['items']): Record<string, Packed> => Object.fromEntries(Object.entries(items).map(([id, i]) => {
+  const p: Packed = [(i.known ? 1 : 0) + (i.shaky ? 2 : 0), i.miss, ...SK.map(k => { const c = i.sk[k]; return c ? [Math.round(c.due / MIN), r2(c.s), r2(c.d), c.reps, c.lapses, c.state, Math.round(c.last / MIN)] : 0 as const })]
+  while (p.length > 2 && p[p.length - 1] === 0) p.pop()
+  return [id, p]
+}))
+export const unpack = (items: Record<string, Packed | ItemState>): State['items'] => Object.fromEntries(Object.entries(items).map(([id, p]) => {
+  if (!Array.isArray(p)) return [id, p]
+  const [flags, miss, ...cards] = p, sk: ItemState['sk'] = {}
+  cards.forEach((c, n) => { if (c) sk[SK[n]] = { due: c[0] * MIN, s: c[1], d: c[2], reps: c[3], lapses: c[4], state: c[5], last: c[6] * MIN } })
+  return [id, { sk, miss, ...(flags & 1 ? { known: true } : {}), ...(flags & 2 ? { shaky: true } : {}) }]
+}))
+const parse = (raw: string): State => { const s = JSON.parse(raw); return { ...fresh(), ...s, items: unpack(s.items ?? {}) } }
+export const serialize = (s: Partial<State>) => JSON.stringify({ ...s, items: pack(s.items ?? {}) })
 function load(): State {
-  try { const raw = localStorage.getItem(KEY); if (raw) return { ...fresh(), ...JSON.parse(raw) } } catch { /* start fresh when storage is blocked */ }
+  try { const raw = localStorage.getItem(KEY); if (raw) return parse(raw) } catch { /* start fresh when storage is blocked */ }
   return fresh()
 }
 let state = load()
@@ -31,14 +47,22 @@ const subs = new Set<() => void>()
 export const get = () => state
 export function set(patch: Partial<State> | ((s: State) => Partial<State>)) {
   state = { ...state, ...(typeof patch === 'function' ? patch(state) : patch) }
-  try { localStorage.setItem(KEY, JSON.stringify(state)) } catch { /* keep going in memory */ }
+  // One answer changes the state several times. Save them together, and at once when the page is left.
+  saving ??= setTimeout(flush, 250)
   subs.forEach(f => f())
 }
+let saving: ReturnType<typeof setTimeout> | undefined
+export function flush() {
+  if (saving === undefined) return
+  clearTimeout(saving); saving = undefined
+  try { localStorage.setItem(KEY, serialize(state)) } catch { /* keep going in memory */ }
+}
+if (typeof window !== 'undefined') { addEventListener('pagehide', flush); document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') flush() }) }
 export const useStore = () => useSyncExternalStore(f => { subs.add(f); return () => subs.delete(f) }, get)
 export function replaceAll(json: string) {
   const s = JSON.parse(json)
   if (s?.v !== 1 || typeof s.items !== 'object' || typeof s.done !== 'object') throw new Error('not a Doel backup')
-  set({ ...fresh(), ...s })
+  set(parse(json)); flush()
 }
 
 export const dayKey = (t = Date.now()) => { const d = new Date(t); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}` }

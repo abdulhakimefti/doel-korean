@@ -1,5 +1,5 @@
 import { createEmptyCard, fsrs, Rating, type Card } from 'ts-fsrs'
-import { LESSONS, itemById } from '../content'
+import { LESSONS, itemById, levelOf } from '../content'
 import { get, set, type CardLite, type ItemState, type State } from './store'
 import type { Item, Skill } from './types'
 
@@ -27,13 +27,16 @@ export function grade(id: string, skill: Skill, g: Grade, now = Date.now()) {
   })
 }
 export type Box = 'new' | 'red' | 'orange' | 'yellow' | 'green' | 'blue'
-export function box(st: ItemState | undefined): Box {
+const ORDER: Skill[] = ['R', 'L', 'W', 'S']
+/** Level 3 and 4 words come back in reading and listening only. That is what the exam asks of them, and it keeps reviews possible. */
+export const skillsOf = (id: string): Skill[] => { const m = /^M(\d+)\./.exec(id); return m && levelOf(Number(m[1])) > 2 ? ['R', 'L'] : ORDER }
+export function box(st: ItemState | undefined, skills: Skill[] = ORDER): Box {
   if (!st || !Object.keys(st.sk).length) return st?.known ? 'green' : 'new'
   const c = Object.values(st.sk) as CardLite[]
   const min = Math.min(...c.map(x => x.s))
   if (st.shaky && c.some(x => x.lapses > 0 || x.s < 1)) return 'red'
   if (st.shaky || st.miss >= 4) return 'orange'
-  if (c.length === 4 && min >= 21) return 'blue'
+  if (skills.every(k => (st.sk[k]?.s ?? 0) >= 21)) return 'blue'
   return min >= 7 ? 'green' : 'yellow'
 }
 /** Items that can be reviewed: finished lessons plus the learner's own words. */
@@ -41,21 +44,28 @@ export function seenItems(s: State): Item[] {
   const own: Item[] = s.custom.map(c => ({ id: c.id, lesson: 'own', ko: c.ko, bn: c.bn, en: c.bn }))
   return [...LESSONS.filter(l => s.done[l.id]).flatMap(l => l.items), ...own]
 }
-const ORDER: Skill[] = ['R', 'L', 'W', 'S']
 /** The one skill to practise now: something due, or the next skill not yet started once the word is known for a day. */
-export function dueSkill(st: ItemState | undefined, now = Date.now()): Skill | undefined {
+export function dueSkill(st: ItemState | undefined, now = Date.now(), skills: Skill[] = ORDER): Skill | undefined {
   if (!st) return 'R'
   // Words skipped in the placement test have no history; they are not owed a review.
   if (st.known && !Object.keys(st.sk).length) return undefined
-  const due = ORDER.filter(k => st.sk[k] && st.sk[k]!.due <= now).sort((a, b) => st.sk[a]!.s - st.sk[b]!.s)
+  const due = skills.filter(k => st.sk[k] && st.sk[k]!.due <= now).sort((a, b) => st.sk[a]!.s - st.sk[b]!.s)
   if (due.length) return due[0]
   const cards = Object.values(st.sk) as CardLite[]
   const rested = !cards.length || cards.every(c => now - c.last >= DAY * 0.6)
-  return rested ? ORDER.find(k => !st.sk[k]) : undefined
+  return rested ? skills.find(k => !st.sk[k]) : undefined
 }
-export function dueItems(s: State = get(), now = Date.now()): { item: Item; skill: Skill }[] {
+type Due = { item: Item; skill: Skill }[]
+let last: { s: State; at: number; due: Due } | undefined
+/** Everything waiting for review, weakest first. The list is kept while nothing has changed, because every screen asks for it. */
+export function dueItems(s: State = get(), now = Date.now()): Due {
+  if (last?.s === s && now >= last.at && now - last.at < 30_000) return last.due
+  last = { s, at: now, due: findDue(s, now) }
+  return last.due
+}
+function findDue(s: State, now: number): Due {
   const rank = { red: 0, orange: 1, yellow: 2, new: 3, green: 4, blue: 5 }
-  return seenItems(s).flatMap(item => { const skill = dueSkill(s.items[item.id], now); return skill ? [{ item, skill }] : [] })
+  return seenItems(s).flatMap(item => { const skill = dueSkill(s.items[item.id], now, skillsOf(item.id)); return skill ? [{ item, skill }] : [] })
     .sort((a, b) => rank[box(s.items[a.item.id])] - rank[box(s.items[b.item.id])])
 }
 export const findItem = (id: string, s: State = get()): Item | undefined => itemById.get(id) ?? seenItems(s).find(i => i.id === id)

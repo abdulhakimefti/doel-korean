@@ -1,6 +1,8 @@
 /** A robot learner for the dev server: import it from the browser console to play lessons through the real screen. */
-import { ITEMS, LESSONS } from '../../src/content'
+import { ITEMS as ALL, LESSONS as EVERY, byId } from '../../src/content'
 
+/** The lesson on screen comes first, because the same meaning can appear in several lessons. */
+const here = () => byId.get(location.hash.split('/').pop() ?? '')
 const wait = (ms: number) => new Promise(r => setTimeout(r, ms))
 const $ = <T extends Element = HTMLElement>(q: string, root: ParentNode = document) => root.querySelector<T>(q)
 const type = (el: HTMLInputElement, v: string) => { Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value')!.set!.call(el, v); el.dispatchEvent(new Event('input', { bubbles: true })) }
@@ -10,6 +12,7 @@ const text = (q: string, root: ParentNode = document) => $(q, root)?.textContent
 export async function play(stop = '', miss = 0, max = 600) {
   const seen: Record<string, number> = {}, say = (k: string) => { seen[k] = (seen[k] ?? 0) + 1 }
   let lowest = 5
+  const l0 = here(), ITEMS = l0 ? [...l0.items, ...ALL] : ALL, LESSONS = l0 ? [l0, ...EVERY] : EVERY
   for (let n = 0; n < max; n++) {
     await wait(6)
     const p = $('.player')
@@ -33,7 +36,7 @@ export async function play(stop = '', miss = 0, max = 600) {
     const input = $<HTMLInputElement>('input.field', card)
     if (input) { const it = ITEMS.find(i => i.bn === text('.mean', card)); if (!it) throw new Error(`no word for ${text('.mean', card)}`); say('type'); type(input, wrong ? '가나다라' : it.ko); await wait(10); check().click(); continue }
     if ($('.tiles', card)) {
-      const bn = text('.mean', card), tiles = [...card.querySelectorAll('.tile')].map(x => x.textContent ?? ''), t = [...ITEMS.flatMap(i => [i, i.ex]), ...LESSONS.flatMap(l => l.grammar?.examples ?? [])].find(x => x?.bn === bn && x.ko.split(' ').every(w => tiles.includes(w))); if (!t) throw new Error(`no sentence for ${bn}`)
+      const bn = text('.mean', card), tiles = [...card.querySelectorAll('.tile')].map(x => x.textContent ?? ''), t = [...ITEMS.flatMap(i => [i, i.ex]), ...LESSONS.flatMap(l => [...(l.grammar?.examples ?? []), ...l.dialog])].find(x => x?.bn === bn && x.ko.split(' ').every(w => tiles.includes(w))); if (!t) throw new Error(`no sentence for ${bn}`)
       say('build'); const words = t.ko.split(' '); if (wrong) words.pop()
       const old = $('.slot .tile', card); if (old) { while ($('.slot .tile', card)) { $('.slot .tile', card)!.click(); await wait(5) } }
       for (const w of words) { [...card.querySelectorAll<HTMLButtonElement>('.tiles .tile:not(.used)')].find(b => b.textContent === w)!.click(); await wait(5) }

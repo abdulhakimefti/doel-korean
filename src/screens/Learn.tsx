@@ -1,20 +1,23 @@
 import { useMemo, useState } from 'react'
-import { ArrowLeft, ArrowRight, BriefcaseBusiness, Check, Lock } from 'lucide-react'
-import { byId, JOBS, MAIN, UNITS } from '../content'
+import { ArrowLeft, ArrowRight, BriefcaseBusiness, Check, ChevronDown, Lock } from 'lucide-react'
+import { byId, JOBS, MAIN, unitOf, UNITS, type Unit } from '../content'
 import { play } from '../lib/audio'
-import { lessonPlan, forSkill, testPlan } from '../lib/exercises'
-import { isOpen, nextLesson, REVIEW_GATE, ABILITIES } from '../lib/progress'
-import { box, dueItems } from '../lib/srs'
+import { lessonPlan, forSkill, shuffle, testPlan } from '../lib/exercises'
+import { countDone, isOpen, nextLesson, REVIEW_GATE, ABILITIES } from '../lib/progress'
+import { box, dueItems, findItem, skillsOf } from '../lib/srs'
 import { addXp, get, set, streak, useStore } from '../lib/store'
 import type { Item, Lesson } from '../lib/types'
 import { Bird, num, Page, tt } from '../ui/kit'
 import { Player } from '../ui/Player'
 
-const toneOf = (l: Lesson) => (l.kind === 'job' ? 'job' : UNITS.find(u => l.n >= u.from && l.n <= u.to)!.tone)
+const toneOf = (l: Lesson) => (l.kind === 'job' ? 'job' : unitOf(l.n).tone)
+const jobAt = new Map(JOBS.map(j => [j.at, j]))
+const inUnit = (u: Unit) => MAIN.slice(u.from - 1, u.to).flatMap(m => { const j = jobAt.get(m.n); return j ? [m, j] : [m] })
 
 export function Learn({ go }: { go: (h: string) => void }) {
   const s = useStore(), next = nextLesson(s), due = dueItems(s).length, gate = due >= REVIEW_GATE
   const row = next ? (next.kind === 'main' ? MAIN : JOBS) : MAIN, i = next ? row.indexOf(next) : -1
+  const here = unitOf(next?.at ?? 1) ?? UNITS[0], [level, setLevel] = useState(here.level), [shown, setShown] = useState<number | undefined>(here.from)
   return (
     <div className="page">
       <section className={`sign tone-${next ? toneOf(next) : 'forest'}`}>
@@ -27,15 +30,16 @@ export function Learn({ go }: { go: (h: string) => void }) {
       </section>
       {gate && <p className="note" style={{ marginTop: 14 }}>{tt(`${num(due)}টা শব্দ ঝালাইয়ের অপেক্ষায়। ${num(REVIEW_GATE)}টার নিচে নামলে নতুন লেসন খুলবে, নাহলে পুরোনোটা ভুলে যাবে।`, `${due} words are waiting for review. New lessons open again below ${REVIEW_GATE}, so you don't forget the old ones.`)}</p>}
       {!Object.keys(s.done).length && <p style={{ marginTop: 14 }}><button className="link" onClick={() => go('placement')}>{tt('আগে থেকে কিছু পারো? টেস্ট দিয়ে এগিয়ে যাও', 'Know some already? Take the test and skip ahead')}</button></p>}
-      {UNITS.map((u, ui) => (
-        <section className={`unit tone-${u.tone}`} key={u.ko}>
-          <div className="unit-head"><div><h2>{u.bn}</h2><p>{u.en}</p></div><p className="ko" lang="ko">{u.ko}</p></div>
-          <div className="line-names"><span className="m">{tt('মূল লাইন', 'Main line')}</span><span className="j">{tt('কাজের লাইন', 'Job line')}</span></div>
-          <div className="stops">
-            {MAIN.slice(u.from - 1, u.to).map((m, k) => [<Stop key={m.id} l={m} tone={u.tone} first={k === 0} last={k === 9} go={go} now={next === m} />, <Stop key={JOBS[m.n - 1].id} l={JOBS[m.n - 1]} tone="job" first={ui === 0 && k === 0} go={go} now={next === JOBS[m.n - 1]} />])}
-            {ui === 2 && JOBS.slice(30).map((j, k) => [<span key={k} />, <Stop key={j.id} l={j} tone="job" last={k === 4} go={go} now={next === j} />])}
-          </div>
-        </section>))}
+      <div className="levels" role="tablist" aria-label={tt('লেভেল', 'Level')}>{[1, 2, 3, 4].map(n => { const ls = MAIN.filter(m => unitOf(m.n).level === n); return <button key={n} role="tab" aria-selected={level === n} className={level === n ? 'on' : ''} disabled={!ls.length} onClick={() => { setLevel(n); setShown(here.level === n ? here.from : undefined) }}><b>{tt(`লেভেল ${num(n)}`, `Level ${n}`)}</b><span>{num(countDone(s, ls.map(l => l.id)))} / {num(ls.length)}</span></button> })}</div>
+      {UNITS.filter(u => u.level === level).map(u => {
+        const ls = inUnit(u), on = shown === u.from, jobs = ls.some(l => l.kind === 'job')
+        return <section className={`unit tone-${u.tone}${on ? ' open' : ''}`} key={u.from}>
+          <button className="unit-head" aria-expanded={on} onClick={() => setShown(on ? undefined : u.from)}><div><h2>{tt(u.bn, u.en)}</h2><p>{tt(`লেসন ${num(u.from)} থেকে ${num(u.to)}`, `Lessons ${u.from} to ${u.to}`)}, {num(countDone(s, ls.map(l => l.id)))} / {num(ls.length)}</p></div><p className="ko" lang="ko">{u.ko}</p><ChevronDown /></button>
+          {on && <><div className="line-names"><span className="m">{tt('মূল লাইন', 'Main line')}</span>{jobs && <span className="j">{tt('কাজের লাইন', 'Job line')}</span>}</div>
+          <div className={`stops${jobs ? '' : ' solo'}`}>
+            {MAIN.slice(u.from - 1, u.to).map((m, k) => { const j = jobAt.get(m.n); return [<Stop key={m.id} l={m} tone={u.tone} first={k === 0} last={m.n === u.to} go={go} now={next === m} />, j ? <Stop key={j.id} l={j} tone="job" first={j.n === 1} last={j.n === JOBS.length} go={go} now={next === j} /> : jobs && <span key={`${m.id}x`} />] })}
+          </div></>}
+        </section> })}
     </div>
   )
 }
@@ -70,7 +74,7 @@ function Sort({ l, start, go }: { l: Lesson; start: (m: 'lesson' | 'test') => vo
   return <div className={`page tone-${toneOf(l)}`}>
     <button className="link" onClick={() => go('')}><ArrowLeft size={18} />{tt('ম্যাপ', 'Map')}</button>
     <h1>{tt(l.bn, l.en)}</h1><p className="lead">{tt(l.en, l.bn)}. {tt('যেগুলো জানো সেগুলোতে চাপ দাও। সেগুলো আর শেখানো হবে না, শুধু যাচাই করা হবে।', 'Tap the ones you already know. They will be checked, not taught.')}</p>
-    <ul className="list">{l.items.map(i => { const k = !!s.items[i.id]?.known; return <li key={i.id}><span className={`b b-${box(s.items[i.id])}`} /><div className="grow"><p className="ko" lang="ko">{i.ko}</p></div><button className={`chip ${k ? 'on' : ''}`} aria-pressed={k} onClick={() => flip(i)}>{k && <Check size={17} />}{tt('জানি', 'I know it')}</button></li> })}</ul>
+    <ul className="list">{l.items.map(i => { const k = !!s.items[i.id]?.known; return <li key={i.id}><span className={`b b-${box(s.items[i.id], skillsOf(i.id))}`} /><div className="grow"><p className="ko" lang="ko">{i.ko}</p></div><button className={`chip ${k ? 'on' : ''}`} aria-pressed={k} onClick={() => flip(i)}>{k && <Check size={17} />}{tt('জানি', 'I know it')}</button></li> })}</ul>
     <div className="row" style={{ marginTop: 26 }}><button className="btn" onClick={() => start('lesson')}>{tt('লেসন শুরু', 'Start lesson')}</button><button className="btn plain" onClick={() => start('test')}>{tt('সব পারি, টেস্ট দিই', 'I know it all, test me')}</button></div></div>
 }
 function Finish({ l, r, go, retry }: { l: Lesson; r: { passed: boolean; score: number; xp: number }; go: (h: string) => void; retry: () => void }) {
@@ -88,23 +92,29 @@ export function Review({ go }: { go: (h: string) => void }) {
   const plan = useMemo(() => { if (!on) return []; const d = new Map(dueItems(get()).map(x => [x.item.id, x.skill])); return on.map(({ item }) => forSkill(item, d.get(item.id) ?? (['L', 'R', 'W'] as const)[Math.floor(Math.random() * 3)])) }, [on])
   if (on && res === undefined) return <Player plan={plan} items={on.map(o => o.item)} mode="review" onExit={() => setOn(undefined)} onEnd={r => { addXp(5); play('done'); setRes(r.right) }} />
   const weak = Object.entries(s.items).filter(([, v]) => ['red', 'orange'].includes(box(v))).map(([id]) => id)
-  const mistakes = () => { const all = new Map(dueItems({ ...s, items: Object.fromEntries(weak.map(w => [w, { sk: {}, miss: 0 }])) }).map(x => [x.item.id, x.item])); return weak.flatMap(w => { const i = all.get(w); return i ? [{ item: i }] : [] }).slice(0, 15) }
-  const wrongOnes = mistakes()
+  const wrongOnes = weak.flatMap(w => { const item = findItem(w); return item ? [{ item }] : [] }).slice(0, 15)
   return <Page title={tt('ঝালাই', 'Review')} lead={tt('ভুলে যাওয়ার ঠিক আগে শব্দগুলো ফিরে আসে। প্রতিটার যে স্কিল দুর্বল, সেটাই আসবে।', 'Words come back just before you forget them, in whichever skill is weakest.')}>
     {res !== undefined && <p className="note" style={{ marginBottom: 20 }}>{tt(`শেষ! ${num(res)}টা ঠিক হয়েছে।`, `Done! ${res} right answers.`)}</p>}
-    {due.length ? <div className="stage" style={{ justifyItems: 'start', textAlign: 'left' }}><p className="big-ko">{num(due.length)} <span style={{ fontSize: 20, fontWeight: 400 }}>{tt('টা শব্দ অপেক্ষায়', 'words waiting')}</span></p><button className="btn" onClick={() => { setRes(undefined); setOn(due.slice(0, 20)) }}>{tt(`${num(Math.min(20, due.length))}টা ঝালাই করি`, `Review ${Math.min(20, due.length)}`)}</button></div>
+    {due.length ? <div className="stage" style={{ justifyItems: 'start', textAlign: 'left' }}><p className="big-ko">{num(due.length)} <span style={{ fontSize: 20, fontWeight: 400 }}>{tt('টা শব্দ অপেক্ষায়', 'words waiting')}</span></p><button className="btn" onClick={() => { setRes(undefined); setOn(due.slice(0, 30)) }}>{tt(`${num(Math.min(30, due.length))}টা ঝালাই করি`, `Review ${Math.min(30, due.length)}`)}</button></div>
       : <div><p>{Object.keys(s.done).length ? tt('এখন ঝালাইয়ের কিছু নেই। কাল আবার আসবে।', 'Nothing to review now. More will come tomorrow.') : tt('প্রথম লেসন শেষ করলে শব্দগুলো এখানে আসবে।', 'Finish your first lesson and its words will appear here.')}</p><button className="btn" style={{ marginTop: 16 }} onClick={() => go('')}>{tt('লেসনে যাই', 'Go to lessons')}</button></div>}
     <section className="sect"><h2>{tt('শুধু আমার ভুলগুলো', 'Only my mistakes')}</h2>{wrongOnes.length ? <><p style={{ marginBottom: 14 }}>{tt(`${num(weak.length)}টা শব্দ লাল বা কমলা ঘরে আছে।`, `${weak.length} words are in the red or orange box.`)}</p><button className="btn plain" onClick={() => { setRes(undefined); setOn(wrongOnes) }}>{tt('এগুলো অনুশীলন করি', 'Practise these')}</button></> : <p className="muted">{tt('লাল ঘর খালি। দারুণ!', 'The red box is empty. Nice!')}</p>}</section></Page>
 }
 
-/** Four questions per group of five lessons; stops at the first group that is not known. */
+/** Ten-lesson steps after the first course; the search doubles while answers are right, then narrows down. */
+const STEPS = [5, 10, 15, 20, 25, 30, ...UNITS.filter(u => u.to > 30).map(u => u.to)].filter(n => n <= MAIN.length)
 export function Placement({ go }: { go: (h: string) => void }) {
-  const [g, setG] = useState(0), [ended, setEnded] = useState<number>()
-  const plan = useMemo(() => testPlan(MAIN.slice(g * 5, g * 5 + 5).flatMap(l => l.items.slice(0, 6)), 8), [g])
+  // Everything below `lo` is known, everything from `hi` on is not. `g` is the step being tested.
+  const [{ lo, hi, g }, setAt] = useState({ lo: 0, hi: STEPS.length, g: 0 }), [ended, setEnded] = useState<number>()
+  const plan = useMemo(() => testPlan(shuffle(MAIN.slice(g ? STEPS[g - 1] : 0, STEPS[g]).flatMap(l => l.items)).slice(0, 24), 8), [g])
   const stop = (n: number) => {
     const ids = MAIN.slice(0, n).map(l => l.id)
     set(s => ({ done: { ...Object.fromEntries(ids.map(i => [i, { score: 0.8, at: Date.now() }])), ...s.done }, items: { ...Object.fromEntries(MAIN.slice(0, n).flatMap(l => l.items).map(i => [i.id, { sk: {}, miss: 0, known: true }])), ...s.items } })); setEnded(n)
   }
+  const mark = (passed: boolean) => {
+    const a = passed ? g + 1 : lo, b = passed ? hi : g
+    if (a >= b) return stop(a ? STEPS[a - 1] : 0)
+    setAt({ lo: a, hi: b, g: b === STEPS.length ? Math.min(b - 1, g * 2 + 1) : Math.floor((a + b) / 2) })
+  }
   if (ended !== undefined) return <Page title={ended ? tt('ভালো শুরু!', 'A good start!') : tt('শুরু থেকেই ভালো', 'The start is the best place')} lead={ended ? tt(`${num(ended)}টা মূল লেসন পার হয়ে গেলে। কাজের লেসনগুলো খোলা আছে, সেগুলো বাদ দিও না।`, `You skipped ${ended} main lessons. The job lessons are open. Don't skip those.`) : tt('প্রথম লেসন থেকে শুরু করো, দ্রুতই এগোবে।', 'Begin with lesson one. You will move fast.')}><button className="btn" onClick={() => go('')}>{tt('ম্যাপে যাই', 'Go to the map')}</button></Page>
-  return <Player key={g} plan={plan} items={[]} mode="test" onExit={() => stop(g * 5)} onEnd={r => { if (r.passed && g < 5) setG(g + 1); else stop((r.passed ? g + 1 : g) * 5) }} />
+  return <Player key={g} plan={plan} items={[]} mode="test" onExit={() => stop(lo ? STEPS[lo - 1] : 0)} onEnd={r => mark(r.passed)} />
 }

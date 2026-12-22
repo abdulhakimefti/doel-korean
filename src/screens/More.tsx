@@ -3,8 +3,9 @@ import { ArrowRight, Trash2 } from 'lucide-react'
 import { CONSONANTS, VOWELS } from '../content/hangul'
 import { hasKorean, speak } from '../lib/audio'
 import { cleanName, fetchRows, join, leave, publish, type Row } from '../lib/board'
-import { box, seenItems, type Box } from '../lib/srs'
-import { dayKey, fresh, get, replaceAll, set, streak, totalXp, useStore, weekXp } from '../lib/store'
+import { ITEMS } from '../content'
+import { box, seenItems, skillsOf, type Box } from '../lib/srs'
+import { dayKey, fresh, get, replaceAll, serialize, set, streak, totalXp, useStore, weekXp } from '../lib/store'
 import type { Skill } from '../lib/types'
 import { Bar, Bird, Face, num, Page, Say, tt } from '../ui/kit'
 
@@ -38,13 +39,16 @@ export function Board() {
 const BOXES: [Box, string, string][] = [['red', 'জানি না', "Don't know"], ['orange', 'দুর্বল', 'Weak'], ['yellow', 'শিখছি', 'Learning'], ['green', 'জানি', 'Know'], ['blue', 'একদম পাকা', 'Mastered']]
 export function Words() {
   const s = useStore(), [f, setF] = useState<Box | 'all'>('all'), [q, setQ] = useState(''), [ko, setKo] = useState(''), [bn, setBn] = useState('')
-  const all = seenItems(s).map(i => ({ i, b: box(s.items[i.id]) })), n = (b: Box) => all.filter(x => x.b === b).length
+  const all = seenItems(s).map(i => ({ i, b: box(s.items[i.id], skillsOf(i.id)) })), n = (b: Box) => all.filter(x => x.b === b).length
   const list = all.filter(x => (f === 'all' || x.b === f) && (!q || `${x.i.ko} ${x.i.bn} ${x.i.en}`.toLowerCase().includes(q.toLowerCase())))
+  // Searching also looks through every lesson still to come, so the page works as a dictionary.
+  const has = new Set(all.map(x => x.i.id)), more = f === 'all' && q ? ITEMS.filter(i => !has.has(i.id) && `${i.ko} ${i.bn} ${i.en}`.toLowerCase().includes(q.toLowerCase())).slice(0, 60) : []
   const add = () => { if (!/[가-힣]/.test(ko) || !bn.trim()) return; const id = `own.${Date.now()}`; set(x => ({ custom: [...x.custom, { id, ko: ko.trim(), bn: bn.trim(), at: Date.now() }], items: { ...x.items, [id]: { sk: {}, miss: 0 } } })); setKo(''); setBn('') }
   return <Page tone="plum" title={tt('আমার শব্দ', 'My words')} lead={tt('কোনটা জানো আর কোনটা জানো না, আলাদা করা। তোমার উত্তর দেখে শব্দগুলো নিজে থেকেই ঘর বদলায়।', 'What you know and what you don\'t, kept apart. Words move between boxes by how you answer.')}>
     <div className="chips"><button className={`chip ${f === 'all' ? 'on' : ''}`} onClick={() => setF('all')}>{tt('সব', 'All')} {num(all.length)}</button>{BOXES.map(([b, x, y]) => <button key={b} className={`chip ${f === b ? 'on' : ''}`} onClick={() => setF(b)}><span className={`b b-${b}`} />{tt(x, y)} {num(n(b))}</button>)}</div>
     <input className="field" value={q} onChange={e => setQ(e.target.value)} placeholder={tt('কোরিয়ান, বাংলা বা ইংরেজিতে খোঁজো', 'Search in Korean, Bangla or English')} aria-label={tt('খোঁজো', 'Search')} />
     {list.length ? <ul className="list">{list.slice(0, 200).map(({ i, b }) => <li key={i.id}><span className={`b b-${b}`} /><div className="grow"><p className="ko" lang="ko">{i.ko}</p><p className="small">{i.bn}{i.en !== i.bn && <span className="en">, {i.en}</span>}</p></div>{i.lesson === 'own' && <button className="icon" aria-label={tt('মুছো', 'Delete')} onClick={() => set(x => ({ custom: x.custom.filter(c => c.id !== i.id) }))}><Trash2 /></button>}<Say text={i.ko} /></li>)}</ul> : <p style={{ marginTop: 16 }}>{all.length ? tt('এই ঘরে কিছু নেই।', 'Nothing in this box.') : tt('লেসন শেষ করলে শব্দগুলো এখানে জমবে।', 'Words gather here as you finish lessons.')}</p>}
+    {more.length > 0 && <section className="sect"><h2>{tt('সামনের লেসনে আছে', 'In lessons still to come')}</h2><ul className="list">{more.map(i => <li key={i.id}><span className="b b-new" /><div className="grow"><p className="ko" lang="ko">{i.ko}</p><p className="small">{i.bn}, <span className="en">{i.en}</span></p></div><Say text={i.ko} /></li>)}</ul></section>}
     <section className="sect"><h2>{tt('আজ কাজে কী বুঝিনি?', "What didn't I understand at work today?")}</h2><p style={{ marginBottom: 14 }}>{tt('বাইরে যা শুনে বোঝোনি, লিখে রাখো। এটা তোমার ঝালাইয়ে চলে আসবে।', 'Write down anything you heard and did not understand. It joins your reviews.')}</p>
       <form className="row" style={{ alignItems: 'flex-end' }} onSubmit={e => { e.preventDefault(); add() }}><div style={{ flex: '1 1 200px' }}><label className="lab" htmlFor="ck">{tt('কোরিয়ান', 'Korean')}</label><input id="ck" lang="ko" className="field" value={ko} maxLength={60} onChange={e => setKo(e.target.value)} /></div><div style={{ flex: '1 1 200px' }}><label className="lab" htmlFor="cb">{tt('অর্থ', 'Meaning')}</label><input id="cb" className="field" value={bn} maxLength={80} onChange={e => setBn(e.target.value)} /></div><button className="btn" disabled={!/[가-힣]/.test(ko) || !bn.trim()}>{tt('যোগ করো', 'Add')}</button></form></section></Page>
 }
@@ -58,7 +62,7 @@ const SK: [Skill, string, string][] = [['L', 'শোনা', 'Listening'], ['R',
 export function Me({ go }: { go: (h: string) => void }) {
   const s = useStore(), [msg, setMsg] = useState(''), [sure, setSure] = useState(false)
   const days = Array.from({ length: 7 }, (_, i) => Date.now() - (6 - i) * 86_400_000), max = Math.max(s.goal, ...days.map(d => s.xp[dayKey(d)] ?? 0))
-  const save = () => { const { board: _, ...rest } = get(), a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(rest)], { type: 'application/json' })); a.download = `doel-${dayKey()}.json`; a.click(); URL.revokeObjectURL(a.href) }
+  const save = () => { const { board: _, ...rest } = get(), a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([serialize(rest)], { type: 'application/json' })); a.download = `doel-${dayKey()}.json`; a.click(); URL.revokeObjectURL(a.href) }
   const open = async (f?: File) => { if (!f) return; try { replaceAll(await f.text()); setMsg(tt('ব্যাকআপ ফেরানো হয়েছে।', 'Backup restored.')) } catch { setMsg(tt('এটা দোয়েলের ব্যাকআপ ফাইল না। অন্য ফাইল বাছো।', 'This is not a Doel backup. Choose another file.')) } }
   return <Page title={s.name} lead={tt(`মোট ${num(totalXp(s))} XP, স্ট্রিক ${num(streak(s))} দিন, ${num(Object.keys(s.done).length)}টা লেসন শেষ।`, `${totalXp(s)} XP in total, ${streak(s)}-day streak, ${Object.keys(s.done).length} lessons done.`)}>
     <section><h2 style={{ marginBottom: 14 }}>{tt('গত ৭ দিনের XP', 'XP in the last 7 days')}</h2><div className="week">{days.map((d, i) => { const v = s.xp[dayKey(d)] ?? 0; return <div key={d} className={i === 6 ? 'today' : ''}><span>{v ? num(v) : ''}</span><i style={{ height: `${(v / max) * 100}%` }} /><span>{new Date(d).toLocaleDateString(s.lang === 'bn' ? 'bn-BD' : 'en-US', { weekday: 'short' })}</span></div> })}</div></section>
@@ -70,5 +74,6 @@ export function Me({ go }: { go: (h: string) => void }) {
       <label className="row"><input type="checkbox" style={{ width: 22, height: 22, accentColor: 'var(--wine-7)' }} checked={s.sound} onChange={() => set({ sound: !s.sound })} />{tt('ঠিক-ভুলের শব্দ', 'Answer sounds')}</label>
       <p className="small">{hasKorean() ? tt('কোরিয়ান কণ্ঠ তৈরি আছে।', 'Korean voice is ready.') : tt('এই ডিভাইসে কোরিয়ান কণ্ঠ পাওয়া যায়নি। Chrome বা Edge ব্যবহার করো, অথবা ফোনের Text-to-speech সেটিংসে Korean যোগ করো।', 'No Korean voice found on this device. Use Chrome or Edge, or add Korean in your phone\'s text-to-speech settings.')}</p>
       <div><p className="lab">{tt('ব্যাকআপ: অন্য ফোনে নিতে বা হারানো ঠেকাতে', 'Backup: to move phones or avoid losing progress')}</p><div className="row"><button className="btn plain" onClick={save}>{tt('ব্যাকআপ নামাও', 'Download backup')}</button><label className="btn plain" style={{ cursor: 'pointer' }}>{tt('ব্যাকআপ ফেরাও', 'Restore backup')}<input type="file" accept="application/json" className="sr" onChange={e => open(e.target.files?.[0])} /></label></div>{msg && <p role="status" style={{ marginTop: 8 }}>{msg}</p>}</div>
-      <div>{sure ? <div className="row"><p>{tt('সব অগ্রগতি মুছে যাবে, ফেরানো যাবে না।', 'All progress will be erased for good.')}</p><button className="btn bad" onClick={async () => { await leave(); set(fresh()); go('') }}>{tt('হ্যাঁ, মুছো', 'Yes, erase')}</button><button className="btn plain" onClick={() => setSure(false)}>{tt('না', 'No')}</button></div> : <button className="link" style={{ color: 'var(--bad)' }} onClick={() => setSure(true)}>{tt('সব মুছে নতুন করে শুরু', 'Erase everything and start over')}</button>}</div></section></Page>
+      <div>{sure ? <div className="row"><p>{tt('সব অগ্রগতি মুছে যাবে, ফেরানো যাবে না।', 'All progress will be erased for good.')}</p><button className="btn bad" onClick={async () => { await leave(); set(fresh()); go('') }}>{tt('হ্যাঁ, মুছো', 'Yes, erase')}</button><button className="btn plain" onClick={() => setSure(false)}>{tt('না', 'No')}</button></div> : <button className="link" style={{ color: 'var(--bad)' }} onClick={() => setSure(true)}>{tt('সব মুছে নতুন করে শুরু', 'Erase everything and start over')}</button>}</div></section>
+    <p className="small muted sect">{tt('শব্দের তালিকা: 국립국어원, "한국어 학습용 어휘 목록" (2003), 공공누리 제1유형। বাংলা ও ইংরেজি অর্থ, বাক্য আর প্রশ্ন এই অ্যাপের নিজের।', 'Word list: National Institute of Korean Language, "한국어 학습용 어휘 목록" (2003), KOGL Type 1. The Bangla and English meanings, sentences and questions are this app\'s own.')}</p></Page>
 }
