@@ -5,6 +5,8 @@ export interface CardLite { due: number; s: number; d: number; reps: number; lap
 export interface ItemState { sk: Partial<Record<Skill, CardLite>>; miss: number; shaky?: boolean; known?: boolean }
 export interface Custom { id: string; ko: string; bn: string; at: number }
 export interface Shift { id: string; date: string; hours: number }
+/** A mock test in progress, saved so that closing the app does not lose it. */
+export interface Sitting { id: string; part: 'L' | 'R'; i: number; a: Record<string, number>; left: number }
 export interface State {
   v: 1; name: string; avatar: number; lang: 'bn' | 'en'; sound: boolean; rate: number; goal: number
   xp: Record<string, number>
@@ -15,12 +17,13 @@ export interface State {
   custom: Custom[]; shifts: Shift[]; limit: number; checks: Record<string, boolean>
   sim: { best: number; served: number }
   board: { joined: boolean; key: string }
+  topik: { papers: Record<string, { L: number; R: number; at: number; a?: Record<string, number>; text?: boolean }>; now?: Sitting; types: Record<string, [right: number, total: number]>; drafts: Record<string, string> }
 }
 const KEY = 'doel-korean-v1'
 export const fresh = (): State => ({
   v: 1, name: '', avatar: 0, lang: 'bn', sound: true, rate: 0.9, goal: 100, xp: {}, done: {}, items: {},
   skill: { L: [0, 0], R: [0, 0], S: [0, 0], W: [0, 0] }, missions: {}, custom: [], shifts: [], limit: 10, checks: {},
-  sim: { best: 0, served: 0 }, board: { joined: false, key: '' }
+  sim: { best: 0, served: 0 }, board: { joined: false, key: '' }, topik: { papers: {}, types: {}, drafts: {} }
 })
 /** Cards are stored as short number lists, so thousands of words fit in the browser. Older saves with full objects still open. */
 type Packed = [flags: number, miss: number, ...cards: (number[] | 0)[]]

@@ -77,6 +77,22 @@ export async function talks(ids: string[], samples: Record<string, string[]>) {
   }
   return res
 }
+/** Sits a whole mock test. Every fifth answer is wrong, one is left empty, and the app is closed once in each part. */
+export async function mock(id: string) {
+  const { PAPERS_T } = await import('../../src/content/topik'), qs = PAPERS_T.find(p => p.id === id)!.qs, log: string[] = []
+  const all = (q: string) => [...document.querySelectorAll<HTMLButtonElement>(q)]
+  location.hash = `/topik/${id}`; await wait(200); all('.page .btn').find(b => !b.classList.contains('plain'))!.click(); await wait(100)
+  for (let n = 0; n < 50; n++) {
+    const q = qs[n]
+    if (!text('.tq-ask').includes(q.ask) || all('.tq-opts .opt').length !== 4) log.push(`wrong question at ${n + 1}`)
+    if (n !== 30) { all('.tq-opts .opt')[n % 5 === 4 ? (q.right + 1) % 4 : q.right].click(); await wait(15) }
+    if (n === 10 || n === 40) { $('.p-top .icon')!.click(); await wait(100); location.hash = `/topik/${id}`; await wait(100); log.push(`back at ${text('.tq-ask b')}, clock ${text('.timer')}`) }
+    $('.p-foot .btn')!.click(); await wait(15)
+    if (n === 24 || n === 49) { log.push(text('.overlay p')); $('.overlay .btn')!.click(); await wait(120); if (n === 24) log.push(`reading clock ${text('.timer')}`) }
+  }
+  await wait(200)
+  return { log, result: $('.page')!.innerText.slice(0, 700), misses: all('.miss').length }
+}
 /** Works a whole shift by reading the order aloud text and tapping the menu. `miss` spoils that many orders. */
 export async function shift(miss = 0) {
   location.hash = '/shift'; await wait(150); $('.page .btn')!.click(); await wait(100)

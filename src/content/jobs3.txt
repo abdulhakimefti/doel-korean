@@ -1,0 +1,308 @@
+=C1|카페 주문 받기|ক্যাফেতে অর্ডার নেওয়া|Taking cafe orders|cafe
+p|주문 도와드리겠습니다.|অর্ডারটা নিচ্ছি।|I can take your order.
+p|따뜻한 걸로 드릴까요, 차가운 걸로 드릴까요?|গরম দেব, না ঠান্ডা?|Hot or iced?
+p|사이즈는 뭘로 하시겠어요?|কোন সাইজ নেবেন?|Which size would you like?
+p|드시고 가세요?|এখানে বসে খাবেন?|Is it for here?
+p|가져가실 거예요?|সাথে নিয়ে যাবেন?|Is it to take away?
+p|진동벨이 울리면 오세요.|পেজার কাঁপলে আসবেন।|Come when the pager buzzes.
+p|디카페인으로 바꿔 드릴까요?|ক্যাফেইন ছাড়া করে দেব?|Shall I make it decaf?
+p|주문하신 음료 나왔습니다.|আপনার পানীয় তৈরি।|Your drink is ready.
+d|A|아메리카노 한 잔 주세요.|একটা আমেরিকানো দিন।|One americano, please.
+d|B|따뜻한 걸로 드릴까요, 차가운 걸로 드릴까요?|গরম দেব, না ঠান্ডা?|Hot or iced?
+d|A|차가운 걸로요. 가져갈 거예요.|ঠান্ডা। সাথে নিয়ে যাব।|Iced. It's to take away.
+d|B|네, 진동벨이 울리면 오세요.|আচ্ছা, পেজার কাঁপলে আসবেন।|OK. Come when the pager buzzes.
+q|কাস্টমার কী নিল?|What did the customer order?|ঠান্ডা, পার্সেল / iced, to take away|গরম, পার্সেল / hot, to take away|ঠান্ডা, বসে / iced, for here
+=C2|음료 만들기|পানীয় বানানো|Making drinks|cafe
+p|샷 추가해 주세요.|এক শট বাড়িয়ে দিন।|Add a shot, please.
+p|우유를 데워 주세요.|দুধ গরম করুন।|Heat the milk.
+p|얼음을 가득 채우세요.|বরফ ভরে দিন।|Fill it up with ice.
+p|시럽은 두 번 눌러요.|সিরাপ দুইবার চাপুন।|Press the syrup twice.
+p|원두가 다 떨어졌어요.|কফির বিন শেষ।|We're out of coffee beans.
+p|컵이 뜨거우니까 조심하세요.|কাপ গরম, সাবধান।|The cup is hot, so be careful.
+p|거품을 위에 올려요.|উপরে ফেনা দিন।|Put the foam on top.
+p|만드는 순서를 다시 알려 주세요.|বানানোর ধাপগুলো আবার বলুন।|Tell me the steps again, please.
+d|A|라떼 만드는 순서를 알아요?|লাতে বানানোর ধাপ জানেন?|Do you know the steps for a latte?
+d|B|우유를 데우고 샷을 넣어요.|দুধ গরম করে শট দিই।|I heat the milk and add a shot.
+d|A|네, 거품은 마지막에 올리세요.|হ্যাঁ, ফেনা শেষে দেবেন।|Yes. Put the foam on last.
+d|B|알겠습니다. 시럽은 몇 번 눌러요?|আচ্ছা। সিরাপ কয়বার চাপব?|Got it. How many times do I press the syrup?
+q|ফেনা কখন দিতে হয়?|When does the foam go on?|শেষে / last|প্রথমে / first|মাঝখানে / in the middle
+=C3|디저트와 빵|মিষ্টি ও রুটি|Desserts and bread|cafe
+p|케이크도 같이 드릴까요?|সাথে কেকও দেব?|Would you like a cake with that?
+p|빵을 데워 드릴까요?|রুটিটা গরম করে দেব?|Shall I warm the bread?
+p|포크는 두 개 드릴게요.|দুটো কাঁটাচামচ দিচ্ছি।|I'll give you two forks.
+p|오늘 만든 거예요.|আজকেই বানানো।|It was made today.
+p|이건 계란이 들어가요.|এতে ডিম আছে।|This contains egg.
+p|초콜릿 케이크는 품절이에요.|চকলেট কেক শেষ।|The chocolate cake is sold out.
+p|진열대를 채워 주세요.|তাক ভরে দিন।|Please fill the display case.
+p|유통기한을 확인하세요.|মেয়াদ দেখে নিন।|Check the use-by date.
+d|A|이 케이크 언제 만든 거예요?|এই কেক কখনকার?|When was this cake made?
+d|B|오늘 만든 거예요. 계란이 들어가요.|আজকেই বানানো। এতে ডিম আছে।|It was made today. It contains egg.
+d|A|괜찮아요. 하나 주세요.|সমস্যা নেই। একটা দিন।|That's fine. One, please.
+d|B|네, 포크도 같이 드릴게요.|আচ্ছা, কাঁটাচামচও দিচ্ছি।|Sure. I'll give you a fork too.
+q|কেকে কী আছে বলা হলো?|What does the cake contain?|ডিম / egg|বাদাম / nuts|চিংড়ি / shrimp
+=C4|카페 계산과 적립|ক্যাফেতে বিল ও পয়েন্ট|Paying and points|cafe
+p|적립하시겠어요?|পয়েন্ট জমাবেন?|Would you like to collect points?
+p|전화번호 뒷자리 눌러 주세요.|ফোন নম্বরের শেষ চারটা চাপুন।|Please key in the last digits of your phone number.
+p|쿠폰에 도장 찍어 드릴게요.|কার্ডে সিল দিয়ে দিচ্ছি।|I'll stamp your card.
+p|열 잔 드시면 한 잔 무료예요.|দশ কাপে এক কাপ ফ্রি।|Buy ten and get one free.
+p|이 쿠폰은 기한이 지났어요.|এই কুপনের মেয়াদ শেষ।|This coupon has expired.
+p|키오스크에서 주문해 주세요.|মেশিনে অর্ডার দিন।|Please order at the kiosk.
+p|텀블러 할인이 있어요.|নিজের কাপ আনলে ছাড় আছে।|There's a discount for bringing your own cup.
+p|결제가 안 됐어요.|পেমেন্ট হয়নি।|The payment didn't go through.
+d|A|적립하시겠어요?|পয়েন্ট জমাবেন?|Would you like to collect points?
+d|B|네, 이 쿠폰도 쓸 수 있어요?|হ্যাঁ, এই কুপনও চলবে?|Yes. Can I use this coupon too?
+d|A|죄송합니다. 이 쿠폰은 기한이 지났어요.|দুঃখিত। এই কুপনের মেয়াদ শেষ।|Sorry, this coupon has expired.
+d|B|그럼 카드로 할게요.|তাহলে কার্ডে দেব।|Then I'll pay by card.
+q|কুপনটা চলল না কেন?|Why couldn't the coupon be used?|মেয়াদ শেষ / it had expired|অন্য দোকানের / wrong shop|ছেঁড়া / torn
+=C5|카페 손님 문제|ক্যাফের অভিযোগ|Cafe complaints|cafe
+p|음료가 잘못 나왔어요.|ভুল পানীয় এসেছে।|I got the wrong drink.
+p|바로 다시 만들어 드릴게요.|এখনই আবার বানিয়ে দিচ্ছি।|I'll make it again right away.
+p|오래 기다리게 해서 죄송합니다.|দেরির জন্য দুঃখিত।|Sorry to have kept you waiting.
+p|커피가 쏟아졌어요.|কফি পড়ে গেছে।|The coffee has spilled.
+p|제가 닦아 드리겠습니다.|আমি মুছে দিচ্ছি।|I'll wipe it up for you.
+p|화장실 비밀번호는 영수증에 있어요.|টয়লেটের কোড রসিদে আছে।|The toilet code is on your receipt.
+p|와이파이 비밀번호가 뭐예요?|ওয়াইফাইয়ের পাসওয়ার্ড কী?|What's the Wi-Fi password?
+p|외부 음식은 안 됩니다.|বাইরের খাবার চলবে না।|No outside food, please.
+d|A|저기요, 음료가 잘못 나왔어요.|এই যে, ভুল পানীয় এসেছে।|Excuse me, I got the wrong drink.
+d|B|죄송합니다. 뭘 주문하셨어요?|দুঃখিত। কী অর্ডার দিয়েছিলেন?|I'm sorry. What did you order?
+d|A|녹차 라떼요.|গ্রিন টি লাতে।|A green tea latte.
+d|B|바로 다시 만들어 드릴게요.|এখনই আবার বানিয়ে দিচ্ছি।|I'll make it again right away.
+q|কাস্টমার কী অর্ডার দিয়েছিল?|What had the customer ordered?|গ্রিন টি লাতে / a green tea latte|আমেরিকানো / an americano|কেক / a cake
+=C6|카페 마감|ক্যাফে বন্ধ করা|Closing the cafe|cafe
+p|마지막 주문 받겠습니다.|শেষ অর্ডার নিচ্ছি।|Last orders, please.
+p|곧 문 닫을 시간입니다.|একটু পরে বন্ধ হবে।|We'll be closing soon.
+p|커피 머신을 청소하세요.|কফি মেশিন পরিষ্কার করুন।|Clean the coffee machine.
+p|남은 빵은 따로 두세요.|বাকি রুটি আলাদা রাখুন।|Put the leftover bread aside.
+p|의자를 테이블 위에 올리세요.|চেয়ার টেবিলের উপরে তুলুন।|Put the chairs up on the tables.
+p|우유는 냉장고에 넣으세요.|দুধ ফ্রিজে রাখুন।|Put the milk in the fridge.
+p|돈을 세고 적어 주세요.|টাকা গুনে লিখে রাখুন।|Count the cash and write it down.
+p|불을 끄고 나가세요.|বাতি নিভিয়ে বের হন।|Turn off the lights when you leave.
+d|A|손님, 곧 문 닫을 시간입니다.|স্যার, একটু পরে বন্ধ হবে।|Excuse me, we'll be closing soon.
+d|B|네, 이것만 마시고 갈게요.|আচ্ছা, এটুকু খেয়ে যাচ্ছি।|OK. I'll finish this and go.
+d|A|감사합니다. 천천히 드세요.|ধন্যবাদ। আস্তে খান।|Thank you. Take your time.
+d|B|잘 마셨어요.|ভালো লাগল, ধন্যবাদ।|That was nice, thanks.
+q|কর্মী কী জানাল?|What did the worker say?|একটু পরে বন্ধ হবে / they close soon|বিল বাকি / the bill is unpaid|কফি শেষ / the coffee is gone
+=S1|편의점 계산대|কনভিনিয়েন্স স্টোরের কাউন্টার|At the till|store
+p|봉투 필요하세요?|ব্যাগ লাগবে?|Do you need a bag?
+p|봉투는 백 원입니다.|ব্যাগের দাম ১০০ ওন।|A bag is 100 won.
+p|데워 드릴까요?|গরম করে দেব?|Shall I heat it up?
+p|젓가락 드릴까요?|চপস্টিক দেব?|Do you need chopsticks?
+p|하나 더 가져오세요. 원 플러스 원이에요.|আরেকটা আনুন। একটায় একটা ফ্রি।|Take one more. It's buy one get one free.
+p|이건 행사 상품이 아니에요.|এটা অফারের জিনিস না।|This isn't part of the offer.
+p|카드 여기에 꽂아 주세요.|কার্ড এখানে ঢোকান।|Insert your card here, please.
+p|영수증 버려 드릴까요?|রসিদ ফেলে দেব?|Shall I throw away the receipt?
+d|A|도시락 데워 드릴까요?|লাঞ্চবক্স গরম করে দেব?|Shall I heat up the lunch box?
+d|B|네, 젓가락도 주세요.|হ্যাঁ, চপস্টিকও দিন।|Yes, and chopsticks, please.
+d|A|봉투 필요하세요? 백 원입니다.|ব্যাগ লাগবে? ১০০ ওন।|Do you need a bag? It's 100 won.
+d|B|아니요, 괜찮아요.|না, লাগবে না।|No, thanks.
+q|কাস্টমার কী নেয়নি?|What did the customer not take?|ব্যাগ / a bag|চপস্টিক / chopsticks|লাঞ্চবক্স / a lunch box
+=S2|담배와 술, 나이 확인|বয়স যাচাই|Checking age|store
+p|신분증 보여 주세요.|পরিচয়পত্র দেখান।|Please show me your ID.
+p|신분증이 없으면 못 팔아요.|আইডি ছাড়া বিক্রি করতে পারি না।|I can't sell it without ID.
+p|사진은 안 됩니다. 실물로 보여 주세요.|ছবি চলবে না। আসলটা দেখান।|A photo won't do. I need the real card.
+p|몇 년생이세요?|জন্ম কত সালে?|What year were you born?
+p|미성년자에게는 팔 수 없습니다.|অপ্রাপ্তবয়স্কের কাছে বিক্রি নিষেধ।|We can't sell to minors.
+p|법으로 정해져 있어요.|এটা আইনের নিয়ম।|It's the law.
+p|매장에서 술을 드시면 안 돼요.|দোকানের ভেতরে মদ খাওয়া যাবে না।|You can't drink alcohol in the shop.
+p|몇 번 드릴까요?|কত নম্বরটা দেব?|Which number would you like?
+d|A|신분증 보여 주세요.|পরিচয়পত্র দেখান।|Please show me your ID.
+d|B|집에 두고 왔어요. 사진은 있어요.|বাসায় রেখে এসেছি। ছবি আছে।|I left it at home. I have a photo.
+d|A|죄송합니다. 사진은 안 됩니다.|দুঃখিত। ছবি চলবে না।|Sorry, a photo won't do.
+d|B|네, 다시 올게요.|আচ্ছা, আবার আসব।|OK, I'll come back.
+q|কর্মী বিক্রি করল না কেন?|Why did the worker refuse?|আসল আইডি নেই / no real ID|টাকা কম / not enough money|মাল শেষ / out of stock
+=S3|물건 채우기|মাল সাজানো|Stocking shelves|store
+p|물건 들어왔어요.|মাল এসেছে।|The delivery is here.
+p|수량을 확인하세요.|সংখ্যা মিলিয়ে নিন।|Check the quantity.
+p|앞줄부터 채우세요.|সামনের সারি থেকে ভরুন।|Fill the shelf from the front row.
+p|날짜 빠른 것을 앞에 놓으세요.|যেটার মেয়াদ আগে শেষ, সামনে রাখুন।|Put the ones with the earliest date in front.
+p|날짜 지난 것은 빼세요.|মেয়াদ শেষ হলে সরান।|Take out the ones past their date.
+p|창고에서 두 박스 가져오세요.|গুদাম থেকে দুই বাক্স আনুন।|Bring two boxes from the storeroom.
+p|가격표를 바꿔 주세요.|দামের ট্যাগ বদলান।|Change the price tags, please.
+p|이거 하나 모자라요.|এটা একটা কম।|We're one short of this.
+d|A|물건 들어왔어요. 수량을 확인하세요.|মাল এসেছে। সংখ্যা মিলিয়ে নিন।|The delivery is here. Check the quantity.
+d|B|우유가 하나 모자라요.|দুধ একটা কম।|We're one milk short.
+d|A|제가 전화할게요. 날짜 빠른 것을 앞에 놓으세요.|আমি ফোন করছি। আগের তারিখেরটা সামনে রাখুন।|I'll call. Put the earliest dates in front.
+d|B|네, 앞줄부터 채울게요.|আচ্ছা, সামনের সারি থেকে ভরছি।|OK, I'll fill from the front row.
+q|কী কম ছিল?|What was short?|দুধ / milk|পানি / water|রুটি / bread
+=S4|택배와 서비스|পার্সেল ও অন্য সেবা|Parcels and services|store
+p|택배 보내실 거예요?|পার্সেল পাঠাবেন?|Are you sending a parcel?
+p|저울에 올려 주세요.|মাপার মেশিনে রাখুন।|Put it on the scales, please.
+p|받는 분 주소를 쓰세요.|প্রাপকের ঠিকানা লিখুন।|Write the recipient's address.
+p|안에 뭐가 들어 있어요?|ভেতরে কী আছে?|What's inside?
+p|교통카드 충전해 주세요.|যাতায়াতের কার্ডে টাকা ভরে দিন।|Please top up my transport card.
+p|얼마 충전해 드릴까요?|কত ভরে দেব?|How much shall I put on it?
+p|충전은 현금만 돼요.|টাকা ভরা শুধু নগদে হয়।|You can top up only in cash.
+p|현금인출기는 저쪽에 있어요.|টাকা তোলার মেশিন ওদিকে।|The cash machine is over there.
+d|A|교통카드 충전해 주세요.|যাতায়াতের কার্ডে টাকা ভরে দিন।|Please top up my transport card.
+d|B|얼마 충전해 드릴까요? 현금만 돼요.|কত ভরব? শুধু নগদ।|How much? Cash only.
+d|A|만 원이요. 현금인출기 있어요?|দশ হাজার। টাকা তোলার মেশিন আছে?|10,000 won. Is there a cash machine?
+d|B|네, 저쪽에 있어요.|হ্যাঁ, ওদিকে।|Yes, over there.
+q|টাকা ভরতে কী লাগবে?|What is needed to top up?|নগদ / cash|কার্ড / a card|পরিচয়পত্র / ID
+=S5|야간 근무|রাতের শিফট|The night shift|store
+p|야간에는 혼자 일해요?|রাতে কি একা কাজ?|Do I work alone at night?
+p|야간 수당이 있어요?|রাতের ভাতা আছে?|Is there night pay?
+p|손님이 취했어요.|কাস্টমার মাতাল।|The customer is drunk.
+p|여기서 주무시면 안 돼요.|এখানে ঘুমানো যাবে না।|You can't sleep here.
+p|나가 주세요.|দয়া করে বের হন।|Please leave.
+p|경찰을 부르겠습니다.|পুলিশ ডাকব।|I'll call the police.
+p|시시티브이가 있어요.|সিসিটিভি আছে।|There's CCTV here.
+p|비상벨은 계산대 밑에 있어요.|জরুরি বেল কাউন্টারের নিচে।|The emergency button is under the counter.
+d|A|손님, 여기서 주무시면 안 돼요.|স্যার, এখানে ঘুমানো যাবে না।|Sir, you can't sleep here.
+d|B|조금만 있을게요.|একটু থাকব।|Just a little while.
+d|A|죄송하지만 나가 주세요.|দুঃখিত, দয়া করে বের হন।|I'm sorry, but please leave.
+d|B|알았어요. 갈게요.|আচ্ছা। যাচ্ছি।|All right. I'm going.
+q|কাস্টমার কী করছিল?|What was the customer doing?|ঘুমাচ্ছিল / sleeping|চুরি করছিল / stealing|চেঁচাচ্ছিল / shouting
+=S6|환불과 교환|ফেরত ও বদল|Refunds and exchanges|store
+p|환불해 주세요.|টাকা ফেরত দিন।|I'd like a refund.
+p|영수증 있으세요?|রসিদ আছে?|Do you have the receipt?
+p|카드 가져오셨어요?|যে কার্ডে দিয়েছেন সেটা এনেছেন?|Did you bring the card you paid with?
+p|뜯은 물건은 환불이 안 돼요.|খোলা জিনিস ফেরত হয় না।|We can't refund opened items.
+p|다른 걸로 바꿔 드릴게요.|অন্যটা দিয়ে বদলে দিচ্ছি।|I'll exchange it for another one.
+p|취소하고 다시 결제할게요.|বাতিল করে আবার বিল করছি।|I'll cancel it and charge it again.
+p|두 번 계산됐어요.|দুইবার বিল হয়েছে।|I was charged twice.
+p|점장님께 여쭤보겠습니다.|ম্যানেজারকে জিজ্ঞেস করছি।|I'll ask the store manager.
+d|A|이거 두 번 계산됐어요.|এটা দুইবার বিল হয়েছে।|I was charged twice for this.
+d|B|죄송합니다. 영수증 있으세요?|দুঃখিত। রসিদ আছে?|I'm sorry. Do you have the receipt?
+d|A|네, 여기요.|হ্যাঁ, এই যে।|Yes, here.
+d|B|취소하고 다시 결제할게요.|বাতিল করে আবার বিল করছি।|I'll cancel it and charge it again.
+q|সমস্যা কী ছিল?|What was the problem?|দুইবার বিল / charged twice|পচা জিনিস / bad goods|ভুল সাইজ / the wrong size
+=S7|교대와 정산|শিফট বদল ও হিসাব|Handover and cash check|store
+p|교대하러 왔어요.|শিফট নিতে এসেছি।|I'm here to take over.
+p|전달할 거 있어요?|জানানোর কিছু আছে?|Anything to pass on?
+p|돈이 천 원 비어요.|এক হাজার ওন কম।|The till is 1,000 won short.
+p|다시 세어 볼게요.|আবার গুনে দেখি।|I'll count it again.
+p|잔돈을 바꿔 놓으세요.|খুচরা করিয়ে রাখুন।|Get some change ready.
+p|폐기는 여기에 적으세요.|ফেলা জিনিস এখানে লিখুন।|Write the waste down here.
+p|쓰레기통을 비웠어요.|ডাস্টবিন খালি করেছি।|I've emptied the bins.
+p|이제 퇴근하세요.|এবার বাসায় যান।|You can go home now.
+d|A|교대하러 왔어요. 전달할 거 있어요?|শিফট নিতে এসেছি। জানানোর কিছু?|I'm here to take over. Anything to pass on?
+d|B|돈이 천 원 비어요.|এক হাজার ওন কম।|The till is 1,000 won short.
+d|A|다시 세어 볼게요. 아, 맞아요.|আবার গুনি। ও, ঠিকই আছে।|I'll count again. Ah, it's right.
+d|B|다행이에요. 그럼 퇴근할게요.|বাঁচলাম। তাহলে যাই।|Good. Then I'll head home.
+q|আবার গুনে কী দেখা গেল?|What did the recount show?|হিসাব ঠিক / it was right|এক হাজার কম / 1,000 short|এক হাজার বেশি / 1,000 over
+=H1|호텔 체크인|হোটেলে চেক-ইন|Hotel check-in|hotel
+p|예약하셨습니까?|বুকিং আছে?|Do you have a reservation?
+p|성함이 어떻게 되십니까?|আপনার নাম?|May I have your name?
+p|여권을 보여 주시겠습니까?|পাসপোর্টটা দেখাবেন?|May I see your passport?
+p|방은 칠 층입니다.|ঘর সাত তলায়।|Your room is on the seventh floor.
+p|체크인은 세 시부터입니다.|চেক-ইন তিনটা থেকে।|Check-in is from three.
+p|짐을 맡겨 드릴까요?|মালপত্র রেখে দেব?|Shall we keep your luggage?
+p|조식은 일곱 시부터입니다.|নাস্তা সাতটা থেকে।|Breakfast is from seven.
+p|편히 쉬십시오.|আরামে থাকুন।|Have a pleasant stay.
+d|A|예약하셨습니까?|বুকিং আছে?|Do you have a reservation?
+d|B|네, 지금 들어갈 수 있어요?|হ্যাঁ, এখন ঢোকা যাবে?|Yes. Can I go in now?
+d|A|체크인은 세 시부터입니다. 짐을 맡겨 드릴까요?|চেক-ইন তিনটা থেকে। মালপত্র রাখব?|Check-in is from three. Shall we keep your luggage?
+d|B|네, 부탁합니다.|হ্যাঁ, রাখুন।|Yes, please.
+q|চেক-ইন কখন থেকে?|From when is check-in?|৩টা / 3 o'clock|৭টা / 7 o'clock|১২টা / 12 o'clock
+=H2|객실 정리|ঘর গোছানো|Making up rooms|hotel
+p|객실 청소입니다.|ঘর পরিষ্কার করতে এসেছি।|Housekeeping.
+p|나중에 다시 오겠습니다.|পরে আবার আসব।|I'll come back later.
+p|침대 시트를 갈아 주세요.|বিছানার চাদর বদলান।|Change the bed sheets.
+p|수건을 새것으로 바꾸세요.|তোয়ালে নতুন দিন।|Replace the towels with fresh ones.
+p|베개 커버를 씌우세요.|বালিশে কভার পরান।|Put on the pillow covers.
+p|휴지를 채워 놓으세요.|টিস্যু ভরে রাখুন।|Refill the toilet paper.
+p|손님 물건은 만지지 마세요.|অতিথির জিনিস ধরবেন না।|Don't touch the guests' things.
+p|몇 호실이 비었어요?|কোন ঘর খালি?|Which rooms are empty?
+d|A|객실 청소입니다.|ঘর পরিষ্কার করতে এসেছি।|Housekeeping.
+d|B|지금은 쉬고 있어요.|এখন বিশ্রাম নিচ্ছি।|I'm resting now.
+d|A|죄송합니다. 나중에 다시 오겠습니다.|দুঃখিত। পরে আবার আসব।|Sorry. I'll come back later.
+d|B|수건만 주세요.|শুধু তোয়ালে দিন।|Just towels, please.
+q|অতিথি কী চাইল?|What did the guest want?|তোয়ালে / towels|বালিশ / a pillow|পানি / water
+=H3|손님의 요청|অতিথির অনুরোধ|Guest requests|hotel
+p|금방 가져다 드리겠습니다.|এখনই এনে দিচ্ছি।|I'll bring it right away.
+p|에어컨이 안 돼요.|এসি চলছে না।|The air conditioner isn't working.
+p|따뜻한 물이 안 나와요.|গরম পানি আসছে না।|There's no hot water.
+p|옆방이 너무 시끄러워요.|পাশের ঘর খুব শব্দ করছে।|The next room is too noisy.
+p|방을 바꿔 드리겠습니다.|ঘর বদলে দিচ্ছি।|We'll change your room.
+p|직원을 보내 드리겠습니다.|কর্মী পাঠাচ্ছি।|I'll send someone up.
+p|열쇠를 방에 두고 왔어요.|চাবি ঘরে ফেলে এসেছি।|I left my key in the room.
+p|택시를 불러 드릴까요?|ট্যাক্সি ডেকে দেব?|Shall I call you a taxi?
+d|A|따뜻한 물이 안 나와요.|গরম পানি আসছে না।|There's no hot water.
+d|B|죄송합니다. 몇 호실이십니까?|দুঃখিত। কত নম্বর ঘর?|I'm sorry. Which room are you in?
+d|A|오백삼 호예요.|৫০৩ নম্বর।|Room 503.
+d|B|바로 직원을 보내 드리겠습니다.|এখনই কর্মী পাঠাচ্ছি।|I'll send someone up right away.
+q|অতিথির সমস্যা কী?|What is the guest's problem?|গরম পানি নেই / no hot water|এসি নষ্ট / broken air conditioner|শব্দ / noise
+=H4|체크아웃과 분실물|চেক-আউট ও হারানো জিনিস|Check-out and lost items|hotel
+p|체크아웃은 열한 시까지입니다.|চেক-আউট এগারোটার মধ্যে।|Check-out is by eleven.
+p|열쇠를 돌려주시겠습니까?|চাবিটা ফেরত দেবেন?|May I have your key back?
+p|한 시간 더 있어도 돼요?|আর এক ঘণ্টা থাকা যাবে?|Can I stay one more hour?
+p|추가 요금이 있습니다.|বাড়তি টাকা লাগবে।|There's an extra charge.
+p|방에 두고 가신 물건이 있습니다.|ঘরে আপনার জিনিস রয়ে গেছে।|You left something in the room.
+p|분실물은 프런트에 맡기세요.|হারানো জিনিস রিসেপশনে জমা দিন।|Hand lost items in at the front desk.
+p|며칠에 묵으셨습니까?|কোন তারিখে ছিলেন?|What date did you stay?
+p|또 오십시오.|আবার আসবেন।|Please come again.
+d|A|방에 시계를 두고 온 것 같아요.|মনে হয় ঘরে ঘড়ি ফেলে এসেছি।|I think I left my watch in the room.
+d|B|며칠에 묵으셨습니까?|কোন তারিখে ছিলেন?|What date did you stay?
+d|A|어제요. 칠백이 호였어요.|গতকাল। ৭০২ নম্বর।|Yesterday. Room 702.
+d|B|네, 프런트에 있습니다.|হ্যাঁ, রিসেপশনে আছে।|Yes, it's at the front desk.
+q|অতিথি কী ফেলে গিয়েছিল?|What had the guest left?|ঘড়ি / a watch|ফোন / a phone|পাসপোর্ট / a passport
+=H5|호텔 연회장|হোটেলের অনুষ্ঠান হল|The banquet hall|hotel
+p|테이블을 열 개 놓으세요.|দশটা টেবিল বসান।|Set out ten tables.
+p|식탁보를 깔아 주세요.|টেবিলে কাপড় বিছান।|Lay the tablecloths.
+p|잔은 오른쪽에 놓아요.|গ্লাস ডান দিকে রাখুন।|The glasses go on the right.
+p|행사는 여섯 시에 시작해요.|অনুষ্ঠান ছয়টায় শুরু।|The event starts at six.
+p|접시를 치워도 될까요?|প্লেট সরিয়ে নেব?|May I take your plate?
+p|음식이 떨어지면 말해 주세요.|খাবার শেষ হলে জানাবেন।|Tell me when the food runs out.
+p|유니폼을 입고 오세요.|ইউনিফর্ম পরে আসুন।|Come in your uniform.
+p|손님 앞에서 뛰지 마세요.|অতিথির সামনে দৌড়াবেন না।|Don't run in front of guests.
+d|A|행사가 몇 시에 시작해요?|অনুষ্ঠান কয়টায় শুরু?|What time does the event start?
+d|B|여섯 시요. 테이블을 열 개 놓으세요.|ছয়টায়। দশটা টেবিল বসান।|At six. Set out ten tables.
+d|A|잔은 어디에 놓아요?|গ্লাস কোথায় রাখব?|Where do the glasses go?
+d|B|오른쪽이요. 식탁보부터 까세요.|ডান দিকে। আগে কাপড় বিছান।|On the right. Lay the tablecloths first.
+q|গ্লাস কোথায় থাকবে?|Where do the glasses go?|ডান দিকে / on the right|বাঁ দিকে / on the left|মাঝখানে / in the middle
+=L1|청소 도구|পরিষ্কারের জিনিস|Cleaning tools|clean
+p|빗자루하고 쓰레받기|ঝাড়ু ও ময়লা তোলার পাত্র|broom and dustpan
+p|대걸레|মপ|mop
+p|걸레를 빨아 오세요.|মোছার কাপড় ধুয়ে আনুন।|Wash the cloth and bring it back.
+p|고무장갑을 끼세요.|রাবারের দস্তানা পরুন।|Put on rubber gloves.
+p|세제를 조금만 넣으세요.|সাবান অল্প দিন।|Use just a little detergent.
+p|양동이에 물을 받으세요.|বালতিতে পানি নিন।|Fill the bucket with water.
+p|청소기를 돌려 주세요.|ভ্যাকুয়াম চালান।|Run the vacuum cleaner, please.
+p|도구는 제자리에 두세요.|জিনিস জায়গামতো রাখুন।|Put the tools back in their place.
+d|A|먼저 청소기를 돌려 주세요.|আগে ভ্যাকুয়াম চালান।|First run the vacuum cleaner, please.
+d|B|네, 대걸레는 어디에 있어요?|আচ্ছা, মপ কোথায়?|OK. Where is the mop?
+d|A|화장실 옆 창고에 있어요.|টয়লেটের পাশের স্টোরে।|In the storeroom next to the toilet.
+d|B|고무장갑도 가져올게요.|রাবারের দস্তানাও আনছি।|I'll get rubber gloves too.
+q|মপ কোথায়?|Where is the mop?|টয়লেটের পাশের স্টোরে / the storeroom by the toilet|রান্নাঘরে / the kitchen|গাড়িতে / the car
+=L2|사무실 청소|অফিস পরিষ্কার|Cleaning offices|clean
+p|바닥부터 쓸고 닦으세요.|আগে মেঝে ঝাড়ু দিয়ে মুছুন।|Sweep the floor first, then mop.
+p|책상 위 서류는 건드리지 마세요.|টেবিলের কাগজে হাত দেবেন না।|Don't touch the papers on the desks.
+p|유리창에 얼룩이 있어요.|জানালার কাচে দাগ আছে।|There's a stain on the window.
+p|바닥이 미끄러우니까 조심하세요.|মেঝে পিচ্ছিল, সাবধান।|The floor is slippery, so be careful.
+p|안내판을 세워 두세요.|সতর্ক বোর্ড দাঁড় করিয়ে রাখুন।|Put up the warning sign.
+p|회의실은 끝났어요?|মিটিং রুম শেষ?|Is the meeting room done?
+p|여기는 매일 해야 해요.|এখানে রোজ করতে হয়।|This part has to be done every day.
+p|물기를 잘 닦으세요.|ভেজা ভাব ভালো করে মুছুন।|Wipe off all the water.
+d|A|바닥이 미끄러워요. 안내판을 세워 두세요.|মেঝে পিচ্ছিল। সতর্ক বোর্ড দিন।|The floor is slippery. Put up the sign.
+d|B|네. 책상도 닦을까요?|আচ্ছা। টেবিলও মুছব?|OK. Shall I wipe the desks too?
+d|A|네, 그런데 서류는 건드리지 마세요.|হ্যাঁ, তবে কাগজে হাত দেবেন না।|Yes, but don't touch the papers.
+d|B|알겠습니다.|আচ্ছা।|Understood.
+q|কী ছোঁয়া যাবে না?|What must not be touched?|কাগজ / the papers|টেবিল / the desks|জানালা / the windows
+=L3|화장실과 쓰레기|টয়লেট ও আবর্জনা|Toilets and rubbish|clean
+p|변기를 솔로 닦으세요.|কমোড ব্রাশ দিয়ে ঘষুন।|Scrub the toilet with a brush.
+p|변기가 막혔어요.|কমোড আটকে গেছে।|The toilet is blocked.
+p|종이하고 플라스틱을 나누세요.|কাগজ আর প্লাস্টিক আলাদা করুন।|Separate paper and plastic.
+p|음식물 쓰레기는 따로 버려요.|খাবারের বর্জ্য আলাদা ফেলে।|Food waste is thrown away separately.
+p|봉투를 꽉 묶으세요.|ব্যাগ শক্ত করে বাঁধুন।|Tie the bag tightly.
+p|냄새가 나니까 환기하세요.|গন্ধ আছে, বাতাস ঢুকতে দিন।|It smells, so let some air in.
+p|락스를 섞지 마세요. 위험해요.|ব্লিচ মেশাবেন না। বিপজ্জনক।|Don't mix bleach. It's dangerous.
+p|비누하고 휴지를 채우세요.|সাবান আর টিস্যু ভরুন।|Refill the soap and tissue.
+d|A|변기가 막혔어요.|কমোড আটকে গেছে।|The toilet is blocked.
+d|B|제가 볼게요. 락스를 넣었어요?|আমি দেখছি। ব্লিচ দিয়েছেন?|I'll look. Did you put bleach in?
+d|A|네, 조금 넣었어요.|হ্যাঁ, একটু।|Yes, a little.
+d|B|다른 세제하고 섞지 마세요. 환기하세요.|অন্য কিছুর সাথে মেশাবেন না। জানালা খুলুন।|Don't mix it with other cleaners. Let some air in.
+q|কী করতে মানা করল?|What did B warn against?|ব্লিচ মেশাতে / mixing bleach|জানালা খুলতে / opening windows|পানি ঢালতে / pouring water
+=L4|청소 일정과 확인|কাজের সূচি ও যাচাই|Schedule and checking|clean
+p|오늘은 몇 층이에요?|আজ কোন তলা?|Which floor is it today?
+p|두 명이 한 조예요.|দুজনে এক দল।|You work in pairs.
+p|한 층에 한 시간 걸려요.|এক তলায় এক ঘণ্টা লাগে।|One floor takes an hour.
+p|끝나면 사진을 찍어 보내세요.|শেষ হলে ছবি পাঠান।|Send a photo when you finish.
+p|여기 다시 해 주세요.|এখানটা আবার করুন।|Please do this part again.
+p|아직 덜 끝났어요.|এখনো পুরো শেষ হয়নি।|It's not quite finished.
+p|깨진 물건이 있어요.|ভাঙা জিনিস আছে।|Something is broken.
+p|제가 깬 게 아니에요.|আমি ভাঙিনি।|I wasn't the one who broke it.
+d|A|다 끝났어요?|সব শেষ?|All finished?
+d|B|네, 그런데 깨진 컵이 있어요.|হ্যাঁ, তবে একটা ভাঙা কাপ আছে।|Yes, but there's a broken cup.
+d|A|누가 깼어요?|কে ভেঙেছে?|Who broke it?
+d|B|처음부터 깨져 있었어요. 사진 보내 드릴게요.|আগে থেকেই ভাঙা ছিল। ছবি পাঠাচ্ছি।|It was already broken. I'll send you a photo.
+q|কাপটা কখন ভাঙা ছিল?|When did the cup break?|আগে থেকেই / before they came|এইমাত্র / just now|কাল রাতে / last night

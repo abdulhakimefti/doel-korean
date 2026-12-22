@@ -62,5 +62,35 @@ export const MISSIONS: Mission[] = [
     s(t('저는 김치찌개를 시켰어요.', 'আমি কিমচি স্ট্যু অর্ডার দিয়েছি।', 'I ordered kimchi stew.'), g('বদলে বা বানিয়ে দেবে, বলো', 'Offer to change or remake it'), [/바꿔|다시|갖다|가져|만들|드릴|드리/], t('네, 바로 바꿔 드리겠습니다.', 'জি, এখনই বদলে দিচ্ছি।', "Yes, I'll change it right away.")),
     s(t('얼마나 걸려요?', 'কতক্ষণ লাগবে?', 'How long will it take?'), g('৫ বা ১০ মিনিট বলো', 'Say five or ten minutes'), [/분|금방|빨리/], t('오 분쯤 걸립니다.', 'পাঁচ মিনিটের মতো লাগবে।', 'About five minutes.')),
     s(t('네, 빨리 주세요.', 'আচ্ছা, তাড়াতাড়ি দিন।', 'Okay, please hurry.'), g('অসুবিধার জন্য ক্ষমা চাও', 'Apologise for the trouble'), [/죄송|미안/], t('네, 불편을 드려 죄송합니다.', 'জি, অসুবিধার জন্য দুঃখিত।', "Yes, I'm sorry for the trouble."))
+  ] },
+  { id: 'cafework', ko: '카페 근무', bn: 'ক্যাফেতে কাজ', en: 'Working in a cafe', who: g('ক্যাফের কাস্টমার', 'Cafe customer'), steps: [
+    s(t('아메리카노 두 잔 주세요.', 'দুটো আমেরিকানো দিন।', 'Two americanos, please.'), g('গরম না ঠান্ডা, জিজ্ঞেস করো', 'Ask whether hot or iced'), [/따뜻|뜨거/, /차가|시원|아이스/], t('따뜻한 걸로 드릴까요, 차가운 걸로 드릴까요?', 'গরম দেব, না ঠান্ডা?', 'Hot or iced?')),
+    s(t('차가운 걸로 주세요.', 'ঠান্ডা দিন।', 'Iced, please.'), g('এখানে খাবে না নিয়ে যাবে, জিজ্ঞেস করো', 'Ask if it is for here or to go'), [/드시고|가져가|포장|여기서/], t('드시고 가세요, 가져가세요?', 'এখানে খাবেন, না নিয়ে যাবেন?', 'For here or to take away?')),
+    s(t('가져갈게요. 얼마예요?', 'নিয়ে যাব। কত?', "To take away. How much is it?"), g('দাম বলো: ৮,০০০ ওন', 'Say the price: 8,000 won'), [/팔천원|8000원|8,000원/], t('팔천 원입니다.', 'আট হাজার ওন।', "That's 8,000 won.")),
+    s(t('네, 카드요. 어디에서 받아요?', 'এই যে কার্ড। কোথায় নেব?', 'By card. Where do I pick it up?'), g('পেজার কাঁপলে আসতে বলো', 'Say to come when the pager buzzes'), [/진동벨|울리/, /오세요|와주세요|오시/], t('진동벨이 울리면 오세요.', 'পেজার কাঁপলে আসবেন।', 'Come when the pager buzzes.'))
+  ] },
+  { id: 'storework', ko: '편의점 근무', bn: 'স্টোরের কাউন্টারে', en: 'At the store till', who: g('স্টোরের কাস্টমার', 'Store customer'), steps: [
+    s(t('이 도시락 하나 주세요.', 'এই লাঞ্চবক্সটা দিন।', 'This lunch box, please.'), g('গরম করে দেবে কি না জিজ্ঞেস করো', 'Offer to heat it'), [/데워|데울/], t('데워 드릴까요?', 'গরম করে দেব?', 'Shall I heat it up?')),
+    s(t('네, 부탁해요.', 'হ্যাঁ, দিন।', 'Yes, please.'), g('ব্যাগ লাগবে কি না জিজ্ঞেস করো', 'Ask if they need a bag'), [/봉투/], t('봉투 필요하세요?', 'ব্যাগ লাগবে?', 'Do you need a bag?')),
+    s(t('아니요. 그리고 맥주도 하나 주세요.', 'না। আর একটা বিয়ারও দিন।', 'No. And a beer too, please.'), g('পরিচয়পত্র চাও', 'Ask for ID'), [/신분증|민증/], t('신분증 보여 주세요.', 'পরিচয়পত্র দেখান।', 'Please show me your ID.')),
+    s(t('안 가져왔는데 그냥 주시면 안 돼요?', 'আনিনি। এমনি দেওয়া যাবে না?', "I don't have it with me. Can't you just sell it?"), g('ভদ্রভাবে না বলো', 'Politely refuse'), [/죄송|미안/, /못팔|안됩|안돼|안되|수없|어렵/], t('죄송합니다. 신분증이 없으면 못 팔아요.', 'দুঃখিত। আইডি ছাড়া বিক্রি করতে পারি না।', "Sorry, I can't sell it without ID."))
+  ] },
+  { id: 'hotelwork', ko: '호텔 근무', bn: 'হোটেলে অতিথির সাথে', en: 'With a hotel guest', who: g('হোটেলের অতিথি', 'Hotel guest'), steps: [
+    s(t('네, 누구세요?', 'কে?', 'Yes? Who is it?'), g('বলো ঘর পরিষ্কার করতে এসেছ', 'Say you are housekeeping'), [/청소/], t('객실 청소입니다.', 'ঘর পরিষ্কার করতে এসেছি।', 'Housekeeping.')),
+    s(t('아, 지금은 좀 쉬고 싶은데요.', 'ও, এখন একটু বিশ্রাম নিতে চাই।', "Oh, I'd like to rest for now."), g('পরে আবার আসবে, বলো', 'Say you will come back later'), [/나중|이따|다시|다음/, /오겠|올게|오면|와도/], t('네, 나중에 다시 오겠습니다.', 'আচ্ছা, পরে আবার আসব।', "Of course. I'll come back later.")),
+    s(t('그런데 수건이 부족해요.', 'তবে তোয়ালে কম।', "But I'm short of towels."), g('এনে দেবে, বলো', 'Say you will bring some'), [/갖다|가져다|가져오|드릴|드리/], t('바로 가져다 드리겠습니다.', 'এখনই এনে দিচ্ছি।', "I'll bring some right away.")),
+    s(t('고마워요. 체크아웃은 몇 시까지예요?', 'ধন্যবাদ। চেক-আউট কয়টার মধ্যে?', 'Thanks. What time is check-out?'), g('এগারোটা, বলো', 'Say eleven'), [/열한시|11시/], t('열한 시까지입니다.', 'এগারোটার মধ্যে।', 'By eleven.'))
+  ] },
+  { id: 'cleanwork', ko: '청소 근무', bn: 'পরিষ্কারের কাজে', en: 'On a cleaning job', who: g('দলনেতা', 'Team leader'), steps: [
+    s(t('오늘은 삼 층이에요. 바닥부터 해 주세요.', 'আজ তিন তলা। আগে মেঝে করুন।', "It's the third floor today. Start with the floor."), g('রাজি হও, আর মপ কোথায় জিজ্ঞেস করো', 'Agree and ask where the mop is'), [/걸레/, /어디/], t('네, 대걸레는 어디에 있어요?', 'আচ্ছা, মপ কোথায়?', 'OK. Where is the mop?')),
+    s(t('화장실 옆 창고에 있어요.', 'টয়লেটের পাশের স্টোরে।', 'In the storeroom by the toilet.'), g('টয়লেটও পরিষ্কার করবে কি না জিজ্ঞেস করো', 'Ask if you should clean the toilet too'), [/화장실/, /청소|할까|닦|해요|하나요/], t('화장실도 청소할까요?', 'টয়লেটও পরিষ্কার করব?', 'Shall I clean the toilet too?')),
+    s(t('네, 부탁해요. 혹시 다른 문제는 없어요?', 'হ্যাঁ, করুন। আর কোনো সমস্যা নেই তো?', 'Yes, please. Any other problems?'), g('বলো ভাঙা কাপ আছে', 'Report a broken cup'), [/깨진|깨져/, /컵/], t('깨진 컵이 하나 있어요.', 'একটা ভাঙা কাপ আছে।', 'There is a broken cup.')),
+    s(t('그래요? 어떤 컵이에요?', 'তাই? কোন কাপ?', 'Really? Which cup?'), g('ছবি পাঠাবে, বলো', 'Say you will send a photo'), [/사진/, /보내|찍/], t('사진 보내 드릴게요.', 'ছবি পাঠাচ্ছি।', "I'll send you a photo."))
+  ] },
+  { id: 'factorywork', ko: '공장 근무', bn: 'কারখানায় বিপদ জানানো', en: 'Reporting trouble at the factory', who: g('দলনেতা', 'Team leader'), steps: [
+    s(t('무슨 일이에요?', 'কী হয়েছে?', "What's the matter?"), g('মেশিনে অদ্ভুত শব্দ হচ্ছে, বলো', 'Say the machine is making a strange noise'), [/기계/, /소리/], t('기계에서 이상한 소리가 나요.', 'মেশিনে অদ্ভুত শব্দ হচ্ছে।', 'The machine is making a strange noise.')),
+    s(t('빨간 버튼을 눌렀어요?', 'লাল বোতাম টিপেছেন?', 'Did you press the red button?'), g('হ্যাঁ বলো, মেশিন থেমেছে', 'Say yes, it has stopped'), [/네|예/, /멈췄|멈춰|눌렀|껐/], t('네, 기계가 멈췄어요.', 'হ্যাঁ, মেশিন থেমেছে।', 'Yes, the machine has stopped.')),
+    s(t('잘했어요. 손은 왜 그래요?', 'ভালো করেছেন। হাতে কী হলো?', 'Well done. What happened to your hand?'), g('হাত কেটেছে, বলো', 'Say you cut your hand'), [/손/, /베였|다쳤|베었/], t('손을 베였어요.', 'হাত কেটে গেছে।', 'I cut my hand.')),
+    s(t('큰일이네요. 어떻게 할까요?', 'সর্বনাশ। কী করব?', "That's serious. What shall we do?"), g('হাসপাতালে নিয়ে যেতে বলো', 'Ask to be taken to hospital'), [/병원/], t('병원에 데려다 주세요.', 'হাসপাতালে নিয়ে চলুন।', 'Please take me to a hospital.'))
   ] }
 ]

@@ -1,0 +1,112 @@
+=F1|공장 첫날|কারখানায় প্রথম দিন|First day at the factory|factory
+p|작업복으로 갈아입으세요.|কাজের পোশাক পরে নিন।|Change into your work clothes.
+p|안전화를 신으세요.|নিরাপত্তা জুতা পরুন।|Put on your safety shoes.
+p|안전모를 꼭 쓰세요.|হেলমেট অবশ্যই পরুন।|Always wear your hard hat.
+p|반장님을 따라가세요.|দলনেতার সাথে যান।|Follow the team leader.
+p|출근하면 카드를 찍으세요.|এসে কার্ড পাঞ্চ করুন।|Clock in with your card when you arrive.
+p|기숙사가 있어요?|থাকার ডরমিটরি আছে?|Is there a dormitory?
+p|주간조예요, 야간조예요?|দিনের দল, না রাতের?|Is it the day shift or the night shift?
+p|외국인 직원이 몇 명이에요?|বিদেশি কর্মী কয়জন?|How many foreign workers are there?
+d|A|오늘 처음 왔어요. 뭐부터 해요?|আজ প্রথম এলাম। আগে কী করব?|It's my first day. What do I do first?
+d|B|작업복으로 갈아입고 안전화를 신으세요.|কাজের পোশাক আর নিরাপত্তা জুতা পরুন।|Change into work clothes and put on safety shoes.
+d|A|다 했어요. 어디로 가요?|হয়ে গেছে। কোথায় যাব?|Done. Where do I go?
+d|B|반장님을 따라가세요.|দলনেতার সাথে যান।|Follow the team leader.
+q|আগে কী করতে হবে?|What comes first?|পোশাক ও জুতা / clothes and shoes|কার্ড / the card|খাওয়া / a meal
+=F2|라인 작업|লাইনের কাজ|Working on the line|factory
+p|라인이 멈췄어요.|লাইন থেমে গেছে।|The line has stopped.
+p|속도를 맞추세요.|গতি মিলিয়ে চলুন।|Keep up the pace.
+p|나사를 조이세요.|স্ক্রু আঁটুন।|Tighten the screw.
+p|부품을 여기에 끼우세요.|যন্ত্রাংশ এখানে বসান।|Fit the part here.
+p|다음 사람한테 넘기세요.|পরের জনের কাছে দিন।|Pass it to the next person.
+p|박스에 열 개씩 넣으세요.|প্রতি বাক্সে দশটা দিন।|Put ten in each box.
+p|테이프로 붙이세요.|টেপ লাগান।|Seal it with tape.
+p|라벨을 똑바로 붙이세요.|লেবেল সোজা লাগান।|Stick the label on straight.
+d|A|박스에 몇 개씩 넣어요?|প্রতি বাক্সে কয়টা?|How many go in each box?
+d|B|열 개씩이요. 라벨을 똑바로 붙이세요.|দশটা করে। লেবেল সোজা লাগান।|Ten. Stick the label on straight.
+d|A|어, 라인이 멈췄어요.|আরে, লাইন থেমে গেছে।|Oh, the line has stopped.
+d|B|제가 볼게요. 기다리세요.|আমি দেখছি। অপেক্ষা করুন।|I'll take a look. Wait there.
+q|প্রতি বাক্সে কয়টা?|How many per box?|১০ / 10|২০ / 20|৫ / 5
+=F3|기계 다루기|মেশিন চালানো|Using machines|factory
+p|기계를 켜기 전에 확인하세요.|মেশিন চালুর আগে দেখে নিন।|Check before you switch the machine on.
+p|빨간 버튼을 누르면 멈춰요.|লাল বোতাম টিপলে থামে।|Press the red button and it stops.
+p|손을 넣지 마세요.|হাত ঢোকাবেন না।|Don't put your hand in.
+p|기계에서 이상한 소리가 나요.|মেশিনে অদ্ভুত শব্দ হচ্ছে।|The machine is making a strange noise.
+p|전원을 먼저 끄세요.|আগে বিদ্যুৎ বন্ধ করুন।|Turn off the power first.
+p|고장 나면 바로 말하세요.|নষ্ট হলে সাথে সাথে বলুন।|Tell me at once if it breaks down.
+p|기름이 새고 있어요.|তেল চুঁইয়ে পড়ছে।|Oil is leaking.
+p|혼자 고치지 마세요.|একা সারাতে যাবেন না।|Don't try to fix it yourself.
+d|A|반장님, 기계에서 이상한 소리가 나요.|দলনেতা, মেশিনে অদ্ভুত শব্দ হচ্ছে।|Boss, the machine is making a strange noise.
+d|B|빨간 버튼을 누르세요.|লাল বোতাম টিপুন।|Press the red button.
+d|A|멈췄어요. 제가 볼까요?|থেমেছে। আমি দেখব?|It's stopped. Shall I look?
+d|B|아니요, 혼자 고치지 마세요.|না, একা সারাতে যাবেন না।|No, don't try to fix it yourself.
+q|মেশিন কীভাবে থামল?|How was the machine stopped?|লাল বোতামে / with the red button|তার খুলে / by unplugging it|নিজে নিজে / by itself
+=F4|불량과 검사|ত্রুটি ও পরীক্ষা|Defects and inspection|factory
+p|불량이 나왔어요.|ত্রুটিযুক্ত মাল বেরিয়েছে।|There's a defect.
+p|긁힌 자국이 있어요.|আঁচড়ের দাগ আছে।|There's a scratch.
+p|크기가 안 맞아요.|মাপ মেলে না।|The size is wrong.
+p|불량은 빨간 통에 넣으세요.|খারাপগুলো লাল বাক্সে দিন।|Put the defects in the red bin.
+p|하나씩 잘 보세요.|একটা একটা করে ভালো করে দেখুন।|Look carefully at each one.
+p|몇 개나 불량이에요?|কয়টা খারাপ?|How many are defective?
+p|색이 조금 달라요.|রঙ একটু আলাদা।|The colour is slightly off.
+p|합격한 것만 포장하세요.|পাস করাগুলোই প্যাক করুন।|Pack only the ones that pass.
+d|A|이거 긁힌 자국이 있어요.|এটায় আঁচড়ের দাগ আছে।|This one has a scratch.
+d|B|불량은 빨간 통에 넣으세요.|খারাপগুলো লাল বাক্সে দিন।|Put the defects in the red bin.
+d|A|네. 이건 색이 조금 달라요.|আচ্ছা। এটার রঙ একটু আলাদা।|OK. The colour on this one is slightly off.
+d|B|그건 괜찮아요. 포장하세요.|ওটা ঠিক আছে। প্যাক করুন।|That one's fine. Pack it.
+q|আঁচড় লাগাটা কোথায় যাবে?|Where does the scratched one go?|লাল বাক্সে / the red bin|প্যাকেটে / the package|গুদামে / the storeroom
+=F5|창고와 지게차|গুদাম ও ফর্কলিফট|Warehouse and forklift|factory
+p|지게차가 지나가요. 비키세요!|ফর্কলিফট যাচ্ছে। সরুন!|Forklift coming. Move aside!
+p|무거우니까 둘이 드세요.|ভারী, দুজনে তুলুন।|It's heavy, so lift it together.
+p|허리를 펴고 드세요.|কোমর সোজা রেখে তুলুন।|Keep your back straight when you lift.
+p|팔레트 위에 쌓으세요.|কাঠের তাকের উপর সাজান।|Stack them on the pallet.
+p|다섯 단까지만 쌓으세요.|পাঁচ স্তরের বেশি না।|Stack no more than five high.
+p|트럭이 두 시에 와요.|ট্রাক দুইটায় আসবে।|The truck comes at two.
+p|짐을 내려 주세요.|মাল নামান।|Unload the goods, please.
+p|재고가 얼마나 남았어요?|মজুত কত আছে?|How much stock is left?
+d|A|이 박스를 옮길까요?|এই বাক্সটা সরাব?|Shall I move this box?
+d|B|무거우니까 둘이 드세요.|ভারী, দুজনে তুলুন।|It's heavy, so lift it together.
+d|A|네. 어디에 쌓아요?|আচ্ছা। কোথায় সাজাব?|OK. Where do we stack them?
+d|B|팔레트 위에요. 다섯 단까지만요.|কাঠের তাকে। পাঁচ স্তরের বেশি না।|On the pallet. No more than five high.
+q|কয় স্তর পর্যন্ত সাজানো যাবে?|How high can they stack?|৫ / 5|৩ / 3|১০ / 10
+=F6|다쳤을 때|কাজে আঘাত পেলে|If you get hurt at work|factory
+p|작업하다가 다쳤어요.|কাজ করতে গিয়ে আহত হয়েছি।|I got hurt while working.
+p|손을 베였어요.|হাত কেটে গেছে।|I cut my hand.
+p|산재 처리를 해 주세요.|কাজের দুর্ঘটনা বিমায় দেখান।|Please report it as a work injury.
+p|병원에 데려다 주세요.|হাসপাতালে নিয়ে চলুন।|Please take me to a hospital.
+p|언제 어떻게 다쳤어요?|কখন কীভাবে লাগল?|When and how did it happen?
+p|사고 보고서를 써야 해요.|দুর্ঘটনার রিপোর্ট লিখতে হবে।|We have to write an accident report.
+p|진단서를 받아 오세요.|ডাক্তারের সনদ আনুন।|Bring a medical certificate.
+p|며칠 쉬어야 돼요.|কয়েকদিন বিশ্রাম লাগবে।|I need a few days' rest.
+d|A|반장님, 작업하다가 손을 베였어요.|দলনেতা, কাজ করতে গিয়ে হাত কেটেছে।|Boss, I cut my hand while working.
+d|B|괜찮아요? 병원에 갑시다.|ঠিক আছেন? হাসপাতালে চলুন।|Are you OK? Let's go to the hospital.
+d|A|산재 처리가 돼요?|কাজের দুর্ঘটনা বিমায় হবে?|Will work injury cover apply?
+d|B|네, 진단서를 받아 오세요.|হ্যাঁ, ডাক্তারের সনদ আনুন।|Yes. Bring a medical certificate.
+q|কী আনতে হবে?|What must A bring?|ডাক্তারের সনদ / a medical certificate|পাসপোর্ট / a passport|টাকা / money
+=F7|잔업과 특근|ওভারটাইম|Overtime|factory
+p|오늘 잔업 있어요?|আজ ওভারটাইম আছে?|Is there overtime today?
+p|잔업 할 수 있어요?|ওভারটাইম করতে পারবেন?|Can you do overtime?
+p|주말 특근은 얼마예요?|ছুটির দিনের কাজে কত?|How much is weekend work?
+p|잔업 수당이 빠졌어요.|ওভারটাইমের টাকা বাদ পড়েছে।|My overtime pay is missing.
+p|학생이라서 시간 제한이 있어요.|আমি ছাত্র, সময়ের সীমা আছে।|I'm a student, so my hours are limited.
+p|이번 주는 더 못 해요.|এ সপ্তাহে আর পারব না।|I can't do any more this week.
+p|월급 명세서를 보여 주세요.|বেতনের হিসাবের কাগজ দেখান।|Please show me my payslip.
+p|시급의 일점오 배예요.|ঘণ্টার দেড় গুণ।|It's one and a half times the hourly rate.
+d|A|오늘 잔업 할 수 있어요?|আজ ওভারটাইম করতে পারবেন?|Can you do overtime today?
+d|B|죄송해요. 학생이라서 시간 제한이 있어요.|দুঃখিত। আমি ছাত্র, সময়ের সীমা আছে।|Sorry. I'm a student, so my hours are limited.
+d|A|아, 이번 주는 더 못 해요?|ও, এ সপ্তাহে আর পারবেন না?|Oh, so you can't do any more this week?
+d|B|네, 다음 주에 할게요.|না, পরের সপ্তাহে করব।|No. I'll do it next week.
+q|B কেন পারবে না?|Why can't B do it?|ছাত্রদের সময়সীমা / student hour limit|অসুস্থ / ill|ক্লান্ত / tired
+=F8|안전 표지|নিরাপত্তা চিহ্ন|Safety signs|factory
+p|출입 금지|প্রবেশ নিষেধ|No entry
+p|고압 전기 위험|উচ্চ বিদ্যুৎ, বিপদ|Danger: high voltage
+p|화기 엄금|আগুন একদম নিষেধ|No open flames
+p|손 끼임 주의|হাত আটকানো থেকে সাবধান|Mind your hands
+p|추락 주의|পড়ে যাওয়া থেকে সাবধান|Danger of falling
+p|보호 안경 착용|সুরক্ষা চশমা পরুন|Wear safety glasses
+p|작동 중 만지지 마시오|চলার সময় ছোঁবেন না|Do not touch while running
+p|비상구|জরুরি বের হওয়ার পথ|Emergency exit
+d|A|저 표지가 무슨 뜻이에요?|ওই চিহ্নের মানে কী?|What does that sign mean?
+d|B|화기 엄금이에요. 불을 쓰면 안 돼요.|আগুন একদম নিষেধ। আগুন জ্বালানো যাবে না।|No open flames. You can't use fire.
+d|A|담배도 안 돼요?|সিগারেটও না?|No smoking either?
+d|B|네, 절대 안 돼요.|না, একদম না।|That's right, never.
+q|চিহ্নটা কী নিষেধ করছে?|What does the sign forbid?|আগুন / fire|ছবি / photos|খাবার / food

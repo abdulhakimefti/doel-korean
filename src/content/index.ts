@@ -3,6 +3,8 @@ import m2 from './main2.txt?raw'
 import m3 from './main3.txt?raw'
 import j1 from './jobs1.txt?raw'
 import j2 from './jobs2.txt?raw'
+import j3 from './jobs3.txt?raw'
+import j4 from './jobs4.txt?raw'
 import c1 from './course1.txt?raw'
 import c2 from './course2.txt?raw'
 import c3 from './course3.txt?raw'
@@ -53,7 +55,9 @@ export function parse(raw: string, kind: 'main' | 'job', startAt: number): Lesso
 
 export const MAIN: Lesson[] = [...parse(m1, 'main', 1), ...parse(m2, 'main', 11), ...parse(m3, 'main', 21),
   ...parse(c1, 'main', 31), ...parse(c2, 'main', 74), ...parse(c3, 'main', 143), ...parse(c4, 'main', 251)]
-export const JOBS: Lesson[] = [...parse(j1, 'job', 1), ...parse(j2, 'job', 16)]
+export const JOBS: Lesson[] = [...parse(j1, 'job', 1), ...parse(j2, 'job', 16), ...parse(j3, 'job', 36)]
+// Factory work needs a higher TOPIK level on a student visa, so it sits next to level 4 lessons.
+JOBS.push(...parse(j4, 'job', JOBS.length + 1).map((l, i) => ({ ...l, at: 300 + i * 8 })))
 export const LESSONS: Lesson[] = [...MAIN, ...JOBS]
 export const byId = new Map(LESSONS.map(l => [l.id, l]))
 export const ITEMS: Item[] = LESSONS.flatMap(l => l.items)
@@ -84,5 +88,7 @@ export const JOB_TAGS: Record<string, Choice> = {
   find: { bn: 'চাকরি খোঁজা', en: 'Finding a job' }, money: { bn: 'চুক্তি ও বেতন', en: 'Contract and pay' },
   shift: { bn: 'শিফট ও ছুটি', en: 'Shifts and days off' }, people: { bn: 'মানুষের সাথে কথা', en: 'People at work' },
   orders: { bn: 'বসের নির্দেশ', en: 'Orders from the boss' }, safety: { bn: 'নিরাপত্তা ও পরিচ্ছন্নতা', en: 'Safety and hygiene' },
-  hall: { bn: 'রেস্টুরেন্ট হল', en: 'Restaurant hall' }, kitchen: { bn: 'রান্নাঘর', en: 'Kitchen' }
+  hall: { bn: 'রেস্টুরেন্ট হল', en: 'Restaurant hall' }, kitchen: { bn: 'রান্নাঘর', en: 'Kitchen' },
+  cafe: { bn: 'ক্যাফে', en: 'Cafe' }, store: { bn: 'কনভিনিয়েন্স স্টোর', en: 'Convenience store' }, hotel: { bn: 'হোটেল', en: 'Hotel' },
+  clean: { bn: 'পরিষ্কারের কাজ', en: 'Cleaning' }, factory: { bn: 'কারখানা (TOPIK ৪-এর পরে)', en: 'Factory (after TOPIK 4)' }
 }
