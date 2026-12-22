@@ -1,0 +1,205 @@
+=1|인사|শুভেচ্ছা|Greetings
+w|안녕하세요|হ্যালো, কেমন আছেন|hello|안녕하세요, 사장님.|হ্যালো, বস।|Hello, boss.
+w|감사합니다|ধন্যবাদ|thank you|정말 감사합니다.|সত্যিই ধন্যবাদ।|Thank you very much.
+w|죄송합니다|দুঃখিত, মাফ করবেন|I'm sorry|늦어서 죄송합니다.|দেরির জন্য দুঃখিত।|I'm sorry I'm late.
+w|네|জি, হ্যাঁ|yes|네, 알겠습니다.|জি, বুঝেছি।|Yes, understood.
+w|아니요|না|no|아니요, 괜찮아요.|না, ঠিক আছে।|No, it's okay.
+w|괜찮아요|ঠিক আছে, সমস্যা নেই|it's okay|저는 괜찮아요.|আমি ঠিক আছি।|I'm okay.
+w|안녕히 가세요|বিদায় (যে যাচ্ছে তাকে)|goodbye (to the person leaving)|손님, 안녕히 가세요.|বিদায়, কাস্টমার।|Goodbye, customer.
+w|안녕히 계세요|বিদায় (যে থাকছে তাকে)|goodbye (to the person staying)|사장님, 안녕히 계세요.|বস, আসি তাহলে।|Goodbye, boss.
+w|반갑습니다|পরিচিত হয়ে ভালো লাগল|nice to meet you|만나서 반갑습니다.|দেখা হয়ে ভালো লাগল।|Nice to meet you.
+w|내일 봐요|কাল দেখা হবে|see you tomorrow|네, 내일 봐요.|আচ্ছা, কাল দেখা হবে।|Okay, see you tomorrow.
+g|-요 / -ㅂ니다|কোরিয়ানে ভদ্রতা বাক্যের শেষে বোঝানো হয়। -요 প্রতিদিনের ভদ্র কথা (আপনি), আর -ㅂ니다 আরও বেশি সম্মানের। কাজের জায়গায় দুটোই নিরাপদ।|Politeness sits at the end of the sentence. -요 is everyday polite, and -ㅂ니다 is more formal. Both are safe at work.
+x|네, 괜찮아요.|জি, ঠিক আছে।|Yes, it's okay.
+x|네, 감사합니다.|জি, ধন্যবাদ।|Yes, thank you.
+s|감사합니다|감사함니다|ㅂ-এর পরে ㄴ এলে ㅂ শোনায় ㅁ-এর মতো।|When ㅂ comes before ㄴ, it sounds like ㅁ.
+d|A|안녕하세요. 만나서 반갑습니다.|হ্যালো। দেখা হয়ে ভালো লাগল।|Hello. Nice to meet you.
+d|B|네, 반갑습니다.|জি, আমারও ভালো লাগল।|Yes, nice to meet you.
+d|A|늦어서 죄송합니다.|দেরির জন্য দুঃখিত।|I'm sorry I'm late.
+d|B|괜찮아요.|সমস্যা নেই।|It's okay.
+q|A কেন দুঃখিত বলল?|Why did A apologise?|দেরি করেছে / was late|ভুল অর্ডার দিয়েছে / wrong order|চলে যাচ্ছে / is leaving
+=2|자기소개|নিজের পরিচয়|Introducing yourself
+w|저|আমি (ভদ্র)|I (polite)|저는 학생이에요.|আমি ছাত্র।|I am a student.
+w|이름|নাম|name|이름이 뭐예요?|নাম কী?|What is your name?
+w|사람|মানুষ|person|저는 방글라데시 사람이에요.|আমি বাংলাদেশি।|I am Bangladeshi.
+w|방글라데시|বাংলাদেশ|Bangladesh|방글라데시에서 왔어요.|বাংলাদেশ থেকে এসেছি।|I came from Bangladesh.
+w|한국|কোরিয়া|Korea|한국은 추워요.|কোরিয়ায় ঠান্ডা।|Korea is cold.
+w|학생|ছাত্র, ছাত্রী|student|저는 학생이에요.|আমি ছাত্র।|I am a student.
+w|대학교|বিশ্ববিদ্যালয়|university|대학교에 다녀요.|বিশ্ববিদ্যালয়ে পড়ি।|I attend university.
+w|살|বছর (বয়স)|years old|스물두 살이에요.|বয়স বাইশ।|I am 22 years old.
+w|뭐|কী|what|이거 뭐예요?|এটা কী?|What is this?
+w|누구|কে|who|누구세요?|কে আপনি?|Who is it?
+g|이에요 / 예요|মানে "হয়" (am/is/are)। নামের শেষে ব্যঞ্জন (받침) থাকলে 이에요, না থাকলে 예요। বাংলায় আমরা এটা বলি না, কিন্তু কোরিয়ানে বলতে হয়।|Means "am/is/are". Use 이에요 after a final consonant and 예요 after a vowel.
+x|저는 학생이에요.|আমি ছাত্র।|I am a student.
+x|제 이름은 하킴이에요.|আমার নাম হাকিম।|My name is Hakim.
+x|저는 라나예요.|আমি রানা।|I am Rana.
+s|이름이|이르미|নিচের ব্যঞ্জনের পরে স্বর এলে ব্যঞ্জনটা পরের অক্ষরে চলে যায়।|A final consonant slides over to the next vowel.
+d|A|이름이 뭐예요?|নাম কী?|What is your name?
+d|B|하킴이에요. 방글라데시에서 왔어요.|হাকিম। বাংলাদেশ থেকে এসেছি।|I'm Hakim. I came from Bangladesh.
+d|A|학생이에요?|ছাত্র?|Are you a student?
+d|B|네, 대학교에 다녀요.|জি, বিশ্ববিদ্যালয়ে পড়ি।|Yes, I attend university.
+q|B কী করে?|What does B do?|বিশ্ববিদ্যালয়ে পড়ে / attends university|রেস্টুরেন্টে কাজ করে / works in a restaurant|কিছু করে না / nothing
+=3|도와주세요|বিপদের সময়ের কথা|Rescue phrases
+w|잠깐만요|এক মিনিট, একটু দাঁড়ান|just a moment|잠깐만요, 사장님.|এক মিনিট, বস।|Just a moment, boss.
+w|천천히|ধীরে, আস্তে|slowly|천천히 말해 주세요.|আস্তে বলুন।|Please speak slowly.
+w|다시|আবার|again|다시 말해 주세요.|আবার বলুন।|Please say it again.
+w|한번|একবার|once|다시 한번 말해 주세요.|আরেকবার বলুন।|Please say it once more.
+w|몰라요|জানি না|I don't know|한국어를 잘 몰라요.|কোরিয়ান ভালো জানি না।|I don't know Korean well.
+w|알아요|জানি|I know|네, 알아요.|জি, জানি।|Yes, I know.
+w|한국어|কোরিয়ান ভাষা|Korean language|한국어를 공부해요.|কোরিয়ান পড়ি।|I study Korean.
+w|영어|ইংরেজি|English|영어 할 수 있어요?|ইংরেজি পারেন?|Can you speak English?
+w|도와주세요|সাহায্য করুন|please help me|좀 도와주세요.|একটু সাহায্য করুন।|Please help me a little.
+w|무슨|কী ধরনের, কোন|what kind of|무슨 뜻이에요?|এর মানে কী?|What does it mean?
+g|-아/어 주세요|"দয়া করে করে দিন" বোঝায়। ক্রিয়ার সাথে 주세요 জুড়লেই ভদ্র অনুরোধ হয়ে যায়।|Means "please do (it for me)". Add 주세요 to a verb to make a polite request.
+x|천천히 말해 주세요.|আস্তে বলুন।|Please speak slowly.
+x|여기에 써 주세요.|এখানে লিখে দিন।|Please write it here.
+s|한국어|한구거|ㄱ পরের স্বরের সাথে মিশে যায়।|ㄱ links to the next vowel.
+d|A|이거 저기에 놓으세요.|এটা ওখানে রাখুন।|Put this over there.
+d|B|죄송합니다. 다시 한번 말해 주세요.|দুঃখিত। আরেকবার বলুন।|Sorry. Please say it once more.
+d|A|이거, 저기에요.|এটা, ওখানে।|This, over there.
+d|B|아, 네. 알겠습니다.|ও, জি। বুঝেছি।|Ah, yes. Understood.
+q|B প্রথমে কী চাইল?|What did B ask for first?|আবার বলতে / to repeat it|ইংরেজিতে বলতে / to use English|সাহায্য করতে / to help
+=4|나라와 직업|দেশ ও পেশা|Countries and jobs
+w|나라|দেশ|country|어느 나라 사람이에요?|কোন দেশের মানুষ?|What country are you from?
+w|회사원|অফিস কর্মী|office worker|형은 회사원이에요.|বড় ভাই অফিসে চাকরি করে।|My older brother is an office worker.
+w|선생님|শিক্ষক|teacher|한국어 선생님이에요.|কোরিয়ান ভাষার শিক্ষক।|She is a Korean teacher.
+w|요리사|রাঁধুনি, শেফ|cook|제 친구는 요리사예요.|আমার বন্ধু শেফ।|My friend is a cook.
+w|사장님|মালিক, বস|boss, owner|우리 사장님은 친절해요.|আমাদের বস ভালো মানুষ।|Our boss is kind.
+w|직원|কর্মচারী|employee|저는 이 식당 직원이에요.|আমি এই রেস্টুরেন্টের কর্মী।|I am an employee of this restaurant.
+w|친구|বন্ধু|friend|한국 친구가 있어요.|কোরিয়ান বন্ধু আছে।|I have a Korean friend.
+w|일|কাজ|work|일이 많아요.|অনেক কাজ।|There is a lot of work.
+w|외국인|বিদেশি|foreigner|저는 외국인이에요.|আমি বিদেশি।|I am a foreigner.
+w|우리|আমরা, আমাদের|we, our|우리 회사는 커요.|আমাদের কোম্পানি বড়।|Our company is big.
+g|은 / 는|যাকে নিয়ে কথা, তার পরে বসে: "আমি তো", "আমার কথা বললে"। 받침 থাকলে 은, না থাকলে 는।|Marks the topic of the sentence. Use 은 after a final consonant and 는 after a vowel.
+x|저는 직원이에요.|আমি কর্মচারী।|I am an employee.
+x|사장님은 한국 사람이에요.|বস কোরিয়ান।|The boss is Korean.
+x|제 친구는 학생이에요.|আমার বন্ধু ছাত্র।|My friend is a student.
+s|직원이에요|지궈니에요|পরপর দুটো ব্যঞ্জন পরের স্বরে চলে যায়।|Both consonants link forward.
+d|A|어느 나라 사람이에요?|কোন দেশের মানুষ?|What country are you from?
+d|B|방글라데시 사람이에요.|বাংলাদেশি।|I'm Bangladeshi.
+d|A|무슨 일을 해요?|কী কাজ করেন?|What work do you do?
+d|B|저는 식당 직원이에요.|আমি রেস্টুরেন্টের কর্মী।|I'm a restaurant employee.
+q|B কোথায় কাজ করে?|Where does B work?|রেস্টুরেন্টে / a restaurant|স্কুলে / a school|অফিসে / an office
+=5|이것과 저것|এটা আর ওটা|This and that
+w|이거|এটা|this|이거 주세요.|এটা দিন।|Please give me this.
+w|그거|সেটা, ওটা (তোমার কাছে)|that (near you)|그거 뭐예요?|ওটা কী?|What is that?
+w|저거|ঐটা (দূরে)|that over there|저거 보여 주세요.|ঐটা দেখান।|Please show me that one.
+w|핸드폰|মোবাইল ফোন|mobile phone|제 핸드폰이에요.|আমার ফোন।|It's my phone.
+w|가방|ব্যাগ|bag|가방이 무거워요.|ব্যাগটা ভারী।|The bag is heavy.
+w|책|বই|book|한국어 책이에요.|কোরিয়ান বই।|It's a Korean book.
+w|의자|চেয়ার|chair|의자에 앉으세요.|চেয়ারে বসুন।|Please sit on the chair.
+w|문|দরজা|door|문을 닫아 주세요.|দরজা বন্ধ করুন।|Please close the door.
+w|물|পানি|water|물 주세요.|পানি দিন।|Water, please.
+w|컵|কাপ, গ্লাস|cup|컵이 깨끗해요.|কাপটা পরিষ্কার।|The cup is clean.
+g|이 / 가|কে বা কী কাজটা করছে সেটা দেখায় (কর্তা)। 받침 থাকলে 이, না থাকলে 가।|Marks the subject. Use 이 after a final consonant and 가 after a vowel.
+x|가방이 무거워요.|ব্যাগটা ভারী।|The bag is heavy.
+x|의자가 없어요.|চেয়ার নেই।|There is no chair.
+x|물이 차가워요.|পানি ঠান্ডা।|The water is cold.
+s|컵이|커비|ㅂ পরের স্বরে চলে যায়।|ㅂ links to the next vowel.
+d|A|저거 뭐예요?|ঐটা কী?|What is that over there?
+d|B|저거는 물컵이에요.|ঐটা পানির গ্লাস।|That's a water cup.
+d|A|하나 주세요.|একটা দিন।|Please give me one.
+d|B|네, 여기 있어요.|জি, এই নিন।|Yes, here you are.
+q|A কী পেল?|What did A get?|গ্লাস / a cup|চেয়ার / a chair|ব্যাগ / a bag
+=6|숫자 1|সংখ্যা ১ (টাকা, ফোন)|Numbers 1 (money, phone)
+w|일, 이, 삼|১, ২, ৩|1, 2, 3|삼 층이에요.|তিন তলা।|It's the third floor.
+w|사, 오, 육|৪, ৫, ৬|4, 5, 6|오 번 테이블이에요.|৫ নম্বর টেবিল।|It's table number 5.
+w|칠, 팔, 구|৭, ৮, ৯|7, 8, 9|팔 번 버스를 타요.|৮ নম্বর বাসে উঠি।|I take bus number 8.
+w|십|১০|10|십 분 걸려요.|দশ মিনিট লাগে।|It takes 10 minutes.
+w|백|১০০|100|백 명이 왔어요.|১০০ জন এসেছে।|100 people came.
+w|천|১,০০০|1,000|천 원이에요.|১০০০ ওন।|It's 1,000 won.
+w|만|১০,০০০|10,000|만 원 있어요?|১০ হাজার ওন আছে?|Do you have 10,000 won?
+w|번호|নম্বর|number|전화번호가 뭐예요?|ফোন নম্বর কত?|What is your phone number?
+w|원|ওন (কোরিয়ান টাকা)|won|오천 원이에요.|৫ হাজার ওন।|It's 5,000 won.
+w|층|তলা|floor|식당은 이 층에 있어요.|রেস্টুরেন্ট দোতলায়।|The restaurant is on the second floor.
+g|한자 숫자|일, 이, 삼 ব্যবহার হয় টাকা, ফোন নম্বর, তারিখ, মিনিট আর তলায়। মনে রাখো: 만 মানে ১০ হাজার, তাই ২০ হাজার = 이만 (২ × ১০ হাজার)।|일, 이, 삼 are for money, phone numbers, dates, minutes and floors. Big numbers count in units of 10,000 (만), so 20,000 is 이만.
+x|이만 원이에요.|২০ হাজার ওন।|It's 20,000 won.
+x|만 오천 원이에요.|১৫ হাজার ওন।|It's 15,000 won.
+s|십만|심만|ㅂ-এর পরে ㅁ এলে ㅂ শোনায় ㅁ।|ㅂ sounds like ㅁ before ㅁ.
+d|A|전화번호가 뭐예요?|ফোন নম্বর কত?|What's your phone number?
+d|B|공일공 이삼사오 육칠팔구예요.|০১০ ২৩৪৫ ৬৭৮৯।|It's 010 2345 6789.
+d|A|몇 층이에요?|কয় তলা?|What floor is it?
+d|B|삼 층이에요.|তিন তলা।|It's the third floor.
+q|কয় তলা?|Which floor?|৩ / 3|২ / 2|৪ / 4
+=7|숫자 2|সংখ্যা ২ (গোনা)|Numbers 2 (counting)
+w|하나, 둘, 셋|এক, দুই, তিন|one, two, three|하나, 둘, 셋!|এক, দুই, তিন!|One, two, three!
+w|넷, 다섯|চার, পাঁচ|four, five|다섯 개 있어요.|পাঁচটা আছে।|There are five.
+w|여섯, 일곱|ছয়, সাত|six, seven|여섯 명이에요.|ছয়জন।|There are six people.
+w|여덟, 아홉|আট, নয়|eight, nine|아홉 시예요.|নয়টা বাজে।|It's nine o'clock.
+w|열|দশ|ten|열 개 주세요.|দশটা দিন।|Ten, please.
+w|스물|বিশ|twenty|스무 살이에요.|বিশ বছর বয়স।|I'm twenty.
+w|개|টা, টি (জিনিস গোনা)|counter for things|두 개 주세요.|দুটো দিন।|Two, please.
+w|명|জন (মানুষ গোনা)|counter for people|몇 명이에요?|কয়জন?|How many people?
+w|잔|কাপ, গ্লাস (গোনা)|counter for cups|커피 한 잔 주세요.|এক কাপ কফি দিন।|One coffee, please.
+w|몇|কয়, কত|how many|몇 개 필요해요?|কয়টা লাগবে?|How many do you need?
+g|한, 두, 세, 네|গণনার শব্দের আগে 하나→한, 둘→두, 셋→세, 넷→네, 스물→스무 হয়। যেমন 두 개, 세 명।|Before a counter, 하나 becomes 한, 둘 becomes 두, 셋 becomes 세, 넷 becomes 네 and 스물 becomes 스무.
+x|커피 두 잔 주세요.|দুই কাপ কফি দিন।|Two coffees, please.
+x|네 명이에요.|চারজন।|There are four of us.
+x|물 세 개 주세요.|তিনটা পানি দিন।|Three waters, please.
+s|몇 명|면 명|몇-এর শেষের শব্দ 명-এর আগে ㄴ-এর মতো শোনায়।|The end of 몇 sounds like ㄴ before 명.
+d|A|몇 명이에요?|কয়জন?|How many people?
+d|B|세 명이에요.|তিনজন।|Three.
+d|A|물은 몇 개 드릴까요?|পানি কয়টা দেব?|How many waters would you like?
+d|B|두 개 주세요.|দুটো দিন।|Two, please.
+q|কয়টা পানি চাইল?|How many waters?|২ / 2|৩ / 3|৪ / 4
+=8|있어요, 없어요|আছে, নেই|Have and don't have
+w|있어요|আছে|there is, have|시간 있어요?|সময় আছে?|Do you have time?
+w|없어요|নেই|there isn't, don't have|돈이 없어요.|টাকা নেই।|I have no money.
+w|시간|সময়|time|오늘 시간이 없어요.|আজ সময় নেই।|I have no time today.
+w|돈|টাকা|money|돈이 필요해요.|টাকা দরকার।|I need money.
+w|카드|কার্ড|card|카드 있으세요?|কার্ড আছে?|Do you have a card?
+w|지갑|মানিব্যাগ|wallet|지갑이 없어요.|মানিব্যাগ নেই।|I don't have my wallet.
+w|열쇠|চাবি|key|열쇠 어디 있어요?|চাবি কোথায়?|Where is the key?
+w|우산|ছাতা|umbrella|우산이 있어요.|ছাতা আছে।|I have an umbrella.
+w|질문|প্রশ্ন|question|질문 있어요.|একটা প্রশ্ন আছে।|I have a question.
+w|약속|দেখা করার কথা, অ্যাপয়েন্টমেন্ট|appointment, plans|오늘 약속이 있어요.|আজ একজনের সাথে দেখা করার কথা।|I have plans today.
+g|이/가 있어요, 없어요|বাংলার "আছে / নেই"-এর মতোই। জিনিসের পরে 이/가 বসে, তারপর 있어요 বা 없어요।|Works like Bangla আছে / নেই. Put 이/가 after the thing, then 있어요 or 없어요.
+x|질문이 있어요.|প্রশ্ন আছে।|I have a question.
+x|오늘 시간이 없어요.|আজ সময় নেই।|I have no time today.
+s|없어요|업써요|ㅅ পরের স্বরে যায় আর জোরে ㅆ শোনায়।|The ㅅ moves over and is pronounced tense, like ㅆ.
+d|A|내일 시간 있어요?|কাল সময় আছে?|Do you have time tomorrow?
+d|B|죄송해요. 내일은 약속이 있어요.|দুঃখিত। কাল একজনের সাথে দেখা করার কথা।|Sorry. I have plans tomorrow.
+d|A|그럼 토요일은요?|তাহলে শনিবার?|Then how about Saturday?
+d|B|토요일은 괜찮아요.|শনিবার ঠিক আছে।|Saturday is fine.
+q|B কবে ফ্রি?|When is B free?|শনিবার / Saturday|আগামীকাল / tomorrow|আজ / today
+=9|장소|জায়গা|Places
+w|집|বাসা, বাড়ি|home, house|집에 있어요.|বাসায় আছি।|I'm at home.
+w|학교|স্কুল, বিশ্ববিদ্যালয়|school|학교가 멀어요.|স্কুল দূরে।|The school is far.
+w|식당|রেস্টুরেন্ট|restaurant|식당에서 일해요.|রেস্টুরেন্টে কাজ করি।|I work at a restaurant.
+w|화장실|টয়লেট|toilet|화장실이 어디예요?|টয়লেট কোথায়?|Where is the toilet?
+w|편의점|কনভিনিয়েন্স স্টোর|convenience store|편의점은 옆에 있어요.|দোকানটা পাশে।|The convenience store is next door.
+w|병원|হাসপাতাল|hospital|병원에 가요.|হাসপাতালে যাই।|I go to the hospital.
+w|은행|ব্যাংক|bank|은행은 네 시에 닫아요.|ব্যাংক চারটায় বন্ধ হয়।|The bank closes at four.
+w|여기|এখানে|here|여기 앉으세요.|এখানে বসুন।|Please sit here.
+w|저기|ওখানে|over there|저기 있어요.|ওখানে আছে।|It's over there.
+w|어디|কোথায়|where|어디에 있어요?|কোথায় আছে?|Where is it?
+g|에 있어요|কোথায় আছে বোঝাতে জায়গার পরে 에। বাংলার "-এ / -তে" (বাসায়, ব্যাংকে)-র মতো।|Put 에 after a place to say where something is, like Bangla -এ / -তে.
+x|식당은 이 층에 있어요.|রেস্টুরেন্ট দোতলায়।|The restaurant is on the second floor.
+x|저는 집에 있어요.|আমি বাসায় আছি।|I am at home.
+s|집에|지베|ㅂ পরের স্বরে চলে যায়।|ㅂ links to the next vowel.
+d|A|저기요, 화장실이 어디에 있어요?|শুনুন, টয়লেট কোথায়?|Excuse me, where is the toilet?
+d|B|이 층에 있어요.|দোতলায়।|It's on the second floor.
+d|A|은행도 있어요?|ব্যাংকও আছে?|Is there a bank too?
+d|B|아니요, 은행은 저기에 있어요.|না, ব্যাংক ওখানে।|No, the bank is over there.
+q|টয়লেট কোথায়?|Where is the toilet?|দোতলায় / second floor|ব্যাংকের পাশে / next to the bank|নিচতলায় / first floor
+=10|기본 동사|দরকারি ক্রিয়া|Everyday verbs
+w|가다|যাওয়া|to go|저는 집에 가요.|আমি বাসায় যাই।|I go home.
+w|오다|আসা|to come|손님이 와요.|কাস্টমার আসছে।|A customer is coming.
+w|먹다|খাওয়া|to eat|밥을 먹어요.|ভাত খাই।|I eat a meal.
+w|마시다|পান করা|to drink|물을 마셔요.|পানি খাই।|I drink water.
+w|하다|করা|to do|일을 해요.|কাজ করি।|I work.
+w|보다|দেখা|to see, to watch|영화를 봐요.|সিনেমা দেখি।|I watch a movie.
+w|자다|ঘুমানো|to sleep|열한 시에 자요.|এগারোটায় ঘুমাই।|I sleep at eleven.
+w|일하다|কাজ করা|to work|주말에 일해요.|সাপ্তাহিক ছুটিতে কাজ করি।|I work on weekends.
+w|공부하다|পড়াশোনা করা|to study|매일 공부해요.|প্রতিদিন পড়ি।|I study every day.
+w|쉬다|বিশ্রাম নেওয়া|to rest|오늘은 쉬어요.|আজ বিশ্রাম নিচ্ছি।|I'm resting today.
+g|-아요 / -어요|-다 বাদ দাও। শেষ স্বর ㅏ বা ㅗ হলে 아요, অন্য হলে 어요, আর 하다 হলে 해요। এতে বর্তমান কাল হয়।|Drop -다. If the last vowel is ㅏ or ㅗ add 아요, otherwise add 어요, and 하다 becomes 해요. This gives the present tense.
+x|손님이 와요.|কাস্টমার আসছে।|A customer is coming.
+x|매일 한국어를 공부해요.|প্রতিদিন কোরিয়ান পড়ি।|I study Korean every day.
+x|밥을 먹어요.|ভাত খাই।|I eat a meal.
+s|먹어요|머거요|ㄱ পরের স্বরে চলে যায়।|ㄱ links to the next vowel.
+d|A|주말에 뭐 해요?|সাপ্তাহিক ছুটিতে কী করেন?|What do you do on weekends?
+d|B|식당에서 일해요. 하킴 씨는요?|রেস্টুরেন্টে কাজ করি। হাকিম, আপনি?|I work at a restaurant. And you, Hakim?
+d|A|저는 집에서 쉬어요.|আমি বাসায় বিশ্রাম নিই।|I rest at home.
+d|B|좋아요!|দারুণ!|Nice!
+q|সাপ্তাহিক ছুটিতে কে কাজ করে?|Who works on weekends?|B|A|কেউ না / nobody

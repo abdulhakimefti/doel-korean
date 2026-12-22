@@ -1,0 +1,280 @@
+=R1|손님 맞이|কাস্টমারকে স্বাগত|Welcoming customers|hall
+p|어서 오세요!|আসুন, স্বাগতম!|Welcome!
+p|몇 분이세요?|কয়জন আপনারা?|How many people?
+p|이쪽으로 앉으세요.|এদিকে বসুন।|Please sit this way.
+p|편한 자리에 앉으세요.|যেখানে সুবিধা সেখানে বসুন।|Sit wherever you like.
+p|잠시만 기다려 주세요.|একটু অপেক্ষা করুন।|Please wait a moment.
+p|지금 자리가 없어요.|এখন জায়গা নেই।|There are no seats right now.
+p|십 분쯤 기다리셔야 해요.|দশ মিনিটের মতো অপেক্ষা করতে হবে।|You'll have to wait about ten minutes.
+p|아기 의자 드릴까요?|বাচ্চার চেয়ার দেব?|Would you like a high chair?
+d|A|어서 오세요! 몇 분이세요?|আসুন! কয়জন?|Welcome! How many people?
+d|B|네 명이에요. 자리 있어요?|চারজন। জায়গা আছে?|Four. Do you have a table?
+d|A|네, 창가 자리로 앉으세요.|জি, জানালার পাশে বসুন।|Yes, please sit by the window.
+d|B|고마워요.|ধন্যবাদ।|Thanks.
+q|কয়জন এসেছে?|How many people came?|৪ / 4|৩ / 3|৫ / 5
+=R2|메뉴 1|মেনু ১: ভাত ও স্যুপ|Menu 1: rice and stews|hall
+p|김치찌개|কিমচি স্ট্যু (ঝাল)|kimchi stew
+p|된장찌개|সয়াবিন পেস্টের স্ট্যু|soybean paste stew
+p|비빔밥|সবজি মেশানো ভাত|rice with vegetables
+p|불고기|মিষ্টি-নোনতা ভাজা গরুর মাংস|marinated beef
+p|삼겹살|শূকরের পেটের মাংস|pork belly
+p|냉면|ঠান্ডা নুডলস|cold noodles
+p|공깃밥|এক বাটি ভাত|bowl of rice
+p|제일 인기 있는 메뉴예요.|এটা সবচেয়ে জনপ্রিয়।|It's our most popular dish.
+d|A|뭐가 제일 맛있어요?|সবচেয়ে মজার কোনটা?|What's the best dish?
+d|B|불고기가 제일 인기 있어요.|বুলগোগি সবচেয়ে জনপ্রিয়।|Bulgogi is the most popular.
+d|A|그럼 불고기 이 인분 주세요.|তাহলে দুজনের বুলগোগি দিন।|Then two portions of bulgogi, please.
+d|B|네, 공깃밥도 드릴까요?|জি, ভাতও দেব?|Sure. Would you like rice too?
+q|কাস্টমার কী নিল?|What did the customer order?|২ জনের বুলগোগি / bulgogi for 2|২টা বিবিমবাপ / 2 bibimbap|১টা বুলগোগি / bulgogi for 1
+=R3|재료와 맛|উপকরণ ও স্বাদ|Ingredients and taste|hall
+p|이거 매워요?|এটা কি ঝাল?|Is this spicy?
+p|조금 매워요.|একটু ঝাল।|It's a little spicy.
+p|안 맵게 해 드릴게요.|ঝাল ছাড়া করে দেব।|I'll make it not spicy.
+p|돼지고기가 들어가요.|এতে শূকরের মাংস আছে।|It contains pork.
+p|고기를 빼 드릴까요?|মাংস বাদ দেব?|Shall I leave out the meat?
+p|알레르기 있으세요?|অ্যালার্জি আছে?|Do you have any allergies?
+p|새우는 안 들어가요.|এতে চিংড়ি নেই।|It has no shrimp in it.
+p|주방에 물어볼게요.|রান্নাঘরে জিজ্ঞেস করছি।|I'll ask the kitchen.
+d|A|이거 새우 들어가요? 알레르기가 있어요.|এতে চিংড়ি আছে? অ্যালার্জি আছে।|Does this have shrimp? I have an allergy.
+d|B|잠시만요. 주방에 물어볼게요.|এক মিনিট। রান্নাঘরে জিজ্ঞেস করছি।|One moment. I'll ask the kitchen.
+d|B|새우가 들어가요. 빼 드릴까요?|চিংড়ি আছে। বাদ দেব?|It does have shrimp. Shall I leave it out?
+d|A|네, 꼭 빼 주세요.|জি, অবশ্যই বাদ দিন।|Yes, please make sure to leave it out.
+q|কাস্টমারের কীসে অ্যালার্জি?|What is the customer allergic to?|চিংড়ি / shrimp|ডিম / egg|দুধ / milk
+=R4|주문 받기|অর্ডার নেওয়া|Taking orders|hall
+p|주문하시겠어요?|অর্ডার দেবেন?|Are you ready to order?
+p|뭐 드릴까요?|কী দেব?|What can I get you?
+p|주문 확인하겠습니다.|অর্ডারটা মিলিয়ে নিচ্ছি।|Let me confirm your order.
+p|더 필요한 거 있으세요?|আর কিছু লাগবে?|Do you need anything else?
+p|죄송합니다. 그건 다 떨어졌어요.|দুঃখিত। ওটা শেষ।|Sorry, we've run out of that.
+p|금방 준비해 드리겠습니다.|এখনই তৈরি করে দিচ্ছি।|I'll have it ready soon.
+p|3번 테이블 주문이요!|৩ নম্বর টেবিলের অর্ডার!|Order for table 3!
+p|고르시면 불러 주세요.|ঠিক করলে ডাকবেন।|Call me when you've decided.
+d|A|주문하시겠어요?|অর্ডার দেবেন?|Are you ready to order?
+d|B|김치찌개 두 개하고 냉면 하나 주세요.|দুটো কিমচি স্ট্যু আর একটা ঠান্ডা নুডলস দিন।|Two kimchi stews and one cold noodles, please.
+d|A|죄송합니다. 냉면은 다 떨어졌어요.|দুঃখিত। ঠান্ডা নুডলস শেষ।|Sorry, we're out of cold noodles.
+d|B|그럼 비빔밥으로 주세요.|তাহলে বিবিমবাপ দিন।|Then make it bibimbap.
+q|শেষ অর্ডার কী?|What is the final order?|২ কিমচি স্ট্যু + ১ বিবিমবাপ / 2 stews + 1 bibimbap|২ কিমচি স্ট্যু + ১ নুডলস / 2 stews + 1 noodles|১ স্ট্যু + ২ বিবিমবাপ / 1 stew + 2 bibimbap
+=R5|세는 말|খাবার গোনার শব্দ|Counting food and drink|hall
+p|삼 인분|তিনজনের পরিমাণ|three portions
+p|한 그릇|এক বাটি|one bowl
+p|두 병|দুই বোতল|two bottles
+p|세 잔|তিন গ্লাস|three glasses
+p|한 접시|এক প্লেট|one plate
+p|네 명 자리|চারজনের জায়গা|a table for four
+p|콜라 두 병 주세요.|দুই বোতল কোলা দিন।|Two bottles of cola, please.
+p|고기 일 인분 추가요.|আরও একজনের মাংস।|One more portion of meat.
+d|A|여기 불고기 일 인분 추가요. 콜라도 두 병 주세요.|এখানে আরও একজনের বুলগোগি। দুই বোতল কোলাও দিন।|One more portion of bulgogi here. And two colas.
+d|B|불고기 일 인분, 콜라 두 병 맞으세요?|একজনের বুলগোগি, দুই বোতল কোলা, ঠিক?|One portion of bulgogi and two colas, right?
+d|A|네. 아, 콜라는 세 병 주세요.|জি। ও, কোলা তিন বোতল দিন।|Yes. Oh, make it three colas.
+d|B|네, 세 병이요.|আচ্ছা, তিন বোতল।|Okay, three.
+q|শেষে কয় বোতল কোলা?|How many colas in the end?|৩ / 3|২ / 2|১ / 1
+=R6|서빙과 리필|পরিবেশন ও রিফিল|Serving and refills|hall
+p|주문하신 음식 나왔습니다.|আপনার অর্ডার এসে গেছে।|Here is your order.
+p|뜨거우니까 조심하세요.|গরম, সাবধান।|It's hot, so be careful.
+p|맛있게 드세요.|মজা করে খান।|Enjoy your meal.
+p|반찬 더 드릴까요?|আরও সাইড ডিশ দেব?|Would you like more side dishes?
+p|물은 셀프예요.|পানি নিজে নিতে হবে।|Water is self-service.
+p|접시 치워 드릴까요?|প্লেট সরিয়ে দেব?|Shall I clear the plates?
+p|앞접시 드리겠습니다.|ছোট প্লেট দিচ্ছি।|I'll bring you small plates.
+p|숟가락하고 젓가락|চামচ আর চপস্টিক|spoon and chopsticks
+d|A|저기요, 김치 좀 더 주세요.|শুনুন, আরও কিমচি দিন।|Excuse me, more kimchi please.
+d|B|네, 바로 갖다 드릴게요. 물도 드릴까요?|জি, এখনই আনছি। পানিও দেব?|Sure, right away. Would you like water too?
+d|A|네. 그리고 숟가락 하나 더 주세요.|জি। আর একটা চামচ দিন।|Yes. And one more spoon, please.
+d|B|네, 잠시만 기다려 주세요.|আচ্ছা, একটু অপেক্ষা করুন।|Okay, one moment please.
+q|কী কী আনতে হবে?|What should B bring?|কিমচি, পানি, চামচ / kimchi, water, spoon|কিমচি, ভাত / kimchi, rice|পানি, প্লেট / water, plate
+=R7|계산|বিল নেওয়া|Taking payment|hall
+p|계산해 드릴게요.|বিল করে দিচ্ছি।|I'll ring that up.
+p|모두 삼만 이천 원입니다.|মোট ৩২,০০০ ওন।|That's 32,000 won in total.
+p|카드로 하시겠어요?|কার্ডে দেবেন?|Will you pay by card?
+p|현금|নগদ টাকা|cash
+p|따로 계산해 드릴까요?|আলাদা বিল করব?|Shall I split the bill?
+p|거스름돈 여기 있습니다.|এই নিন বাকি টাকা।|Here is your change.
+p|영수증 필요하세요?|রসিদ লাগবে?|Do you need a receipt?
+p|카드가 안 돼요. 다른 카드 있으세요?|কার্ডটা কাজ করছে না। অন্য কার্ড আছে?|The card doesn't work. Do you have another?
+d|A|계산할게요. 얼마예요?|বিল দেব। কত?|I'd like to pay. How much is it?
+d|B|모두 사만 오천 원입니다.|মোট ৪৫,০০০ ওন।|It's 45,000 won in total.
+d|A|카드로 할게요.|কার্ডে দেব।|I'll pay by card.
+d|B|네. 영수증 필요하세요?|জি। রসিদ লাগবে?|Okay. Do you need a receipt?
+q|বিল কত?|How much is the bill?|৪৫,০০০ / 45,000|৫৪,০০০ / 54,000|৪০,৫০০ / 40,500
+=R8|포장과 배달|পার্সেল ও ডেলিভারি|Takeaway and delivery orders|hall
+p|드시고 가세요, 포장이세요?|এখানে খাবেন, না পার্সেল?|For here or to go?
+p|포장해 주세요.|পার্সেল করে দিন।|To go, please.
+p|십오 분 걸려요.|পনেরো মিনিট লাগবে।|It takes 15 minutes.
+p|봉투에 넣어 드릴까요?|ব্যাগে দেব?|Shall I put it in a bag?
+p|젓가락 몇 개 드릴까요?|কয়টা চপস্টিক দেব?|How many chopsticks would you like?
+p|배달 주문 들어왔어요.|ডেলিভারির অর্ডার এসেছে।|A delivery order came in.
+p|기사님, 여기 있습니다.|রাইডার ভাই, এই নিন।|Driver, here you are.
+p|국물 따로 담아 주세요.|ঝোল আলাদা দিন।|Please pack the soup separately.
+d|A|비빔밥 두 개 포장해 주세요.|দুটো বিবিমবাপ পার্সেল দিন।|Two bibimbap to go, please.
+d|B|네, 십오 분쯤 걸려요. 괜찮으세요?|জি, পনেরো মিনিট লাগবে। ঠিক আছে?|Sure, it takes about 15 minutes. Is that okay?
+d|A|네. 젓가락은 필요 없어요.|জি। চপস্টিক লাগবে না।|Yes. I don't need chopsticks.
+d|B|네, 앉아서 기다려 주세요.|আচ্ছা, বসে অপেক্ষা করুন।|Okay, please take a seat and wait.
+q|কী লাগবে না?|What isn't needed?|চপস্টিক / chopsticks|ব্যাগ / a bag|রসিদ / a receipt
+=R9|전화 예약|ফোনে বুকিং|Phone reservations|hall
+p|감사합니다. 한국식당입니다.|ধন্যবাদ, হানগুক রেস্টুরেন্ট থেকে বলছি।|Thank you for calling Hanguk Restaurant.
+p|몇 시로 예약하시겠어요?|কয়টার বুকিং দেবেন?|What time would you like to book?
+p|성함이 어떻게 되세요?|আপনার নাম?|May I have your name?
+p|연락처 부탁드립니다.|ফোন নম্বরটা দিন।|Your phone number, please.
+p|예약됐습니다.|বুকিং হয়ে গেছে।|Your booking is confirmed.
+p|그 시간은 자리가 없습니다.|ঐ সময় জায়গা নেই।|We're full at that time.
+p|일곱 시는 어떠세요?|সাতটা হলে কেমন?|How about seven?
+p|예약을 취소하고 싶어요.|বুকিং বাতিল করতে চাই।|I'd like to cancel my booking.
+d|A|토요일 여섯 시에 다섯 명 예약하고 싶어요.|শনিবার ছয়টায় পাঁচজনের বুকিং দিতে চাই।|I'd like to book for five on Saturday at six.
+d|B|죄송합니다. 여섯 시는 자리가 없습니다. 일곱 시는 어떠세요?|দুঃখিত। ছয়টায় জায়গা নেই। সাতটা কেমন?|Sorry, six is full. How about seven?
+d|A|네, 일곱 시 좋아요. 김민수입니다.|জি, সাতটা ভালো। আমি কিম মিনসু।|Yes, seven is good. I'm Kim Minsu.
+d|B|토요일 일곱 시, 다섯 분, 예약됐습니다.|শনিবার সাতটা, পাঁচজন, বুকিং হয়ে গেছে।|Saturday at seven for five. It's booked.
+q|বুকিং কয়টায় হলো?|What time is the booking?|৭টা / 7:00|৬টা / 6:00|৫টা / 5:00
+=R10|불만 처리|অভিযোগ সামলানো|Handling complaints|hall
+p|죄송합니다. 바로 확인하겠습니다.|দুঃখিত। এখনই দেখছি।|I'm sorry. I'll check right away.
+p|다시 만들어 드리겠습니다.|আবার বানিয়ে দিচ্ছি।|I'll have it remade.
+p|머리카락이 나왔어요.|চুল পাওয়া গেছে।|There's a hair in it.
+p|음식이 너무 늦어요.|খাবার আসতে অনেক দেরি হচ্ছে।|The food is taking too long.
+p|이거 안 시켰어요.|এটা অর্ডার দিইনি।|I didn't order this.
+p|새 걸로 바꿔 드릴게요.|নতুনটা দিয়ে বদলে দিচ্ছি।|I'll change it for a new one.
+p|사장님을 불러 드리겠습니다.|বসকে ডেকে দিচ্ছি।|I'll get the owner for you.
+p|불편을 드려 죄송합니다.|অসুবিধার জন্য দুঃখিত।|I'm sorry for the inconvenience.
+d|A|저기요, 이거 안 시켰어요.|শুনুন, এটা অর্ডার দিইনি।|Excuse me, I didn't order this.
+d|B|죄송합니다. 바로 확인하겠습니다. 뭐 시키셨어요?|দুঃখিত। এখনই দেখছি। কী অর্ডার দিয়েছিলেন?|I'm sorry. I'll check right away. What did you order?
+d|A|된장찌개요. 이십 분 기다렸어요.|সয়াবিন স্ট্যু। বিশ মিনিট অপেক্ষা করেছি।|Soybean stew. I've waited twenty minutes.
+d|B|정말 죄송합니다. 빨리 갖다 드리겠습니다.|সত্যিই দুঃখিত। তাড়াতাড়ি আনছি।|I'm very sorry. I'll bring it quickly.
+q|কাস্টমার কী অর্ডার দিয়েছিল?|What did the customer order?|সয়াবিন স্ট্যু / soybean stew|কিমচি স্ট্যু / kimchi stew|ঠান্ডা নুডলস / cold noodles
+=R11|주방 도구|রান্নাঘরের জিনিস|Kitchen tools|kitchen
+p|칼|ছুরি|knife
+p|도마|কাটার বোর্ড|cutting board
+p|냄비|হাঁড়ি, পাতিল|pot
+p|프라이팬|ফ্রাইপ্যান|frying pan
+p|국자|ডালের চামচ, হাতা|ladle
+p|집게|চিমটা|tongs
+p|행주|মোছার কাপড়|dishcloth
+p|고무장갑|রাবারের গ্লাভস|rubber gloves
+d|A|하킴 씨, 큰 냄비 좀 갖다 주세요.|হাকিম, বড় হাঁড়িটা আনুন।|Hakim, bring me the big pot, please.
+d|B|이거요?|এটা?|This one?
+d|A|아니요, 그 옆에 있는 거요. 그리고 국자도요.|না, তার পাশেরটা। আর হাতাও।|No, the one next to it. And the ladle too.
+d|B|네, 여기 있습니다.|জি, এই নিন।|Yes, here you are.
+q|কী কী আনতে হবে?|What should Hakim bring?|বড় হাঁড়ি ও হাতা / big pot and ladle|ছুরি ও বোর্ড / knife and board|ফ্রাইপ্যান / frying pan
+=R12|야채 재료|সবজি|Vegetables|kitchen
+p|양파|পেঁয়াজ|onion
+p|마늘|রসুন|garlic
+p|파|পেঁয়াজপাতা|green onion
+p|고추|মরিচ|chilli pepper
+p|배추|নাপা বাঁধাকপি|napa cabbage
+p|무|মুলা|radish
+p|감자|আলু|potato
+p|콩나물|সয়াবিনের অঙ্কুর|bean sprouts
+d|A|양파 다섯 개하고 감자 열 개 씻어 주세요.|পাঁচটা পেঁয়াজ আর দশটা আলু ধুয়ে দিন।|Please wash five onions and ten potatoes.
+d|B|네. 마늘도 씻을까요?|জি। রসুনও ধোব?|Yes. Shall I wash the garlic too?
+d|A|마늘은 했어요. 파를 가져오세요.|রসুন হয়ে গেছে। পেঁয়াজপাতা আনুন।|The garlic is done. Bring the green onions.
+d|B|네, 알겠습니다.|জি, বুঝেছি।|Okay, understood.
+q|কয়টা আলু ধুতে হবে?|How many potatoes?|১০ / 10|৫ / 5|১৫ / 15
+=R13|고기와 양념|মাংস ও মসলা|Meat and seasoning|kitchen
+p|소금|লবণ|salt
+p|설탕|চিনি|sugar
+p|간장|সয়া সস|soy sauce
+p|고추장|মরিচের পেস্ট|chilli paste
+p|참기름|তিলের তেল|sesame oil
+p|계란|ডিম|egg
+p|두부|টোফু|tofu
+p|오징어|স্কুইড|squid
+d|A|국이 싱거워요. 소금 좀 넣으세요.|স্যুপে লবণ কম। একটু লবণ দিন।|The soup is bland. Add some salt.
+d|B|얼마나 넣을까요?|কতটা দেব?|How much should I add?
+d|A|한 숟가락만요. 간장은 넣지 마세요.|শুধু এক চামচ। সয়া সস দেবেন না।|Just one spoon. Don't add soy sauce.
+d|B|네, 소금만 한 숟가락이요.|জি, শুধু এক চামচ লবণ।|Okay, just one spoon of salt.
+q|কী দিতে হবে?|What should be added?|১ চামচ লবণ / 1 spoon of salt|সয়া সস / soy sauce|চিনি / sugar
+=R14|자르고 씻기|কাটা ও ধোয়া|Cutting and washing|kitchen
+p|씻으세요.|ধুয়ে ফেলুন।|Wash it.
+p|썰어 주세요.|কেটে দিন।|Please slice it.
+p|얇게 썰어 주세요.|পাতলা করে কাটুন।|Slice it thinly.
+p|껍질을 벗기세요.|খোসা ছাড়ান।|Peel it.
+p|다지다|কুচি করা|to mince
+p|섞으세요.|মেশান।|Mix it.
+p|반으로 자르세요.|মাঝখানে দুই ভাগ করুন।|Cut it in half.
+p|물기를 빼세요.|পানি ঝরিয়ে নিন।|Drain the water.
+d|A|양파 껍질을 벗기고 얇게 썰어 주세요.|পেঁয়াজের খোসা ছাড়িয়ে পাতলা করে কাটুন।|Peel the onions and slice them thinly.
+d|B|이만큼 얇게요?|এতটা পাতলা?|This thin?
+d|A|조금 더 얇게요. 칼 조심하세요.|আরেকটু পাতলা। ছুরি সাবধান।|A bit thinner. Careful with the knife.
+d|B|네, 조심하겠습니다.|জি, সাবধান থাকব।|Yes, I'll be careful.
+q|পেঁয়াজ কীভাবে কাটতে হবে?|How should the onions be cut?|আরও পাতলা / thinner|মোটা / thicker|দুই ভাগে / in half
+=R15|요리 동사|রান্নার ক্রিয়া|Cooking verbs|kitchen
+p|끓이다|ফোটানো, জ্বাল দেওয়া|to boil
+p|볶다|ভাজা (নেড়ে নেড়ে)|to stir-fry
+p|굽다|সেঁকা, গ্রিল করা|to grill
+p|튀기다|ডুবো তেলে ভাজা|to deep-fry
+p|찌다|ভাপে সেদ্ধ করা|to steam
+p|불을 줄이세요.|আঁচ কমান।|Turn down the heat.
+p|뒤집으세요.|উল্টে দিন।|Flip it over.
+p|타요!|পুড়ে যাচ্ছে!|It's burning!
+d|A|고기 타요! 빨리 뒤집으세요!|মাংস পুড়ছে! তাড়াতাড়ি উল্টান!|The meat is burning! Flip it, quick!
+d|B|네! 불도 줄일까요?|জি! আঁচও কমাব?|Yes! Shall I turn down the heat too?
+d|A|네, 약한 불로 하세요.|হ্যাঁ, কম আঁচে করুন।|Yes, put it on low heat.
+d|B|네, 줄였어요.|জি, কমিয়েছি।|Okay, I've turned it down.
+q|কী হচ্ছিল?|What was happening?|মাংস পুড়ছিল / meat was burning|পানি পড়ছিল / water was spilling|গ্যাস শেষ / gas ran out
+=R16|빠른 반말|বসের দ্রুত কথা|Fast informal orders|orders
+p|빨리빨리!|তাড়াতাড়ি!|Hurry, hurry!
+p|이거 좀 갖다 줘.|এটা একটু দিয়ে আয়।|Take this over.
+p|그거 줘.|ওটা দে।|Give me that.
+p|이리 와 봐.|এদিকে আয় তো।|Come here a second.
+p|비켜 봐.|সর তো।|Move aside.
+p|이거 치워.|এটা সরা।|Clear this away.
+p|다 됐어?|হয়ে গেছে?|Is it done?
+p|알았어?|বুঝেছিস?|Got it?
+d|A|하킴아, 이리 와 봐. 이거 3번에 갖다 줘.|হাকিম, এদিকে আয়। এটা ৩ নম্বরে দিয়ে আয়।|Hakim, come here. Take this to number 3.
+d|B|네, 3번 테이블이요?|জি, ৩ নম্বর টেবিল?|Yes, table 3?
+d|A|응, 빨리. 그리고 5번 좀 치워.|হ্যাঁ, তাড়াতাড়ি। আর ৫ নম্বর পরিষ্কার কর।|Yeah, quick. And clear number 5.
+d|B|네, 알겠습니다!|জি, বুঝেছি!|Yes, understood!
+q|৫ নম্বর টেবিলে কী করতে হবে?|What about table 5?|পরিষ্কার / clear it|খাবার দেওয়া / serve food|অর্ডার নেওয়া / take the order
+=R17|설거지와 청소|বাসন ধোয়া ও পরিষ্কার|Dishes and cleaning|kitchen
+p|설거지 좀 해 주세요.|বাসনগুলো ধুয়ে দিন।|Please wash the dishes.
+p|그릇을 닦으세요.|বাটি মুছুন।|Wipe the bowls.
+p|바닥을 닦으세요.|মেঝে মুছুন।|Mop the floor.
+p|쓰레기를 버리세요.|ময়লা ফেলে আসুন।|Take out the rubbish.
+p|음식물 쓰레기|খাবারের বর্জ্য|food waste
+p|분리수거|ময়লা আলাদা করে ফেলা|sorting recycling
+p|세제|সাবান, ডিটারজেন্ট|detergent
+p|테이블을 닦아 주세요.|টেবিল মুছে দিন।|Please wipe the table.
+d|A|설거지 끝났어요?|বাসন ধোয়া শেষ?|Are the dishes done?
+d|B|네, 다 했습니다. 다음은 뭐 할까요?|জি, শেষ। এরপর কী করব?|Yes, all done. What's next?
+d|A|음식물 쓰레기를 버리고 바닥을 닦으세요.|খাবারের বর্জ্য ফেলে মেঝে মুছুন।|Take out the food waste and mop the floor.
+d|B|네. 음식물 쓰레기는 어디에 버려요?|জি। খাবারের বর্জ্য কোথায় ফেলব?|Yes. Where does food waste go?
+q|এরপর কী করতে হবে?|What comes next?|বর্জ্য ফেলা ও মেঝে মোছা / waste, then floor|বাসন ধোয়া / dishes|টেবিল মোছা / wipe tables
+=R18|위생|পরিচ্ছন্নতা|Hygiene|safety
+p|손을 씻으세요.|হাত ধুয়ে নিন।|Wash your hands.
+p|장갑을 끼세요.|গ্লাভস পরুন।|Put on gloves.
+p|모자를 쓰세요.|টুপি পরুন।|Wear a cap.
+p|앞치마|অ্যাপ্রন|apron
+p|유통기한을 확인하세요.|মেয়াদের তারিখ দেখুন।|Check the expiry date.
+p|이거 상했어요.|এটা নষ্ট হয়ে গেছে।|This has gone bad.
+p|냉장고에 넣으세요.|ফ্রিজে রাখুন।|Put it in the fridge.
+p|보건증 있어요?|স্বাস্থ্য সনদ আছে?|Do you have a health certificate?
+d|A|보건증 있어요?|স্বাস্থ্য সনদ আছে?|Do you have a health certificate?
+d|B|네, 지난주에 받았어요. 여기 있습니다.|জি, গত সপ্তাহে পেয়েছি। এই নিন।|Yes, I got it last week. Here it is.
+d|A|좋아요. 앞치마하고 모자를 쓰고 손을 씻으세요.|ভালো। অ্যাপ্রন ও টুপি পরে হাত ধুয়ে নিন।|Good. Put on an apron and cap, and wash your hands.
+d|B|네, 바로 하겠습니다.|জি, এখনই করছি।|Yes, right away.
+q|B কবে সনদ পেয়েছে?|When did B get the certificate?|গত সপ্তাহে / last week|গতকাল / yesterday|গত মাসে / last month
+=R19|오픈과 마감|খোলা ও বন্ধ করা|Opening and closing|kitchen
+p|문 열 시간이에요.|খোলার সময় হয়েছে।|It's opening time.
+p|재료가 들어왔어요.|উপকরণ এসে গেছে।|The ingredients have arrived.
+p|의자를 올리세요.|চেয়ার উপরে তুলুন।|Put the chairs up.
+p|가스를 잠갔어요?|গ্যাস বন্ধ করেছেন?|Did you turn off the gas?
+p|불을 끄고 나가세요.|লাইট নিভিয়ে বের হন।|Turn off the lights when you leave.
+p|주문 마감됐습니다.|অর্ডার নেওয়া বন্ধ।|The kitchen is closed for orders.
+p|재고를 확인해 주세요.|স্টক মিলিয়ে দেখুন।|Please check the stock.
+p|문을 잠그세요.|দরজায় তালা দিন।|Lock the door.
+d|A|마감합시다. 가스 잠갔어요?|বন্ধ করি। গ্যাস বন্ধ করেছেন?|Let's close up. Did you turn off the gas?
+d|B|네, 잠갔어요. 의자도 올렸어요.|জি, করেছি। চেয়ারও তুলেছি।|Yes, I did. I put the chairs up too.
+d|A|잘했어요. 불 끄고 문 잠그세요.|ভালো। লাইট নিভিয়ে তালা দিন।|Well done. Turn off the lights and lock the door.
+d|B|네. 수고하셨습니다!|জি। আজ অনেক কষ্ট করেছেন!|Okay. Good work today!
+q|এখনো কী বাকি?|What is still left to do?|লাইট ও তালা / lights and lock|গ্যাস / gas|চেয়ার / chairs
+=R20|응급 상황|জরুরি অবস্থা|Emergencies|safety
+p|도와주세요!|বাঁচান, সাহায্য করুন!|Help!
+p|손님이 쓰러졌어요.|কাস্টমার অজ্ঞান হয়ে পড়ে গেছে।|A customer has collapsed.
+p|구급차를 불러 주세요.|অ্যাম্বুলেন্স ডাকুন।|Please call an ambulance.
+p|불이 났어요.|আগুন লেগেছে।|There's a fire.
+p|소화기 어디 있어요?|আগুন নেভানোর যন্ত্র কোথায়?|Where is the fire extinguisher?
+p|가스 냄새가 나요.|গ্যাসের গন্ধ আসছে।|I smell gas.
+p|밖으로 나가세요!|বাইরে যান!|Go outside!
+p|주소는 여기예요.|ঠিকানা এটা।|The address is here.
+d|A|가스 냄새가 나요!|গ্যাসের গন্ধ আসছে!|I smell gas!
+d|B|창문 열고 밖으로 나가세요. 불 켜지 마세요!|জানালা খুলে বাইরে যান। আগুন বা লাইট জ্বালাবেন না!|Open the window and go outside. Don't switch anything on!
+d|A|119에 전화할까요?|১১৯-এ ফোন করব?|Shall I call 119?
+d|B|네, 빨리 전화하세요.|হ্যাঁ, তাড়াতাড়ি করুন।|Yes, call right now.
+q|কী করা যাবে না?|What must you not do?|লাইট বা আগুন জ্বালানো / switch anything on|জানালা খোলা / open windows|বাইরে যাওয়া / go outside

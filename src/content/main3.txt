@@ -1,0 +1,200 @@
+=21|하고 싶어요|কী করতে চাই|What I want
+w|원하다|চাওয়া|to want|무엇을 원하세요?|কী চান?|What would you like?
+w|취직하다|চাকরি পাওয়া|to get a job|한국에서 취직하고 싶어요.|কোরিয়ায় চাকরি পেতে চাই।|I want to get a job in Korea.
+w|여행하다|ভ্রমণ করা|to travel|부산을 여행하고 싶어요.|বুসান ঘুরতে চাই।|I want to travel to Busan.
+w|돈을 벌다|টাকা আয় করা|to earn money|돈을 많이 벌고 싶어요.|অনেক টাকা আয় করতে চাই।|I want to earn a lot of money.
+w|모으다|জমানো|to save up, collect|돈을 모아요.|টাকা জমাই।|I save money.
+w|꿈|স্বপ্ন|dream|제 꿈은 요리사예요.|আমার স্বপ্ন শেফ হওয়া।|My dream is to be a chef.
+w|잘하다|ভালো পারা|to be good at|한국어를 잘하고 싶어요.|কোরিয়ান ভালো বলতে চাই।|I want to be good at Korean.
+w|연습하다|অনুশীলন করা|to practise|매일 연습해요.|প্রতিদিন অনুশীলন করি।|I practise every day.
+w|시험|পরীক্ষা|exam|토픽 시험을 봐요.|টপিক পরীক্ষা দিই।|I take the TOPIK exam.
+w|열심히|মন দিয়ে, পরিশ্রম করে|hard, diligently|열심히 일하겠습니다.|মন দিয়ে কাজ করব।|I will work hard.
+g|-고 싶어요|"করতে চাই"। -다 বাদ দিয়ে 고 싶어요 জুড়ে দাও। কোনো নিয়ম বদলায় না।|Means "want to". Drop -다 and add 고 싶어요. Nothing else changes.
+x|한국 식당에서 일하고 싶어요.|কোরিয়ান রেস্টুরেন্টে কাজ করতে চাই।|I want to work at a Korean restaurant.
+x|집에 가고 싶어요.|বাসায় যেতে চাই।|I want to go home.
+s|싶어요|시퍼요|ㅍ পরের স্বরে চলে যায়।|ㅍ links to the next vowel.
+d|A|한국에서 뭐 하고 싶어요?|কোরিয়ায় কী করতে চান?|What do you want to do in Korea?
+d|B|한국어를 배우고 취직하고 싶어요.|কোরিয়ান শিখে চাকরি পেতে চাই।|I want to learn Korean and get a job.
+d|A|어디에서 일하고 싶어요?|কোথায় কাজ করতে চান?|Where do you want to work?
+d|B|식당에서 일하고 싶어요.|রেস্টুরেন্টে কাজ করতে চাই।|I want to work at a restaurant.
+q|B কোথায় কাজ করতে চায়?|Where does B want to work?|রেস্টুরেন্টে / a restaurant|ব্যাংকে / a bank|স্কুলে / a school
+=22|가족|পরিবার|Family
+w|가족|পরিবার|family|가족이 보고 싶어요.|পরিবারের কথা মনে পড়ে।|I miss my family.
+w|부모님|বাবা-মা|parents|부모님은 방글라데시에 계세요.|বাবা-মা বাংলাদেশে আছেন।|My parents are in Bangladesh.
+w|아버지|বাবা|father|아버지는 일하세요.|বাবা কাজ করেন।|My father works.
+w|어머니|মা|mother|어머니가 요리하세요.|মা রান্না করেন।|My mother cooks.
+w|형|বড় ভাই (ছেলেরা বলে)|older brother (said by men)|형이 한 명 있어요.|একজন বড় ভাই আছে।|I have one older brother.
+w|누나|বড় বোন (ছেলেরা বলে)|older sister (said by men)|누나는 의사예요.|বড় বোন ডাক্তার।|My older sister is a doctor.
+w|동생|ছোট ভাই বা বোন|younger sibling|동생이 두 명 있어요.|দুজন ছোট ভাইবোন আছে।|I have two younger siblings.
+w|아이|বাচ্চা|child|아이가 있어요?|বাচ্চা আছে?|Do you have children?
+w|결혼하다|বিয়ে করা|to marry|저는 결혼했어요.|আমি বিবাহিত।|I am married.
+w|살다|থাকা, বাস করা|to live|서울에 살아요.|সিউলে থাকি।|I live in Seoul.
+g|-(으)시-|বড়দের সম্মান দেখাতে ক্রিয়ায় 시 জুড়তে হয়: 일해요 → 일하세요। বাংলার "করে / করেন"-এর পার্থক্যের মতো। 있어요 হয় 계세요।|Add 시 to show respect for older people: 일해요 → 일하세요. It works like করে / করেন in Bangla. For people, 있어요 becomes 계세요.
+x|어머니는 집에 계세요.|মা বাসায় আছেন।|My mother is at home.
+x|사장님이 오세요.|বস আসছেন।|The boss is coming.
+s|부모님은|부모니믄|ㅁ পরের স্বরে চলে যায়।|ㅁ links to the next vowel.
+d|A|가족이 몇 명이에요?|পরিবারে কয়জন?|How many people are in your family?
+d|B|다섯 명이에요. 부모님, 누나, 동생, 저예요.|পাঁচজন। বাবা-মা, বড় বোন, ছোট ভাই আর আমি।|Five. My parents, older sister, younger sibling and me.
+d|A|부모님은 어디 계세요?|বাবা-মা কোথায় আছেন?|Where are your parents?
+d|B|방글라데시에 계세요.|বাংলাদেশে আছেন।|They are in Bangladesh.
+q|B-র পরিবারে কয়জন?|How many in B's family?|৫ / 5|৪ / 4|৬ / 6
+=23|날씨|আবহাওয়া|Weather
+w|날씨|আবহাওয়া|weather|오늘 날씨가 어때요?|আজ আবহাওয়া কেমন?|How is the weather today?
+w|덥다|গরম লাগা|to be hot (weather)|여름은 더워요.|গ্রীষ্মে গরম।|Summer is hot.
+w|춥다|ঠান্ডা লাগা|to be cold (weather)|겨울은 아주 추워요.|শীতে খুব ঠান্ডা।|Winter is very cold.
+w|비|বৃষ্টি|rain|비가 와요.|বৃষ্টি হচ্ছে।|It's raining.
+w|눈|তুষার, চোখ|snow, eye|눈이 많이 와요.|অনেক তুষার পড়ছে।|It's snowing a lot.
+w|바람|বাতাস|wind|바람이 불어요.|বাতাস বইছে।|The wind is blowing.
+w|여름|গ্রীষ্ম|summer|여름에 냉면이 맛있어요.|গরমে ঠান্ডা নুডলস মজা।|Cold noodles are good in summer.
+w|겨울|শীতকাল|winter|한국 겨울은 길어요.|কোরিয়ার শীত লম্বা।|Korean winters are long.
+w|따뜻하다|উষ্ণ হওয়া|to be warm|방이 따뜻해요.|ঘরটা উষ্ণ।|The room is warm.
+w|우산을 쓰다|ছাতা ব্যবহার করা|to use an umbrella|비가 와서 우산을 써요.|বৃষ্টি তাই ছাতা নিয়েছি।|It's raining, so I'm using an umbrella.
+g|-고|দুটো কথা জুড়তে "আর / এবং"। ক্রিয়ার মূলের সাথে 고: 춥고 바람이 불어요।|Joins two statements with "and". Add 고 to the verb stem.
+x|춥고 바람이 불어요.|ঠান্ডা আর বাতাস বইছে।|It's cold and windy.
+x|방이 크고 깨끗해요.|ঘরটা বড় আর পরিষ্কার।|The room is big and clean.
+s|날씨가 좋네요|날씨가 존네요|ㅎ-এর পরে ㄴ এলে ㄴ-এর মতো শোনায়।|ㅎ sounds like ㄴ before ㄴ.
+d|A|오늘 날씨가 어때요?|আজ আবহাওয়া কেমন?|How is the weather today?
+d|B|춥고 눈이 와요.|ঠান্ডা আর তুষার পড়ছে।|It's cold and snowing.
+d|A|그럼 손님이 적어요?|তাহলে কাস্টমার কম?|Then are there fewer customers?
+d|B|아니요, 오늘도 많아요.|না, আজও অনেক।|No, there are many today too.
+q|আজ আবহাওয়া কেমন?|What is the weather like?|ঠান্ডা, তুষার / cold and snowing|গরম / hot|বৃষ্টি / raining
+=24|몸과 건강|শরীর ও স্বাস্থ্য|Body and health
+w|머리|মাথা, চুল|head, hair|머리가 아파요.|মাথা ব্যথা করছে।|I have a headache.
+w|배|পেট|stomach|배가 고파요.|ক্ষুধা লেগেছে।|I'm hungry.
+w|손|হাত|hand|손을 씻으세요.|হাত ধুয়ে নিন।|Please wash your hands.
+w|발|পা (পাতা)|foot|발이 아파요.|পা ব্যথা করছে।|My foot hurts.
+w|허리|কোমর|lower back|허리를 다쳤어요.|কোমরে আঘাত পেয়েছি।|I hurt my back.
+w|아프다|ব্যথা করা, অসুস্থ হওয়া|to hurt, be sick|오늘 좀 아파요.|আজ একটু অসুস্থ।|I'm a bit sick today.
+w|감기|সর্দি-কাশি|a cold|감기에 걸렸어요.|ঠান্ডা লেগেছে।|I caught a cold.
+w|열|জ্বর|fever|열이 있어요.|জ্বর আছে।|I have a fever.
+w|약|ওষুধ|medicine|약을 먹었어요.|ওষুধ খেয়েছি।|I took medicine.
+w|다치다|আঘাত পাওয়া|to get hurt|손을 다쳤어요.|হাতে আঘাত পেয়েছি।|I hurt my hand.
+g|-아서 / -어서|কারণ বোঝায়: "তাই / এজন্য"। আগে কারণ, পরে ফল। এর পরে নির্দেশ (-세요) দেওয়া যায় না।|Gives a reason: "because, so". The reason comes first. Don't follow it with an instruction (-세요).
+x|머리가 아파서 약을 먹었어요.|মাথা ব্যথা, তাই ওষুধ খেয়েছি।|I had a headache, so I took medicine.
+x|아파서 못 가요.|অসুস্থ, তাই যেতে পারছি না।|I'm sick, so I can't go.
+s|못 가요|몯 까요|못-এর পরে ㄱ জোরে ㄲ শোনায়।|After 못, ㄱ sounds tense, like ㄲ.
+d|A|얼굴이 안 좋아요. 어디 아파요?|চেহারা ভালো না। কোথাও ব্যথা?|You don't look well. Are you sick?
+d|B|네, 열이 있고 머리가 아파요.|জি, জ্বর আর মাথা ব্যথা।|Yes, I have a fever and a headache.
+d|A|그럼 집에 가서 쉬세요.|তাহলে বাসায় গিয়ে বিশ্রাম নিন।|Then go home and rest.
+d|B|감사합니다. 병원에 갈게요.|ধন্যবাদ। হাসপাতালে যাব।|Thank you. I'll go to the hospital.
+q|B-র কী হয়েছে?|What is wrong with B?|জ্বর ও মাথা ব্যথা / fever and headache|কোমর ব্যথা / back pain|হাত কেটেছে / cut hand
+=25|해야 해요|করতেই হবে|Have to
+w|신청하다|আবেদন করা|to apply|비자를 신청해야 해요.|ভিসার আবেদন করতে হবে।|I have to apply for a visa.
+w|준비하다|প্রস্তুত করা|to prepare|재료를 준비해야 해요.|উপকরণ তৈরি রাখতে হবে।|I have to prepare the ingredients.
+w|서류|কাগজপত্র|documents|서류가 필요해요.|কাগজপত্র লাগবে।|I need documents.
+w|필요하다|দরকার হওয়া|to be needed|여권이 필요해요.|পাসপোর্ট দরকার।|I need a passport.
+w|여권|পাসপোর্ট|passport|여권을 가져오세요.|পাসপোর্ট আনুন।|Please bring your passport.
+w|외국인등록증|বিদেশি নিবন্ধন কার্ড (ARC)|alien registration card|외국인등록증 있어요?|ARC কার্ড আছে?|Do you have your registration card?
+w|내다|জমা দেওয়া|to submit, to pay|서류를 내야 해요.|কাগজ জমা দিতে হবে।|I have to submit the documents.
+w|기다리다|অপেক্ষা করা|to wait|조금 기다려 주세요.|একটু অপেক্ষা করুন।|Please wait a little.
+w|꼭|অবশ্যই|definitely|손을 꼭 씻어야 해요.|অবশ্যই হাত ধুতে হবে।|You must wash your hands.
+w|허가|অনুমতি|permission|일하기 전에 허가를 받아야 해요.|কাজের আগে অনুমতি নিতে হবে।|You must get permission before working.
+g|-아야 / 어야 해요|"করতে হবে"। 가다 → 가야 해요, 먹다 → 먹어야 해요, 하다 → 해야 해요।|Means "have to". 가다 → 가야 해요, 먹다 → 먹어야 해요, 하다 → 해야 해요.
+x|내일 일찍 와야 해요.|কাল তাড়াতাড়ি আসতে হবে।|I have to come early tomorrow.
+x|서류를 준비해야 해요.|কাগজপত্র তৈরি করতে হবে।|I have to prepare documents.
+s|꼭 씻어야|꼭 씨서야|ㅅ পরের স্বরে চলে যায়।|ㅅ links to the next vowel.
+d|A|아르바이트를 하고 싶어요. 뭐가 필요해요?|পার্টটাইম কাজ করতে চাই। কী লাগবে?|I want a part-time job. What do I need?
+d|B|먼저 학교에서 확인을 받아야 해요.|আগে বিশ্ববিদ্যালয় থেকে নিশ্চিতকরণ নিতে হবে।|First you have to get confirmation from your school.
+d|A|그다음에는요?|তারপর?|And after that?
+d|B|출입국에서 허가를 받아야 해요.|ইমিগ্রেশন থেকে অনুমতি নিতে হবে।|You have to get permission from immigration.
+q|প্রথমে কোথায় যেতে হবে?|Where do you go first?|বিশ্ববিদ্যালয়ে / school|ইমিগ্রেশনে / immigration|রেস্টুরেন্টে / the restaurant
+=26|할 수 있어요|আমি পারি|What I can do
+w|요리하다|রান্না করা|to cook|저는 요리할 수 있어요.|আমি রান্না করতে পারি।|I can cook.
+w|운전하다|গাড়ি চালানো|to drive|운전할 수 있어요?|গাড়ি চালাতে পারেন?|Can you drive?
+w|청소하다|পরিষ্কার করা|to clean|매일 청소해요.|প্রতিদিন পরিষ্কার করি।|I clean every day.
+w|설거지하다|থালাবাসন ধোয়া|to wash dishes|설거지할 수 있어요.|বাসন ধুতে পারি।|I can wash dishes.
+w|돕다|সাহায্য করা|to help|제가 도울게요.|আমি সাহায্য করছি।|I'll help.
+w|이해하다|বোঝা|to understand|조금 이해할 수 있어요.|একটু বুঝতে পারি।|I can understand a little.
+w|조금|একটু, অল্প|a little|한국어를 조금 해요.|একটু কোরিয়ান পারি।|I speak a little Korean.
+w|빨리|তাড়াতাড়ি|quickly|빨리 배울 수 있어요.|তাড়াতাড়ি শিখতে পারি।|I can learn quickly.
+w|혼자서|একা একা|by oneself|혼자서 할 수 있어요.|একাই করতে পারি।|I can do it by myself.
+w|못하다|না পারা|can't do|수영을 못해요.|সাঁতার পারি না।|I can't swim.
+g|-(으)ㄹ 수 있어요 / 없어요|"করতে পারি / পারি না"। 받침 না থাকলে ㄹ, থাকলে 을: 할 수 있어요, 먹을 수 있어요।|Means "can / can't". Add ㄹ after a vowel and 을 after a consonant.
+x|주말에 일할 수 있어요.|সাপ্তাহিক ছুটিতে কাজ করতে পারব।|I can work on weekends.
+x|오늘은 갈 수 없어요.|আজ যেতে পারব না।|I can't go today.
+s|할 수 있어요|할 쑤 이써요|ㄹ-এর পরে 수 জোরে 쑤 শোনায়।|After ㄹ, 수 sounds tense, like 쑤.
+d|A|요리할 수 있어요?|রান্না পারেন?|Can you cook?
+d|B|조금 할 수 있어요. 설거지도 할 수 있어요.|একটু পারি। বাসনও ধুতে পারি।|A little. I can wash dishes too.
+d|A|한국어 메뉴를 읽을 수 있어요?|কোরিয়ান মেনু পড়তে পারেন?|Can you read a Korean menu?
+d|B|네, 읽을 수 있어요.|জি, পড়তে পারি।|Yes, I can.
+q|B কী কী পারে?|What can B do?|একটু রান্না, বাসন ধোয়া / cook a little, wash dishes|গাড়ি চালানো / drive|শুধু মেনু পড়া / only read menus
+=27|부탁하기|অনুরোধ করা|Making requests
+w|빌리다|ধার নেওয়া|to borrow|펜 좀 빌려주세요.|কলমটা একটু ধার দিন।|Please lend me a pen.
+w|보여 주다|দেখানো|to show|메뉴를 보여 주세요.|মেনুটা দেখান।|Please show me the menu.
+w|가르치다|শেখানো|to teach|한 번만 가르쳐 주세요.|একবার শিখিয়ে দিন।|Please show me how just once.
+w|열다|খোলা|to open|창문을 열어 주세요.|জানালাটা খুলুন।|Please open the window.
+w|닫다|বন্ধ করা|to close|문을 닫아 주세요.|দরজা বন্ধ করুন।|Please close the door.
+w|켜다|চালু করা|to turn on|불을 켜 주세요.|লাইট জ্বালান।|Please turn on the light.
+w|끄다|বন্ধ করা (যন্ত্র)|to turn off|가스를 꺼 주세요.|গ্যাস বন্ধ করুন।|Please turn off the gas.
+w|바꾸다|বদলানো|to change|시간을 바꿔 주세요.|সময়টা বদলে দিন।|Please change the time.
+w|가져오다|নিয়ে আসা|to bring|접시를 가져와 주세요.|প্লেট নিয়ে আসুন।|Please bring a plate.
+w|부탁하다|অনুরোধ করা|to ask a favour|잘 부탁드립니다.|আপনার সহযোগিতা চাই।|I look forward to working with you.
+g|-아/어 줄 수 있어요?|আরও নরম অনুরোধ: "করে দিতে পারবেন?" সহকর্মীকে বলার জন্য ভালো।|A softer request: "could you do it for me?" Good for co-workers.
+x|좀 도와줄 수 있어요?|একটু সাহায্য করতে পারবেন?|Could you help me a little?
+x|시간을 바꿔 줄 수 있어요?|সময়টা বদলে দিতে পারবেন?|Could you change the time?
+s|닫아|다다|ㄷ পরের স্বরে চলে যায়।|ㄷ links to the next vowel.
+d|A|이거 어떻게 해요? 가르쳐 주세요.|এটা কীভাবে করে? শিখিয়ে দিন।|How do I do this? Please show me.
+d|B|먼저 불을 켜세요. 그리고 물을 넣으세요.|আগে আগুন জ্বালান। তারপর পানি দিন।|First turn on the heat. Then add water.
+d|A|이렇게요?|এভাবে?|Like this?
+d|B|네, 잘했어요.|জি, ভালো হয়েছে।|Yes, well done.
+q|প্রথমে কী করতে হবে?|What comes first?|আগুন জ্বালানো / turn on the heat|পানি দেওয়া / add water|বাসন ধোয়া / wash dishes
+=28|하지 마세요|করবেন না|Don't do that
+w|조심하다|সাবধান হওয়া|to be careful|칼을 조심하세요.|ছুরি সাবধান।|Be careful with the knife.
+w|위험하다|বিপজ্জনক হওয়া|to be dangerous|거기는 위험해요.|ওখানে বিপদ।|It's dangerous there.
+w|만지다|ছোঁয়া, ধরা|to touch|만지지 마세요.|ধরবেন না।|Don't touch it.
+w|들어가다|ভেতরে যাওয়া|to go in|들어가지 마세요.|ভেতরে যাবেন না।|Don't go in.
+w|뛰다|দৌড়ানো|to run|주방에서 뛰지 마세요.|রান্নাঘরে দৌড়াবেন না।|Don't run in the kitchen.
+w|담배|সিগারেট|cigarette|여기서 담배를 피우지 마세요.|এখানে সিগারেট খাবেন না।|Don't smoke here.
+w|버리다|ফেলা|to throw away|쓰레기를 버려요.|ময়লা ফেলি।|I throw away the rubbish.
+w|늦다|দেরি হওয়া|to be late|늦지 마세요.|দেরি করবেন না।|Don't be late.
+w|걱정하다|চিন্তা করা|to worry|걱정하지 마세요.|চিন্তা করবেন না।|Don't worry.
+w|금지|নিষেধ|prohibited|사진 촬영 금지예요.|ছবি তোলা নিষেধ।|Taking photos is prohibited.
+g|-지 마세요|"করবেন না"। -다 বাদ দিয়ে 지 마세요। নিরাপত্তার জন্য এটা শুনলেই থেমে যাও।|Means "please don't". Drop -다 and add 지 마세요. When you hear it at work, stop at once.
+x|뜨거워요. 만지지 마세요.|গরম। ধরবেন না।|It's hot. Don't touch it.
+x|내일은 늦지 마세요.|কাল দেরি করবেন না।|Don't be late tomorrow.
+s|늦지|늗찌|ㅈ-এর পরে ㅈ জোরে ㅉ শোনায়।|The second ㅈ sounds tense, like ㅉ.
+d|A|잠깐! 만지지 마세요!|থামুন! ধরবেন না!|Wait! Don't touch it!
+d|B|왜요?|কেন?|Why?
+d|A|냄비가 아주 뜨거워요. 위험해요.|হাঁড়ি খুব গরম। বিপদ।|The pot is very hot. It's dangerous.
+d|B|아, 고맙습니다. 조심할게요.|ও, ধন্যবাদ। সাবধান থাকব।|Oh, thank you. I'll be careful.
+q|কেন ধরা যাবে না?|Why not touch it?|খুব গরম / very hot|ভাঙা / broken|নোংরা / dirty
+=29|계획|পরিকল্পনা|Plans
+w|계획|পরিকল্পনা|plan|주말 계획이 있어요?|ছুটির দিনের পরিকল্পনা আছে?|Do you have weekend plans?
+w|다음 주|আগামী সপ্তাহ|next week|다음 주에 시작할 거예요.|আগামী সপ্তাহে শুরু করব।|I'll start next week.
+w|다음 달|আগামী মাস|next month|다음 달에 시험이 있어요.|আগামী মাসে পরীক্ষা।|There's an exam next month.
+w|방학|বিশ্ববিদ্যালয়ের ছুটি|school vacation|방학에 일할 거예요.|ছুটিতে কাজ করব।|I'll work during the vacation.
+w|졸업하다|পাস করে বের হওয়া|to graduate|내년에 졸업할 거예요.|আগামী বছর পাস করব।|I'll graduate next year.
+w|찾다|খোঁজা|to look for|일을 찾고 있어요.|কাজ খুঁজছি।|I'm looking for work.
+w|이사하다|বাসা বদলানো|to move house|다음 달에 이사할 거예요.|আগামী মাসে বাসা বদলাব।|I'll move next month.
+w|계속|চালিয়ে যাওয়া, একটানা|continuously|계속 공부할 거예요.|পড়া চালিয়ে যাব।|I'll keep studying.
+w|아마|সম্ভবত|probably|아마 늦을 거예요.|সম্ভবত দেরি হবে।|I'll probably be late.
+w|나중에|পরে|later|나중에 전화할게요.|পরে ফোন করব।|I'll call later.
+g|-(으)ㄹ 거예요 / -(으)ㄹ게요|거예요 = পরিকল্পনা "করব"। 게요 = সামনের মানুষকে কথা দেওয়া "করছি / করে দেব"। বসকে কথা দিলে 게요।|거예요 states a plan. 게요 is a promise to the person you're talking to, so use it with your boss.
+x|방학에 일할 거예요.|ছুটিতে কাজ করব।|I'm going to work during the vacation.
+x|제가 할게요.|আমি করছি।|I'll do it.
+s|할게요|할께요|লেখা হয় 게, কিন্তু জোরে 께 শোনায়।|Written 게 but pronounced tense, like 께.
+d|A|방학에 뭐 할 거예요?|ছুটিতে কী করবেন?|What will you do during the vacation?
+d|B|식당에서 일할 거예요. 돈을 모을 거예요.|রেস্টুরেন্টে কাজ করব। টাকা জমাব।|I'll work at a restaurant and save money.
+d|A|언제부터 일할 거예요?|কবে থেকে কাজ করবেন?|When will you start?
+d|B|다음 주 월요일부터요.|আগামী সপ্তাহের সোমবার থেকে।|From next Monday.
+q|কবে থেকে শুরু?|When does it start?|আগামী সোমবার / next Monday|আগামী মাসে / next month|আজ / today
+=30|전화|ফোনে কথা|On the phone
+w|여보세요|হ্যালো (ফোনে)|hello (on the phone)|여보세요? 하킴입니다.|হ্যালো? হাকিম বলছি।|Hello? This is Hakim.
+w|전화를 받다|ফোন ধরা|to answer the phone|전화를 받아 주세요.|ফোনটা ধরুন।|Please answer the phone.
+w|문자|এসএমএস, মেসেজ|text message|문자를 보냈어요.|মেসেজ পাঠিয়েছি।|I sent a text.
+w|보내다|পাঠানো|to send|주소를 보내 주세요.|ঠিকানাটা পাঠান।|Please send the address.
+w|주소|ঠিকানা|address|주소가 어떻게 되세요?|ঠিকানা কী?|What is your address?
+w|통화|ফোনে কথা বলা|phone call|지금 통화 괜찮으세요?|এখন কথা বলা যাবে?|Is now a good time to talk?
+w|잘못|ভুল|wrongly, fault|전화 잘못 거셨어요.|ভুল নম্বরে ফোন করেছেন।|You have the wrong number.
+w|들리다|শোনা যাওয়া|to be heard|잘 안 들려요.|ভালো শোনা যাচ্ছে না।|I can't hear you well.
+w|언제|কবে, কখন|when|언제 갈까요?|কখন যাব?|When shall I go?
+w|도착하다|পৌঁছানো|to arrive|십 분 후에 도착해요.|দশ মিনিট পরে পৌঁছাব।|I'll arrive in ten minutes.
+g|-(으)ㄹ까요?|"করব কি? / চলুন করি?" অনুমতি বা প্রস্তাবের প্রশ্ন।|Means "shall I?" or "shall we?". Use it to offer or suggest.
+x|몇 시에 갈까요?|কয়টায় যাব?|What time shall I go?
+x|제가 도와 드릴까요?|আমি সাহায্য করব?|Shall I help you?
+s|몇 시에|멷 씨에|몇-এর পরে 시 জোরে 씨 শোনায়।|After 몇, 시 sounds tense, like 씨.
+d|A|여보세요? 하킴입니다. 지금 통화 괜찮으세요?|হ্যালো? হাকিম বলছি। এখন কথা বলা যাবে?|Hello? This is Hakim. Is now a good time?
+d|B|네, 말씀하세요.|জি, বলুন।|Yes, go ahead.
+d|A|내일 몇 시에 갈까요?|কাল কয়টায় যাব?|What time shall I come tomorrow?
+d|B|세 시까지 오세요. 주소를 문자로 보낼게요.|তিনটার মধ্যে আসুন। ঠিকানা মেসেজে পাঠাচ্ছি।|Come by three. I'll text you the address.
+q|ঠিকানা কীভাবে পাবে?|How will A get the address?|মেসেজে / by text|ফোনে / by phone|ইমেইলে / by email

@@ -1,0 +1,210 @@
+=J1|구인 광고|চাকরির বিজ্ঞাপন|Job ads|find
+p|직원 구함|কর্মী চাই|staff wanted
+p|아르바이트 구해요.|পার্টটাইম কাজ খুঁজছি।|I'm looking for a part-time job.
+p|경력 무관|অভিজ্ঞতা লাগবে না|no experience needed
+p|초보 가능|নতুনরাও পারবে|beginners welcome
+p|시급|ঘণ্টাপ্রতি বেতন|hourly pay
+p|주말 근무|সাপ্তাহিক ছুটির দিনে কাজ|weekend work
+p|외국인도 할 수 있어요?|বিদেশিরাও করতে পারে?|Can foreigners apply too?
+p|아직 사람 구하세요?|এখনো লোক খুঁজছেন?|Are you still hiring?
+d|A|안녕하세요. 광고 보고 왔어요. 아직 사람 구하세요?|হ্যালো। বিজ্ঞাপন দেখে এসেছি। এখনো লোক লাগবে?|Hello. I saw your ad. Are you still hiring?
+d|B|네, 주말에 일할 사람이 필요해요.|জি, ছুটির দিনে কাজ করার লোক দরকার।|Yes, we need someone for weekends.
+d|A|외국인 유학생도 할 수 있어요?|বিদেশি ছাত্রও পারবে?|Can an international student apply?
+d|B|네, 허가가 있으면 괜찮아요.|জি, অনুমতি থাকলে সমস্যা নেই।|Yes, it's fine if you have a permit.
+q|কখন কাজের লোক দরকার?|When do they need someone?|সাপ্তাহিক ছুটির দিনে / weekends|সকালে / mornings|প্রতিদিন / every day
+=J2|전화로 지원|ফোনে আবেদন|Applying by phone|find
+p|아르바이트 때문에 전화했어요.|পার্টটাইম কাজের জন্য ফোন করেছি।|I'm calling about the part-time job.
+p|지금 통화 괜찮으세요?|এখন কথা বলা যাবে?|Is now a good time to talk?
+p|저는 방글라데시 유학생입니다.|আমি বাংলাদেশি ছাত্র।|I'm a student from Bangladesh.
+p|면접을 보고 싶어요.|ইন্টারভিউ দিতে চাই।|I'd like to have an interview.
+p|언제 가면 될까요?|কবে গেলে হবে?|When should I come?
+p|이력서를 가져갈까요?|বায়োডাটা নিয়ে আসব?|Shall I bring my resume?
+p|주소를 문자로 보내 주세요.|ঠিকানাটা মেসেজে পাঠান।|Please text me the address.
+p|그때 뵙겠습니다.|তখন দেখা হবে।|I'll see you then.
+d|A|여보세요? 아르바이트 때문에 전화했어요.|হ্যালো? পার্টটাইম কাজের জন্য ফোন করেছি।|Hello? I'm calling about the part-time job.
+d|B|네. 식당에서 일해 봤어요?|জি। রেস্টুরেন্টে কাজ করেছেন?|Yes. Have you worked in a restaurant?
+d|A|아니요, 처음이에요. 그런데 열심히 하겠습니다.|না, প্রথমবার। তবে মন দিয়ে করব।|No, it's my first time. But I'll work hard.
+d|B|그럼 내일 세 시에 면접 보러 오세요.|তাহলে কাল তিনটায় ইন্টারভিউতে আসুন।|Then come for an interview tomorrow at three.
+q|ইন্টারভিউ কখন?|When is the interview?|কাল ৩টায় / tomorrow at 3|আজ ৩টায় / today at 3|কাল ৪টায় / tomorrow at 4
+=J3|문자 보내기|মেসেজ লেখা|Texting the boss|find
+p|안녕하세요, 하킴입니다.|হ্যালো, আমি হাকিম।|Hello, this is Hakim.
+p|연락 기다리겠습니다.|আপনার উত্তরের অপেক্ষায় থাকব।|I'll wait to hear from you.
+p|네, 확인했습니다.|জি, দেখেছি।|Yes, I've seen it.
+p|늦게 답장해서 죄송합니다.|দেরিতে উত্তর দেওয়ার জন্য দুঃখিত।|Sorry for the late reply.
+p|내일 몇 시까지 갈까요?|কাল কয়টার মধ্যে আসব?|What time should I be there tomorrow?
+p|지금 가고 있습니다.|এখন আসছি।|I'm on my way.
+p|곧 도착합니다.|এখনই পৌঁছাচ্ছি।|I'll arrive soon.
+p|좋은 하루 보내세요.|দিনটা ভালো কাটুক।|Have a good day.
+d|A|안녕하세요, 하킴입니다. 내일 몇 시까지 갈까요?|হ্যালো, আমি হাকিম। কাল কয়টার মধ্যে আসব?|Hello, this is Hakim. What time should I come tomorrow?
+d|B|다섯 시까지 오세요. 검은색 바지를 입고 오세요.|পাঁচটার মধ্যে আসুন। কালো প্যান্ট পরে আসবেন।|Come by five. Please wear black trousers.
+d|A|네, 확인했습니다. 감사합니다.|জি, দেখেছি। ধন্যবাদ।|Yes, noted. Thank you.
+d|B|내일 봐요.|কাল দেখা হবে।|See you tomorrow.
+q|কী পরে আসতে হবে?|What should Hakim wear?|কালো প্যান্ট / black trousers|সাদা শার্ট / a white shirt|কালো জুতা / black shoes
+=J4|면접 1|ইন্টারভিউ ১: পরিচয়|Interview 1: about you|find
+p|면접 보러 왔습니다.|ইন্টারভিউ দিতে এসেছি।|I'm here for the interview.
+p|자기소개를 해 주세요.|নিজের সম্পর্কে বলুন।|Please introduce yourself.
+p|한국에 온 지 1년 됐어요.|কোরিয়ায় আসার ১ বছর হলো।|I've been in Korea for a year.
+p|대학교에서 공부하고 있어요.|বিশ্ববিদ্যালয়ে পড়ছি।|I'm studying at a university.
+p|한국말은 조금 할 수 있어요.|একটু কোরিয়ান বলতে পারি।|I can speak a little Korean.
+p|집이 가까워요.|বাসা কাছেই।|I live nearby.
+p|빨리 배우겠습니다.|তাড়াতাড়ি শিখে নেব।|I will learn quickly.
+p|잘 부탁드립니다.|আপনার সহযোগিতা চাই।|I look forward to working with you.
+d|A|자기소개를 해 주세요.|নিজের সম্পর্কে বলুন।|Please introduce yourself.
+d|B|저는 하킴입니다. 방글라데시에서 왔고 대학교에 다닙니다.|আমি হাকিম। বাংলাদেশ থেকে এসেছি, বিশ্ববিদ্যালয়ে পড়ি।|I'm Hakim. I'm from Bangladesh and I attend university.
+d|A|집은 어디예요?|বাসা কোথায়?|Where do you live?
+d|B|여기에서 가까워요. 걸어서 십 분 걸려요.|এখান থেকে কাছে। হেঁটে দশ মিনিট।|Close to here. It's a ten-minute walk.
+q|বাসা থেকে কতক্ষণ লাগে?|How far does B live?|হেঁটে ১০ মিনিট / 10 min walk|বাসে ১০ মিনিট / 10 min by bus|হেঁটে ৩০ মিনিট / 30 min walk
+=J5|면접 2|ইন্টারভিউ ২: অভিজ্ঞতা ও সময়|Interview 2: experience and hours|find
+p|일해 본 적 있어요?|আগে কাজ করেছেন?|Have you worked before?
+p|식당에서 일해 봤어요.|রেস্টুরেন্টে কাজ করেছি।|I have worked in a restaurant.
+p|처음이지만 열심히 하겠습니다.|প্রথমবার, তবে মন দিয়ে করব।|It's my first time, but I'll work hard.
+p|언제부터 일할 수 있어요?|কবে থেকে কাজ করতে পারবেন?|When can you start?
+p|다음 주부터 할 수 있습니다.|আগামী সপ্তাহ থেকে পারব।|I can start next week.
+p|주말하고 저녁에 가능합니다.|ছুটির দিনে আর সন্ধ্যায় পারব।|I'm available on weekends and evenings.
+p|일주일에 며칠 일해요?|সপ্তাহে কয় দিন কাজ?|How many days a week is the work?
+p|시간제취업 허가를 받아야 해요.|পার্টটাইম কাজের অনুমতি নিতে হবে।|I need to get a part-time work permit.
+d|A|언제부터 일할 수 있어요?|কবে থেকে কাজ করতে পারবেন?|When can you start?
+d|B|먼저 시간제취업 허가를 받아야 해요. 서류를 도와주실 수 있어요?|আগে কাজের অনুমতি নিতে হবে। কাগজপত্রে সাহায্য করতে পারবেন?|First I need a work permit. Could you help with the documents?
+d|A|네, 뭐가 필요해요?|জি, কী লাগবে?|Sure, what do you need?
+d|B|근로계약서하고 사업자등록증이 필요해요.|চুক্তিপত্র আর ব্যবসার নিবন্ধন কপি লাগবে।|I need the contract and your business registration.
+q|B কেন এখনই শুরু করতে পারছে না?|Why can't B start right away?|আগে অনুমতি লাগবে / needs a permit first|পরীক্ষা আছে / has an exam|বাসা দূরে / lives far away
+=J6|근로계약서|কাজের চুক্তিপত্র|The contract|money
+p|근로계약서를 쓰고 싶어요.|চুক্তিপত্র করতে চাই।|I'd like to sign a contract.
+p|계약 기간이 언제까지예요?|চুক্তির মেয়াদ কবে পর্যন্ত?|How long is the contract for?
+p|근무 시간이 어떻게 돼요?|কাজের সময় কেমন?|What are the working hours?
+p|쉬는 시간이 있어요?|বিরতি আছে?|Is there a break?
+p|여기에 서명하세요.|এখানে সই করুন।|Sign here.
+p|이 부분을 설명해 주세요.|এই অংশটা বুঝিয়ে দিন।|Please explain this part.
+p|읽어 보고 서명할게요.|পড়ে তারপর সই করব।|I'll read it and then sign.
+p|계약서 한 부 주세요.|চুক্তির একটা কপি দিন।|Please give me a copy of the contract.
+d|A|여기에 서명하세요.|এখানে সই করুন।|Please sign here.
+d|B|잠깐만요. 읽어 보고 서명할게요.|এক মিনিট। পড়ে তারপর সই করব।|Just a moment. I'll read it first.
+d|A|네, 천천히 보세요.|আচ্ছা, ধীরে দেখুন।|Sure, take your time.
+d|B|쉬는 시간은 몇 분이에요? 여기에 없어요.|বিরতি কয় মিনিট? এখানে লেখা নেই।|How long is the break? It isn't written here.
+q|চুক্তিতে কী লেখা নেই?|What is missing from the contract?|বিরতির সময় / break time|বেতন / pay|ঠিকানা / the address
+=J7|월급과 시급|বেতন|Pay|money
+p|시급이 얼마예요?|ঘণ্টায় বেতন কত?|What is the hourly pay?
+p|월급날이 언제예요?|বেতনের দিন কবে?|When is payday?
+p|월급은 통장으로 넣어 주세요.|বেতন ব্যাংক অ্যাকাউন্টে দিন।|Please pay into my bank account.
+p|계좌번호 알려 드릴게요.|অ্যাকাউন্ট নম্বর দিচ্ছি।|I'll give you my account number.
+p|월급이 아직 안 들어왔어요.|বেতন এখনো আসেনি।|My pay hasn't come in yet.
+p|금액이 다른 것 같아요.|টাকার পরিমাণ ভিন্ন মনে হচ্ছে।|The amount seems different.
+p|급여 명세서를 받을 수 있어요?|বেতনের হিসাবের কাগজ পেতে পারি?|Can I get a payslip?
+p|주휴수당이 있어요?|সাপ্তাহিক ছুটির ভাতা আছে?|Is there weekly holiday pay?
+d|A|사장님, 월급이 아직 안 들어왔어요.|বস, বেতন এখনো আসেনি।|Boss, my pay hasn't come in yet.
+d|B|그래요? 월급날이 어제였죠?|তাই? গতকাল বেতনের দিন ছিল, না?|Really? Payday was yesterday, right?
+d|A|네, 10일이었어요. 확인해 주세요.|জি, ১০ তারিখ ছিল। একটু দেখুন।|Yes, it was the 10th. Please check.
+d|B|미안해요. 오늘 저녁에 보낼게요.|দুঃখিত। আজ সন্ধ্যায় পাঠাচ্ছি।|Sorry. I'll send it this evening.
+q|বেতন কখন পাঠাবে?|When will the pay be sent?|আজ সন্ধ্যায় / this evening|কাল / tomorrow|১০ তারিখ / on the 10th
+=J8|근무표|কাজের রুটিন|The schedule|shift
+p|근무표를 보여 주세요.|রুটিনটা দেখান।|Please show me the schedule.
+p|저는 무슨 요일에 일해요?|আমার কাজ কোন কোন বারে?|Which days do I work?
+p|오픈|দোকান খোলার শিফট|opening shift
+p|마감|দোকান বন্ধ করার শিফট|closing shift
+p|몇 시에 출근해요?|কয়টায় কাজে আসব?|What time do I start work?
+p|몇 시에 퇴근해요?|কয়টায় ছুটি?|What time do I finish work?
+p|이번 주는 화요일만 쉬어요.|এই সপ্তাহে শুধু মঙ্গলবার ছুটি।|I'm only off on Tuesday this week.
+p|한 시간 더 할 수 있어요?|আরও এক ঘণ্টা করতে পারবেন?|Can you do one more hour?
+d|A|이번 주 근무표예요. 토요일은 마감이에요.|এই সপ্তাহের রুটিন। শনিবার ক্লোজিং শিফট।|This is the schedule. Saturday is the closing shift.
+d|B|그럼 토요일은 몇 시에 퇴근해요?|তাহলে শনিবার কয়টায় ছুটি?|Then what time do I finish on Saturday?
+d|A|열한 시에 끝나요.|এগারোটায় শেষ।|It ends at eleven.
+d|B|네, 알겠습니다.|জি, বুঝেছি।|Okay, understood.
+q|শনিবার কয়টায় ছুটি?|When does Saturday's shift end?|রাত ১১টা / 11 PM|রাত ১০টা / 10 PM|রাত ১২টা / midnight
+=J9|동료와 인사|সহকর্মীদের সাথে কথা|Greeting co-workers|people
+p|오늘부터 일하게 됐습니다.|আজ থেকে কাজ শুরু করছি।|I'm starting work today.
+p|수고하세요.|ভালো করে কাজ করুন (যাওয়ার সময় বলে)|Keep up the good work (when leaving)
+p|수고하셨습니다.|আজ অনেক কষ্ট করেছেন (কাজ শেষে)|Good work today (at the end)
+p|먼저 들어가겠습니다.|আমি আগে যাচ্ছি।|I'm leaving first.
+p|주방 이모님|রান্নাঘরের আন্টি (সম্মান করে ডাকা)|kitchen lady (respectful)
+p|점장님|ম্যানেজার|store manager
+p|매니저님, 안녕하세요.|ম্যানেজার, হ্যালো।|Hello, manager.
+p|식사하셨어요?|খেয়েছেন?|Have you eaten?
+d|A|안녕하세요. 오늘부터 일하게 된 하킴입니다.|হ্যালো। আমি হাকিম, আজ থেকে কাজ করছি।|Hello. I'm Hakim, starting today.
+d|B|반가워요. 저는 매니저예요. 식사했어요?|ভালো লাগল। আমি ম্যানেজার। খেয়েছেন?|Nice to meet you. I'm the manager. Have you eaten?
+d|A|네, 먹고 왔습니다. 잘 부탁드립니다.|জি, খেয়ে এসেছি। আপনার সহযোগিতা চাই।|Yes, I ate before coming. I look forward to working with you.
+d|B|그래요. 모르면 물어보세요.|আচ্ছা। না জানলে জিজ্ঞেস করবেন।|Good. Ask if you don't know something.
+q|B কে?|Who is B?|ম্যানেজার / the manager|কাস্টমার / a customer|রাঁধুনি / the cook
+=J10|지시 1|নির্দেশ বোঝা ১|Instructions 1|orders
+p|이거 저기에 갖다 놓으세요.|এটা ওখানে রেখে আসুন।|Put this over there.
+p|저거 좀 가져오세요.|ঐটা নিয়ে আসুন।|Bring that over, please.
+p|이쪽으로 오세요.|এদিকে আসুন।|Come this way.
+p|이것부터 하세요.|আগে এটা করুন।|Do this first.
+p|잠깐 멈추세요.|একটু থামুন।|Stop for a moment.
+p|저를 따라 하세요.|আমাকে দেখে করুন।|Do as I do.
+p|천천히 해도 돼요.|আস্তে করলেও হবে।|You can take your time.
+p|다 했어요?|সব শেষ?|Are you finished?
+d|A|이 접시부터 닦으세요. 그다음에 컵을 닦으세요.|আগে এই প্লেট মুছুন। তারপর কাপ মুছুন।|Wipe these plates first. Then wipe the cups.
+d|B|네. 다 닦고 어디에 놓을까요?|জি। মুছে কোথায় রাখব?|Yes. Where should I put them after?
+d|A|저 선반 위에 놓으세요.|ঐ তাকের উপর রাখুন।|Put them on that shelf.
+d|B|네, 알겠습니다.|জি, বুঝেছি।|Okay, understood.
+q|আগে কী মুছতে হবে?|What gets wiped first?|প্লেট / plates|কাপ / cups|তাক / the shelf
+=J11|지시 2|নির্দেশ মিলিয়ে নেওয়া|Instructions 2: checking|orders
+p|이렇게 하면 돼요?|এভাবে করলে হবে?|Is it okay like this?
+p|이거 먼저 할까요?|আগে এটা করব?|Shall I do this first?
+p|몇 개 필요하세요?|কয়টা লাগবে?|How many do you need?
+p|잘 못 들었어요.|ঠিকমতো শুনতে পাইনি।|I didn't hear you well.
+p|한 번만 보여 주세요.|একবার দেখিয়ে দিন।|Please show me once.
+p|다 했습니다. 다음은 뭐 할까요?|শেষ। এরপর কী করব?|I'm done. What should I do next?
+p|어디에 있어요?|কোথায় আছে?|Where is it?
+p|실수했어요. 죄송합니다.|ভুল করেছি। দুঃখিত।|I made a mistake. I'm sorry.
+d|A|창고에서 콜라 좀 가져와요.|স্টোররুম থেকে কোলা নিয়ে আসো।|Bring some cola from the storeroom.
+d|B|네. 몇 개 필요하세요?|জি। কয়টা লাগবে?|Yes. How many do you need?
+d|A|한 박스요.|এক বাক্স।|One box.
+d|B|네, 콜라 한 박스 가져오겠습니다.|জি, এক বাক্স কোলা আনছি।|Okay, I'll bring one box of cola.
+q|কতটা কোলা আনতে হবে?|How much cola?|১ বাক্স / 1 box|১ বোতল / 1 bottle|২ বাক্স / 2 boxes
+=J12|안전|নিরাপত্তা|Safety|safety
+p|조심하세요!|সাবধান!|Be careful!
+p|뜨거워요!|গরম!|It's hot!
+p|지나갈게요!|সরুন, যাচ্ছি!|Coming through!
+p|바닥이 미끄러워요.|মেঝে পিচ্ছিল।|The floor is slippery.
+p|손을 베었어요.|হাত কেটে গেছে।|I cut my hand.
+p|불에 데었어요.|আগুনে পুড়ে গেছি।|I got burned.
+p|불이야!|আগুন!|Fire!
+p|119에 전화해 주세요.|১১৯-এ ফোন করুন।|Please call 119.
+d|A|뒤에 뜨거운 거 지나갈게요!|পেছনে গরম জিনিস যাচ্ছে!|Hot stuff coming through behind you!
+d|B|네! 아, 손을 베었어요.|আচ্ছা! আহ, হাত কেটে গেছে।|Okay! Ah, I cut my hand.
+d|A|괜찮아요? 물로 씻고 약을 바르세요.|ঠিক আছেন? পানিতে ধুয়ে ওষুধ লাগান।|Are you okay? Wash it with water and put on medicine.
+d|B|네. 밴드 있어요?|জি। ব্যান্ডেজ আছে?|Yes. Is there a bandage?
+q|B-র কী হয়েছে?|What happened to B?|হাত কেটেছে / cut a hand|পুড়ে গেছে / got burned|পড়ে গেছে / fell
+=J13|지각과 병가|দেরি ও অসুস্থতা|Being late or sick|shift
+p|10분 늦을 것 같아요.|মনে হয় ১০ মিনিট দেরি হবে।|I think I'll be 10 minutes late.
+p|지하철이 늦게 왔어요.|মেট্রো দেরি করেছে।|The subway was late.
+p|몸이 안 좋아요.|শরীর ভালো না।|I don't feel well.
+p|열이 나서 못 가요.|জ্বর, তাই আসতে পারছি না।|I have a fever, so I can't come.
+p|오늘 쉬어도 될까요?|আজ ছুটি নিতে পারি?|May I take today off?
+p|일찍 말씀드리지 못해서 죄송합니다.|আগে বলতে না পারায় দুঃখিত।|Sorry I couldn't tell you earlier.
+p|내일은 갈 수 있어요.|কাল আসতে পারব।|I can come tomorrow.
+p|지금 뛰어가고 있어요.|এখন দৌড়ে আসছি।|I'm running there now.
+d|A|사장님, 죄송합니다. 열이 나서 오늘 못 가요.|বস, দুঃখিত। জ্বর, আজ আসতে পারছি না।|Boss, I'm sorry. I have a fever and can't come today.
+d|B|많이 아파요? 병원에 갔어요?|বেশি অসুস্থ? হাসপাতালে গেছেন?|Are you very sick? Did you see a doctor?
+d|A|지금 갈 거예요. 내일 다시 연락드리겠습니다.|এখন যাব। কাল আবার জানাব।|I'm going now. I'll contact you again tomorrow.
+d|B|네, 푹 쉬세요.|আচ্ছা, ভালো করে বিশ্রাম নিন।|Okay, get plenty of rest.
+q|A কেন আসবে না?|Why isn't A coming?|জ্বর / has a fever|মেট্রো দেরি / subway delay|পরীক্ষা / has an exam
+=J14|휴무와 교대|ছুটি ও শিফট বদল|Days off and swaps|shift
+p|다음 주 금요일에 쉴 수 있을까요?|আগামী শুক্রবার ছুটি পেতে পারি?|Could I have next Friday off?
+p|시험이 있어요.|পরীক্ষা আছে।|I have an exam.
+p|시간을 바꿀 수 있어요?|সময় বদলানো যাবে?|Can I change my hours?
+p|저 대신 일해 줄 수 있어요?|আমার বদলে কাজ করতে পারবেন?|Could you work in my place?
+p|제가 토요일에 할게요.|আমি শনিবার করব।|I'll do Saturday.
+p|휴가를 쓰고 싶어요.|ছুটি নিতে চাই।|I'd like to take leave.
+p|미리 말씀드릴게요.|আগে থেকেই জানিয়ে দেব।|I'll tell you in advance.
+p|일주일에 25시간까지만 할 수 있어요.|সপ্তাহে ২৫ ঘণ্টার বেশি পারব না।|I can only work up to 25 hours a week.
+d|A|점장님, 다음 주 금요일에 쉴 수 있을까요? 시험이 있어요.|ম্যানেজার, আগামী শুক্রবার ছুটি পাব? পরীক্ষা আছে।|Manager, could I have next Friday off? I have an exam.
+d|B|금요일은 바빠요. 바꿀 사람 있어요?|শুক্রবার ব্যস্ত। বদলি কেউ আছে?|Fridays are busy. Can someone swap?
+d|A|네, 민수 씨하고 바꿨어요. 제가 토요일에 할게요.|জি, মিনসুর সাথে বদলেছি। আমি শনিবার করব।|Yes, I swapped with Minsu. I'll do Saturday.
+d|B|그럼 괜찮아요. 시험 잘 보세요.|তাহলে ঠিক আছে। পরীক্ষা ভালো হোক।|Then it's fine. Good luck on your exam.
+q|A কবে কাজ করবে?|When will A work instead?|শনিবার / Saturday|শুক্রবার / Friday|রবিবার / Sunday
+=J15|문제 해결|সমস্যা হলে|Solving problems|people
+p|문제가 있어요.|একটা সমস্যা আছে।|There's a problem.
+p|이건 계약하고 달라요.|এটা চুক্তির সাথে মেলে না।|This is different from the contract.
+p|저는 허가 시간이 넘으면 안 돼요.|আমার অনুমোদিত ঘণ্টা পার হওয়া চলবে না।|I must not go over my permitted hours.
+p|그렇게 말하지 마세요.|এভাবে কথা বলবেন না।|Please don't speak to me like that.
+p|이번 달까지만 일하겠습니다.|এই মাস পর্যন্ত কাজ করব।|I'll work until the end of this month.
+p|그동안 감사했습니다.|এতদিনের জন্য ধন্যবাদ।|Thank you for everything.
+p|외국인종합안내센터는 1345예요.|বিদেশিদের সহায়তা নম্বর ১৩৪৫।|The immigration helpline is 1345.
+p|통역이 필요해요.|দোভাষী দরকার।|I need an interpreter.
+d|A|이번 주에 다섯 시간 더 일할 수 있어요?|এই সপ্তাহে আরও পাঁচ ঘণ্টা করতে পারবেন?|Can you work five more hours this week?
+d|B|죄송해요. 허가 시간이 넘으면 안 돼요.|দুঃখিত। অনুমোদিত ঘণ্টা পার হওয়া চলবে না।|Sorry. I must not go over my permitted hours.
+d|A|아, 유학생이라서 그래요?|ও, ছাত্র বলে?|Ah, because you're a student?
+d|B|네, 비자에 문제가 생겨요.|জি, ভিসায় সমস্যা হবে।|Yes, it would cause a problem with my visa.
+q|B কেন রাজি হলো না?|Why did B say no?|ভিসার ঘণ্টার সীমা / visa hour limit|ক্লান্ত / tired|বেতন কম / low pay

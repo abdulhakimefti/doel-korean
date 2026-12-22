@@ -1,0 +1,201 @@
+=11|음식|খাবার|Food
+w|밥|ভাত, খাবার|rice, meal|밥 먹었어요?|খেয়েছেন?|Have you eaten?
+w|고기|মাংস|meat|고기를 좋아해요.|মাংস পছন্দ করি।|I like meat.
+w|닭고기|মুরগির মাংস|chicken|닭고기를 먹어요.|মুরগি খাই।|I eat chicken.
+w|돼지고기|শূকরের মাংস|pork|저는 돼지고기를 안 먹어요.|আমি শূকরের মাংস খাই না।|I don't eat pork.
+w|소고기|গরুর মাংস|beef|소고기가 비싸요.|গরুর মাংসের দাম বেশি।|Beef is expensive.
+w|생선|মাছ|fish|생선을 자주 먹어요.|প্রায়ই মাছ খাই।|I often eat fish.
+w|야채|সবজি|vegetables|야채를 씻어요.|সবজি ধুই।|I wash the vegetables.
+w|과일|ফল|fruit|과일을 사요.|ফল কিনি।|I buy fruit.
+w|커피|কফি|coffee|커피를 마셔요.|কফি খাই।|I drink coffee.
+w|좋아하다|পছন্দ করা|to like|한국 음식을 좋아해요.|কোরিয়ান খাবার পছন্দ করি।|I like Korean food.
+g|을 / 를|যার উপর কাজটা হচ্ছে (কর্ম) তার পরে বসে। বাংলার "-কে / -টা"-র মতো। 받침 থাকলে 을, না থাকলে 를।|Marks the object of the verb. Use 을 after a final consonant and 를 after a vowel.
+x|저는 생선을 좋아해요.|আমি মাছ পছন্দ করি।|I like fish.
+x|커피를 안 마셔요.|কফি খাই না।|I don't drink coffee.
+s|좋아해요|조아해요|ㅎ-এর পরে স্বর এলে ㅎ শোনা যায় না।|ㅎ is silent before a vowel.
+d|A|한국 음식을 좋아해요?|কোরিয়ান খাবার পছন্দ করেন?|Do you like Korean food?
+d|B|네, 좋아해요. 그런데 돼지고기는 안 먹어요.|জি, করি। তবে শূকরের মাংস খাই না।|Yes, I do. But I don't eat pork.
+d|A|그럼 닭고기는요?|তাহলে মুরগি?|Then what about chicken?
+d|B|닭고기는 정말 좋아해요.|মুরগি খুবই পছন্দ করি।|I really like chicken.
+q|B কী খায় না?|What does B not eat?|শূকরের মাংস / pork|মুরগি / chicken|সবজি / vegetables
+=12|주문하기|অর্ডার দেওয়া|Ordering
+w|메뉴|মেনু|menu|메뉴 좀 주세요.|মেনুটা দিন।|The menu, please.
+w|주세요|দিন|please give me|이거 두 개 주세요.|এটা দুটো দিন।|Two of these, please.
+w|저기요|শুনুন (ডাকার জন্য)|excuse me|저기요, 여기 물 주세요.|শুনুন, এখানে পানি দিন।|Excuse me, water here please.
+w|비빔밥|বিবিমবাপ (সবজি-ভাত)|bibimbap|비빔밥 하나 주세요.|একটা বিবিমবাপ দিন।|One bibimbap, please.
+w|라면|রামিয়ন (নুডলস)|ramyeon|라면이 매워요.|রামিয়ন ঝাল।|The ramyeon is spicy.
+w|맵다|ঝাল হওয়া|to be spicy|이거 매워요?|এটা কি ঝাল?|Is this spicy?
+w|맛있다|মজা, সুস্বাদু হওয়া|to be delicious|정말 맛있어요.|সত্যিই মজা।|It's really delicious.
+w|더|আরও|more|밥 더 주세요.|আরও ভাত দিন।|More rice, please.
+w|그리고|এবং, আর|and|커피 하나, 그리고 물 하나 주세요.|একটা কফি আর একটা পানি দিন।|One coffee and one water, please.
+w|주문하다|অর্ডার দেওয়া|to order|주문하시겠어요?|অর্ডার দেবেন?|Would you like to order?
+g|[জিনিস] + [সংখ্যা] + 주세요|আগে জিনিস, তারপর কয়টা, শেষে 주세요। বাংলার মতোই: "কফি দুটো দিন"।|Thing first, then the number, then 주세요. Same order as Bangla: কফি দুটো দিন.
+x|비빔밥 두 개 주세요.|দুটো বিবিমবাপ দিন।|Two bibimbap, please.
+x|물 한 잔 주세요.|এক গ্লাস পানি দিন।|One glass of water, please.
+s|맛있어요|마시써요|ㅅ আর ㅆ দুটোই পরের স্বরে চলে যায়।|Both final consonants link forward.
+d|A|주문하시겠어요?|অর্ডার দেবেন?|Would you like to order?
+d|B|비빔밥 하나 주세요. 매워요?|একটা বিবিমবাপ দিন। ঝাল?|One bibimbap please. Is it spicy?
+d|A|아니요, 안 매워요.|না, ঝাল না।|No, it's not spicy.
+d|B|그럼 두 개 주세요. 물도 주세요.|তাহলে দুটো দিন। পানিও দিন।|Then two please. Water too.
+q|শেষে কয়টা বিবিমবাপ অর্ডার হলো?|How many bibimbap in the end?|২ / 2|১ / 1|৩ / 3
+=13|쇼핑|কেনাকাটা|Shopping
+w|얼마|কত (দাম)|how much|이거 얼마예요?|এটার দাম কত?|How much is this?
+w|비싸다|দামি হওয়া|to be expensive|너무 비싸요.|খুব দামি।|It's too expensive.
+w|싸다|সস্তা হওয়া|to be cheap|여기는 싸요.|এখানে সস্তা।|It's cheap here.
+w|사다|কেনা|to buy|신발을 사요.|জুতা কিনি।|I buy shoes.
+w|팔다|বিক্রি করা|to sell|우산도 팔아요?|ছাতাও বিক্রি করেন?|Do you sell umbrellas too?
+w|옷|কাপড়, পোশাক|clothes|옷이 예뻐요.|কাপড়টা সুন্দর।|The clothes are pretty.
+w|신발|জুতা|shoes|신발이 작아요.|জুতা ছোট।|The shoes are small.
+w|봉투|ব্যাগ (দোকানের), খাম|bag, envelope|봉투 필요하세요?|ব্যাগ লাগবে?|Do you need a bag?
+w|영수증|রসিদ|receipt|영수증 드릴까요?|রসিদ দেব?|Would you like a receipt?
+w|너무|অতিরিক্ত, খুব বেশি|too, very|너무 커요.|বেশি বড়।|It's too big.
+g|안 + ক্রিয়া|"না" বোঝাতে ক্রিয়ার আগে 안 বসে। বাংলায় "না" পরে আসে, কোরিয়ানে আগে।|To say "not", put 안 before the verb. Bangla puts না after; Korean puts it before.
+x|안 비싸요.|দামি না।|It's not expensive.
+x|오늘은 안 사요.|আজ কিনব না।|I'm not buying today.
+s|옷이|오시|ㅅ পরের স্বরে গেলে ㅅ-ই থাকে।|ㅅ links and stays ㅅ.
+d|A|이 신발 얼마예요?|এই জুতার দাম কত?|How much are these shoes?
+d|B|삼만 원이에요.|৩০ হাজার ওন।|It's 30,000 won.
+d|A|너무 비싸요. 저거는요?|বেশি দাম। ঐটা?|Too expensive. How about that one?
+d|B|저거는 이만 원이에요.|ঐটা ২০ হাজার ওন।|That one is 20,000 won.
+q|দ্বিতীয়টার দাম কত?|How much is the second one?|২০,০০০ / 20,000|৩০,০০০ / 30,000|১২,০০০ / 12,000
+=14|시간|সময় বলা|Telling the time
+w|시|টা (ঘড়ির সময়)|o'clock|지금 세 시예요.|এখন তিনটা।|It's three o'clock now.
+w|분|মিনিট|minute|십오 분 걸려요.|পনেরো মিনিট লাগে।|It takes 15 minutes.
+w|반|আধা, সাড়ে|half|아홉 시 반이에요.|সাড়ে নয়টা।|It's half past nine.
+w|지금|এখন|now|지금 바빠요.|এখন ব্যস্ত।|I'm busy now.
+w|오전|সকাল (AM)|morning, AM|오전 열 시에 시작해요.|সকাল দশটায় শুরু।|It starts at 10 AM.
+w|오후|দুপুর-বিকাল (PM)|afternoon, PM|오후 두 시에 만나요.|দুপুর দুইটায় দেখা করি।|Let's meet at 2 PM.
+w|아침|সকাল, নাশতা|morning, breakfast|아침 일찍 일어나요.|সকাল সকাল উঠি।|I get up early in the morning.
+w|저녁|সন্ধ্যা, রাতের খাবার|evening, dinner|저녁에 일해요.|সন্ধ্যায় কাজ করি।|I work in the evening.
+w|시작하다|শুরু করা|to start|몇 시에 시작해요?|কয়টায় শুরু?|What time does it start?
+w|끝나다|শেষ হওয়া|to end|열 시에 끝나요.|দশটায় শেষ হয়।|It ends at ten.
+g|시 (한, 두, 세) + 분 (일, 이, 삼)|ঘণ্টা গোনে 한, 두, 세 দিয়ে, কিন্তু মিনিট গোনে 일, 이, 삼 দিয়ে। "-টায়" বোঝাতে শেষে 에।|Hours use 한, 두, 세 but minutes use 일, 이, 삼. Add 에 to say "at".
+x|두 시 십 분이에요.|দুইটা দশ।|It's ten past two.
+x|여섯 시 반에 끝나요.|সাড়ে ছয়টায় শেষ হয়।|It ends at half past six.
+s|끝나요|끈나요|ㅌ-এর পরে ㄴ এলে ㄴ-এর মতো শোনায়।|The final sound becomes ㄴ before ㄴ.
+d|A|내일 몇 시에 와요?|কাল কয়টায় আসবেন?|What time are you coming tomorrow?
+d|B|다섯 시에 시작해요?|পাঁচটায় শুরু?|Does it start at five?
+d|A|아니요, 네 시 반에 시작해요.|না, সাড়ে চারটায় শুরু।|No, it starts at half past four.
+d|B|네, 네 시에 올게요.|আচ্ছা, চারটায় আসব।|Okay, I'll come at four.
+q|কয়টায় শুরু?|What time does it start?|৪:৩০ / 4:30|৪:০০ / 4:00|৫:০০ / 5:00
+=15|요일과 날짜|বার ও তারিখ|Days and dates
+w|월요일|সোমবার|Monday|월요일에 쉬어요.|সোমবার ছুটি।|I'm off on Monday.
+w|화요일, 수요일|মঙ্গলবার, বুধবার|Tuesday, Wednesday|수요일에 만나요.|বুধবার দেখা হবে।|See you on Wednesday.
+w|목요일, 금요일|বৃহস্পতিবার, শুক্রবার|Thursday, Friday|금요일은 바빠요.|শুক্রবার ব্যস্ত।|Friday is busy.
+w|토요일, 일요일|শনিবার, রবিবার|Saturday, Sunday|토요일에 일할 수 있어요.|শনিবার কাজ করতে পারব।|I can work on Saturday.
+w|주말|সাপ্তাহিক ছুটি|weekend|주말에 손님이 많아요.|সাপ্তাহিক ছুটিতে কাস্টমার বেশি।|There are many customers on weekends.
+w|평일|কর্মদিবস (সোম-শুক্র)|weekday|평일에는 수업이 있어요.|সপ্তাহের দিনে ক্লাস আছে।|I have classes on weekdays.
+w|오늘|আজ|today|오늘은 목요일이에요.|আজ বৃহস্পতিবার।|Today is Thursday.
+w|내일|আগামীকাল|tomorrow|내일 쉬어요?|কাল ছুটি?|Are you off tomorrow?
+w|어제|গতকাল|yesterday|어제 왔어요.|গতকাল এসেছি।|I came yesterday.
+w|생일|জন্মদিন|birthday|생일이 언제예요?|জন্মদিন কবে?|When is your birthday?
+g|에 (সময়)|বার বা সময়ের পরে 에 বসে। কিন্তু 오늘, 내일, 어제-র পরে 에 বসে না।|Put 에 after days and times, but not after 오늘, 내일 or 어제.
+x|금요일에 일해요.|শুক্রবার কাজ করি।|I work on Friday.
+x|내일 쉬어요.|কাল ছুটি।|I'm off tomorrow.
+s|월요일|워료일|ㄹ পরের স্বরে চলে যায়।|ㄹ links to the next vowel.
+d|A|무슨 요일에 일할 수 있어요?|কোন কোন বারে কাজ করতে পারবেন?|What days can you work?
+d|B|평일에는 수업이 있어요. 주말에 할 수 있어요.|সপ্তাহে ক্লাস আছে। ছুটির দিনে পারব।|I have classes on weekdays. I can work weekends.
+d|A|그럼 토요일에 오세요.|তাহলে শনিবার আসুন।|Then please come on Saturday.
+d|B|네, 감사합니다.|জি, ধন্যবাদ।|Yes, thank you.
+q|B কবে কাজ করতে পারবে?|When can B work?|সাপ্তাহিক ছুটিতে / weekends|সপ্তাহের দিনে / weekdays|প্রতিদিন / every day
+=16|가는 곳|কোথায় যাই|Going places
+w|시장|বাজার|market|시장에 가요.|বাজারে যাই।|I go to the market.
+w|마트|সুপারশপ|supermarket|마트에서 우유를 사요.|সুপারশপ থেকে দুধ কিনি।|I buy milk at the supermarket.
+w|회사|কোম্পানি, অফিস|company|회사에 다녀요.|অফিসে চাকরি করি।|I work at a company.
+w|도서관|লাইব্রেরি|library|도서관에서 공부해요.|লাইব্রেরিতে পড়ি।|I study at the library.
+w|공원|পার্ক|park|공원에서 걸어요.|পার্কে হাঁটি।|I walk in the park.
+w|카페|ক্যাফে|cafe|카페에서 만나요.|ক্যাফেতে দেখা করি।|Let's meet at the cafe.
+w|약국|ফার্মেসি|pharmacy|약국이 어디예요?|ফার্মেসি কোথায়?|Where is the pharmacy?
+w|만나다|দেখা করা|to meet|친구를 만나요.|বন্ধুর সাথে দেখা করি।|I meet a friend.
+w|혼자|একা|alone|혼자 살아요.|একা থাকি।|I live alone.
+w|같이|একসাথে|together|같이 가요.|চলো একসাথে যাই।|Let's go together.
+g|에 / 에서|에 = যেখানে যাই বা আছি। 에서 = যেখানে কাজটা করি, অথবা যেখান থেকে আসি।|에 marks where you go or are. 에서 marks where an action happens, or where you come from.
+x|도서관에 가요.|লাইব্রেরিতে যাই।|I go to the library.
+x|도서관에서 공부해요.|লাইব্রেরিতে পড়ি।|I study at the library.
+s|같이|가치|ㅌ-এর পরে 이 এলে 치 শোনায়।|ㅌ followed by 이 sounds like 치.
+d|A|지금 어디에 가요?|এখন কোথায় যাচ্ছেন?|Where are you going now?
+d|B|시장에 가요. 야채를 사요.|বাজারে। সবজি কিনব।|To the market. I'm buying vegetables.
+d|A|저도 같이 가요.|আমিও সাথে যাই।|I'll go with you.
+d|B|네, 좋아요.|আচ্ছা, ভালো।|Okay, great.
+q|B কেন যাচ্ছে?|Why is B going?|সবজি কিনতে / to buy vegetables|বন্ধুর সাথে দেখা করতে / to meet a friend|পড়তে / to study
+=17|교통|যাতায়াত|Transport
+w|버스|বাস|bus|버스를 타요.|বাসে উঠি।|I take the bus.
+w|지하철|মেট্রো, সাবওয়ে|subway|지하철로 와요.|মেট্রোতে আসি।|I come by subway.
+w|택시|ট্যাক্সি|taxi|택시는 비싸요.|ট্যাক্সিতে খরচ বেশি।|Taxis are expensive.
+w|역|স্টেশন|station|역에서 가까워요.|স্টেশন থেকে কাছে।|It's close to the station.
+w|정류장|বাস স্টপ|bus stop|정류장이 어디예요?|বাস স্টপ কোথায়?|Where is the bus stop?
+w|타다|ওঠা, চড়া|to ride, get on|이 호선을 타세요.|লাইন ২ ধরুন।|Take line 2.
+w|내리다|নামা|to get off|다음 역에서 내려요.|পরের স্টেশনে নামব।|I get off at the next station.
+w|갈아타다|বদলানো (বাস, ট্রেন)|to transfer|여기에서 갈아타세요.|এখানে লাইন বদলান।|Transfer here.
+w|걸리다|(সময়) লাগা|to take (time)|삼십 분 걸려요.|ত্রিশ মিনিট লাগে।|It takes 30 minutes.
+w|걷다|হাঁটা|to walk|학교까지 걸어요.|স্কুল পর্যন্ত হাঁটি।|I walk to school.
+g|(으)로|কী দিয়ে বা কোন দিকে: "দিয়ে / -তে"। 받침 থাকলে 으로, না থাকলে বা ㄹ হলে 로।|Shows the means or direction: "by" or "toward". Use 으로 after a final consonant, and 로 after a vowel or ㄹ.
+x|지하철로 가요.|মেট্রোতে যাই।|I go by subway.
+x|버스로 삼십 분 걸려요.|বাসে ত্রিশ মিনিট লাগে।|It takes 30 minutes by bus.
+s|지하철역|지하철력|মাঝে একটা বাড়তি ㄹ শোনা যায়।|An extra ㄹ appears between the two words.
+d|A|식당까지 어떻게 와요?|রেস্টুরেন্ট পর্যন্ত কীভাবে আসেন?|How do you get to the restaurant?
+d|B|지하철을 타고 역에서 걸어요.|মেট্রোতে উঠি, স্টেশন থেকে হাঁটি।|I take the subway and walk from the station.
+d|A|얼마나 걸려요?|কতক্ষণ লাগে?|How long does it take?
+d|B|사십 분쯤 걸려요.|চল্লিশ মিনিটের মতো।|About 40 minutes.
+q|কতক্ষণ লাগে?|How long does it take?|৪০ মিনিট / 40 min|১৪ মিনিট / 14 min|৩০ মিনিট / 30 min
+=18|길 찾기|পথ খোঁজা|Finding the way
+w|오른쪽|ডান দিক|right side|오른쪽으로 가세요.|ডানে যান।|Go right.
+w|왼쪽|বাম দিক|left side|왼쪽에 있어요.|বামে আছে।|It's on the left.
+w|앞|সামনে|front|식당 앞에서 만나요.|রেস্টুরেন্টের সামনে দেখা করি।|Let's meet in front of the restaurant.
+w|뒤|পেছনে|behind|문 뒤에 있어요.|দরজার পেছনে আছে।|It's behind the door.
+w|옆|পাশে|next to|은행 옆에 있어요.|ব্যাংকের পাশে।|It's next to the bank.
+w|위|উপরে|on, above|테이블 위에 놓으세요.|টেবিলের উপর রাখুন।|Put it on the table.
+w|아래|নিচে|under, below|의자 아래에 있어요.|চেয়ারের নিচে।|It's under the chair.
+w|안|ভেতরে|inside|냉장고 안에 있어요.|ফ্রিজের ভেতরে।|It's in the fridge.
+w|밖|বাইরে|outside|밖은 추워요.|বাইরে ঠান্ডা।|It's cold outside.
+w|쭉|সোজা|straight|쭉 가세요.|সোজা যান।|Go straight.
+g|-(으)세요|ভদ্র নির্দেশ: "করুন"। 받침 থাকলে 으세요, না থাকলে 세요। কাজের জায়গায় এটা সবচেয়ে বেশি শুনবে।|A polite instruction: "please do". You will hear this constantly at work.
+x|오른쪽으로 가세요.|ডানে যান।|Go right.
+x|냉장고 안에 넣으세요.|ফ্রিজের ভেতরে রাখুন।|Put it in the fridge.
+x|여기 앉으세요.|এখানে বসুন।|Please sit here.
+s|앞에|아페|ㅍ পরের স্বরে চলে যায়।|ㅍ links to the next vowel.
+d|A|컵은 어디에 있어요?|কাপ কোথায়?|Where are the cups?
+d|B|냉장고 옆에 있어요.|ফ্রিজের পাশে।|Next to the fridge.
+d|A|어디에 놓을까요?|কোথায় রাখব?|Where should I put them?
+d|B|테이블 위에 놓으세요.|টেবিলের উপর রাখুন।|Put them on the table.
+q|কাপ কোথায় রাখতে হবে?|Where should the cups go?|টেবিলের উপর / on the table|ফ্রিজের ভেতরে / in the fridge|ফ্রিজের পাশে / next to the fridge
+=19|어제 이야기|গতকালের কথা|Talking about yesterday
+w|만들다|বানানো|to make|김밥을 만들었어요.|কিমবাপ বানিয়েছি।|I made gimbap.
+w|배우다|শেখা|to learn|한국어를 배웠어요.|কোরিয়ান শিখেছি।|I learned Korean.
+w|읽다|পড়া (বই)|to read|메뉴를 읽었어요.|মেনু পড়েছি।|I read the menu.
+w|쓰다|লেখা, ব্যবহার করা|to write, to use|이름을 썼어요.|নাম লিখেছি।|I wrote my name.
+w|듣다|শোনা|to listen|음악을 들었어요.|গান শুনেছি।|I listened to music.
+w|말하다|বলা|to speak|사장님께 말했어요.|বসকে বলেছি।|I told the boss.
+w|전화하다|ফোন করা|to phone|어머니께 전화했어요.|মাকে ফোন করেছি।|I called my mother.
+w|일어나다|ঘুম থেকে ওঠা|to get up|일찍 일어났어요.|তাড়াতাড়ি উঠেছি।|I got up early.
+w|잊어버리다|ভুলে যাওয়া|to forget|비밀번호를 잊어버렸어요.|পাসওয়ার্ড ভুলে গেছি।|I forgot the password.
+w|지난주|গত সপ্তাহ|last week|지난주에 시작했어요.|গত সপ্তাহে শুরু করেছি।|I started last week.
+g|-았어요 / -었어요|অতীত কাল: "করেছি / করেছিলাম"। ㅏ, ㅗ হলে 았어요, অন্য হলে 었어요, 하다 হলে 했어요।|Past tense. Use 았어요 after ㅏ or ㅗ, 었어요 after other vowels, and 하다 becomes 했어요.
+x|어제 친구를 만났어요.|গতকাল বন্ধুর সাথে দেখা করেছি।|I met a friend yesterday.
+x|지난주에 일을 시작했어요.|গত সপ্তাহে কাজ শুরু করেছি।|I started work last week.
+s|읽었어요|일거써요|ㄺ-এর ㄱ পরের স্বরে যায়।|The ㄱ of ㄺ links to the next vowel.
+d|A|어제 뭐 했어요?|গতকাল কী করেছেন?|What did you do yesterday?
+d|B|식당에서 일했어요. 손님이 많았어요.|রেস্টুরেন্টে কাজ করেছি। অনেক কাস্টমার ছিল।|I worked at the restaurant. There were many customers.
+d|A|힘들었어요?|কষ্ট হয়েছে?|Was it hard?
+d|B|네, 그런데 재미있었어요.|জি, তবে মজাও লেগেছে।|Yes, but it was fun.
+q|গতকাল B-র কেমন লেগেছে?|How was B's day?|কষ্ট কিন্তু মজা / hard but fun|বিরক্তিকর / boring|সহজ / easy
+=20|어때요?|কেমন?|Describing things
+w|크다|বড় হওয়া|to be big|접시가 커요.|প্লেটটা বড়।|The plate is big.
+w|작다|ছোট হওয়া|to be small|방이 작아요.|ঘরটা ছোট।|The room is small.
+w|많다|অনেক হওয়া|to be many|설거지가 많아요.|অনেক থালাবাসন ধোয়ার আছে।|There are a lot of dishes to wash.
+w|좋다|ভালো হওয়া|to be good|날씨가 좋아요.|আবহাওয়া ভালো।|The weather is good.
+w|나쁘다|খারাপ হওয়া|to be bad|기분이 나빠요.|মন খারাপ।|I feel bad.
+w|뜨겁다|গরম (ছোঁয়ায়)|to be hot (to touch)|냄비가 뜨거워요.|হাঁড়িটা গরম।|The pot is hot.
+w|차갑다|ঠান্ডা (ছোঁয়ায়)|to be cold (to touch)|물이 차가워요.|পানি ঠান্ডা।|The water is cold.
+w|무겁다|ভারী হওয়া|to be heavy|이 상자는 무거워요.|এই বাক্সটা ভারী।|This box is heavy.
+w|깨끗하다|পরিষ্কার হওয়া|to be clean|주방이 깨끗해요.|রান্নাঘর পরিষ্কার।|The kitchen is clean.
+w|바쁘다|ব্যস্ত হওয়া|to be busy|점심에 아주 바빠요.|দুপুরে খুব ব্যস্ত।|It's very busy at lunch.
+g|ㅂ 불규칙|뜨겁다, 무겁다, 맵다: ㅂ বদলে 우 হয়, তারপর 어요 জুড়ে 워요। যেমন 맵다 → 매워요।|In words like 뜨겁다, 무겁다 and 맵다, ㅂ turns into 우, giving 워요: 맵다 → 매워요.
+x|조심하세요. 뜨거워요.|সাবধান। গরম।|Be careful. It's hot.
+x|상자가 너무 무거워요.|বাক্সটা বেশি ভারী।|The box is too heavy.
+s|많아요|마나요|ㅎ শোনা যায় না, ㄴ পরের স্বরে যায়।|ㅎ is silent and ㄴ links forward.
+d|A|이 상자 무거워요?|এই বাক্সটা ভারী?|Is this box heavy?
+d|B|네, 아주 무거워요. 같이 들어요.|জি, খুব ভারী। একসাথে তুলি।|Yes, very heavy. Let's lift it together.
+d|A|조심하세요. 바닥이 미끄러워요.|সাবধান। মেঝে পিচ্ছিল।|Be careful. The floor is slippery.
+d|B|네, 고마워요.|আচ্ছা, ধন্যবাদ।|Okay, thanks.
+q|মেঝে কেমন?|What is the floor like?|পিচ্ছিল / slippery|নোংরা / dirty|গরম / hot
