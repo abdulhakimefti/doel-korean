@@ -1,15 +1,15 @@
 =31|날짜 정하기|তারিখ ঠিক করা|Setting a date
-v|가끔|মাঝে মাঝে|sometimes||
-v|갑자기|হঠাৎ|suddenly||
-v|개월|মাস (কয় মাস)|months (counter)||
+v|가끔|মাঝে মাঝে|sometimes||저는 가끔 영화를 봐요.|আমি মাঝে মাঝে সিনেমা দেখি।|I sometimes watch films.
+v|갑자기|হঠাৎ|suddenly||갑자기 비가 와요.|হঠাৎ বৃষ্টি এলো।|It is suddenly raining.
+v|개월|মাস (কয় মাস)|months (counter)||한국에 온 지 삼 개월 됐어요.|কোরিয়ায় আসার তিন মাস হলো।|It has been three months since I came to Korea.
 v|곧|শিগগির|soon||d5
 v|공휴일|সরকারি ছুটির দিন|public holiday||d2
 v|구월|সেপ্টেম্বর|September||d2
 v|그날|সেই দিন|that day||d2
-v|그동안|এই কয়দিন, ততদিন|meanwhile, all this time||
-v|그때|তখন, সেই সময়|then, at that time||
+v|그동안|এই কয়দিন, ততদিন|meanwhile, all this time||그동안 잘 지냈어요?|এতদিন ভালো ছিলেন?|Have you been well all this time?
+v|그때|তখন, সেই সময়|then, at that time||그때 저는 학생이었어요.|তখন আমি ছাত্র ছিলাম।|I was a student then.
 v|나중|পরে (সময়)|later time||d4
-v|날|দিন|day||
+v|날|দিন|day||오늘은 쉬는 날이에요.|আজ ছুটির দিন।|Today is my day off.
 v|날짜|তারিখ|date||d1
 v|낮|দিনের বেলা|daytime||d3
 d|A|날짜를 정했어요?|তারিখ ঠিক করেছেন?|Did you set a date?
@@ -21,14 +21,14 @@ q|দশই সেপ্টেম্বর কী?|What is September 10?|সর�
 =32|제일 좋은 것|সবচেয়ে ভালো জিনিস|The best one
 v|가장|সবচেয়ে|most||d1
 v|거|জিনিস (কথ্য)|thing (spoken)||d4
-v|것|জিনিস, যা|thing||
-v|그|সে (ছেলে)|he||
-v|그|ওই, সেই|that||
+v|것|জিনিস, যা|thing||이 가게에는 예쁜 것이 많아요.|এই দোকানে অনেক সুন্দর জিনিস আছে।|This shop has many pretty things.
+v|그|সে (ছেলে)|he||그는 제 친구예요.|সে আমার বন্ধু।|He is my friend.
+v|그|ওই, সেই|that||그 식당은 아주 싸요.|ওই রেস্টুরেন্টটা খুব সস্তা।|That restaurant is very cheap.
 v|그것|ওটা|that thing||d2
-v|그래|সেইমতো করে|like that, so||
-v|그래서|তাই, সেজন্য|so, therefore||
-v|그러나|কিন্তু (লেখায়)|but, however (written)||
-v|그러니까|তাই তো, কাজেই|so, that's why||
+v|그래|সেইমতো করে|like that, so||그래 가지고 제가 늦었어요.|এই কারণেই আমার দেরি হলো।|That is how I ended up late.
+v|그래서|তাই, সেজন্য|so, therefore||배가 아파요. 그래서 병원에 가요.|পেট ব্যথা। তাই হাসপাতালে যাচ্ছি।|My stomach hurts, so I am going to the hospital.
+v|그러나|কিন্তু (লেখায়)|but, however (written)||그 옷은 예쁘다. 그러나 비싸다.|জামাটা সুন্দর। কিন্তু দামি।|The dress is pretty. However, it is expensive.
+v|그러니까|তাই তো, কাজেই|so, that's why||비가 와요. 그러니까 우산을 가져가세요.|বৃষ্টি হচ্ছে। তাই ছাতা নিয়ে যান।|It is raining, so take an umbrella.
 v|그러면|তা হলে|if so, then||d3
 v|그런데|কিন্তু, আচ্ছা শোনো|but, by the way||d2
 v|그럼|তাহলে|then||d5
@@ -47,15 +47,15 @@ q|সস্তাটার দাম কত?|How much is the cheap one?|পা�
 v|갈비|গালবি (পাঁজরের মাংস)|galbi, ribs||d1
 v|계란|ডিম|egg||d2
 v|과자|বিস্কুট, চিপস|snack, cookie||d4
-v|그릇|বাটি, পাত্র|bowl, dish||
-v|김밥|কিমবাপ (ভাতের রোল)|gimbap||
+v|그릇|বাটি, পাত্র|bowl, dish||그릇을 식탁에 놓으세요.|বাটিটা টেবিলে রাখুন।|Put the bowl on the table.
+v|김밥|কিমবাপ (ভাতের রোল)|gimbap||점심에 김밥을 먹었어요.|দুপুরে কিমবাপ খেয়েছি।|I had gimbap for lunch.
 v|김치|কিমচি|kimchi||d2
-v|냉면|নেংমিয়ন (ঠান্ডা নুডলস)|cold noodles||
+v|냉면|নেংমিয়ন (ঠান্ডা নুডলস)|cold noodles||여름에는 냉면이 맛있어요.|গরমকালে ঠান্ডা নুডলস মজা লাগে।|Cold noodles taste good in summer.
 v|달다|মিষ্টি হওয়া|to be sweet||d5
 v|딸기|স্ট্রবেরি|strawberry||d5
-v|떡|চালের পিঠা|rice cake||
+v|떡|চালের পিঠা|rice cake||할머니가 떡을 만드셨어요.|দাদি চালের পিঠা বানিয়েছেন।|Grandmother made rice cakes.
 v|맛|স্বাদ|taste||d5
-v|맛없다|স্বাদহীন হওয়া|to taste bad||
+v|맛없다|স্বাদহীন হওয়া|to taste bad||이 국은 정말 맛없어요.|এই স্যুপটা সত্যিই মজা না।|This soup really tastes bad.
 v|맥주|বিয়ার|beer||d3
 v|바나나|কলা|banana||d4
 v|병|বোতল|bottle||d3
@@ -66,15 +66,15 @@ d|B|아니요, 과자하고 바나나를 사세요.|না, বিস্কু�
 d|A|이 딸기는 아주 달아요. 맛 좀 보세요.|এই স্ট্রবেরি খুব মিষ্টি। একটু চেখে দেখুন।|These strawberries are very sweet. Have a taste.
 q|B কী কিনতে বলল?|What did B say to buy?|বিস্কুট আর কলা / snacks and bananas|বিয়ার / beer|কিমচি / kimchi
 =34|몇 번째예요?|কত নম্বরে?|Which one in line?
-v|구십|নব্বই|ninety||
+v|구십|নব্বই|ninety||할아버지는 구십 살이에요.|দাদার বয়স নব্বই।|Grandfather is ninety.
 v|권|টা (বই গোনার শব্দ)|counter for books||d1
-v|급|স্তর, গ্রেড|level, grade||
-v|넷째|চতুর্থ|fourth||
-v|다섯째|পঞ্চম|fifth||
+v|급|স্তর, গ্রেড|level, grade||저는 한국어 2급을 땄어요.|আমি কোরিয়ানে লেভেল দুই পেয়েছি।|I got level two in Korean.
+v|넷째|চতুর্থ|fourth||넷째 줄에 앉으세요.|চার নম্বর সারিতে বসুন।|Sit in the fourth row.
+v|다섯째|পঞ্চম|fifth||다섯째 문제가 어려워요.|পাঁচ নম্বর প্রশ্নটা কঠিন।|The fifth question is hard.
 v|두|দুই (গোনার আগে)|two (before a counter)||d2
 v|둘째|দ্বিতীয়|second||d4
 v|마리|টা (প্রাণী গোনার শব্দ)|counter for animals||d5
-v|마흔|চল্লিশ|forty||
+v|마흔|চল্লিশ|forty||우리 사장님은 마흔 살이에요.|আমাদের মালিকের বয়স চল্লিশ।|Our boss is forty.
 v|많이|অনেক, বেশি করে|a lot||d1
 v|미터|মিটার|metre||d4
 v|번|বার (কয়বার)|times (counter)||d3
@@ -88,21 +88,21 @@ q|বই মোট কয়টা?|How many books are there?|চল্লিশ
 =35|우리 가족|আমাদের পরিবার|My family
 v|결혼|বিয়ে|marriage|결혼하다|d2
 v|결혼식|বিয়ের অনুষ্ঠান|wedding||d1
-v|그분|উনি|that person (polite)||
+v|그분|উনি|that person (polite)||그분은 우리 선생님이세요.|উনি আমাদের শিক্ষক।|That person is our teacher.
 v|나|আমি (আপন)|I (casual)||d2
 v|나이|বয়স|age||d2
-v|남녀|নারী-পুরুষ|men and women||
+v|남녀|নারী-পুরুষ|men and women||남녀 모두 일할 수 있어요.|নারী-পুরুষ সবাই কাজ করতে পারবে।|Both men and women can work here.
 v|남동생|ছোট ভাই|younger brother||d5
 v|남자|পুরুষ, ছেলে|man||d3
 v|남편|স্বামী|husband||d3
-v|너|তুমি, তুই|you (casual)||
-v|댁|বাসা (সম্মানসূচক)|home (honorific)||
+v|너|তুমি, তুই|you (casual)||너는 어디에 살아?|তুমি কোথায় থাকো?|Where do you live?
+v|댁|বাসা (সম্মানসূচক)|home (honorific)||선생님 댁이 어디세요?|স্যার, আপনার বাসা কোথায়?|Where is your home, sir?
 v|딸|মেয়ে (সন্তান)|daughter||d5
 v|부모|বাবা-মা (সাধারণ)|parents (plain)||d4
-v|부부|স্বামী-স্ত্রী|married couple||
-v|부인|স্ত্রী (অন্যের, সম্মানসূচক)|wife (polite)||
-v|씨|সাহেব, আপা (নামের পরে)|Mr, Ms (after a name)||
-v|아기|ছোট শিশু|baby||
+v|부부|স্বামী-স্ত্রী|married couple||저 부부는 식당을 해요.|ওই স্বামী-স্ত্রী রেস্টুরেন্ট চালান।|That couple runs a restaurant.
+v|부인|স্ত্রী (অন্যের, সম্মানসূচক)|wife (polite)||사장님 부인은 아주 친절하세요.|মালিকের স্ত্রী খুব ভালো মানুষ।|The boss's wife is very kind.
+v|씨|সাহেব, আপা (নামের পরে)|Mr, Ms (after a name)||민수 씨, 안녕하세요?|মিনসু সাহেব, কেমন আছেন?|Hello, Minsu.
+v|아기|ছোট শিশু|baby||아기가 방에서 자요.|বাচ্চাটা ঘরে ঘুমাচ্ছে।|The baby is sleeping in the room.
 g|-지만|"কিন্তু"। দুটো বাক্যকে বিপরীত অর্থে জোড়ে। ক্রিয়ার মূলের সাথে সোজা বসে।|Means "but". It joins two opposite ideas and goes straight onto the verb stem.
 x|한국어는 어렵지만 재미있어요.|কোরিয়ান কঠিন কিন্তু মজার।|Korean is hard but fun.
 x|저는 형은 없지만 남동생이 있어요.|আমার বড় ভাই নেই, কিন্তু ছোট ভাই আছে।|I have no older brother, but I have a younger one.
@@ -116,16 +116,16 @@ q|বিয়ে কবে?|When is the wedding?|সামনের মাস�
 v|가지다|সাথে রাখা, থাকা|to have, to hold||d5
 v|걸다|ঝোলানো, (ফোন) করা|to hang, to make (a call)||d4
 v|걸어가다|হেঁটে যাওয়া|to walk there||d4
-v|걸어오다|হেঁটে আসা|to walk here||
-v|깎다|ছিলা, কাটা, দাম কমানো|to peel, to cut (price)||
-v|끝내다|শেষ করা|to finish||
+v|걸어오다|হেঁটে আসা|to walk here||집에서 학교까지 걸어왔어요.|বাসা থেকে স্কুলে হেঁটে এসেছি।|I walked here to school from home.
+v|깎다|ছিলা, কাটা, দাম কমানো|to peel, to cut (price)||사과를 깎아 주세요.|আপেলটা ছিলে দিন।|Please peel the apple.
+v|끝내다|শেষ করা|to finish||일을 빨리 끝내고 갈게요.|কাজ তাড়াতাড়ি শেষ করে আসছি।|I will finish work quickly and come.
 v|나가다|বাইরে যাওয়া|to go out||d1
 v|나오다|বাইরে আসা|to come out||d2
-v|내려가다|নিচে যাওয়া|to go down||
-v|내려오다|নিচে আসা|to come down||
+v|내려가다|নিচে যাওয়া|to go down||일 층으로 내려가세요.|এক তলায় নেমে যান।|Go down to the first floor.
+v|내려오다|নিচে আসা|to come down||친구가 계단을 내려와요.|বন্ধু সিঁড়ি দিয়ে নেমে আসছে।|My friend is coming down the stairs.
 v|넣다|ভেতরে রাখা|to put in||d4
-v|놓다|রাখা|to put down||
-v|다녀오다|ঘুরে আসা|to go and come back||
+v|놓다|রাখা|to put down||접시를 여기에 놓으세요.|প্লেটটা এখানে রাখুন।|Put the plate here.
+v|다녀오다|ঘুরে আসা|to go and come back||은행에 잠깐 다녀올게요.|একটু ব্যাংক থেকে ঘুরে আসি।|I will pop to the bank and come back.
 d|A|아침 몇 시에 나가요?|সকালে কয়টায় বের হন?|What time do you go out in the morning?
 d|B|여덟 시에 나가요. 회사에서는 여섯 시에 나와요.|আটটায় বের হই। অফিস থেকে ছয়টায় বের হয়ে আসি।|I go out at eight. I come out of work at six.
 d|A|버스를 타고 가요?|বাসে যান?|Do you go by bus?
@@ -134,20 +134,20 @@ d|A|올 때 책도 가지고 오세요.|আসার সময় বইও ন�
 q|B কীভাবে যায়?|How does B go?|হেঁটে / on foot|বাসে / by bus|সাইকেলে / by bicycle
 =37|고향 이야기|নিজের এলাকার গল্প|About my hometown
 v|가운데|মাঝখান|middle||d4
-v|거기|ওখানে (তোমার কাছে)|there (near you)||
-v|거리|রাস্তা, সড়ক|street||
+v|거기|ওখানে (তোমার কাছে)|there (near you)||거기 날씨는 어때요?|ওখানকার আবহাওয়া কেমন?|How is the weather there?
+v|거리|রাস্তা, সড়ক|street||거리에 사람이 많아요.|রাস্তায় অনেক মানুষ।|There are many people on the street.
 v|건물|দালান|building||d4
 v|고향|জন্মস্থান, দেশের বাড়ি|hometown||d1
-v|곳|জায়গা, স্থান|place, spot||
+v|곳|জায়গা, স্থান|place, spot||조용한 곳에서 살고 싶어요.|নিরিবিলি জায়গায় থাকতে চাই।|I want to live in a quiet place.
 v|교회|গির্জা|church||d4
 v|그곳|ওই জায়গা|that place||d5
-v|그쪽|ওই দিক|that way, that side||
+v|그쪽|ওই দিক|that way, that side||제가 그쪽으로 갈게요.|আমি আপনার ওদিকে আসছি।|I will come over to you.
 v|근처|আশেপাশে|nearby area||d3
 v|길|পথ, রাস্তা|road, way||d4
 v|끝|শেষ, শেষ প্রান্ত|end||d4
 v|남쪽|দক্ষিণ দিক|south||d2
 v|도시|শহর|city||d2
-v|동쪽|পূর্ব দিক|east||
+v|동쪽|পূর্ব দিক|east||해는 동쪽에서 떠요.|সূর্য পূর্ব দিকে ওঠে।|The sun rises in the east.
 g|-보다|"চেয়ে"। যার সাথে তুলনা, তার পরে বসে। 더 (আরও) প্রায়ই সাথে আসে।|Means "than". It follows the thing you compare with, often together with 더 (more).
 x|서울이 제 고향보다 더 커요.|সৌল আমার এলাকার চেয়ে বড়।|Seoul is bigger than my hometown.
 x|버스보다 지하철이 빨라요.|বাসের চেয়ে মেট্রো দ্রুত।|The subway is faster than the bus.
@@ -166,9 +166,9 @@ v|고양이|বিড়াল|cat||d5
 v|구름|মেঘ|cloud||d4
 v|꽃|ফুল|flower||d3
 v|나무|গাছ, কাঠ|tree, wood||d3
-v|날다|ওড়া|to fly||
+v|날다|ওড়া|to fly||새가 하늘을 날아요.|পাখি আকাশে উড়ছে।|A bird is flying in the sky.
 v|달|চাঁদ|moon||d4
-v|닭|মুরগি (পাখি)|chicken (bird)||
+v|닭|মুরগি (পাখি)|chicken (bird)||할머니 집에 닭이 있어요.|দাদির বাড়িতে মুরগি আছে।|There are chickens at my grandmother's house.
 v|동물|প্রাণী|animal||d5
 d|A|어느 계절을 좋아해요?|কোন ঋতু ভালো লাগে?|Which season do you like?
 d|B|가을이요. 경치가 아주 좋아요.|শরৎ। দৃশ্য খুব সুন্দর।|Autumn. The scenery is great.
@@ -177,21 +177,21 @@ d|B|구름도 예쁘고 달도 보여요.|মেঘও সুন্দর, চ�
 d|A|저기 고양이가 있어요. 무슨 동물을 좋아해요?|ওখানে একটা বিড়াল। আপনি কোন প্রাণী পছন্দ করেন?|There's a cat over there. What animal do you like?
 q|B কোন ঋতু পছন্দ করে?|Which season does B like?|শরৎ / autumn|গ্রীষ্ম / summer|শীত / winter
 =39|단어를 물어봐요|শব্দ জিজ্ঞেস করা|Asking about words
-v|그래|হ্যাঁ, আচ্ছা (আপন)|yeah, okay||
+v|그래|হ্যাঁ, আচ্ছা (আপন)|yeah, okay||그래, 내일 같이 가자.|আচ্ছা, কাল একসাথে যাই।|Okay, let's go together tomorrow.
 v|그럼|অবশ্যই|of course||d4
 v|단어|শব্দ|word||d1
 v|대답|উত্তর|answer|대답하다|d5
-v|대화|কথোপকথন|conversation|대화하다|
+v|대화|কথোপকথন|conversation|대화하다|친구와 한국어로 대화를 해요.|বন্ধুর সাথে কোরিয়ানে কথা বলি।|I have a conversation in Korean with a friend.
 v|말|কথা|speech, words||d5
 v|말씀|কথা (সম্মানসূচক)|words (honorific)|말씀하다|d3
 v|묻다|জিজ্ঞেস করা|to ask||d4
 v|물어보다|জিজ্ঞেস করে দেখা|to try asking||d4
 v|발음|উচ্চারণ|pronunciation|발음하다|d1
-v|부르다|ডাকা, (গান) গাওয়া|to call, to sing||
+v|부르다|ডাকা, (গান) গাওয়া|to call, to sing||동생이 노래를 불러요.|ছোট ভাই গান গাইছে।|My younger brother is singing.
 v|사전|অভিধান|dictionary||d2
 v|설명|ব্যাখ্যা|explanation|설명되다 설명하다|d2
-v|아|আহ, ও আচ্ছা|ah, oh||
-v|아니|না (আপন)|no (casual)||
+v|아|আহ, ও আচ্ছা|ah, oh||아, 이제 알겠어요.|ও, এবার বুঝেছি।|Ah, now I understand.
+v|아니|না (আপন)|no (casual)||아니, 나는 안 갈래.|না, আমি যাব না।|No, I don't want to go.
 g|-(으)ㄹ 때|"যখন, সময়"। স্বরের পরে -ㄹ 때, ব্যঞ্জনের পরে -을 때।|Means "when". Use -ㄹ 때 after a vowel and -을 때 after a consonant.
 x|모를 때 물어보세요.|না জানলে জিজ্ঞেস করুন।|Ask when you don't know.
 x|시간이 있을 때 단어를 공부해요.|সময় পেলে শব্দ পড়ি।|I study words when I have time.
@@ -204,17 +204,17 @@ q|A-র কাছে কী কঠিন লাগে?|What is hard for A?|শ�
 =40|새 방|নতুন ঘর|A new room
 v|거울|আয়না|mirror||d2
 v|냉장고|ফ্রিজ|fridge||d2
-v|닦다|মোছা, মাজা|to wipe, to brush||
-v|목욕|গোসল|bath||
+v|닦다|মোছা, মাজা|to wipe, to brush||테이블을 깨끗하게 닦으세요.|টেবিলটা পরিষ্কার করে মুছুন।|Wipe the table clean.
+v|목욕|গোসল|bath||저녁마다 목욕을 해요.|প্রতি সন্ধ্যায় গোসল করি।|I take a bath every evening.
 v|방|ঘর, রুম|room||d1
 v|부엌|রান্নাঘর|kitchen||d3
 v|불|আগুন, আলো|fire, light||d5
 v|비누|সাবান|soap||d4
-v|생활|জীবনযাপন|daily life|생활하다|
+v|생활|জীবনযাপন|daily life|생활하다|한국 생활이 재미있어요.|কোরিয়ার জীবন মজার।|Life in Korea is fun.
 v|샤워|শাওয়ার|shower||d5
-v|세수|মুখ ধোয়া|washing one's face||
+v|세수|মুখ ধোয়া|washing one's face||아침에 일어나서 세수를 해요.|সকালে উঠে মুখ ধুই।|I get up in the morning and wash my face.
 v|세탁기|ওয়াশিং মেশিন|washing machine||d2
-v|소파|সোফা|sofa||
+v|소파|সোফা|sofa||소파에 앉아서 쉬세요.|সোফায় বসে বিশ্রাম নিন।|Sit on the sofa and rest.
 v|수건|তোয়ালে|towel||d4
 v|식탁|খাবার টেবিল|dining table||d3
 d|A|방에 뭐가 있어요?|ঘরে কী কী আছে?|What is in the room?
@@ -225,16 +225,16 @@ d|A|네. 샤워하고 불을 끌게요.|আচ্ছা। গোসল কর�
 q|কী নিয়ে আসতে হবে?|What must A bring?|তোয়ালে আর সাবান / a towel and soap|আয়না / a mirror|টেবিল / a table
 =41|어느 집이 좋아요?|কোন বাসাটা ভালো?|Which home is better?
 v|가깝다|কাছে হওয়া|to be near||d2
-v|가볍다|হালকা হওয়া|to be light||
+v|가볍다|হালকা হওয়া|to be light||이 가방은 정말 가벼워요.|এই ব্যাগটা সত্যিই হালকা।|This bag is really light.
 v|같다|একই হওয়া|to be the same||d3
 v|괜찮다|ঠিক থাকা|to be okay||d5
-v|그렇다|ওরকম হওয়া|to be so||
+v|그렇다|ওরকম হওয়া|to be so||저도 그렇게 생각해요.|আমিও তাই মনে করি।|I think so too.
 v|길다|লম্বা হওয়া|to be long||d4
 v|낮다|নিচু হওয়া|to be low||d2
 v|넓다|চওড়া, প্রশস্ত হওয়া|to be wide, spacious||d1
-v|높다|উঁচু হওয়া|to be high||
+v|높다|উঁচু হওয়া|to be high||저 산은 아주 높아요.|ওই পাহাড়টা খুব উঁচু।|That mountain is very high.
 v|다르다|আলাদা হওয়া|to be different||d4
-v|똑같다|হুবহু এক হওয়া|to be exactly the same||
+v|똑같다|হুবহু এক হওয়া|to be exactly the same||우리 가방이 똑같아요.|আমাদের ব্যাগ একদম এক রকম।|Our bags are exactly the same.
 v|멀다|দূরে হওয়া|to be far||d1
 v|복잡하다|জটিল, ভিড় হওয়া|to be complicated, crowded||d4
 g|-(으)ㄴ (형용사)|বিশেষণকে বিশেষ্যের আগে বসানো। স্বরের পরে ㄴ, ব্যঞ্জনের পরে 은। 있다/없다 হলে 는।|Puts a describing word before a noun. Add ㄴ after a vowel, 은 after a consonant, and 는 for 있다/없다.
@@ -247,22 +247,22 @@ d|B|아니요, 조금 달라요. 길도 복잡해요.|না, একটু আ�
 d|A|괜찮아요. 가까운 집이 좋아요.|সমস্যা নেই। কাছের বাসাটাই ভালো।|That's fine. I like the closer one.
 q|A কোন বাসাটা চায়?|Which home does A want?|কাছেরটা / the closer one|বড়টা / the spacious one|দামিটা / the expensive one
 =42|교실에서|ক্লাসরুমে|In the classroom
-v|고등학교|হাই স্কুল|high school||
+v|고등학교|হাই স্কুল|high school||동생은 고등학교에 다녀요.|ছোট ভাই হাই স্কুলে পড়ে।|My younger brother goes to high school.
 v|고등학생|হাই স্কুলের ছাত্র|high school student||d5
 v|공부|পড়াশোনা|study|공부하다|d5
 v|공책|খাতা|notebook||d1
-v|과|অধ্যায়, বিভাগ|lesson, department||
+v|과|অধ্যায়, বিভাগ|lesson, department||저는 한국어과 학생이에요.|আমি কোরিয়ান বিভাগের ছাত্র।|I am a student in the Korean department.
 v|교과서|পাঠ্যবই|textbook||d1
 v|교수|অধ্যাপক|professor||d4
 v|교실|ক্লাসরুম|classroom||d3
 v|기숙사|হোস্টেল|dormitory||d4
-v|남학생|ছাত্র (ছেলে)|male student||
-v|노트|নোটবুক|notebook, notes||
+v|남학생|ছাত্র (ছেলে)|male student||우리 반에 남학생이 다섯 명 있어요.|আমাদের ক্লাসে পাঁচজন ছেলে আছে।|There are five male students in our class.
+v|노트|নোটবুক|notebook, notes||노트에 이름을 쓰세요.|খাতায় নাম লিখুন।|Write your name in the notebook.
 v|대학|কলেজ, বিশ্ববিদ্যালয়|college||d4
-v|대학생|বিশ্ববিদ্যালয়ের ছাত্র|university student||
+v|대학생|বিশ্ববিদ্যালয়ের ছাত্র|university student||저는 대학생이 되고 싶어요.|আমি বিশ্ববিদ্যালয়ের ছাত্র হতে চাই।|I want to become a university student.
 v|볼펜|বলপেন|ballpoint pen||d2
 v|서점|বইয়ের দোকান|bookstore||d2
-v|선생|শিক্ষক|teacher||
+v|선생|শিক্ষক|teacher||그는 고등학교 선생이에요.|সে হাই স্কুলের শিক্ষক।|He is a high school teacher.
 d|A|교과서하고 공책을 가지고 왔어요?|পাঠ্যবই আর খাতা এনেছেন?|Did you bring your textbook and notebook?
 d|B|네. 볼펜은 서점에서 살 거예요.|হ্যাঁ। কলম বইয়ের দোকান থেকে কিনব।|Yes. I'll buy a pen at the bookshop.
 d|A|교실은 어디예요?|ক্লাসরুম কোথায়?|Where is the classroom?
@@ -271,21 +271,21 @@ d|A|고등학생 때보다 공부가 어려워요.|কলেজের সময�
 q|B কোথায় কলম কিনবে?|Where will B buy a pen?|বইয়ের দোকানে / at the bookshop|হোস্টেলে / at the dorm|ক্লাসরুমে / in the classroom
 =43|주말 계획|সাপ্তাহিক ছুটির পরিকল্পনা|Weekend plans
 v|가수|গায়ক, গায়িকা|singer||d4
-v|게임|খেলা, গেম|game||
-v|공|বল|ball||
+v|게임|খেলা, গেম|game||동생은 게임을 좋아해요.|ছোট ভাই গেম পছন্দ করে।|My younger brother likes games.
+v|공|বল|ball||아이가 공을 던져요.|বাচ্চাটা বল ছুড়ছে।|The child is throwing a ball.
 v|구경|ঘুরে দেখা|sightseeing|구경하다|d2
 v|그리다|আঁকা|to draw||d3
 v|그림|ছবি (আঁকা)|picture, drawing||d3
 v|극장|সিনেমা হল, থিয়েটার|theatre||d5
 v|노래|গান|song|노래하다|d4
 v|놀다|খেলা, আড্ডা দেওয়া|to play, to hang out||d1
-v|등산|পাহাড়ে চড়া|hiking||
+v|등산|পাহাড়ে চড়া|hiking||일요일마다 등산을 가요.|প্রতি রবিবার পাহাড়ে চড়তে যাই।|I go hiking every Sunday.
 v|박물관|জাদুঘর|museum||d2
 v|사진|ফটো|photo||d5
 v|산책|হাঁটতে বের হওয়া|a walk||d3
-v|소풍|পিকনিক|picnic||
+v|소풍|পিকনিক|picnic||내일 공원으로 소풍을 가요.|কাল পার্কে পিকনিকে যাব।|We are going on a picnic to the park tomorrow.
 v|수영|সাঁতার|swimming||x2
-v|수영장|সুইমিং পুল|swimming pool||
+v|수영장|সুইমিং পুল|swimming pool||수영장에서 친구를 만났어요.|সুইমিং পুলে বন্ধুর সাথে দেখা হলো।|I met a friend at the swimming pool.
 g|-(으)러 가다|"(কিছু করতে) যাওয়া"। কেন যাচ্ছি সেটা বোঝায়। স্বরের পরে 러, ব্যঞ্জনের পরে 으러।|Means "go in order to". Use 러 after a vowel and 으러 after a consonant.
 x|사진을 찍으러 공원에 가요.|ছবি তুলতে পার্কে যাই।|I go to the park to take photos.
 x|수영하러 갈까요?|সাঁতার কাটতে যাব?|Shall we go swimming?
@@ -297,17 +297,17 @@ d|A|네, 극장에서 봤어요. 사진도 있어요.|হ্যাঁ, থিয
 q|B ছুটিতে কোথায় যাবে?|Where will B go?|জাদুঘরে / to a museum|সুইমিং পুলে / to a pool|থিয়েটারে / to a theatre
 =44|며칠 동안|কয়দিন ধরে|For how many days
 v|내년|আগামী বছর|next year||d3
-v|년|সাল, বছর|year (counter)||
+v|년|সাল, বছর|year (counter)||한국에서 이 년 살았어요.|কোরিয়ায় দুই বছর থেকেছি।|I lived in Korea for two years.
 v|다음|পরের|next||d2
 v|달력|ক্যালেন্ডার|calendar||d5
 v|동안|সময় ধরে|during, for||d1
 v|때|সময়, বেলা|time, when||d4
 v|마지막|শেষ, সর্বশেষ|last||d2
-v|매일|প্রতিদিন|every day||
+v|매일|প্রতিদিন|every day||저는 매일 한국어를 공부해요.|আমি প্রতিদিন কোরিয়ান পড়ি।|I study Korean every day.
 v|먼저|আগে, প্রথমে|first, beforehand||d4
 v|며칠|কয়েক দিন, কত তারিখ|a few days, what date||d1
 v|바로|এক্ষুনি, ঠিক|right away, exactly||d5
-v|밤|রাত|night||
+v|밤|রাত|night||어제 밤에 늦게 잤어요.|গত রাতে দেরিতে ঘুমিয়েছি।|I went to bed late last night.
 v|벌써|এরই মধ্যে|already||d3
 v|사월|এপ্রিল|April||d4
 d|A|며칠 동안 한국에 있어요?|কয়দিন কোরিয়ায় আছেন?|How many days are you in Korea?
@@ -323,15 +323,15 @@ v|또|আবার, আরও|again, also||d5
 v|말다|না করা (নিষেধ)|to stop, not to do||d5
 v|매우|অত্যন্ত, খুব|very||d2
 v|모두|সবাই, সবকিছু|all, everyone||d3
-v|모든|সমস্ত|every||
+v|모든|সমস্ত|every||모든 학생이 책을 샀어요.|সব ছাত্র বই কিনেছে।|Every student bought the book.
 v|못|পারি না (ক্রিয়ার আগে)|cannot||d2
 v|무엇|কী (পূর্ণ রূপ)|what||d1
-v|물론|অবশ্যই, নিঃসন্দেহে|certainly||
-v|수|উপায়, সম্ভাবনা|way, possibility||
-v|아니다|নয়, না হওয়া|to not be||
+v|물론|অবশ্যই, নিঃসন্দেহে|certainly||물론 저도 갈 거예요.|অবশ্যই আমিও যাব।|Of course I will go too.
+v|수|উপায়, সম্ভাবনা|way, possibility||저는 한국어를 읽을 수 있어요.|আমি কোরিয়ান পড়তে পারি।|I can read Korean.
+v|아니다|নয়, না হওয়া|to not be||저는 의사가 아니에요.|আমি ডাক্তার নই।|I am not a doctor.
 v|아무|যেকোনো, কোনো|any||d4
 v|아주|খুব|very, quite||x2
-v|않다|না করা|to not do||
+v|않다|না করা|to not do||이 음식은 맵지 않아요.|এই খাবারটা ঝাল না।|This food is not spicy.
 g|-기 때문에|"কারণে"। ক্রিয়ার মূল + 기 때문에, বিশেষ্যের পরে শুধু 때문에।|Means "because". Verb stem + 기 때문에, or just 때문에 after a noun.
 x|비가 오기 때문에 못 가요.|বৃষ্টি হচ্ছে বলে যেতে পারছি না।|I can't go because it's raining.
 x|일 때문에 아주 바빠요.|কাজের জন্য খুব ব্যস্ত।|I'm very busy because of work.
@@ -345,17 +345,17 @@ q|B কেন আসেনি?|Why didn't B come?|অসুস্থ ছিল /
 v|불고기|বুলগোগি (ভাজা গরুর মাংস)|bulgogi||d2
 v|빵|পাউরুটি|bread||d1
 v|사과|আপেল|apple|사과하다|d1
-v|사탕|লজেন্স|candy||
-v|샌드위치|স্যান্ডউইচ|sandwich||
+v|사탕|লজেন্স|candy||아이에게 사탕을 주었어요.|বাচ্চাকে ক্যান্ডি দিলাম।|I gave the child some candy.
+v|샌드위치|স্যান্ডউইচ|sandwich||아침에 샌드위치를 먹어요.|সকালে স্যান্ডউইচ খাই।|I eat a sandwich in the morning.
 v|설탕|চিনি|sugar||d3
 v|소금|লবণ|salt||d3
-v|쇠고기|গরুর গোশত|beef (formal)||
+v|쇠고기|গরুর গোশত|beef (formal)||저는 쇠고기를 안 먹어요.|আমি গরুর মাংস খাই না।|I don't eat beef.
 v|수박|তরমুজ|watermelon||d5
 v|숟가락|চামচ|spoon||d4
 v|술|মদ|alcohol||d4
 v|식사|খাওয়াদাওয়া|meal|식사하다|d1
 v|아이스크림|আইসক্রিম|ice cream||d5
-v|오렌지|কমলা|orange||
+v|오렌지|কমলা|orange||오렌지 다섯 개 주세요.|পাঁচটা কমলা দিন।|Five oranges, please.
 v|요리|রান্না|cooking, dish|요리하다|d2
 d|A|식사했어요? 빵하고 사과가 있어요.|খেয়েছেন? রুটি আর আপেল আছে।|Have you eaten? There's bread and apples.
 d|B|저는 불고기를 요리하고 있어요.|আমি বুলগোগি রান্না করছি।|I'm cooking bulgogi.
@@ -368,16 +368,16 @@ v|삼월|মার্চ|March||d3
 v|시계|ঘড়ি|clock, watch||d5
 v|시월|অক্টোবর|October||d2
 v|시작|শুরু|start|시작되다 시작하다|d3
-v|십이월|ডিসেম্বর|December||
-v|십일월|নভেম্বর|November||
+v|십이월|ডিসেম্বর|December||십이월에는 눈이 많이 와요.|ডিসেম্বরে অনেক তুষার পড়ে।|It snows a lot in December.
+v|십일월|নভেম্বর|November||제 생일은 십일월이에요.|আমার জন্মদিন নভেম্বরে।|My birthday is in November.
 v|아직|এখনো|still, yet||d2
 v|어서|তাড়াতাড়ি, আসুন|quickly, please (do)||d5
 v|언제나|সবসময়|always, at any time||d4
-v|옛날|অনেক আগের দিন|the old days||
-v|오래|অনেকক্ষণ|for a long time||
+v|옛날|অনেক আগের দিন|the old days||옛날에는 여기에 집이 없었어요.|আগে এখানে বাড়ি ছিল না।|There were no houses here in the old days.
+v|오래|অনেকক্ষণ|for a long time||오래 기다려서 다리가 아파요.|অনেকক্ষণ অপেক্ষা করে পা ব্যথা।|My legs hurt from waiting so long.
 v|오래간만|বহুদিন পর|after a long time||d1
-v|오랜만|অনেক দিন পর|a while since||
-v|오월|মে মাস|May||
+v|오랜만|অনেক দিন পর|a while since||정말 오랜만이에요, 잘 지냈어요?|অনেক দিন পরে দেখা, ভালো ছিলেন?|It's been a while. Have you been well?
+v|오월|মে মাস|May||오월에는 꽃이 많이 피어요.|মে মাসে অনেক ফুল ফোটে।|Many flowers bloom in May.
 g|-(으)ㄴ 후에|"পরে"। অতীত কাজের পরে কী হয়। স্বরের পরে ㄴ 후에, ব্যঞ্জনের পরে 은 후에।|Means "after doing". Use ㄴ 후에 after a vowel and 은 후에 after a consonant.
 x|수업이 끝난 후에 만나요.|ক্লাস শেষ হওয়ার পর দেখা করি।|Let's meet after class ends.
 x|밥을 먹은 후에 시작해요.|খাওয়ার পর শুরু করি।|We start after eating.
@@ -394,12 +394,12 @@ v|세|তিন (গোনার আগে)|three (before a counter)||d3
 v|세|বছর বয়স (আনুষ্ঠানিক)|years old (formal)||d3
 v|센티미터|সেন্টিমিটার|centimetre||d5
 v|셋째|তৃতীয়|third||d4
-v|술|চামচ (কয় চামচ)|spoonful||
-v|쉰|পঞ্চাশ|fifty||
+v|술|চামচ (কয় চামচ)|spoonful||밥을 한 술만 더 드세요.|আর এক চামচ ভাত খান।|Have just one more spoonful of rice.
+v|쉰|পঞ্চাশ|fifty||아버지는 쉰 살이에요.|বাবার বয়স পঞ্চাশ।|My father is fifty.
 v|스무|বিশ (গোনার আগে)|twenty (before a counter)||d2
-v|아흔|নব্বই (কোরিয়ান সংখ্যা)|ninety (native)||
+v|아흔|নব্বই (কোরিয়ান সংখ্যা)|ninety (native)||증조할머니는 아흔 살이세요.|বড়দাদির বয়স নব্বই।|My great-grandmother is ninety.
 v|얼마나|কতটা|how much, how long||d1
-v|여든|আশি|eighty||
+v|여든|আশি|eighty||할머니는 여든 살이세요.|দাদির বয়স আশি।|Grandmother is eighty.
 v|여러|বিভিন্ন, অনেকগুলো|several, various||d2
 d|A|학생이 얼마나 있어요?|ছাত্র কতজন?|How many students are there?
 d|B|한 반에 스무 명이에요. 여러 나라에서 왔어요.|এক ক্লাসে বিশজন। নানা দেশ থেকে এসেছে।|Twenty in a class. They came from several countries.
@@ -430,18 +430,18 @@ q|B কোথায় কেনাকাটা করে?|Where does B shop?|�
 v|공항|বিমানবন্দর|airport||d3
 v|교통|যাতায়াত, ট্রাফিক|traffic, transport||d4
 v|기차|ট্রেন|train||d4
-v|다리|সেতু|bridge||
+v|다리|সেতু|bridge||이 다리를 건너면 시장이에요.|এই সেতু পার হলেই বাজার।|The market is just across this bridge.
 v|도착|পৌঁছানো (বিশেষ্য)|arrival|도착하다|d2
 v|떠나다|ছেড়ে যাওয়া|to leave||d1
 v|비행기|বিমান|aeroplane||d1
 v|여행|ভ্রমণ|travel|여행하다|d5
-v|운전|গাড়ি চালানো|driving|운전하다|
-v|자동차|মোটরগাড়ি|car||
-v|자전거|সাইকেল|bicycle||
+v|운전|গাড়ি চালানো|driving|운전하다|아버지는 운전을 잘하세요.|বাবা ভালো গাড়ি চালান।|My father drives well.
+v|자동차|মোটরগাড়ি|car||형이 새 자동차를 샀어요.|বড় ভাই নতুন গাড়ি কিনেছে।|My older brother bought a new car.
+v|자전거|সাইকেল|bicycle||저는 자전거로 학교에 가요.|আমি সাইকেলে স্কুলে যাই।|I go to school by bicycle.
 v|지도|মানচিত্র|map|지도하다|d5
 v|차|গাড়ি|car, vehicle||d3
 v|표|টিকিট|ticket||d5
-v|호텔|হোটেল|hotel||
+v|호텔|হোটেল|hotel||이 호텔은 방이 넓어요.|এই হোটেলের ঘর বড়।|The rooms in this hotel are spacious.
 d|A|비행기가 몇 시에 떠나요?|প্লেন কয়টায় ছাড়ে?|What time does the plane leave?
 d|B|세 시에 떠나고 여덟 시에 도착해요.|তিনটায় ছাড়ে, আটটায় পৌঁছায়।|It leaves at three and arrives at eight.
 d|A|공항까지 차로 가요?|বিমানবন্দর পর্যন্ত গাড়িতে যান?|Are you going to the airport by car?
@@ -450,23 +450,23 @@ d|A|표하고 지도를 가지고 가세요. 여행 잘 하세요.|টিকি�
 q|B কীভাবে বিমানবন্দরে যাবে?|How will B get to the airport?|ট্রেনে / by train|গাড়িতে / by car|বাসে / by bus
 =51|도와주세요|সাহায্য করুন|Please help me
 v|감사|ধন্যবাদ, কৃতজ্ঞতা|thanks|감사하다* 감사하다|d3
-v|계시다|থাকা, আছেন (সম্মানসূচক)|to be, to stay (honorific)||
+v|계시다|থাকা, আছেন (সম্মানসূচক)|to be, to stay (honorific)||사장님은 사무실에 계세요.|মালিক অফিসে আছেন।|The boss is in the office.
 v|도와주다|সাহায্য করে দেওয়া|to help out||x1
 v|드리다|দেওয়া (সম্মানসূচক)|to give (honorific)||d2
 v|받다|পাওয়া, গ্রহণ করা|to receive||d4
-v|서로|একে অপরকে|each other||
+v|서로|একে অপরকে|each other||친구들은 서로 도와요.|বন্ধুরা একে অন্যকে সাহায্য করে।|Friends help each other.
 v|선물|উপহার|gift|선물하다|d4
 v|실례|অভদ্রতা, মাফ করবেন|discourtesy, excuse me|실례하다|d1
-v|싸우다|ঝগড়া করা, লড়া|to fight||
-v|잡수시다|খাওয়া (মুরব্বিদের জন্য)|to eat (honorific)||
+v|싸우다|ঝগড়া করা, লড়া|to fight||어제 동생하고 싸웠어요.|কাল ছোট ভাইয়ের সাথে ঝগড়া করেছি।|I fought with my younger brother yesterday.
+v|잡수시다|খাওয়া (মুরব্বিদের জন্য)|to eat (honorific)||할아버지, 진지 잡수세요.|দাদা, ভাত খান।|Grandfather, please have your meal.
 v|주다|দেওয়া|to give||d3
-v|초대|দাওয়াত|invitation|초대하다|
+v|초대|দাওয়াত|invitation|초대하다|친구가 저를 집에 초대했어요.|বন্ধু আমাকে বাসায় দাওয়াত দিয়েছে।|My friend invited me home.
 v|함께|সাথে মিলে|together (with)||d2
 v|경찰|পুলিশ|police||d3
-v|경찰관|পুলিশ অফিসার|police officer||
+v|경찰관|পুলিশ অফিসার|police officer||경찰관에게 길을 물었어요.|পুলিশকে পথ জিজ্ঞেস করলাম।|I asked a police officer the way.
 v|경찰서|থানা|police station||d1
-v|대사관|দূতাবাস|embassy||
-v|인사|বিশিষ্ট ব্যক্তি|public figure|인사하다|
+v|대사관|দূতাবাস|embassy||대사관에서 여권을 만들었어요.|দূতাবাসে পাসপোর্ট করিয়েছি।|I got a passport made at the embassy.
+v|인사|বিশিষ্ট ব্যক্তি|public figure|인사하다|유명한 인사들이 많이 왔어요.|অনেক বিখ্যাত ব্যক্তি এসেছেন।|Many well-known figures came.
 g|-아/어 주다|"(কারো জন্য) করে দেওয়া"। বড়দের জন্য হলে -아/어 드리다।|Means to do something for someone. For elders, use -아/어 드리다.
 x|친구가 일을 도와줬어요.|বন্ধু কাজে সাহায্য করেছে।|A friend helped me with the work.
 x|제가 가방을 들어 드릴게요.|আমি আপনার ব্যাগ ধরে দিচ্ছি।|I'll carry your bag for you.
@@ -478,26 +478,26 @@ d|A|아니요, 길에서 찾았어요.|না, রাস্তায় পে�
 q|A ব্যাগটা কোথায় পেয়েছে?|Where did A get the bag?|রাস্তায় / on the street|থানায় / at the police station|উপহার হিসেবে / as a present
 =52|오늘 기분|আজকের মন|How I feel today
 v|걱정|চিন্তা, দুশ্চিন্তা|worry|걱정되다 걱정스럽다* 걱정하다|d3
-v|고맙다|কৃতজ্ঞ হওয়া|to be thankful||
+v|고맙다|কৃতজ্ঞ হওয়া|to be thankful||도와줘서 정말 고마워요.|সাহায্যের জন্য অনেক ধন্যবাদ।|Thank you so much for helping.
 v|기분|মেজাজ, মন|mood, feeling||d1
-v|놀라다|চমকে যাওয়া|to be surprised||
-v|눈물|চোখের পানি|tears||
-v|마음|মন|mind, heart||
-v|미안하다|দুঃখিত হওয়া|to be sorry||
-v|반갑다|দেখা হয়ে খুশি হওয়া|to be glad (to meet)||
-v|사랑|ভালোবাসা|love|사랑스럽다* 사랑하다|
+v|놀라다|চমকে যাওয়া|to be surprised||큰 소리에 놀랐어요.|জোরে শব্দে চমকে গেছি।|I was startled by the loud noise.
+v|눈물|চোখের পানি|tears||영화를 보고 눈물이 났어요.|সিনেমা দেখে চোখে পানি এলো।|The film brought tears to my eyes.
+v|마음|মন|mind, heart||그 사람은 마음이 따뜻해요.|ওই মানুষটার মন ভালো।|That person has a warm heart.
+v|미안하다|দুঃখিত হওয়া|to be sorry||늦어서 정말 미안해요.|দেরি হওয়ায় সত্যি দুঃখিত।|I'm really sorry I'm late.
+v|반갑다|দেখা হয়ে খুশি হওয়া|to be glad (to meet)||만나서 정말 반가워요.|দেখা হয়ে খুব ভালো লাগল।|I'm really glad to meet you.
+v|사랑|ভালোবাসা|love|사랑스럽다* 사랑하다|부모님의 사랑은 아주 커요.|বাবা-মায়ের ভালোবাসা অনেক বড়।|Parents' love is very great.
 v|스트레스|মানসিক চাপ|stress||d4
 v|슬프다|দুঃখ পাওয়া|to be sad||d2
-v|싫다|অপছন্দ হওয়া|to be disagreeable||
-v|싫어하다|অপছন্দ করা|to dislike||
-v|싶다|করতে চাওয়া|to want to||
+v|싫다|অপছন্দ হওয়া|to be disagreeable||저는 추운 날씨가 싫어요.|ঠান্ডা আবহাওয়া আমার ভালো লাগে না।|I hate cold weather.
+v|싫어하다|অপছন্দ করা|to dislike||동생은 채소를 싫어해요.|ছোট ভাই সবজি অপছন্দ করে।|My younger brother dislikes vegetables.
+v|싶다|করতে চাওয়া|to want to||한국에서 일하고 싶어요.|কোরিয়ায় কাজ করতে চাই।|I want to work in Korea.
 v|울다|কাঁদা|to cry||d2
 v|웃다|হাসা|to laugh, to smile||d5
-v|재미|মজা|fun||
-v|재미없다|মজা না লাগা|to be boring||
+v|재미|মজা|fun||요즘 요리에 재미가 생겼어요.|আজকাল রান্নায় মজা পাচ্ছি।|I have started to enjoy cooking lately.
+v|재미없다|মজা না লাগা|to be boring||그 영화는 정말 재미없었어요.|ওই সিনেমাটা একদম মজার ছিল না।|That film was really boring.
 v|재미있다|মজার হওয়া|to be fun||d5
-v|죄송하다|ক্ষমাপ্রার্থী হওয়া|to be very sorry||
-v|즐겁다|আনন্দের হওয়া|to be joyful||
+v|죄송하다|ক্ষমাপ্রার্থী হওয়া|to be very sorry||늦어서 죄송합니다, 사장님.|দেরির জন্য দুঃখিত, স্যার।|I'm sorry I'm late, boss.
+v|즐겁다|আনন্দের হওয়া|to be joyful||주말이 정말 즐거웠어요.|সপ্তাহান্তটা খুব আনন্দে কাটল।|The weekend was really enjoyable.
 v|화|রাগ|anger||d4
 d|A|오늘 기분이 어때요?|আজ মন কেমন?|How do you feel today?
 d|B|좀 슬퍼요. 어제 많이 울었어요.|একটু মন খারাপ। কাল অনেক কেঁদেছি।|A bit sad. I cried a lot yesterday.
@@ -509,23 +509,23 @@ q|B-র মন খারাপ কেন?|Why is B upset?|কাজের চা
 v|검은색|কালো রঙ|black||d2
 v|구두|চামড়ার জুতা|dress shoes||d4
 v|넥타이|টাই|necktie||d3
-v|노란색|হলুদ রঙ|yellow||
+v|노란색|হলুদ রঙ|yellow||노란색 우산을 샀어요.|হলুদ ছাতা কিনেছি।|I bought a yellow umbrella.
 v|모자|টুপি|hat||d5
 v|바지|প্যান্ট|trousers||x1
 v|벗다|(কাপড়) খোলা|to take off (clothes)||d5
-v|빨간색|লাল রঙ|red||
+v|빨간색|লাল রঙ|red||빨간색 버튼을 누르세요.|লাল বোতাম টিপুন।|Press the red button.
 v|색|রং|colour||d1
-v|색깔|রঙ, বর্ণ|colour, shade||
+v|색깔|রঙ, বর্ণ|colour, shade||이 색깔은 마음에 안 들어요.|এই রংটা পছন্দ হচ্ছে না।|I don't like this colour.
 v|신다|(জুতা) পরা|to wear (shoes)||d4
 v|안경|চশমা|glasses||d5
-v|양말|মোজা|socks||
+v|양말|মোজা|socks||양말을 벗고 들어오세요.|মোজা খুলে ভেতরে আসুন।|Take off your socks and come in.
 v|양복|স্যুট|suit||d2
 v|운동화|কেডস|trainers||d4
 v|입다|(কাপড়) পরা|to wear (clothes)||d3
-v|청바지|জিন্স|jeans||
-v|치마|স্কার্ট|skirt||
+v|청바지|জিন্স|jeans||저는 청바지를 자주 입어요.|আমি প্রায়ই জিন্স পরি।|I often wear jeans.
+v|치마|স্কার্ট|skirt||이 치마는 너무 짧아요.|এই স্কার্টটা বেশি ছোট।|This skirt is too short.
 v|파란색|নীল রঙ|blue||x1
-v|한복|হানবোক (কোরিয়ান পোশাক)|hanbok||
+v|한복|হানবোক (কোরিয়ান পোশাক)|hanbok||설날에 한복을 입었어요.|কোরিয়ান নববর্ষে হানবক পরেছি।|I wore a hanbok on Lunar New Year's Day.
 v|흰색|সাদা রঙ|white||d2
 g|-고 있다|"করছি, করতেছি"। এখন চলমান কাজ, আর কাপড় পরে থাকা বোঝায়।|Means "am doing". It is also used for clothes you are wearing.
 x|파란색 바지를 입고 있어요.|নীল প্যান্ট পরে আছি।|I'm wearing blue trousers.
@@ -537,26 +537,26 @@ d|B|이 구두는 작아요. 운동화를 신을게요.|এই জুতা ছ�
 d|A|모자는 벗고 안경은 쓰세요.|টুপি খুলুন, চশমা পরুন।|Take off the hat and put on your glasses.
 q|B কোন রঙের স্যুট চায়?|What colour suit does B want?|কালো / black|সাদা / white|নীল / blue
 =54|어디가 아파요?|কোথায় ব্যথা?|Where does it hurt?
-v|가슴|বুক|chest||
+v|가슴|বুক|chest||뛰어서 가슴이 아파요.|দৌড়ে বুক ব্যথা করছে।|My chest hurts from running.
 v|간호사|নার্স|nurse||d5
 v|건강|স্বাস্থ্য|health|건강하다*|d5
-v|고프다|(পেট) খালি লাগা|to be hungry (stomach)||
-v|귀|কান|ear||
+v|고프다|(পেট) খালি লাগা|to be hungry (stomach)||배가 너무 고파요.|খুব খিদে পেয়েছে।|I'm so hungry.
+v|귀|কান|ear||귀가 아파서 병원에 갔어요.|কান ব্যথায় হাসপাতালে গেলাম।|My ear hurt, so I went to the hospital.
 v|다리|পা (পুরো)|leg||d4
 v|목|গলা, ঘাড়|neck, throat||d2
-v|몸|শরীর|body||
-v|배고프다|ক্ষুধা লাগা|to be hungry||
-v|배부르다|পেট ভরা|to be full||
-v|병|অসুখ|illness||
+v|몸|শরীর|body||오늘은 몸이 안 좋아요.|আজ শরীর ভালো না।|I don't feel well today.
+v|배고프다|ক্ষুধা লাগা|to be hungry||배고프면 먼저 먹어요.|খিদে পেলে আগে খেয়ে নিন।|Eat first if you're hungry.
+v|배부르다|পেট ভরা|to be full||많이 먹어서 배불러요.|অনেক খেয়ে পেট ভরে গেছে।|I ate a lot and I'm full.
+v|병|অসুখ|illness||할머니의 병이 다 나았어요.|দাদির অসুখ পুরো সেরে গেছে।|Grandmother's illness is completely gone.
 v|손가락|আঙুল|finger||d4
 v|어깨|কাঁধ|shoulder||d2
-v|얼굴|মুখমণ্ডল|face||
-v|위험|বিপদ|danger|위험하다*|
-v|의사|ডাক্তার|doctor||
+v|얼굴|মুখমণ্ডল|face||아기 얼굴이 정말 귀여워요.|বাচ্চার মুখটা খুব মিষ্টি।|The baby's face is really cute.
+v|위험|বিপদ|danger|위험하다*|여기는 위험이 많아요.|এখানে অনেক বিপদ আছে।|There is a lot of danger here.
+v|의사|ডাক্তার|doctor||의사가 약을 주었어요.|ডাক্তার ওষুধ দিলেন।|The doctor gave me medicine.
 v|입|মুখ (ঠোঁট)|mouth||d3
 v|코|নাক|nose||d3
-v|키|উচ্চতা (মানুষের)|height||
-v|환자|রোগী|patient||
+v|키|উচ্চতা (মানুষের)|height||형은 저보다 키가 커요.|বড় ভাই আমার চেয়ে লম্বা।|My older brother is taller than me.
+v|환자|রোগী|patient||병원에 환자가 많아요.|হাসপাতালে অনেক রোগী।|There are many patients in the hospital.
 v|힘|শক্তি|strength||d2
 d|A|어디가 아프세요?|কোথায় ব্যথা?|Where does it hurt?
 d|B|목하고 어깨가 아파요. 힘도 없어요.|গলা আর কাঁধে ব্যথা। শক্তিও নেই।|My neck and shoulders hurt. I have no energy.
@@ -594,7 +594,7 @@ d|A|다시 생각해 보세요. 어제 공부했어요.|আবার ভেব�
 d|B|미안해요. 다 잊었어요. 사전이 필요해요.|দুঃখিত। সব ভুলে গেছি। অভিধান লাগবে।|Sorry. I forgot it all. I need a dictionary.
 q|B-র কী লাগবে?|What does B need?|অভিধান / a dictionary|সময় / time|খাতা / a notebook
 =57|회의가 있어요|মিটিং আছে|There is a meeting
-v|군인|সৈনিক|soldier||
+v|군인|সৈনিক|soldier||제 친구는 군인이에요.|আমার বন্ধু সৈনিক।|My friend is a soldier.
 v|사무실|অফিস ঘর|office||d2
 v|사장|কোম্পানির প্রধান|company president||d3
 v|준비|প্রস্তুতি|preparation|준비되다 준비하다|d1
@@ -608,18 +608,18 @@ d|A|사장님은 언제 오세요?|মালিক কখন আসবেন?|Wh
 d|B|열 시 전에 오세요.|দশটার আগে আসবেন।|Before ten.
 q|মালিক কখন আসবেন?|When will the boss come?|দশটার আগে / before ten|দশটার পরে / after ten|কাল / tomorrow
 =58|전화번호 좀 알려 주세요|ফোন নম্বরটা দিন|Your phone number, please
-v|공중전화|পাবলিক ফোন|public phone||
+v|공중전화|পাবলিক ফোন|public phone||요즘은 공중전화가 거의 없어요.|আজকাল পাবলিক ফোন প্রায় নেই।|There are hardly any public phones these days.
 v|뉴스|খবর|news||d2
-v|라디오|রেডিও|radio||
-v|비디오|ভিডিও|video||
+v|라디오|রেডিও|radio||아침마다 라디오를 들어요.|প্রতি সকালে রেডিও শুনি।|I listen to the radio every morning.
+v|비디오|ভিডিও|video||친구와 비디오를 봤어요.|বন্ধুর সাথে ভিডিও দেখলাম।|I watched a video with a friend.
 v|신문|খবরের কাগজ|newspaper||d3
 v|잡지|ম্যাগাজিন|magazine||d5
-v|전화|ফোন|telephone, call|전화하다|
+v|전화|ফোন|telephone, call|전화하다|저녁에 전화를 할게요.|সন্ধ্যায় ফোন করব।|I'll call you in the evening.
 v|전화번호|ফোন নম্বর|phone number||d1
 v|카메라|ক্যামেরা|camera||d4
 v|컴퓨터|কম্পিউটার|computer||d3
 v|텔레비전|টেলিভিশন|television||d2
-v|티브이|টিভি|TV||
+v|티브이|টিভি|TV||밥을 먹으면서 티브이를 봐요.|খেতে খেতে টিভি দেখি।|I watch TV while I eat.
 d|A|전화번호가 뭐예요?|আপনার ফোন নম্বর কত?|What is your phone number?
 d|B|여기 있어요. 저녁에는 텔레비전으로 뉴스를 봐요.|এই যে। সন্ধ্যায় টিভিতে খবর দেখি।|Here it is. In the evening I watch the news on TV.
 d|A|저는 컴퓨터로 신문을 읽어요.|আমি কম্পিউটারে খবরের কাগজ পড়ি।|I read the newspaper on a computer.
@@ -628,27 +628,27 @@ d|A|제 거예요. 잡지에 사진을 보내려고 해요.|আমার। প�
 q|ক্যামেরাটা কার?|Whose camera is it?|A-এর / A's|B-এর / B's|বন্ধুর / a friend's
 =59|한국 여행|কোরিয়া ভ্রমণ|A trip around Korea
 v|경복궁|গিয়ংবোকগুং প্রাসাদ|Gyeongbokgung Palace||d2
-v|경주|গিয়ংজু শহর|Gyeongju city||
-v|남대문|নামদেমুন ফটক|Namdaemun Gate||
+v|경주|গিয়ংজু শহর|Gyeongju city||경주에는 오래된 절이 많아요.|গিয়ংজুতে অনেক পুরোনো মন্দির আছে।|There are many old temples in Gyeongju.
+v|남대문|নামদেমুন ফটক|Namdaemun Gate||남대문 시장에서 옷을 샀어요.|নামদেমুন বাজারে জামা কিনেছি।|I bought clothes at Namdaemun Market.
 v|남대문시장|নামদেমুন বাজার|Namdaemun Market||d2
-v|독일|জার্মানি|Germany||
-v|러시아|রাশিয়া|Russia||
-v|미국|আমেরিকা|USA||
+v|독일|জার্মানি|Germany||독일 친구가 한국에 왔어요.|জার্মান বন্ধু কোরিয়ায় এসেছে।|My German friend came to Korea.
+v|러시아|রাশিয়া|Russia||러시아는 겨울에 아주 추워요.|রাশিয়ায় শীতে খুব ঠান্ডা।|Russia is very cold in winter.
+v|미국|আমেরিকা|USA||누나는 미국에서 공부해요.|বড় বোন আমেরিকায় পড়ে।|My older sister studies in the USA.
 v|부산|বুসান শহর|Busan||d4
 v|서울|সিউল|Seoul||d1
-v|서울역|সিউল স্টেশন|Seoul Station||
-v|설악산|সরাকসান পাহাড়|Seoraksan Mountain||
-v|영국|যুক্তরাজ্য|United Kingdom||
-v|외국|বিদেশ|foreign country||
-v|우리나라|আমাদের দেশ|our country||
-v|인천|ইনছন শহর|Incheon||
+v|서울역|সিউল স্টেশন|Seoul Station||서울역에서 기차를 타요.|সিউল স্টেশনে ট্রেনে উঠি।|I take the train at Seoul Station.
+v|설악산|সরাকসান পাহাড়|Seoraksan Mountain||가을에 설악산에 가고 싶어요.|শরতে সোরাকসান পাহাড়ে যেতে চাই।|I want to go to Seoraksan in autumn.
+v|영국|যুক্তরাজ্য|United Kingdom||영국은 비가 자주 와요.|যুক্তরাজ্যে প্রায়ই বৃষ্টি হয়।|It rains often in the United Kingdom.
+v|외국|বিদেশ|foreign country||외국에서 혼자 살아요.|বিদেশে একা থাকি।|I live alone in a foreign country.
+v|우리나라|আমাদের দেশ|our country||우리나라는 강이 많아요.|আমাদের দেশে অনেক নদী।|Our country has many rivers.
+v|인천|ইনছন শহর|Incheon||비행기가 인천에 도착했어요.|বিমান ইনচনে পৌঁছেছে।|The plane arrived in Incheon.
 v|일본|জাপান|Japan||d5
 v|제주도|জেজু দ্বীপ|Jeju Island||d4
 v|중국|চীন|China||d5
-v|캐나다|কানাডা|Canada||
-v|프랑스|ফ্রান্স|France||
-v|한강|হান নদী|Han River||
-v|호주|অস্ট্রেলিয়া|Australia||
+v|캐나다|কানাডা|Canada||캐나다는 땅이 아주 넓어요.|কানাডা অনেক বড় দেশ।|Canada is a very large country.
+v|프랑스|ফ্রান্স|France||프랑스 빵이 유명해요.|ফ্রান্সের রুটি বিখ্যাত।|French bread is famous.
+v|한강|হান নদী|Han River||저녁에 한강에서 산책해요.|সন্ধ্যায় হান নদীর পাড়ে হাঁটি।|I take a walk by the Han River in the evening.
+v|호주|অস্ট্রেলিয়া|Australia||호주는 지금 여름이에요.|অস্ট্রেলিয়ায় এখন গরমকাল।|It is summer in Australia now.
 g|-부터 -까지|"থেকে ... পর্যন্ত"। সময়ের জন্য 부터, জায়গার জন্য 에서।|Means "from ... to". Use 부터 for time and 에서 for places.
 x|아침부터 밤까지 걸었어요.|সকাল থেকে রাত পর্যন্ত হেঁটেছি।|I walked from morning till night.
 x|서울에서 부산까지 기차로 가요.|সৌল থেকে বুসান ট্রেনে যাই।|I go from Seoul to Busan by train.
@@ -659,17 +659,17 @@ d|B|그럼 부산이나 제주도에 가세요.|তাহলে বুসান 
 d|A|중국하고 일본에서도 많이 와요?|চীন আর জাপান থেকেও অনেকে আসে?|Do many people come from China and Japan too?
 q|সমুদ্র দেখতে কোথায় যেতে বলল?|Where should A go to see the sea?|বুসান বা জেজু / Busan or Jeju|নামদেমুন / Namdaemun|সৌল / Seoul
 =60|이번 주|এই সপ্তাহ|This week
-v|올해|এই বছর|this year||
+v|올해|এই বছর|this year||올해 한국어 시험을 봐요.|এ বছর কোরিয়ান পরীক্ষা দেব।|I'm taking the Korean exam this year.
 v|요일|সপ্তাহের বার|day of the week||d3
-v|요즈음|আজকাল (পূর্ণ রূপ)|these days (full form)||
+v|요즈음|আজকাল (পূর্ণ রূপ)|these days (full form)||요즈음 날씨가 아주 좋아요.|আজকাল আবহাওয়া খুব ভালো।|The weather is very nice these days.
 v|요즘|আজকাল|these days||d1
-v|월|মাস (তারিখে)|month (in dates)||
-v|유월|জুন|June||
-v|이때|এই সময়|this moment||
+v|월|মাস (তারিখে)|month (in dates)||오늘은 삼 월 일 일이에요.|আজ মার্চের এক তারিখ।|Today is the first of March.
+v|유월|জুন|June||유월부터 날씨가 더워요.|জুন থেকে গরম পড়ে।|It gets hot from June.
+v|이때|এই সময়|this moment||이때 전화가 왔어요.|ঠিক তখন ফোন এলো।|At this moment the phone rang.
 v|이번|এবার, এই|this time||d2
-v|이월|ফেব্রুয়ারি|February||
+v|이월|ফেব্রুয়ারি|February||이월은 이십팔 일까지 있어요.|ফেব্রুয়ারি আটাশ দিনের।|February has twenty-eight days.
 v|이제|এখন থেকে, এবার|now, from now||d5
-v|일월|জানুয়ারি|January||
+v|일월|জানুয়ারি|January||일월에 고향에 갈 거예요.|জানুয়ারিতে দেশে যাব।|I'm going home in January.
 v|일주일|এক সপ্তাহ|one week||d5
 v|일찍|আগেভাগে|early||d2
 v|자주|প্রায়ই|often||d4
@@ -680,24 +680,24 @@ d|B|월요일에 쉬어요. 자주 산에 가요.|সোমবার। প্�
 d|A|그럼 이제 일주일에 한 번 만나요.|তাহলে এখন থেকে সপ্তাহে একবার দেখা করি।|Then let's meet once a week from now on.
 q|B-র ছুটি কবে?|When is B off?|সোমবার / Monday|রবিবার / Sunday|শুক্রবার / Friday
 =61|이분은 누구세요?|ইনি কে?|Who is this person?
-v|아내|স্ত্রী (নিজের)|wife (one's own)||
+v|아내|স্ত্রী (নিজের)|wife (one's own)||제 아내는 병원에서 일해요.|আমার স্ত্রী হাসপাতালে কাজ করে।|My wife works at a hospital.
 v|아들|ছেলে (সন্তান)|son||d3
-v|아빠|আব্বু|dad||
+v|아빠|আব্বু|dad||아빠가 아이하고 놀아요.|বাবা বাচ্চার সাথে খেলছে।|Dad is playing with the child.
 v|아저씨|চাচা (অচেনা পুরুষ)|mister, middle-aged man||d5
 v|아주머니|খালাম্মা (সম্মান করে)|ma'am, middle-aged woman||d5
-v|아줌마|খালা (কথ্য)|middle-aged woman (casual)||
-v|어른|বড় মানুষ, মুরব্বি|adult, elder||
+v|아줌마|খালা (কথ্য)|middle-aged woman (casual)||시장 아줌마가 친절해요.|বাজারের খালা খুব ভালো।|The lady at the market is kind.
+v|어른|বড় মানুষ, মুরব্বি|adult, elder||어른에게는 두 손으로 드려요.|বড়দের দুই হাতে দিতে হয়।|You give things to elders with both hands.
 v|어린이|বাচ্চা|child||d3
 v|언니|বড় বোন (মেয়েদের ডাক)|older sister (said by a woman)||d3
-v|엄마|আম্মু|mum||
+v|엄마|আম্মু|mum||엄마가 저녁을 만들어요.|মা রাতের খাবার বানাচ্ছেন।|Mum is making dinner.
 v|여동생|ছোট বোন|younger sister||d4
-v|여러분|আপনারা সবাই|everyone, you all||
-v|여자|নারী, মেয়ে|woman||
-v|오빠|বড় ভাই (মেয়েদের ডাক)|older brother (said by a woman)||
+v|여러분|আপনারা সবাই|everyone, you all||여러분, 모두 앉으세요.|সবাই বসুন।|Everyone, please sit down.
+v|여자|নারী, মেয়ে|woman||저 여자는 우리 누나예요.|ওই মহিলা আমার বড় বোন।|That woman is my older sister.
+v|오빠|বড় ভাই (মেয়েদের ডাক)|older brother (said by a woman)||오빠는 저보다 세 살 많아요.|ভাইয়া আমার চেয়ে তিন বছরের বড়।|My older brother is three years older than me.
 v|이분|ইনি|this person (polite)||d1
 v|태어나다|জন্ম নেওয়া|to be born||d4
 v|할머니|দাদি, নানি|grandmother||d2
-v|할아버지|দাদা, নানা|grandfather||
+v|할아버지|দাদা, নানা|grandfather||할아버지는 매일 신문을 읽으세요.|দাদা প্রতিদিন পত্রিকা পড়েন।|Grandfather reads the newspaper every day.
 g|-지요?|"তাই না?" জানা কথা নিশ্চিত করা। কথায় 죠? হয়ে যায়।|Means "right?" to confirm what you already think. In speech it becomes 죠?
 x|이분이 할머니시지요?|ইনি দাদি, তাই না?|This is your grandmother, right?
 x|오늘 날씨가 좋지요?|আজ আবহাওয়া ভালো, তাই না?|Nice weather today, isn't it?
@@ -708,19 +708,19 @@ d|B|네, 작년에 태어났어요. 여동생도 여기 있어요.|হ্যা�
 d|A|옆집 아저씨하고 아주머니도 있네요.|পাশের বাড়ির চাচা-চাচিও আছেন দেখি।|The couple next door are in it too.
 q|বাচ্চাটা কবে জন্মেছে?|When was the child born?|গত বছর / last year|এই বছর / this year|গত মাসে / last month
 =62|올라가세요|উপরে উঠুন|Go on up
-v|다니다|নিয়মিত যাওয়া|to attend, to go regularly||
+v|다니다|নিয়মিত যাওয়া|to attend, to go regularly||저는 한국 회사에 다녀요.|আমি কোরিয়ান কোম্পানিতে চাকরি করি।|I work at a Korean company.
 v|돌아가다|ফিরে যাওয়া|to go back||d5
-v|돌아오다|ফিরে আসা|to come back||
+v|돌아오다|ফিরে আসা|to come back||저녁 일곱 시에 돌아왔어요.|সন্ধ্যা সাতটায় ফিরেছি।|I came back at seven in the evening.
 v|들다|হাতে তোলা, ধরা|to lift, to hold||d2
 v|들어오다|ভেতরে আসা|to come in||d2
-v|서다|দাঁড়ানো|to stand||
-v|안다|জড়িয়ে ধরা|to hug||
-v|앉다|বসা|to sit||
+v|서다|দাঁড়ানো|to stand||버스가 여기에 서요.|বাস এখানে থামে।|The bus stops here.
+v|안다|জড়িয়ে ধরা|to hug||엄마가 아기를 안았어요.|মা বাচ্চাকে কোলে নিলেন।|The mother held the baby.
+v|앉다|বসা|to sit||이 의자에 앉으세요.|এই চেয়ারে বসুন।|Please sit on this chair.
 v|오르다|ওঠা, বাড়া|to rise, to climb||d1
 v|올라가다|উপরে যাওয়া|to go up||d1
-v|잡다|ধরা|to catch, to grab||
+v|잡다|ধরা|to catch, to grab||손잡이를 꼭 잡으세요.|হাতলটা শক্ত করে ধরুন।|Hold the handle tightly.
 v|지우다|মুছে ফেলা|to erase||d4
-v|치다|মারা, বাজানো|to hit, to play (instrument)||
+v|치다|মারা, বাজানো|to hit, to play (instrument)||누나는 피아노를 잘 쳐요.|বড় বোন ভালো পিয়ানো বাজায়।|My older sister plays the piano well.
 d|A|몇 층으로 올라가요?|কত তলায় উঠব?|Which floor do I go up to?
 d|B|삼 층이에요. 들어오세요. 여기 앉으세요.|তিন তলা। ভেতরে আসুন। এখানে বসুন।|The third. Come in. Sit here.
 d|A|가방은 어디에 놓을까요? 계속 들고 있어요.|ব্যাগ কোথায় রাখব? ধরেই আছি।|Where should I put my bag? I'm still holding it.
@@ -729,18 +729,18 @@ d|A|다 했어요. 이제 집에 돌아갈게요.|সব শেষ। এখন 
 q|কত তলায় যেতে হবে?|Which floor is it?|তিন তলা / the third|দুই তলা / the second|চার তলা / the fourth
 =63|우체국 찾기|ডাকঘর খোঁজা|Finding the post office
 v|똑바로|সোজা|straight||d2
-v|밑|তলা, নিচ|bottom, underneath||
+v|밑|তলা, নিচ|bottom, underneath||침대 밑에 양말이 있어요.|খাটের নিচে মোজা আছে।|There are socks under the bed.
 v|북쪽|উত্তর দিক|north||d4
 v|사이|মাঝে, সম্পর্ক|between, relationship||d3
-v|서쪽|পশ্চিম দিক|west||
-v|속|ভেতর|inside||
+v|서쪽|পশ্চিম দিক|west||해는 서쪽으로 져요.|সূর্য পশ্চিমে ডোবে।|The sun sets in the west.
+v|속|ভেতর|inside||주머니 속에 열쇠가 있어요.|পকেটের ভেতরে চাবি আছে।|The key is inside my pocket.
 v|우체국|ডাকঘর|post office||d1
-v|이곳|এই জায়গা|this place||
+v|이곳|এই জায়গা|this place||이곳은 사진을 찍을 수 없어요.|এখানে ছবি তোলা যায় না।|You can't take photos in this place.
 v|이쪽|এই দিক|this way||d2
 v|자리|বসার জায়গা|seat, spot||d5
-v|장소|স্থান (নির্দিষ্ট)|place, venue||
-v|저곳|ঐ জায়গা (দূরের)|that place over there||
-v|저쪽|ঐ দিক (দূরের)|that way over there||
+v|장소|স্থান (নির্দিষ্ট)|place, venue||만날 장소를 알려 주세요.|দেখা করার জায়গাটা জানান।|Tell me the meeting place.
+v|저곳|ঐ জায়গা (দূরের)|that place over there||저곳이 우리 학교예요.|ওই জায়গাটা আমাদের স্কুল।|That place is our school.
+v|저쪽|ঐ দিক (দূরের)|that way over there||화장실은 저쪽에 있어요.|টয়লেট ওদিকে।|The toilet is over there.
 v|지하|মাটির নিচ, বেসমেন্ট|basement, underground||d4
 v|쪽|দিক|side, direction||d1
 g|-(으)ㄴ데 / -는데|প্রসঙ্গ তোলা বা নরম করে "কিন্তু" বলা। ক্রিয়ায় 는데, বিশেষণে (으)ㄴ데।|Sets the scene or gives a soft "but". Verbs take 는데, describing words take (으)ㄴ데.
@@ -753,7 +753,7 @@ d|B|네, 지하 가게 위예요. 북쪽 문으로 가세요.|হ্যাঁ, �
 d|A|이 자리에 차를 세워도 돼요?|এই জায়গায় গাড়ি রাখা যাবে?|May I park in this spot?
 q|ডাকঘর কোথায়?|Where is the post office?|ব্যাংক আর হাসপাতালের মাঝে / between the bank and hospital|ব্যাংকের ভেতরে / inside the bank|দক্ষিণ গেটে / at the south gate
 =64|하늘이 맑아요|আকাশ পরিষ্কার|The sky is clear
-v|돼지|শূকর|pig||
+v|돼지|শূকর|pig||시골에서 돼지를 키워요.|গ্রামে শূকর পালে।|They raise pigs in the countryside.
 v|맑다|পরিষ্কার, স্বচ্ছ হওয়া|to be clear||d1
 v|바다|সমুদ্র|sea||d4
 v|별|তারা|star||d4
@@ -774,13 +774,13 @@ q|আজকের আবহাওয়া কেমন?|What is the weather lik
 =65|한국말로 이야기해요|কোরিয়ানে কথা বলি|Talking in Korean
 v|안녕|হাই, বাই|hi, bye||d1
 v|안녕하다|ভালো থাকা|to be well||d1
-v|안녕히|ভালোভাবে, শান্তিতে|peacefully, well||
-v|얘기|গল্প, আলাপ (কথ্য)|talk, story (spoken)|얘기하다|
+v|안녕히|ভালোভাবে, শান্তিতে|peacefully, well||안녕히 가세요, 또 오세요.|ভালোভাবে যান, আবার আসবেন।|Goodbye, please come again.
+v|얘기|গল্প, আলাপ (কথ্য)|talk, story (spoken)|얘기하다|친구하고 오래 얘기를 했어요.|বন্ধুর সাথে অনেকক্ষণ গল্প করলাম।|I talked with a friend for a long time.
 v|어|হ্যাঁ, আরে|uh, yeah||d2
 v|예|জি|yes (polite)||d4
 v|외국어|বিদেশি ভাষা|foreign language||d3
 v|이야기|গল্প, কথা|story, talk|이야기하다|d5
-v|인사|সালাম, শুভেচ্ছা|greeting|인사하다|
+v|인사|সালাম, শুভেচ্ছা|greeting|인사하다|손님에게 먼저 인사를 하세요.|কাস্টমারকে আগে সালাম দিন।|Greet the customer first.
 v|일본어|জাপানি ভাষা|Japanese language||d4
 v|중국어|চীনা ভাষা|Chinese language||d4
 v|편지|চিঠি|letter||x2
@@ -799,19 +799,19 @@ q|B আর কোন ভাষা পারে?|What else does B speak?|জা�
 =66|방 청소|ঘর পরিষ্কার|Cleaning the room
 v|쓰레기|ময়লা, আবর্জনা|rubbish||d1
 v|씻다|ধোয়া|to wash||d5
-v|아파트|অ্যাপার্টমেন্ট|apartment||
+v|아파트|অ্যাপার্টমেন্ট|apartment||우리는 아파트에 살아요.|আমরা অ্যাপার্টমেন্টে থাকি।|We live in an apartment.
 v|에어컨|এসি|air conditioner||d4
-v|잠|ঘুম|sleep||
-v|잠자다|ঘুমিয়ে থাকা|to be asleep||
+v|잠|ঘুম|sleep||어제 잠을 못 잤어요.|কাল ঘুম হয়নি।|I couldn't sleep last night.
+v|잠자다|ঘুমিয়ে থাকা|to be asleep||아기가 조용히 잠자고 있어요.|বাচ্চাটা চুপচাপ ঘুমিয়ে আছে।|The baby is sleeping quietly.
 v|지내다|দিন কাটানো|to spend time, to live||d5
 v|창문|জানালা|window||d3
 v|청소|পরিষ্কার করা (কাজ)|cleaning|청소하다|d3
-v|치약|টুথপেস্ট|toothpaste||
+v|치약|টুথপেস্ট|toothpaste||치약이 다 떨어졌어요.|টুথপেস্ট শেষ হয়ে গেছে।|We've run out of toothpaste.
 v|침대|খাট|bed||d2
-v|칫솔|টুথব্রাশ|toothbrush||
-v|테이블|টেবিল|table||
+v|칫솔|টুথব্রাশ|toothbrush||새 칫솔을 하나 샀어요.|একটা নতুন টুথব্রাশ কিনেছি।|I bought a new toothbrush.
+v|테이블|টেবিল|table||손님이 테이블에 앉았어요.|কাস্টমার টেবিলে বসেছে।|The customer sat at the table.
 v|피우다|(সিগারেট) খাওয়া, (ফুল) ফোটানো|to smoke, to bloom||d4
-v|휴지|টিস্যু|tissue||
+v|휴지|টিস্যু|tissue||화장실에 휴지가 없어요.|টয়লেটে টিস্যু নেই।|There is no tissue in the toilet.
 v|휴지통|ময়লার ঝুড়ি|waste bin||d2
 d|A|쓰레기를 어디에 버려요?|ময়লা কোথায় ফেলি?|Where do I throw away rubbish?
 d|B|휴지통은 침대 옆에 있어요.|ডাস্টবিন বিছানার পাশে।|The bin is next to the bed.
@@ -825,11 +825,11 @@ v|빠르다|দ্রুত হওয়া|to be fast||d5
 v|새|নতুন|new||d3
 v|쉽다|সহজ হওয়া|to be easy||d2
 v|아름답다|সুন্দর, মনোরম হওয়া|to be beautiful||d3
-v|어떠하다|কেমন হওয়া (পূর্ণ রূপ)|to be how (full form)||
+v|어떠하다|কেমন হওয়া (পূর্ণ রূপ)|to be how (full form)||요즘 건강은 어떠하십니까?|আজকাল শরীর কেমন আছে?|How is your health these days?
 v|어떻다|কেমন হওয়া|to be how||d1
 v|어렵다|কঠিন হওয়া|to be difficult||d2
 v|예쁘다|সুন্দর (দেখতে) হওয়া|to be pretty||x2
-v|이렇다|এরকম হওয়া|to be like this||
+v|이렇다|এরকম হওয়া|to be like this||제 생각은 이렇습니다.|আমার মত হলো এই রকম।|This is what I think.
 v|조용하다|চুপচাপ, শান্ত হওয়া|to be quiet||x1
 v|짧다|খাটো, ছোট হওয়া (দৈর্ঘ্যে)|to be short||d4
 v|힘들다|কষ্টকর হওয়া|to be hard, tiring||d5
@@ -845,12 +845,12 @@ q|পরীক্ষা কেমন ছিল?|How was the exam?|কিছু �
 =68|숙제가 많아요|অনেক বাড়ির কাজ|Lots of homework
 v|수업|ক্লাস|class||d1
 v|숙제|বাড়ির কাজ|homework||d1
-v|여학생|ছাত্রী|female student||
+v|여학생|ছাত্রী|female student||저 여학생은 노래를 잘해요.|ওই ছাত্রী ভালো গান গায়।|That female student sings well.
 v|역사|ইতিহাস|history||d2
-v|연습|চর্চা, অনুশীলন|practice|연습하다|
+v|연습|চর্চা, অনুশীলন|practice|연습하다|발음 연습을 매일 하세요.|প্রতিদিন উচ্চারণ অনুশীলন করুন।|Practise your pronunciation every day.
 v|연필|পেন্সিল|pencil||d3
-v|운동장|খেলার মাঠ|playground, sports field||
-v|적다|লিখে রাখা|to write down||
+v|운동장|খেলার মাঠ|playground, sports field||학생들이 운동장에서 뛰어요.|ছাত্ররা মাঠে দৌড়াচ্ছে।|The students are running on the sports field.
+v|적다|লিখে রাখা|to write down||전화번호를 여기에 적으세요.|ফোন নম্বরটা এখানে লিখুন।|Write your phone number here.
 v|졸업|গ্র্যাজুয়েশন, পাস করে বের হওয়া|graduation|졸업하다|d5
 v|종이|কাগজ|paper||d2
 v|중학교|মিডল স্কুল|middle school||d5
@@ -858,7 +858,7 @@ v|중학생|মিডল স্কুলের ছাত্র|middle school stu
 v|지우개|রাবার|eraser||d3
 v|책상|পড়ার টেবিল|desk||d3
 v|초등학교|প্রাইমারি স্কুল|primary school||d4
-v|칠판|ব্ল্যাকবোর্ড|blackboard||
+v|칠판|ব্ল্যাকবোর্ড|blackboard||선생님이 칠판에 글을 써요.|শিক্ষক বোর্ডে লিখছেন।|The teacher is writing on the blackboard.
 v|학년|শ্রেণি, বর্ষ|school year, grade||d4
 d|A|오늘 수업 숙제가 뭐예요?|আজকের ক্লাসের বাড়ির কাজ কী?|What's today's homework?
 d|B|역사 책을 읽고 종이에 적으세요.|ইতিহাসের বই পড়ে কাগজে লিখুন।|Read the history book and write it on paper.
@@ -867,11 +867,11 @@ d|B|몇 학년이에요? 초등학교에 다녀요?|কোন ক্লাসে
 d|A|아니요, 중학생이에요. 내년에 중학교를 졸업해요.|না, মাধ্যমিকে পড়ি। আগামী বছর পাস করব।|No, I'm in middle school. I graduate next year.
 q|A কোথায় পড়ে?|Where does A study?|মাধ্যমিকে / middle school|প্রাইমারিতে / primary school|বিশ্ববিদ্যালয়ে / university
 =69|취미가 뭐예요?|আপনার শখ কী?|What are your hobbies?
-v|스키|স্কি|ski||
+v|스키|স্কি|ski||겨울마다 스키를 타요.|প্রতি শীতে স্কি করি।|I go skiing every winter.
 v|스포츠|খেলাধুলা|sports||d3
 v|야구|বেসবল|baseball||d4
 v|영화|সিনেমা|film||d2
-v|운동|ব্যায়াম|exercise|운동하다|
+v|운동|ব্যায়াম|exercise|운동하다|건강을 위해 운동을 해요.|সুস্থ থাকতে ব্যায়াম করি।|I exercise for my health.
 v|음악|সংগীত|music||d2
 v|찍다|(ছবি) তোলা, ছাপ দেওয়া|to take (a photo), to stamp||x1
 v|추다|(নাচ) নাচা|to dance (a dance)||d5
@@ -879,11 +879,11 @@ v|축구|ফুটবল|football||d4
 v|춤|নাচ|dance||d5
 v|춤추다|নাচ করা|to dance||d5
 v|취미|শখ|hobby||d1
-v|태권도|তায়কোয়ান্দো|taekwondo||
+v|태권도|তায়কোয়ান্দো|taekwondo||동생은 태권도를 배워요.|ছোট ভাই তায়কোয়ান্দো শেখে।|My younger brother is learning taekwondo.
 v|테니스|টেনিস|tennis||d4
 v|팀|দল|team||d4
 v|파티|পার্টি|party||d5
-v|피아노|পিয়ানো|piano||
+v|피아노|পিয়ানো|piano||교실에 피아노가 있어요.|ক্লাসরুমে একটা পিয়ানো আছে।|There is a piano in the classroom.
 g|-(으)ㄴ/는 것 · -기|ক্রিয়াকে বিশেষ্য বানানো: 듣는 것 = শোনা, 듣기 = শোনা।|Turns a verb into a noun: 듣는 것 and 듣기 both mean "listening".
 x|제 취미는 사진 찍는 것이에요.|আমার শখ ছবি তোলা।|My hobby is taking photos.
 x|저는 듣기가 어려워요.|আমার কাছে শোনাটা কঠিন।|Listening is hard for me.
@@ -894,7 +894,7 @@ d|B|네, 축구하고 테니스를 해요. 야구 팀도 좋아해요.|হ্য
 d|A|파티에서 춤을 출 거예요. 같이 춤춰요.|পার্টিতে নাচব। চলুন একসাথে নাচি।|I'm going to dance at the party. Let's dance together.
 q|B কী খেলে?|What does B play?|ফুটবল ও টেনিস / football and tennis|সাঁতার / swimming|তায়কোয়ান্দো / taekwondo
 =70|왜냐하면|কারণ হলো|Because
-v|어느|কোন|which||
+v|어느|কোন|which||어느 역에서 내려요?|কোন স্টেশনে নামব?|Which station do I get off at?
 v|어떤|কী রকম, কোনো এক|what kind of, some||d1
 v|왜|কেন|why||d3
 v|왜냐하면|কারণ হলো|because||d4
@@ -905,7 +905,7 @@ v|잘|ভালো করে|well||d5
 v|저것|ঐটা (দূরের)|that thing over there||d3
 v|정말|সত্যি|really||d2
 v|제일|সবার সেরা, সবচেয়ে (কথ্য)|the most, number one||d1
-v|좀|একটু (অনুরোধে)|a little, please||
+v|좀|একটু (অনুরোধে)|a little, please||창문 좀 열어 주세요.|জানালাটা একটু খুলে দিন।|Please open the window.
 v|참|সত্যিই, খুবই|truly, really||d5
 v|하지만|কিন্তু, তবু|but||d4
 v|없다|না থাকা, নেই|to not exist, to not have||d5
@@ -916,7 +916,7 @@ d|B|왜냐하면 고기가 있어요. 하지만 이것은 괜찮아요.|কা�
 d|A|참 잘 먹네요. 고기 없는 게 좋지요.|বাহ, ভালোই খান। মাংস ছাড়াটা ভালো, তাই না।|You eat really well. No meat is good, isn't it?
 q|B ওটা খায় না কেন?|Why doesn't B eat that one?|মাংস আছে / it has meat|খুব ঝাল / too spicy|দামি / expensive
 =71|점심 메뉴|দুপুরের খাবার|What's for lunch
-v|우유|দুধ|milk||
+v|우유|দুধ|milk||커피에 우유를 넣어 주세요.|কফিতে দুধ দিন।|Please put milk in the coffee.
 v|음식|খাবার|food||d5
 v|자장면|জাজাংমিয়ন (কালো সসের নুডলস)|black bean noodles||d2
 v|점심|দুপুরের খাবার|lunch||d1
@@ -925,12 +925,12 @@ v|주스|জুস|juice||d4
 v|짜다|নোনতা হওয়া|to be salty||d2
 v|찌개|জিগে (কোরিয়ান ঘন ঝোল)|stew||d1
 v|차|চা|tea||d5
-v|초콜릿|চকলেট|chocolate||
-v|칼|ছুরি|knife||
+v|초콜릿|চকলেট|chocolate||친구에게 초콜릿을 선물했어요.|বন্ধুকে চকলেট উপহার দিয়েছি।|I gave my friend chocolate.
+v|칼|ছুরি|knife||이 칼은 아주 위험해요.|এই ছুরিটা খুব বিপজ্জনক।|This knife is very dangerous.
 v|콜라|কোলা|cola||d4
-v|포도|আঙুর|grapes||
+v|포도|আঙুর|grapes||가을에는 포도가 달아요.|শরতে আঙুর মিষ্টি হয়।|Grapes are sweet in autumn.
 v|피자|পিৎজা|pizza||x2
-v|햄버거|বার্গার|hamburger||
+v|햄버거|বার্গার|hamburger||점심에 햄버거를 먹었어요.|দুপুরে হ্যামবার্গার খেয়েছি।|I had a hamburger for lunch.
 g|-(으)ㅂ시다 · -자|"চলো করি"। -(으)ㅂ시다 ভদ্র, -자 বন্ধুদের সাথে।|Means "let's". -(으)ㅂ시다 is polite and -자 is for close friends.
 x|점심을 먹읍시다.|চলুন দুপুরের খাবার খাই।|Let's have lunch.
 x|피자 먹자.|চল পিৎজা খাই।|Let's eat pizza.
@@ -941,19 +941,19 @@ d|B|콜라하고 주스 중에 뭐 마셔요?|কোলা আর জুসে�
 d|A|저는 우유나 차가 좋아요. 음식이 많네요.|আমার দুধ বা চা পছন্দ। খাবার তো অনেক!|I like milk or tea. There's a lot of food.
 q|তারা কী খাবে?|What will they eat?|জাজাংমিয়ন / jajangmyeon|স্ট্যু / stew|পিৎজা / pizza
 =72|퍼센트|শতাংশ|Percent
-v|예순|ষাট|sixty||
+v|예순|ষাট|sixty||큰아버지는 예순 살이세요.|বড় চাচার বয়স ষাট।|My uncle is sixty.
 v|오십|পঞ্চাশ (চীনা সংখ্যা)|fifty (Sino)||d4
 v|육십|ষাট (চীনা সংখ্যা)|sixty (Sino)||d5
 v|이십|বিশ (চীনা সংখ্যা)|twenty (Sino)||d1
-v|일흔|সত্তর|seventy||
+v|일흔|সত্তর|seventy||할아버지는 일흔 살이세요.|দাদার বয়স সত্তর।|Grandfather is seventy.
 v|장|টা (কাগজ গোনার শব্দ)|counter for sheets||d3
 v|적다|কম হওয়া|to be few, little||d4
 v|첫째|প্রথম|first||d2
-v|칠십|সত্তর (চীনা সংখ্যা)|seventy (Sino)||
-v|팔십|আশি (চীনা সংখ্যা)|eighty (Sino)||
+v|칠십|সত্তর (চীনা সংখ্যা)|seventy (Sino)||이 책은 칠십 쪽이에요.|এই বইটা সত্তর পৃষ্ঠার।|This book has seventy pages.
+v|팔십|আশি (চীনা সংখ্যা)|eighty (Sino)||시험에서 팔십 점을 받았어요.|পরীক্ষায় আশি পেয়েছি।|I got eighty points in the exam.
 v|퍼센트|শতাংশ|per cent||d1
 v|한|এক (গোনার আগে)|one (before a counter)||d3
-v|호|নম্বর (রুম, বাড়ি)|number (room, unit)||
+v|호|নম্বর (রুম, বাড়ি)|number (room, unit)||저는 삼백이 호에 살아요.|আমি ৩০২ নম্বর ঘরে থাকি।|I live in unit 302.
 d|A|버스비가 이십 퍼센트 올랐어요.|বাস ভাড়া বিশ শতাংশ বেড়েছে।|Bus fares went up twenty percent.
 d|B|첫째 날부터요?|প্রথম দিন থেকেই?|From the first day?
 d|A|네. 표 한 장에 천오백 원이에요.|হ্যাঁ। এক টিকিট দেড় হাজার ওন।|Yes. One ticket is 1,500 won.
@@ -969,10 +969,10 @@ v|주|সপ্তাহ|week||d5
 v|지난달|গত মাস|last month||d4
 v|처음|প্রথমবার|first time||d3
 v|칠월|জুলাই|July||d5
-v|크리스마스|বড়দিন|Christmas||
-v|팔월|আগস্ট|August||
+v|크리스마스|বড়দিন|Christmas||크리스마스에 눈이 왔어요.|বড়দিনে তুষার পড়েছিল।|It snowed on Christmas.
+v|팔월|আগস্ট|August||팔월에 여름휴가를 가요.|আগস্টে গরমের ছুটিতে যাই।|I go on summer holiday in August.
 v|항상|সর্বদা|always||d4
-v|해|বছর (কোরিয়ান গোনা)|year (native counter)||
+v|해|বছর (কোরিয়ান গোনা)|year (native counter)||두 해 동안 고향에 못 갔어요.|দুই বছর দেশে যেতে পারিনি।|I couldn't go home for two years.
 v|후|পরে, পর|after||d2
 v|휴일|ছুটির দিন|day off, holiday||d4
 g|-(으)면 안 되다 · -아/어도 되다|-(으)면 안 돼요 = করা যাবে না। -아/어도 돼요 = করলে সমস্যা নেই।|-(으)면 안 돼요 means "must not". -아/어도 돼요 means "may".

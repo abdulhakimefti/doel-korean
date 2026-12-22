@@ -33,7 +33,7 @@ Pushing to `main` publishes the site with GitHub Pages (`.github/workflows/deplo
 
 ## Add lessons
 
-Main lessons 31 to 370 (`course1.txt` to `course4.txt`) are built, not edited by hand: words come from `tools/dict/*.txt`, sentences, grammar and talks from `tools/lessons/*.txt`, and `python -X utf8 tools/build.py` puts them together. TOPIK questions are in `src/content/topik*.txt`; the first lines of `src/content/topik.ts` explain the types.
+Main lessons 31 to 370 (`course1.txt` to `course4.txt`) are built, not edited by hand: words come from `tools/dict/*.txt`, sentences, grammar and talks from `tools/lessons/*.txt`, and `python -X utf8 tools/build.py` puts them together. Words that no line of their lesson uses get their sentence from `tools/examples/*.txt`; run `python -X utf8 tools/examples.py` after the build to add and check them. TOPIK questions are in `src/content/topik*.txt`; the first lines of `src/content/topik.ts` explain the types.
 
 The other lessons are plain text in `src/content/*.txt`, one entry per line, parts split by `|`:
 
@@ -54,7 +54,7 @@ The other lessons are plain text in `src/content/*.txt`, one entry per line, par
 
 - The Korean was written for this app and has **not yet been checked by a fluent Korean speaker**.
 - The word list has about as many words as learners usually need for TOPIK 4, but it is not an official TOPIK list, and finishing the app does not guarantee a level.
-- 2,156 of the words have a meaning and related words but no example sentence yet.
+- Every word has an example sentence, but no fluent Korean speaker has reviewed them yet.
 - The TOPIK questions are our own, at about level 3 to 4. The level shown after a mock test is an estimate. Writing is not marked by the app.
 - The talks are scripted practice. They look for key words in your reply; there is no AI behind them.
 - The voice comes from the phone or browser. Chrome, Edge, Android and iPhone normally have a Korean one. Without it, the app shows text instead.

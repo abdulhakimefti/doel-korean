@@ -29,6 +29,10 @@ describe('content', () => {
       expect(t.en, JSON.stringify(t)).not.toMatch(/[ঀ-৿가-힣]/)
     }
   })
+  it('gives every word of the main course a sentence with both meanings', () => {
+    const bare = MAIN.flatMap(l => l.items).filter(i => !i.ex?.ko.trim() || !i.ex.bn.trim() || !i.ex.en.trim())
+    expect(bare.map(i => `${i.id} ${i.ko}`)).toEqual([])
+  })
   it('has unique ids and real lesson references', () => {
     expect(new Set(ITEMS.map(i => i.id)).size).toBe(ITEMS.length)
     const ids = new Set(LESSONS.map(l => l.id))

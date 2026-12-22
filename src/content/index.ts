@@ -35,9 +35,10 @@ export function parse(raw: string, kind: 'main' | 'job', startAt: number): Lesso
     if (!cur) throw new Error(`line ${ln + 1}: content before a lesson`)
     const id = `${cur.id}.${cur.items.length + 1}`
     const want = { w: 7, p: 4, g: 4, x: 4, s: 5, d: 5, q: 6, v: 6 }[f[0]]
-    if (want !== f.length) throw new Error(`${cur.id} line ${ln + 1}: "${f[0]}" needs ${want} fields, has ${f.length}: ${line}`)
+    // A word carries its own sentence in three fields, or points at one of the lesson's lines in one.
+    if (want !== f.length && !(f[0] === 'v' && f.length === 8)) throw new Error(`${cur.id} line ${ln + 1}: "${f[0]}" needs ${want} fields, has ${f.length}: ${line}`)
     if (f[0] === 'w') cur.items.push({ id, lesson: cur.id, ko: f[1], bn: f[2], en: f[3], ex: { ko: f[4], bn: f[5], en: f[6] } })
-    if (f[0] === 'v') cur.items.push({ id, lesson: cur.id, ko: f[1], bn: f[2], en: f[3], fam: f[4] ? f[4].split(' ') : undefined, ex: f[5] ? { ko: f[5], bn: '', en: '' } : undefined })
+    if (f[0] === 'v') cur.items.push({ id, lesson: cur.id, ko: f[1], bn: f[2], en: f[3], fam: f[4] ? f[4].split(' ') : undefined, ex: f[5] ? { ko: f[5], bn: f[6] ?? '', en: f[7] ?? '' } : undefined })
     if (f[0] === 'p') cur.items.push({ id, lesson: cur.id, ko: f[1], bn: f[2], en: f[3] })
     if (f[0] === 'g') cur.grammar = { pattern: f[1], bn: f[2], en: f[3], examples: [] }
     if (f[0] === 'x') cur.grammar!.examples.push({ ko: f[1], bn: f[2], en: f[3] })
