@@ -1,0 +1,459 @@
+=197|설날 씨름|নববর্ষের কুস্তি|New Year wrestling
+g|-(으)ㄹ 정도로|"এতটাই যে"। কতটা বেশি তা উদাহরণ দিয়ে বলা।|Means "to the extent that". It shows how much with an example.
+x|눈물이 날 정도로 기뻤어요.|এতটাই খুশি যে চোখে পানি এসেছিল।|I was so happy that I nearly cried.
+x|걸을 수 없을 정도로 아파요.|এত ব্যথা যে হাঁটতে পারছি না।|It hurts so much that I can't walk.
+d|A|설날에 뭘 했어요?|চান্দ্র নববর্ষে কী করলেন?|What did you do on Lunar New Year's Day?
+d|B|씨름 경기를 봤어요. 목이 아플 정도로 소리를 질렀어요.|কুস্তি দেখেছি। গলা ব্যথা হওয়ার মতো চেঁচিয়েছি।|I watched ssireum. I shouted until my throat hurt.
+d|A|누가 승리했어요? 상도 받았어요?|কে জিতল? পুরস্কারও পেল?|Who won? Did they get a prize?
+d|B|우리 팀이요. 옛날 신화를 소재로 한 연극도 봤어요.|আমাদের দল। পুরাণের কাহিনি নিয়ে নাটকও দেখেছি।|Our team. I also saw a play based on an old myth.
+d|A|저는 스키장에 가서 스케이트도 탔어요.|আমি স্কি রিসোর্টে গিয়ে স্কেটিংও করেছি।|I went to a ski resort and skated too.
+q|B কী দেখেছে?|What did B watch?|কুস্তি / wrestling|স্কেটিং / skating|ফুটবল / football
+=198|숙소 예약|থাকার জায়গা বুকিং|Booking a place to stay
+d|A|숙소는 예약했어요?|থাকার জায়গা বুক করেছেন?|Have you booked a place to stay?
+d|B|네, 여행사에서 기차표도 예매했어요.|হ্যাঁ, ট্রাভেল এজেন্সিতে ট্রেনের টিকিটও কেটেছি।|Yes, and I booked train tickets at the travel agency.
+d|A|며칠 머물 거예요?|কয়দিন থাকবেন?|How many days will you stay?
+d|B|이틀이요. 역에서 시내버스를 타면 돼요.|দুদিন। স্টেশন থেকে সিটি বাস নিলেই হবে।|Two days. We just take a city bus from the station.
+d|A|신호등 앞에서 기다리세요. 운전기사가 마중을 나갈 거예요.|সিগন্যালের সামনে দাঁড়ান। ড্রাইভার নিতে আসবে।|Wait at the traffic light. A driver will come to meet you.
+q|B কয়দিন থাকবে?|How long will B stay?|দুদিন / two days|এক সপ্তাহ / a week|এক মাস / a month
+=199|부탁 하나|একটা অনুরোধ|A favour
+g|-(으)ㄹ 텐데|"হওয়ার কথা, হয়তো"। আন্দাজ করে চিন্তা বা পরামর্শ দেওয়া।|Means "it must be, it would be". A guess that leads to worry or advice.
+x|피곤할 텐데 쉬세요.|নিশ্চয়ই ক্লান্ত, বিশ্রাম নিন।|You must be tired, so rest.
+x|길이 막힐 텐데 지하철을 탑시다.|জ্যাম হওয়ার কথা, মেট্রোতে যাই।|There will be traffic, so let's take the subway.
+d|A|바쁘실 텐데 부탁이 하나 있어요.|ব্যস্ত আছেন জানি, একটা অনুরোধ ছিল।|You must be busy, but I have a favour to ask.
+d|B|괜찮아요. 무슨 심부름이에요?|সমস্যা নেই। কী কাজ করে দিতে হবে?|That's fine. What errand is it?
+d|A|부장님을 뵙고 이 서류를 드리세요.|বিভাগীয় প্রধানের সাথে দেখা করে কাগজটা দিন।|Please see the department head and give them this document.
+d|B|네. 새로 사귄 친구도 소개해 줄게요.|আচ্ছা। নতুন বন্ধুর সাথেও পরিচয় করিয়ে দেব।|OK. I'll introduce a new friend to you too.
+d|A|좋은 인연이네요. 악수하고 인사합시다.|ভালো যোগাযোগ। হাত মিলিয়ে পরিচিত হই।|A nice connection. Let's shake hands and say hello.
+q|A কী দিতে বলল?|What should B hand over?|কাগজ / a document|টাকা / money|উপহার / a present
+=200|외로운 밤|একাকী রাত|A lonely night
+d|A|혼자 있으면 외롭고 슬픔이 커져요.|একা থাকলে নিঃসঙ্গ লাগে, দুঃখ বাড়ে।|When I'm alone I feel lonely and sadder.
+d|B|저도 그 심정을 알아요. 슬퍼하지 마세요.|আমিও সেই মনের অবস্থা বুঝি। দুঃখ করবেন না।|I know that feeling. Don't be sad.
+d|A|고향을 떠날 때 정말 아쉬웠어요.|দেশ ছাড়ার সময় খুব খারাপ লেগেছিল।|I was really sorry to leave home.
+d|B|처음에는 다 어색해요. 소중한 친구가 생길 거예요.|শুরুতে সবারই অস্বস্তি লাগে। আপন বন্ধু হবে।|It's awkward for everyone at first. You'll make dear friends.
+d|A|고마워요. 당신의 애정을 느껴요.|ধন্যবাদ। আপনার স্নেহ টের পাচ্ছি।|Thank you. I can feel your affection.
+q|A কেমন বোধ করছে?|How does A feel?|একা / lonely|রাগ / angry|গর্ব / proud
+=201|멋있는 옷|দারুণ পোশাক|Stylish clothes
+g|-(으)려던 참이다|"ঠিক করতে যাচ্ছিলাম"।|Means "was just about to".
+x|지금 전화하려던 참이었어요.|এখনই ফোন করতে যাচ্ছিলাম।|I was just about to call.
+x|저도 밥을 먹으려던 참이에요.|আমিও খেতে যাচ্ছিলাম।|I was about to eat too.
+d|A|원피스가 멋있네요. 새로 샀어요?|ফ্রকটা দারুণ। নতুন কিনলেন?|That's a stylish dress. Is it new?
+d|B|네. 지금 어울리는 목걸이를 찾으려던 참이었어요.|হ্যাঁ। এখনই মানানসই হার খুঁজতে যাচ্ছিলাম।|Yes. I was just about to look for a matching necklace.
+d|A|꽃무늬 스웨터에는 반지가 더 멋이 나요.|ফুলের নকশার সোয়েটারে আংটি বেশি মানায়।|With a flowery sweater a ring looks better.
+d|B|운동복에는 벨트가 필요 없지요?|খেলার পোশাকে বেল্ট লাগে না, তাই না?|You don't need a belt with sportswear, right?
+d|A|네. 손수건하고 빗은 가방에 넣으세요.|হ্যাঁ। রুমাল আর চিরুনি ব্যাগে রাখুন।|Right. Put the handkerchief and comb in your bag.
+q|B কী খুঁজতে যাচ্ছিল?|What was B about to look for?|হার / a necklace|বেল্ট / a belt|চিরুনি / a comb
+=202|도시의 성장|শহরের বৃদ্ধি|A city grows
+d|A|이 도시는 빠르게 성장했다.|এই শহর দ্রুত বেড়েছে।|This city has grown quickly.
+d|A|높은 건물이 솟고 작은 가게는 적어졌다.|উঁচু ভবন উঠেছে, ছোট দোকান কমেছে।|Tall buildings rose and small shops became fewer.
+d|A|그러나 문제도 드러났다. 교통이 더 심해졌다.|তবে সমস্যাও বেরিয়ে এসেছে। যানজট আরও বেড়েছে।|But problems have shown up too. Traffic has got worse.
+d|A|원인은 최근 조사에서 밝혀졌다.|কারণটা সাম্প্রতিক জরিপে জানা গেছে।|The cause was revealed in a recent survey.
+d|A|발전을 유지하려면 새 계획이 필요하다.|উন্নতি ধরে রাখতে নতুন পরিকল্পনা দরকার।|A new plan is needed to keep up the growth.
+q|কোন সমস্যা বেড়েছে?|Which problem got worse?|যানজট / traffic|বন্যা / floods|শব্দ / noise
+=203|선거와 여론|নির্বাচন ও জনমত|Elections and public opinion
+g|-에 의해(서)|"দ্বারা"। কর্মবাচ্যে কে বা কী করল তা দেখায়।|Means "by". It shows who or what did the action in passive sentences.
+x|대통령은 국민에 의해 뽑힌다.|রাষ্ট্রপতি জনগণের দ্বারা নির্বাচিত হন।|The president is elected by the people.
+x|법에 의해 보호를 받아요.|আইনের দ্বারা সুরক্ষা পাওয়া যায়।|You are protected by law.
+d|A|위원장은 선거에 의해 결정된다.|কমিটির সভাপতি নির্বাচনের মাধ্যমে ঠিক হন।|The chairperson is decided by election.
+d|A|시청 앞에서는 시위가 열렸다.|সিটি হলের সামনে বিক্ষোভ হয়েছে।|A protest was held in front of city hall.
+d|A|시민 연합은 불법 사건을 조사하라고 했다.|নাগরিক জোট বেআইনি ঘটনার তদন্ত চেয়েছে।|A citizens' alliance called for an illegal case to be investigated.
+d|A|여론은 새 제도를 빨리 실시하자는 쪽이다.|জনমত নতুন ব্যবস্থা দ্রুত চালুর পক্ষে।|Public opinion favours starting the new system soon.
+d|A|양국의 위원들도 신분을 밝히고 참여했다.|দুই দেশের সদস্যরাও পরিচয় দিয়ে যোগ দিয়েছেন।|Members from both countries also gave their identity and took part.
+q|সভাপতি কীভাবে ঠিক হন?|How is the chairperson chosen?|নির্বাচনে / by election|লটারিতে / by lottery|বয়সে / by age
+=204|실패와 실천|ব্যর্থতা ও কাজে নামা|Failure and practice
+d|A|좋은 아이디어가 있는데 실패할까 봐 걱정이에요.|ভালো আইডিয়া আছে, কিন্তু ব্যর্থতার ভয়।|I have a good idea but I'm afraid of failing.
+d|B|실제로 해 보세요. 실천이 중요해요.|বাস্তবে করে দেখুন। কাজে নামাটাই আসল।|Actually try it. Putting it into practice matters.
+d|A|여건이 안 좋아서 애쓰고 있어요.|পরিস্থিতি ভালো না, তাই কষ্ট করছি।|Conditions are bad, so I'm struggling.
+d|B|다른 방법도 알아보셨어요?|অন্য উপায়ও খোঁজ নিয়েছেন?|Have you looked into other ways?
+d|A|네. 안정이 가장 중요하다고 여겨요.|হ্যাঁ। স্থিরতাকেই সবচেয়ে জরুরি মনে করি।|Yes. I consider stability the most important thing.
+q|B কীসে জোর দিল?|What did B stress?|কাজে নামা / putting it into practice|টাকা / money|বিশ্রাম / rest
+=205|연휴 계획|টানা ছুটির পরিকল্পনা|Holiday plans
+g|-(으)ㄹ까 하다|"করব ভাবছি" (হালকা পরিকল্পনা)।|Means "I'm thinking of doing". A loose plan.
+x|주말에 등산을 할까 해요.|ছুটিতে পাহাড়ে যাব ভাবছি।|I'm thinking of going hiking at the weekend.
+x|머리를 자를까 해요.|চুল কাটাব ভাবছি।|I'm thinking of getting a haircut.
+d|A|이번 연휴에 뭐 할 거예요?|এই টানা ছুটিতে কী করবেন?|What will you do this holiday?
+d|B|요새 피곤해서 집에서 쉴까 해요.|ইদানীং ক্লান্ত, বাসায় বিশ্রাম নেব ভাবছি।|I've been tired lately, so I'm thinking of resting at home.
+d|A|어젯밤에도 늦게 잤지요? 여전히 바빠요?|গতরাতেও দেরিতে ঘুমিয়েছেন? এখনো ব্যস্ত?|You slept late last night too, right? Still busy?
+d|B|네, 연말이라서 이달에는 일이 많아요.|হ্যাঁ, বছরের শেষ, তাই এ মাসে কাজ অনেক।|Yes, it's the end of the year, so there's a lot of work this month.
+d|A|이따가 커피 마셔요. 만난 지 오래됐잖아요.|একটু পরে কফি খাই। অনেকদিন দেখা হয়নি তো।|Let's have coffee later. It's been a long time.
+q|B ছুটিতে কী করবে ভাবছে?|What is B thinking of doing?|বাসায় বিশ্রাম / resting at home|ভ্রমণ / travelling|কাজ / working
+=206|산속의 동물|পাহাড়ের প্রাণী|Animals in the mountains
+d|A|사계절 산속에는 많은 생물이 산다.|চার ঋতু জুড়ে পাহাড়ের গভীরে অনেক প্রাণী থাকে।|Many living things live deep in the mountains all year round.
+d|A|여름철에는 새소리가 들리고 소나기가 자주 온다.|গ্রীষ্মে পাখির ডাক শোনা যায়, প্রায়ই হঠাৎ বৃষ্টি হয়।|In summer you hear birds, and showers are frequent.
+d|A|어두워지면 여우가 나오고 별이 빛난다.|অন্ধকার হলে শিয়াল বের হয়, তারা জ্বলে।|When it gets dark, foxes come out and the stars shine.
+d|A|겨울에는 섭씨 영하로 내려가 물이 언다.|শীতে তাপমাত্রা শূন্য ডিগ্রি সেলসিয়াসের নিচে নামে, পানি জমে।|In winter it falls below zero Celsius and the water freezes.
+d|A|도시의 소음이 없어서 조용하다.|শহরের শব্দ নেই, তাই শান্ত।|It is quiet, without the noise of the city.
+q|অন্ধকার হলে কী বের হয়?|What comes out when it gets dark?|শিয়াল / foxes|সিংহ / lions|বাছুর / calves
+=207|의학 상식|চিকিৎসার সাধারণ জ্ঞান|Medical basics
+g|-기 쉽다 · -기 어렵다|"সহজেই হয়ে যায়" · "করা কঠিন"।|Means "easy to, likely to" and "hard to".
+x|겨울에는 감기에 걸리기 쉬워요.|শীতে সহজেই সর্দি লাগে।|It's easy to catch a cold in winter.
+x|이 약은 먹기 어려워요.|এই ওষুধ খাওয়া কঠিন।|This medicine is hard to take.
+d|A|신경을 많이 쓰면 심장이 나빠지기 쉬워요.|বেশি দুশ্চিন্তা করলে হৃৎপিণ্ড সহজেই খারাপ হয়।|If you worry a lot, your heart can easily suffer.
+d|B|제 친구도 일하다가 쓰러졌어요.|আমার বন্ধুও কাজ করতে করতে পড়ে গিয়েছিল।|My friend also collapsed at work.
+d|A|영양이 부족했을 거예요. 암 검사도 받았어요?|পুষ্টির অভাব ছিল হয়তো। ক্যান্সারের পরীক্ষাও করিয়েছে?|They probably lacked nutrition. Were they checked for cancer too?
+d|B|네, 괜찮대요. 오른손만 조금 아파요.|হ্যাঁ, ঠিক আছে শুনেছি। শুধু ডান হাতে একটু ব্যথা।|Yes, it's fine. Only the right hand hurts a little.
+d|A|의학이 발달해서 다행이에요.|চিকিৎসাবিজ্ঞান এগিয়েছে, বাঁচা গেল।|Thank goodness medicine has advanced.
+q|বন্ধুর কোথায় ব্যথা?|Where does the friend hurt?|ডান হাতে / the right hand|বাঁ পায়ে / the left foot|মাথায় / the head
+=208|오히려 좋아요|বরং ভালো|It's better, actually
+d|A|비가 오는데도 불구하고 손님이 많네요.|বৃষ্টি সত্ত্বেও কাস্টমার অনেক।|There are many customers in spite of the rain.
+d|B|어쩐지 바쁘더라고요. 오히려 비 오는 날이 좋아요.|তাই তো এত ব্যস্ত। বরং বৃষ্টির দিনই ভালো।|No wonder it was busy. Rainy days are better, actually.
+d|A|아무튼 재료가 부족해요. 아예 문을 닫을까요?|যাই হোক, উপকরণ কম। একেবারে দোকান বন্ধ করে দেব?|Anyway, we're short of ingredients. Shall we just close?
+d|B|아니요. 어쨌든 한 시간만 더 해요.|না। যেভাবেই হোক আর এক ঘণ্টা চালাই।|No. Let's do one more hour in any case.
+d|A|네. 사장님을 비롯해서 모두 힘들겠어요.|আচ্ছা। মালিকসহ সবারই কষ্ট হবে।|OK. It'll be hard for everyone, starting with the boss.
+q|দোকানে কী কম?|What are they short of?|উপকরণ / ingredients|কাস্টমার / customers|চেয়ার / chairs
+=209|상자를 비워요|বাক্স খালি করি|Empty the box
+g|-는 대로|"করার সাথে সাথে" এবং "যেভাবে ... সেভাবে"।|Means "as soon as" and also "just as, the way that".
+x|도착하는 대로 전화하세요.|পৌঁছানো মাত্র ফোন করুন।|Call as soon as you arrive.
+x|제가 말하는 대로 하세요.|আমি যেভাবে বলি সেভাবে করুন।|Do as I say.
+d|A|짐이 오는 대로 상자를 비우세요.|মাল আসা মাত্র বাক্স খালি করুন।|Empty the boxes as soon as the load arrives.
+d|B|네. 벽에 못은 누가 박아요?|আচ্ছা। দেয়ালে পেরেক কে মারবে?|OK. Who will hammer the nails into the wall?
+d|A|제가 할게요. 좀 비켜 주세요.|আমি করব। একটু সরুন।|I will. Please move aside.
+d|B|옷에 먼지가 묻었어요.|জামায় ধুলা লেগেছে।|There's dust on your clothes.
+d|A|괜찮아요. 가방을 메고 먼저 빠져나가세요.|সমস্যা নেই। ব্যাগ কাঁধে নিয়ে আগে বেরিয়ে যান।|It's fine. Put your bag on your shoulder and get out first.
+q|মাল এলে কী করতে হবে?|What must be done when the load arrives?|বাক্স খালি / empty the boxes|দরজা বন্ধ / close the door|ফোন / call
+=210|위층과 아래층|উপর তলা ও নিচ তলা|Upstairs and downstairs
+d|A|아래층에 사는 사람을 알아요?|নিচতলার মানুষটাকে চেনেন?|Do you know the person downstairs?
+d|B|네, 엘리베이터에서 자주 만나요.|হ্যাঁ, লিফটে প্রায়ই দেখা হয়।|Yes, we often meet in the lift.
+d|A|위층은 비어 있지요?|উপরতলা খালি, তাই না?|Upstairs is empty, right?
+d|B|네. 건물 외부 사람은 위쪽으로 접근할 수 없어요.|হ্যাঁ। বাইরের লোক উপরের দিকে যেতে পারে না।|Yes. People from outside can't get to the upper part.
+d|A|그럼 이리 오세요. 안쪽 문으로 나가요.|তাহলে এদিকে আসুন। ভেতরের দরজা দিয়ে বের হই।|Then come this way. We'll go out by the inner door.
+q|কোন তলা খালি?|Which floor is empty?|উপরতলা / upstairs|নিচতলা / downstairs|কোনোটাই না / neither
+=211|엄청난 인원|বিপুল মানুষ|A huge number of people
+g|-에 비해(서)|"তুলনায়"। বিশেষ্যের পরে বসে।|Means "compared to". It follows a noun.
+x|가격에 비해 질이 좋아요.|দামের তুলনায় মান ভালো।|The quality is good for the price.
+x|작년에 비해 많이 늘었어요.|গত বছরের তুলনায় অনেক বেড়েছে।|It's gone up a lot compared to last year.
+d|A|작년에 비해 인원이 엄청나게 많네요.|গত বছরের তুলনায় মানুষ ভীষণ বেশি।|There are far more people than last year.
+d|B|네, 수십 개 나라에서 왔어요.|হ্যাঁ, কয়েক ডজন দেশ থেকে এসেছে।|Yes, they came from dozens of countries.
+d|A|온갖 음식이 전부 공짜예요?|সব রকম খাবার পুরোটাই ফ্রি?|Is all this food free?
+d|B|네. 일등을 하면 장미 백 송이도 받아요.|হ্যাঁ। প্রথম হলে একশটা গোলাপও পাবেন।|Yes. If you come first, you get a hundred roses too.
+d|A|제법 재미있네요. 케이크 한 조각 먹을래요?|বেশ মজার তো। এক টুকরা কেক খাবেন?|It's quite fun. Would you like a piece of cake?
+q|প্রথম হলে কী মিলবে?|What does the winner get?|গোলাপ / roses|টাকা / money|কেক / a cake
+=212|월급날|বেতনের দিন|Payday
+d|A|오늘 월급을 받았어요?|আজ বেতন পেয়েছেন?|Did you get paid today?
+d|B|네. 웨이터로 일한 지 한 달이 됐어요.|হ্যাঁ। ওয়েটার হিসেবে এক মাস হলো।|Yes. It's been a month since I started as a waiter.
+d|A|영업 시간이 길지요? 작업은 힘들어요?|দোকান অনেকক্ষণ খোলা, তাই না? কাজ কঠিন?|The opening hours are long, aren't they? Is the work hard?
+d|B|괜찮아요. 가게를 운영하는 절차도 배웠어요.|ঠিক আছে। দোকান চালানোর নিয়মও শিখেছি।|It's OK. I also learned how a shop is run.
+d|A|실력이 늘면 점원에서 책임자가 될 거예요.|দক্ষতা বাড়লে কর্মী থেকে দায়িত্বপ্রাপ্ত হবেন।|As your skills grow, you'll go from shop clerk to manager.
+q|B কত দিন কাজ করছে?|How long has B worked?|এক মাস / a month|এক বছর / a year|এক সপ্তাহ / a week
+=213|식기 전에|ঠান্ডা হওয়ার আগে|Before it gets cold
+g|-거든요|কারণ বা পটভূমি জানানো: "আসলে, কারণ হলো"। কথ্য ভাষা।|Gives a reason the listener didn't know: "you see". Spoken only.
+x|오늘은 못 가요. 약속이 있거든요.|আজ যেতে পারব না। আসলে কথা দেওয়া আছে।|I can't go today. I have plans, you see.
+x|많이 드세요. 제가 만들었거든요.|বেশি করে খান। আমি বানিয়েছি কিনা।|Eat a lot. I made it, you see.
+d|A|식기 전에 드세요. 양념을 새로 만들었거든요.|ঠান্ডা হওয়ার আগে খান। মশলাটা নতুন বানিয়েছি।|Eat before it gets cold. I made a new sauce, you see.
+d|B|조금 싱거운데 식초를 넣을까요?|একটু পানসে, সিরকা দেব?|It's a bit bland. Shall I add vinegar?
+d|A|네. 천천히 씹어서 드세요.|হ্যাঁ। আস্তে চিবিয়ে খান।|Yes. Chew it slowly.
+d|B|양배추가 썩었어요. 얼음에 넣지 않았어요?|বাঁধাকপি পচে গেছে। বরফে রাখেননি?|The cabbage has gone bad. Didn't you keep it on ice?
+d|A|이런! 식빵은 오븐에 있어요.|এই যা! পাউরুটি ওভেনে আছে।|Oh no! The bread is in the oven.
+q|কী পচে গেছে?|What has gone bad?|বাঁধাকপি / cabbage|পাউরুটি / bread|মাছ / fish
+=214|위기와 운|সংকট ও ভাগ্য|Crisis and luck
+d|A|위기의 원인이 뭐라고 생각해요?|সংকটের কারণ কী মনে হয়?|What do you think caused the crisis?
+d|B|운이 나빴다고 하지만 의문이 많아요.|বলে ভাগ্য খারাপ, তবে অনেক প্রশ্ন আছে।|They say it was bad luck, but there are many questions.
+d|A|경제의 영향도 있었지요?|অর্থনীতির প্রভাবও ছিল, তাই না?|The economy had an influence too, right?
+d|B|네, 우리도 예외가 아니에요.|হ্যাঁ, আমরাও ব্যতিক্রম না।|Yes, and we're no exception.
+d|A|의지가 강하면 새 일에도 곧 익숙해져요.|ইচ্ছাশক্তি জোরালো হলে নতুন কাজেও শিগগির অভ্যস্ত হওয়া যায়।|With a strong will, you soon get used to new work.
+q|B-র মতে তারা কি ব্যতিক্রম?|Does B think they are an exception?|না / no|হ্যাঁ / yes|জানে না / not sure
+=215|어머님과 이모|মা ও খালা|Mother and aunt
+g|반말 (-아/어, -자, -니?)|বন্ধু বা ছোটদের সাথে অনানুষ্ঠানিক কথা: 요 বাদ যায়। বড় বা বসকে কখনো না।|Casual speech for friends and younger people: drop 요. Never use it to elders or the boss.
+x|지금 뭐 해? 같이 가자.|এখন কী করিস? একসাথে চল।|What are you doing? Let's go together.
+x|응, 나 밥 먹었어.|হ্যাঁ, আমি খেয়েছি।|Yeah, I've eaten.
+d|A|얘, 이모한테 인사했니?|এই, খালাকে সালাম দিয়েছিস?|Hey, did you say hello to your aunt?
+d|B|응, 외할머니한테도 했어.|হ্যাঁ, নানিকেও দিয়েছি।|Yeah, and to grandmother too.
+d|A|어린아이도 웃어른한테는 존댓말을 써야 해.|ছোট বাচ্চাকেও বড়দের সাথে সম্মান দিয়ে কথা বলতে হয়।|Even a small child must use polite words to elders.
+d|B|알았어. 외삼촌은 언제 와?|বুঝেছি। মামা কখন আসবে?|OK. When is uncle coming?
+d|A|저녁에 와. 어머님 연세가 많으시니까 조용히 하자.|সন্ধ্যায়। মায়ের বয়স হয়েছে, চুপচাপ থাকি।|This evening. Mother is elderly, so let's be quiet.
+q|মামা কখন আসবে?|When is the uncle coming?|সন্ধ্যায় / in the evening|কাল / tomorrow|দুপুরে / at noon
+=216|일기 쓰기|ডায়েরি লেখা|Keeping a diary
+d|A|매일 일기를 쓰면 한국어가 늘어요.|প্রতিদিন ডায়েরি লিখলে কোরিয়ান বাড়ে।|If you keep a diary every day, your Korean improves.
+d|B|존댓말로 써야 해요?|সম্মানসূচক ভাষায় লিখতে হবে?|Must I write in polite speech?
+d|A|아니요. 어려운 용어도 필요 없어요.|না। কঠিন পরিভাষাও লাগবে না।|No. You don't need difficult terms either.
+d|B|인사말부터 외울까요?|শুভেচ্ছার কথা দিয়ে শুরু করব?|Shall I start by memorising greetings?
+d|A|네. 자, 이 원고를 큰 소리로 외쳐 보세요.|হ্যাঁ। এবার লেখাটা জোরে পড়ুন।|Yes. Now, shout this script out loud.
+q|কী লিখতে বলল?|What does A suggest writing?|ডায়েরি / a diary|চিঠি / a letter|গল্প / a story
+=217|월드컵 우승|বিশ্বকাপ জয়|Winning the World Cup
+g|-(으)ㄹ 리가 없다|"হতেই পারে না"।|Means "there's no way that".
+x|그 사람이 거짓말할 리가 없어요.|ওই মানুষ মিথ্যা বলতেই পারে না।|There's no way they would lie.
+x|벌써 끝났을 리가 없어요.|এর মধ্যে শেষ হতেই পারে না।|It can't be over already.
+d|A|우리 팀이 월드컵에서 우승했대요!|আমাদের দল বিশ্বকাপ জিতেছে শুনলাম!|I heard our team won the World Cup!
+d|B|그럴 리가 없어요. 어제 졌잖아요.|হতেই পারে না। কাল তো হেরেছে।|There's no way. They lost yesterday.
+d|A|아, 영화 장면이었네요. 연기자가 유명하지요?|ওহ, সিনেমার দৃশ্য ছিল। অভিনেতা বিখ্যাত, তাই না?|Oh, it was a film scene. The actor is famous, right?
+d|B|네, 작품도 좋고 연출도 좋아요.|হ্যাঁ, কাজটাও ভালো, পরিচালনাও ভালো।|Yes, the work is good and so is the directing.
+d|A|저는 옛날이야기나 음악가 이야기를 좋아해요.|আমার পুরোনো দিনের গল্প বা সঙ্গীতশিল্পীর গল্প ভালো লাগে।|I like old tales and stories about musicians.
+q|জয়টা আসলে কোথায় ছিল?|Where did the win really happen?|সিনেমায় / in a film|মাঠে / on the pitch|স্বপ্নে / in a dream
+=218|정부와 의무|সরকার ও দায়িত্ব|Government and duty
+d|A|정부는 국민을 지킬 의무가 있다.|জনগণকে রক্ষা করা সরকারের দায়িত্ব।|The government has a duty to protect the people.
+d|A|장관은 정당의 의원들과 새 제도를 의논했다.|মন্ত্রী দলের সংসদ সদস্যদের সাথে নতুন ব্যবস্থা নিয়ে আলোচনা করেছেন।|The minister discussed a new system with party members.
+d|A|정치인도 죄를 저지르면 재판을 받는다.|রাজনীতিবিদও অপরাধ করলে বিচার হয়।|A politician who commits a crime also goes on trial.
+d|A|정치적 이념보다 국민의 삶이 먼저이다.|রাজনৈতিক মতবাদের চেয়ে মানুষের জীবন আগে।|People's lives come before political ideology.
+d|A|기업의 자율도 중요하지만 제약도 필요하다.|কোম্পানির স্বাধীনতা জরুরি, তবে সীমাও দরকার।|Companies' autonomy matters, but limits are needed too.
+q|কোনটা আগে বলা হয়েছে?|What comes first?|মানুষের জীবন / people's lives|মতবাদ / ideology|কোম্পানি / companies
+=219|점심때|দুপুরে|At lunchtime
+g|-(으)니까|"কারণ"। আদেশ, অনুরোধ আর প্রস্তাবের আগে এটাই বসে, -아서 না।|Means "because". Before orders, requests and suggestions use this, not -아서.
+x|비가 오니까 우산을 가져가세요.|বৃষ্টি হচ্ছে, ছাতা নিয়ে যান।|It's raining, so take an umbrella.
+x|시간이 없으니까 빨리 갑시다.|সময় নেই, তাড়াতাড়ি যাই।|We have no time, so let's hurry.
+d|A|저번에 바빴으니까 오늘 점심때 만나요.|গতবার ব্যস্ত ছিলেন, আজ দুপুরে দেখা করি।|You were busy last time, so let's meet at lunch today.
+d|B|좋아요. 일단 일정을 볼게요.|ঠিক আছে। আগে সূচিটা দেখি।|Good. First let me check my schedule.
+d|A|재작년에도 이 식당에 왔지요?|গত বছরের আগের বছরও এই রেস্টুরেন্টে এসেছিলাম, তাই না?|We came to this restaurant the year before last too, right?
+d|B|네. 그 전날 임시로 문을 닫았었지요.|হ্যাঁ। তার আগের দিন সাময়িক বন্ধ ছিল।|Yes. The day before, it was closed temporarily.
+d|A|자꾸만 생각나는 맛이에요. 일찍이 이런 맛은 없었어요.|বারবার মনে পড়ার মতো স্বাদ। এমন স্বাদ আগে পাইনি।|I keep thinking of that taste. I'd never had anything like it.
+q|কখন দেখা হবে?|When will they meet?|আজ দুপুরে / at lunch today|কাল / tomorrow|রাতে / at night
+=220|장마가 와요|বর্ষা আসছে|The rainy season
+d|A|유월에는 장마가 와서 비가 많이 온다.|জুনে বর্ষা আসে, অনেক বৃষ্টি হয়।|In June the rainy season brings a lot of rain.
+d|A|철이 바뀌면 산에 진달래가 핀다.|ঋতু বদলালে পাহাড়ে আজেলিয়া ফোটে।|When the season changes, azaleas bloom on the hills.
+d|A|겨울 추위는 영하 십 도까지 내려간다.|শীতের ঠান্ডা মাইনাস দশ ডিগ্রিতে নামে।|The winter cold goes down to minus ten.
+d|A|오리와 참새는 초원에서 먹이를 찾는다.|হাঁস আর চড়ুই তৃণভূমিতে খাবার খোঁজে।|Ducks and sparrows look for food on the grassland.
+d|A|강이 오염되면 동물도 살 수 없다.|নদী দূষিত হলে প্রাণীও বাঁচে না।|If the river is polluted, animals can't live either.
+q|বর্ষা কখন আসে?|When does the rainy season come?|জুনে / in June|ডিসেম্বরে / in December|মার্চে / in March
+=221|입원했어요|হাসপাতালে ভর্তি|In hospital
+g|-다(가) 보니 · -다(가) 보면|"করতে করতে দেখি" · "করতে থাকলে একসময়"।|Means "after doing it for a while I found" and "if you keep doing it".
+x|매일 하다 보니 쉬워졌어요.|রোজ করতে করতে সহজ হয়ে গেছে।|Doing it every day, I found it got easier.
+x|살다 보면 익숙해져요.|থাকতে থাকতে অভ্যাস হয়ে যায়।|If you keep living here, you get used to it.
+d|A|왜 입원했어요?|হাসপাতালে ভর্তি হলেন কেন?|Why were you admitted to hospital?
+d|B|나쁜 자세로 일하다 보니 허리가 아파졌어요.|ভুল ভঙ্গিতে কাজ করতে করতে কোমর ব্যথা হয়েছে।|Working in a bad posture, I got a sore back.
+d|A|진단은 받았어요? 주사도 맞았어요?|রোগ নির্ণয় হয়েছে? ইনজেকশনও নিয়েছেন?|Have you had a diagnosis? An injection too?
+d|B|네. 증세가 좋아지는지 지켜보고 있어요.|হ্যাঁ। লক্ষণ ভালো হয় কি না দেখছি।|Yes. We're watching to see if the symptoms improve.
+d|A|이런 질병은 쉬다 보면 나아요.|এই রোগ বিশ্রাম নিতে নিতে সারে।|This kind of illness gets better if you rest.
+q|B-র কী সমস্যা?|What is wrong with B?|কোমর ব্যথা / a sore back|দাঁত ব্যথা / toothache|হাঁচি / sneezing
+=222|중요한 장점|বড় সুবিধা|An important strength
+d|A|서로의 장점을 인정하는 것이 중요해요.|একে অন্যের ভালো দিক মেনে নেওয়া জরুরি।|It's important to recognise each other's strengths.
+d|B|맞아요. 그런데 일부러 반대하는 사람도 있어요.|ঠিক। তবে ইচ্ছা করে বিরোধিতা করা মানুষও আছে।|Right. But some people disagree on purpose.
+d|A|그 사람의 입장도 인식해야지요.|তার অবস্থানও বুঝতে হবে।|You should be aware of their position too.
+d|B|한 명만 제외하고 다 찬성했어요. 날짜도 정해졌어요.|একজন বাদে সবাই রাজি। তারিখও ঠিক হয়েছে।|Everyone but one agreed. The date is set too.
+d|A|좋은 전망이네요. 바로 적용해 봅시다.|ভালো সম্ভাবনা। এখনই কাজে লাগাই।|The outlook is good. Let's apply it at once.
+q|কয়জন রাজি হয়নি?|How many did not agree?|একজন / one|দুজন / two|সবাই / everyone
+=223|홈페이지 화면|ওয়েবসাইটের পর্দা|The website screen
+g|-잖아요|"জানেনই তো"। শ্রোতাও জানে এমন কথা মনে করানো।|Means "as you know". It reminds the listener of something shared.
+x|내일 쉬는 날이잖아요.|কাল তো ছুটি, জানেনই।|Tomorrow is a day off, you know.
+x|제가 말했잖아요.|আমি তো বলেইছিলাম।|I told you, didn't I?
+d|A|홈페이지 화면이 이상해요.|ওয়েবসাইটের পর্দা অদ্ভুত দেখাচ্ছে।|The website screen looks strange.
+d|B|어제 새 파일을 올렸잖아요.|কাল তো নতুন ফাইল দিয়েছেন।|You put up a new file yesterday, remember.
+d|A|아, 맞다. 영상하고 포스터를 바꿨어요.|ও হ্যাঁ। ভিডিও আর পোস্টার বদলেছি।|Oh, right. I changed the video and the poster.
+d|B|언론 인터뷰도 거기에 있지요?|সংবাদমাধ্যমের সাক্ষাৎকারও ওখানে?|The press interview is there too, right?
+d|A|네. 다른 채널에서도 볼 수 있어요.|হ্যাঁ। অন্য চ্যানেলেও দেখা যায়।|Yes. You can see it on other channels too.
+q|কাল কী দেওয়া হয়েছিল?|What was put up yesterday?|নতুন ফাইল / a new file|ছবি / a picture|চিঠি / a letter
+=224|우주 실험|মহাকাশ পরীক্ষা|A space experiment
+d|A|과학자들은 우주에서 실험을 한다.|বিজ্ঞানীরা মহাকাশে পরীক্ষা করেন।|Scientists carry out experiments in space.
+d|A|압력이 달라서 장비의 표면이 두껍다.|চাপ আলাদা, তাই যন্ত্রপাতির উপরিভাগ মোটা।|The pressure is different, so the surface of the equipment is thick.
+d|A|새 시스템을 설치하면 자원을 아낄 수 있다.|নতুন ব্যবস্থা বসালে সম্পদ বাঁচে।|Installing the new system saves resources.
+d|A|플라스틱 틀도 거기서 만든다.|প্লাস্টিকের ছাঁচও সেখানে তৈরি হয়।|Plastic moulds are made there too.
+d|A|실험 결과의 해석은 지구에서 한다.|ফলের ব্যাখ্যা করা হয় পৃথিবীতে।|The results are interpreted on Earth.
+q|ফল কোথায় ব্যাখ্যা করা হয়?|Where are the results interpreted?|পৃথিবীতে / on Earth|মহাকাশে / in space|চাঁদে / on the Moon
+=225|인천공항에서|ইনচন বিমানবন্দরে|At Incheon Airport
+g|-는 길에|"যাওয়ার/আসার পথে"। 가다, 오다 আর এ ধরনের ক্রিয়ায় বসে।|Means "on the way". It goes with verbs of going and coming.
+x|집에 오는 길에 우유를 샀어요.|বাসায় আসার পথে দুধ কিনেছি।|I bought milk on my way home.
+x|일하러 가는 길이에요.|কাজে যাওয়ার পথে আছি।|I'm on my way to work.
+d|A|인천공항에 가는 길에 종로에 들를까요?|ইনচন বিমানবন্দরে যাওয়ার পথে জোংনো হয়ে যাব?|Shall we stop at Jongno on the way to Incheon Airport?
+d|B|좋아요. 한국적인 선물을 사고 싶어요.|ভালো। কোরিয়ান ধাঁচের উপহার কিনতে চাই।|Good. I want to buy a Korean-style present.
+d|A|유럽에 가면 파리부터 가요?|ইউরোপে গেলে আগে প্যারিস?|When you go to Europe, is Paris first?
+d|B|네. 그다음에 아프리카에도 가요.|হ্যাঁ। তারপর আফ্রিকাতেও যাব।|Yes. After that I go to Africa too.
+d|A|제주도의 한라산도 꼭 가 보세요.|জেজু দ্বীপের হাল্লাসান পাহাড়েও অবশ্যই যান।|Be sure to visit Hallasan on Jeju too.
+q|B আগে কোথায় যাবে?|Where does B go first?|প্যারিস / Paris|বেইজিং / Beijing|আফ্রিকা / Africa
+=226|삼겹살 이 인분|দুজনের সামগিয়পসাল|Pork belly for two
+d|A|삼겹살 이 인분하고 음료수 주세요.|দুজনের সামগিয়পসাল আর পানীয় দিন।|Two servings of pork belly and some drinks, please.
+d|B|네. 고기가 익으면 접시에 놓으세요.|আচ্ছা। মাংস সেদ্ধ হলে প্লেটে তুলুন।|Yes. When the meat is cooked, put it on a plate.
+d|A|돼지고기를 안 먹는 친구는 죽을 먹을게요.|শূকর খায় না এমন বন্ধু জাউ খাবে।|My friend doesn't eat pork, so they'll have porridge.
+d|B|오이하고 옥수수도 드릴까요?|শসা আর ভুট্টাও দেব?|Shall I bring cucumber and corn too?
+d|A|네. 인삼차는 종이컵에 주세요.|হ্যাঁ। জিনসেং চা কাগজের কাপে দিন।|Yes. Please put the ginseng tea in a paper cup.
+q|বন্ধু জাউ খাবে কেন?|Why will the friend have porridge?|শূকর খায় না / doesn't eat pork|অসুস্থ / is ill|পেট ভরা / is full
+=227|휴식 시간|বিশ্রামের সময়|Break time
+g|-는 척하다|"ভান করা"। বিশেষণে -(으)ㄴ 척하다।|Means "pretend to". Describing words take -(으)ㄴ 척하다.
+x|자는 척했어요.|ঘুমের ভান করেছি।|I pretended to sleep.
+x|아는 척하지 마세요.|জানার ভান করবেন না।|Don't pretend to know.
+d|A|동생이 자는 척하면서 청소를 안 해요.|ছোট ভাই ঘুমের ভান করে পরিষ্কার করে না।|My brother pretends to sleep and doesn't clean.
+d|B|깨워서 청소기를 주세요.|জাগিয়ে ভ্যাকুয়াম ক্লিনার দিন।|Wake him up and give him the vacuum cleaner.
+d|A|침실 커튼도 빨아야 하는데요.|শোবার ঘরের পর্দাও ধুতে হবে।|The bedroom curtains need washing too.
+d|B|일회용품은 통에 넣고 현관도 치우세요.|একবার ব্যবহারের জিনিস ডাস্টবিনে ফেলে দরজার মুখও পরিষ্কার করুন।|Put the disposables in the bin and tidy the front hall too.
+d|A|끝나면 휴식을 하고 푹 잘게요.|শেষ হলে বিশ্রাম নিয়ে ভালো ঘুম দেব।|When it's done, I'll rest and sleep soundly.
+q|ছোট ভাই কী ভান করে?|What does the brother pretend?|ঘুমানোর / to sleep|অসুখের / to be ill|পড়ার / to study
+=228|튼튼한 형태|মজবুত আকৃতি|A sturdy shape
+d|A|이 의자는 형태가 평범해요.|এই চেয়ারের আকৃতি সাধারণ।|This chair has an ordinary shape.
+d|B|그래도 튼튼하고 편히 앉을 수 있어요.|তবু মজবুত, আরামে বসা যায়।|Still, it's sturdy and you can sit comfortably.
+d|A|헌 물건인데 철저하게 고쳤네요.|পুরোনো জিনিস, কিন্তু নিখুঁতভাবে সারানো।|It's used, but thoroughly repaired.
+d|B|네, 특수 재료를 적당히 썼어요.|হ্যাঁ, বিশেষ উপকরণ পরিমাণমতো দিয়েছি।|Yes, I used the right amount of a special material.
+d|A|색도 진하고 이 방에 적절해요.|রঙও গাঢ়, এই ঘরে মানানসই।|The colour is deep too, and right for this room.
+q|চেয়ারটা কেমন?|What is the chair like?|মজবুত / sturdy|নতুন / new|ভাঙা / broken
+=229|합격을 위해|পাস করার জন্য|To pass the exam
+g|-(으)ㄹ 수밖에 없다|"না করে উপায় নেই"।|Means "have no choice but to".
+x|버스가 없어서 걸을 수밖에 없어요.|বাস নেই, হাঁটা ছাড়া উপায় নেই।|There's no bus, so I have no choice but to walk.
+x|열심히 했으니까 합격할 수밖에 없어요.|মন দিয়ে করেছে, পাস না করে উপায় নেই।|They worked hard, so they're bound to pass.
+d|A|합격하려면 매일 공부할 수밖에 없어요.|পাস করতে হলে রোজ পড়া ছাড়া উপায় নেই।|To pass, you have no choice but to study every day.
+d|B|학원에도 다녀요?|কোচিংয়েও যান?|Do you go to an academy too?
+d|A|아니요. 학교 책방에서 산 책으로 테스트를 봐요.|না। স্কুলের বইয়ের দোকান থেকে কেনা বই দিয়ে টেস্ট দিই।|No. I test myself with a book from the campus bookshop.
+d|B|정답은 표를 보고 확인해요?|সঠিক উত্তর ছক দেখে মেলান?|Do you check the answers in a table?
+d|A|네. 학생증하고 필통도 준비물이에요.|হ্যাঁ। ছাত্র কার্ড আর পেনসিল বক্সও সাথে নিতে হয়।|Yes. You also need to bring your student card and pencil case.
+q|A কীভাবে প্রস্তুতি নেয়?|How does A prepare?|বই দিয়ে / with a book|কোচিংয়ে / at an academy|শিক্ষকের কাছে / with a tutor
+=230|할인 품목|ছাড়ের পণ্য|Items on sale
+d|A|이 품목은 할인이 돼요?|এই পণ্যে ছাড় আছে?|Is this item on sale?
+d|B|네, 품질이 좋아서 많이 팔려요.|হ্যাঁ, মান ভালো, তাই অনেক বিক্রি হয়।|Yes, the quality is good, so it sells well.
+d|A|포장해 주세요. 돈은 카운터에서 치르면 되지요?|প্যাক করে দিন। টাকা কাউন্টারে দিলেই তো?|Please wrap it. I pay at the counter, right?
+d|B|네. 지출이 많으면 통장을 확인하세요.|হ্যাঁ। খরচ বেশি হলে ব্যাংক বই দেখুন।|Yes. If you spend a lot, check your bank book.
+d|A|저는 저축도 하고 투자도 조금 해요. 형편이 나아졌어요.|আমি জমাই, অল্প বিনিয়োগও করি। অবস্থা ভালো হয়েছে।|I save and invest a little. Things have got better for me.
+q|টাকা কোথায় দেবে?|Where do you pay?|কাউন্টারে / at the counter|ব্যাংকে / at the bank|অনলাইনে / online
+=231|터미널에서 출발|টার্মিনাল থেকে রওনা|Leaving the terminal
+g|대신(에)|"বদলে"। বিশেষ্যের পরে 대신, ক্রিয়ার পরে -는 대신에।|Means "instead of". After a verb use -는 대신에.
+x|커피 대신 차를 마셔요.|কফির বদলে চা খাই।|I drink tea instead of coffee.
+x|택시를 타는 대신에 걸었어요.|ট্যাক্সির বদলে হেঁটেছি।|I walked instead of taking a taxi.
+d|A|자가용 대신에 전철을 탈까요?|নিজের গাড়ির বদলে মেট্রোতে যাব?|Shall we take the train instead of our own car?
+d|B|네. 터미널 근처는 주차가 어려워요.|হ্যাঁ। টার্মিনালের কাছে পার্কিং কঠিন।|Yes. It's hard to park near the terminal.
+d|A|이 호선을 타고 두 정거장만 가면 돼요.|দুই নম্বর লাইনে মাত্র দুই স্টপ।|We take Line 2 and go just two stops.
+d|B|횡단보도를 건너면 바로 있지요?|জেব্রা ক্রসিং পার হলেই তো?|It's right across the crossing, isn't it?
+d|A|네. 일행이 다 오면 출발합시다.|হ্যাঁ। দলের সবাই এলে রওনা দিই।|Yes. Let's leave when everyone in our group is here.
+q|কীসে যাবে?|How will they go?|মেট্রোতে / by train|গাড়িতে / by car|ট্যাক্সিতে / by taxi
+=232|축하합니다|অভিনন্দন|Congratulations
+d|A|결혼 초청장을 받았어요? 짝을 찾았대요.|বিয়ের দাওয়াত পেয়েছেন? জীবনসঙ্গী পেয়েছে।|Did you get the wedding invitation? They've found a partner.
+d|B|네, 만나서 축하해 줬어요.|হ্যাঁ, দেখা করে অভিনন্দন জানিয়েছি।|Yes, I met them and congratulated them.
+d|A|그 친구는 친절해서 칭찬을 많이 받아요.|ওই বন্ধু দয়ালু, তাই অনেক প্রশংসা পায়।|That friend is kind and gets a lot of praise.
+d|B|저하고도 친해요. 행사에 참여하지요?|আমার সাথেও ভালো সম্পর্ক। অনুষ্ঠানে যাবেন তো?|We're close too. You're taking part in the event, aren't you?
+d|A|네. 다 같이 협력해서 환영 파티도 합시다.|হ্যাঁ। সবাই মিলে স্বাগত পার্টিও করি।|Yes. Let's work together and hold a welcome party too.
+q|বন্ধু প্রশংসা পায় কেন?|Why is the friend praised?|দয়ালু বলে / for being kind|ধনী বলে / for being rich|লম্বা বলে / for being tall
+=233|화내지 마세요|রাগ করবেন না|Don't be angry
+g|-고 말다|"শেষে হয়েই গেল" (না চাইতে) বা -고 말겠다 "করেই ছাড়ব"।|Means "ended up doing" against your wish; -고 말겠다 means "I will do it no matter what".
+x|결국 울고 말았어요.|শেষে কেঁদেই ফেলেছি।|In the end I burst into tears.
+x|꼭 합격하고 말겠어요.|পাস করেই ছাড়ব।|I will pass no matter what.
+d|A|짜증이 나서 화를 내고 말았어요.|বিরক্ত হয়ে শেষে রেগেই গেছি।|I got annoyed and ended up losing my temper.
+d|B|무슨 일이었어요? 우울해 보여요.|কী হয়েছিল? মন খারাপ দেখাচ্ছে।|What happened? You look down.
+d|A|정성을 들인 일을 웃기다고 했어요.|মন দিয়ে করা কাজকে হাস্যকর বলেছে।|They called the work I put my heart into funny.
+d|B|자존심이 상했겠네요. 용기를 내세요.|আত্মসম্মানে লেগেছে। সাহস রাখুন।|That must have hurt your pride. Take courage.
+d|A|고마워요. 욕심을 버리고 즐거움을 찾을게요.|ধন্যবাদ। লোভ ছেড়ে আনন্দ খুঁজব।|Thank you. I'll let go of greed and look for joy.
+q|A রেগেছিল কেন?|Why did A get angry?|কাজকে হাস্যকর বলায় / their work was called funny|টাকা না পেয়ে / not being paid|দেরি হওয়ায় / being late
+=234|유행하는 패션|চলতি ফ্যাশন|Fashion in style
+d|A|요즘 줄무늬 티셔츠가 유행이에요.|আজকাল ডোরাকাটা টি-শার্ট চলছে।|Striped T-shirts are in fashion now.
+d|B|저는 파란 옷보다 회색이 좋아요.|নীলের চেয়ে ধূসর ভালো লাগে।|I prefer grey to blue clothes.
+d|A|초록색 장갑은 어때요?|সবুজ দস্তানা কেমন?|How about green gloves?
+d|B|잠옷하고 어울리겠네요.|ঘুমের পোশাকের সাথে মানাবে।|They'd go with pyjamas.
+d|A|하하, 패션 감각이 있네요. 향수도 뿌렸어요?|হাহা, ফ্যাশনের বোধ আছে। সুগন্ধিও দিয়েছেন?|Haha, you have fashion sense. Are you wearing perfume too?
+q|B-র কোন রঙ পছন্দ?|Which colour does B prefer?|ধূসর / grey|নীল / blue|সবুজ / green
+=235|수입이 줄었어요|আয় কমেছে|Income has fallen
+g|-는/(으)ㄴ 셈이다|"বলতে গেলে তাই"। পুরোপুরি না হলেও হিসাবে প্রায় একই।|Means "it amounts to, it's as good as".
+x|이제 거의 끝난 셈이에요.|বলতে গেলে শেষই।|It's as good as finished.
+x|반값이니까 하나는 공짜인 셈이에요.|অর্ধেক দাম, মানে একটা ফ্রি বলা যায়।|It's half price, so one is as good as free.
+d|A|손님이 줄어들어서 문을 닫은 셈이에요.|কাস্টমার কমে যাওয়ায় দোকান বন্ধই বলা যায়।|Customers have dropped, so we're as good as closed.
+d|B|그래도 온라인 주문이 증가했잖아요.|তবু অনলাইনে অর্ডার তো বেড়েছে।|But online orders have increased, haven't they?
+d|A|네, 소문이 퍼져서 조금씩 좋아지고 있어요.|হ্যাঁ, লোকমুখে ছড়িয়ে একটু একটু করে ভালো হচ্ছে।|Yes, word has spread and it's slowly getting better.
+d|B|서비스가 향상되면 기회가 주어질 거예요.|সেবা ভালো হলে সুযোগ আসবে।|If the service improves, you'll be given a chance.
+d|A|방향 전환이 필요해요. 불이 켜진 가게가 되고 싶어요.|দিক বদলানো দরকার। আলো জ্বলা দোকান হতে চাই।|We need a change of direction. I want to be the shop with its lights on.
+q|কী বেড়েছে?|What has increased?|অনলাইন অর্ডার / online orders|কাস্টমার / customers in the shop|দাম / prices
+=236|처지를 바꿔서|তার জায়গায় নিজেকে রেখে|In their shoes
+d|A|약속을 취소해서 미안해요. 제 탓이에요.|দেখা বাতিল করায় দুঃখিত। আমার দোষ।|Sorry for cancelling. It's my fault.
+d|B|괜찮아요. 처지를 바꿔서 생각하면 이해돼요.|ঠিক আছে। আপনার জায়গায় ভাবলে বুঝি।|It's fine. If I put myself in your place, I understand.
+d|A|요즘 너무 바빠서 쓰러질 지경이에요.|এত ব্যস্ত যে পড়ে যাওয়ার দশা।|I'm so busy I'm on the point of collapse.
+d|B|계획을 다시 짜세요. 하나만 택해서 하세요.|পরিকল্পনা আবার সাজান। একটা বেছে নিয়ে করুন।|Plan again. Choose just one thing and do it.
+d|A|지혜로운 말이네요. 진실한 친구예요.|জ্ঞানের কথা। আপনি সত্যিকারের বন্ধু।|Wise words. You're a true friend.
+q|A কী বাতিল করেছে?|What did A cancel?|দেখা করা / a meeting|টিকিট / a ticket|ক্লাস / a class
+=237|우연히 만나다|হঠাৎ দেখা|Meeting by chance
+g|-기 마련이다|"স্বাভাবিকভাবেই হয়"।|Means "is bound to". A natural outcome.
+x|누구나 실수하기 마련이에요.|সবারই ভুল হয়, স্বাভাবিক।|Everyone is bound to make mistakes.
+x|노력하면 늘기 마련이에요.|চেষ্টা করলে বাড়বেই।|If you try, you're bound to improve.
+d|A|웬일이에요? 여기서 만나다니요.|কী ব্যাপার? এখানে দেখা হয়ে গেল!|What a surprise! Meeting you here.
+d|B|우연히 지나갔어요. 혹시 시간 있어요?|হঠাৎ এদিক দিয়ে যাচ্ছিলাম। সময় আছে নাকি?|I was passing by chance. Do you happen to have time?
+d|A|네. 왠지 오늘 좋은 일이 있을 것 같았어요.|হ্যাঁ। কেন জানি মনে হচ্ছিল আজ ভালো কিছু হবে।|Yes. Somehow I felt something good would happen today.
+d|B|이것저것 이야기해요. 살다 보면 다시 만나기 마련이지요.|এটা-সেটা গল্প করি। জীবনে আবার দেখা হয়েই যায়।|Let's chat about this and that. In life, people are bound to meet again.
+d|A|제발 이번에는 절대 연락을 끊지 마세요.|দয়া করে এবার একদম যোগাযোগ বন্ধ করবেন না।|Please, this time never lose touch.
+q|তাদের দেখা কীভাবে হলো?|How did they meet?|হঠাৎ / by chance|ফোন করে / by phone|আগে ঠিক করে / by plan
+=238|짐을 올리다|মাল তোলা|Lifting the load
+d|A|짐을 위에 올려놓으세요.|মালটা উপরে তুলে রাখুন।|Put the load up on top.
+d|B|네. 끈이 흔들리는데 테이프로 붙일까요?|আচ্ছা। দড়ি নড়ছে, টেপ দিয়ে লাগাব?|OK. The string is shaking. Shall I tape it?
+d|A|네. 문이 잠겼으니까 창문으로 주세요.|হ্যাঁ। দরজা তালাবন্ধ, জানালা দিয়ে দিন।|Yes. The door is locked, so pass it through the window.
+d|B|바닥의 못을 줍고 풀도 제거할게요.|মেঝের পেরেক কুড়াব, ঘাসও তুলে ফেলব।|I'll pick up the nails and remove the weeds too.
+d|A|허리를 다치지 않게 천천히 일어서세요.|কোমরে যেন না লাগে, আস্তে উঠুন।|Stand up slowly so you don't hurt your back.
+q|মাল কোথা দিয়ে দেবে?|Where should the load go through?|জানালা / the window|দরজা / the door|ছাদ / the roof
+=239|출구를 찾아요|বেরোনোর পথ খুঁজি|Finding the exit
+g|-았/었더니|"আমি করলাম, তারপর দেখি"। নিজের কাজের ফল।|Means "I did it, and then". The result of something you did.
+x|약을 먹었더니 나았어요.|ওষুধ খেলাম, সেরে গেল।|I took the medicine and got better.
+x|창문을 열었더니 시원해졌어요.|জানালা খুললাম, ঠান্ডা হলো।|I opened the window and it got cooler.
+d|A|정문으로 갔더니 닫혀 있었어요.|মেইন গেটে গিয়ে দেখি বন্ধ।|I went to the front gate and found it closed.
+d|B|창고 옆 출입문으로 나가세요.|গুদামের পাশের দরজা দিয়ে বের হন।|Go out by the door next to the storeroom.
+d|A|지하도 출구하고 가까워요?|আন্ডারপাসের বের হওয়ার পথের কাছে?|Is it close to the underpass exit?
+d|B|네, 큰길 쪽으로 정면에 보여요.|হ্যাঁ, বড় রাস্তার দিকে সোজা সামনে দেখা যায়।|Yes, you'll see it straight ahead, towards the main road.
+d|A|고마워요. 좌우를 잘 보고 건널게요.|ধন্যবাদ। ডানে-বাঁয়ে দেখে পার হব।|Thanks. I'll look left and right before I cross.
+q|মেইন গেট কেমন ছিল?|How was the front gate?|বন্ধ / closed|খোলা / open|ভাঙা / broken
+=240|평균 점수|গড় নম্বর|The average score
+d|A|이번 시험의 평균 점수는 칠십 점이에요.|এবারের পরীক্ষার গড় নম্বর সত্তর।|The average score on this exam is seventy.
+d|B|지난 회보다 십 프로 올랐네요.|গতবারের চেয়ে দশ শতাংশ বেড়েছে।|That's ten percent up on last time.
+d|A|총 삼백 명이 봤어요. 추가 시험도 있어요.|মোট তিনশ জন দিয়েছে। বাড়তি পরীক্ষাও আছে।|Three hundred took it in total. There's an extra exam too.
+d|B|점수를 합치면 최대한 얼마예요?|নম্বর যোগ করলে সর্বোচ্চ কত?|If you combine the scores, what's the most you can get?
+d|A|한 백 점쯤이에요. 자료가 풍부하니까 걱정 마세요.|প্রায় একশ। উপকরণ প্রচুর, চিন্তা নেই।|About a hundred. There's plenty of material, so don't worry.
+q|গড় নম্বর কত?|What is the average?|সত্তর / seventy|একশ / a hundred|তিনশ / three hundred
+=241|첫 출근|কাজের প্রথম দিন|First day at work
+g|-(으)므로|"যেহেতু" (নোটিশ, আনুষ্ঠানিক লেখা)।|Means "since, because" in notices and formal writing.
+x|위험하므로 들어가지 마십시오.|বিপজ্জনক, তাই ঢুকবেন না।|It is dangerous, so do not enter.
+x|비가 오므로 행사를 취소합니다.|বৃষ্টি হওয়ায় অনুষ্ঠান বাতিল।|As it is raining, the event is cancelled.
+d|A|취직을 축하합니다. 출근은 월요일부터입니다.|চাকরি পাওয়ায় অভিনন্দন। সোমবার থেকে কাজে আসবেন।|Congratulations on your job. You start on Monday.
+d|A|초보자는 훈련이 필요하므로 일찍 오십시오.|নতুনদের প্রশিক্ষণ দরকার, তাই আগে আসুন।|Beginners need training, so please come early.
+d|A|현장에서는 책임자의 지시를 따르십시오.|কাজের জায়গায় দায়িত্বপ্রাপ্তের নির্দেশ মানুন।|On site, follow the instructions of the person in charge.
+d|A|퇴근은 여섯 시이며 출장은 거의 없습니다.|ছুটি ছয়টায়, বাইরে কাজে যাওয়া প্রায় নেই।|You finish at six, and there are hardly any business trips.
+d|A|서류는 사무실에서 처리합니다.|কাগজপত্র অফিসে সারা হয়।|Paperwork is handled in the office.
+q|নতুনদের আগে আসতে হবে কেন?|Why must beginners come early?|প্রশিক্ষণ / for training|পরিষ্কার / to clean|নাস্তা / for breakfast
+=242|장남과 조카|বড় ছেলে ও ভাগ্নে|Eldest son and nephew
+d|A|자녀가 몇 명이에요?|সন্তান কয়জন?|How many children do you have?
+d|B|둘이요. 장남은 작년에 장가를 갔어요.|দুজন। বড় ছেলে গত বছর বিয়ে করেছে।|Two. My eldest son got married last year.
+d|A|며느리는 어디 출신이에요?|ছেলের বউ কোথাকার?|Where is your daughter-in-law from?
+d|B|부산이요. 곧 출산해서 조카도 좋아해요.|বুসান। শিগগির বাচ্চা হবে, ভাগ্নেও খুশি।|Busan. She'll give birth soon, and my nephew is happy too.
+d|A|인상이 좋은 분이에요. 주민들도 다 알아요.|দেখলেই ভালো লাগে। এলাকার সবাই চেনে।|She makes a good impression. All the residents know her.
+q|বড় ছেলে গত বছর কী করেছে?|What did the eldest son do last year?|বিয়ে / got married|চাকরি / got a job|পড়া শেষ / graduated
+=243|한마디만|শুধু এক কথা|Just one word
+g|-던데요|"আমি দেখলাম তো ..."। নিজের দেখা বা শোনা কথা জানানো।|Reports something you saw or heard yourself: "I noticed that".
+x|그 식당 맛있던데요.|ওই রেস্টুরেন্ট তো মজার দেখলাম।|I found that restaurant tasty.
+x|아까 비가 오던데요.|একটু আগে তো বৃষ্টি হচ্ছিল।|It was raining a while ago, I noticed.
+d|A|사장님이 큰소리로 말씀하시던데요.|মালিক তো জোরে জোরে কথা বলছিলেন।|The boss was talking loudly, I noticed.
+d|B|손님이 항의했거든요. 저는 침묵했어요.|কাস্টমার অভিযোগ করেছিল। আমি চুপ ছিলাম।|A customer complained, you see. I stayed silent.
+d|A|한마디도 안 했어요?|একটা কথাও বলেননি?|You didn't say a single word?
+d|B|하긴 제 실수를 지적한 거니까요.|আসলে আমার ভুলটাই ধরিয়ে দিয়েছিল।|Well, they were pointing out my mistake, after all.
+d|A|다음 회화 시간에 그 화제로 연습합시다.|পরের কথোপকথন ক্লাসে এই বিষয়ে অনুশীলন করি।|Let's practise that topic in the next conversation class.
+q|কাস্টমার কী করেছিল?|What did the customer do?|অভিযোগ / complained|প্রশংসা / praised|টাকা দেয়নি / didn't pay
+=244|콘서트 체험|কনসার্টের অভিজ্ঞতা|A concert experience
+d|A|이 콘서트에는 유명한 화가도 출연해요.|এই কনসার্টে বিখ্যাত চিত্রশিল্পীও থাকবেন।|A famous painter appears in this concert too.
+d|B|저는 그분의 팬이에요. 창조적인 작품이 좋아요.|আমি ওনার ভক্ত। সৃষ্টিশীল কাজ ভালো লাগে।|I'm a fan. I like creative works.
+d|A|축구공으로 만든 조각도 있어요.|ফুটবল দিয়ে বানানো ভাস্কর্যও আছে।|There's a sculpture made of footballs too.
+d|B|직접 제작하는 체험도 해요?|নিজে বানানোর সুযোগও আছে?|Can you try making things yourself?
+d|A|네, 아침 체조 후에 시작해요.|হ্যাঁ, সকালের ব্যায়ামের পরে শুরু।|Yes, it starts after the morning exercises.
+q|ভাস্কর্য কী দিয়ে বানানো?|What is the sculpture made of?|ফুটবল / footballs|কাঠ / wood|কাগজ / paper
+=245|증거를 찾다|প্রমাণ খোঁজা|Finding evidence
+g|-(으)ㄴ/는데도|"তবুও" (আশার উল্টো ফল)।|Means "even though". The result goes against what you expect.
+x|돈이 있는데도 안 써요.|টাকা আছে, তবু খরচ করে না।|They have money but don't spend it.
+x|증거가 많은데도 아니라고 해요.|প্রমাণ অনেক, তবু অস্বীকার করে।|There is much evidence, yet they deny it.
+d|A|형사는 증거가 있는데도 서두르지 않았다.|গোয়েন্দার হাতে প্রমাণ ছিল, তবু তাড়াহুড়া করেননি।|The detective had evidence but did not hurry.
+d|A|물건을 훔친 흔적이 문 앞에 있었다.|চুরির চিহ্ন দরজার সামনে ছিল।|There were traces of the theft by the door.
+d|A|피해를 본 사람은 모두 다섯 명이다.|ক্ষতিগ্রস্ত মোট পাঁচজন।|Five people in all were harmed.
+d|A|폭력은 어떤 행위보다 무거운 처벌을 받는다.|সহিংসতার শাস্তি অন্য যেকোনো কাজের চেয়ে ভারী।|Violence is punished more heavily than any other act.
+d|A|판결은 다음 달에 나온다.|রায় আসবে আগামী মাসে।|The ruling comes next month.
+q|কয়জন ক্ষতিগ্রস্ত?|How many people were harmed?|পাঁচ / five|তিন / three|দশ / ten
+=246|행사 진행|অনুষ্ঠান চালানো|Running the event
+d|A|지난번 행사는 진행이 늦었어요.|গতবারের অনুষ্ঠান দেরিতে চলেছে।|The last event ran late.
+d|B|네, 시작 직전에 마이크가 고장 났지요.|হ্যাঁ, শুরুর ঠিক আগে মাইক নষ্ট হয়েছিল।|Yes, the microphone broke just before the start.
+d|A|첫날은 종일 바빴고 후반에는 괜찮았어요.|প্রথম দিন সারাদিন ব্যস্ত, শেষ দিকে ঠিক ছিল।|The first day was busy all day, and the second half was fine.
+d|B|이번 최종 계획은 언제 나와요?|এবারের চূড়ান্ত পরিকল্পনা কবে আসবে?|When does the final plan come out?
+d|A|회의 직후에요. 흔한 실수는 줄여야 해요.|মিটিংয়ের ঠিক পরে। সাধারণ ভুল কমাতে হবে।|Right after the meeting. We must cut common mistakes.
+q|গতবার কী নষ্ট হয়েছিল?|What broke last time?|মাইক / the microphone|বাতি / the lights|গাড়ি / the car
+=247|태풍이 오면|টাইফুন এলে|When a typhoon comes
+g|-아/어야|"করলে তবেই"। একমাত্র দরকারি শর্ত।|Means "only if". The one condition that is needed.
+x|표가 있어야 들어갈 수 있어요.|টিকিট থাকলে তবেই ঢোকা যায়।|You can enter only if you have a ticket.
+x|비가 와야 꽃이 자라요.|বৃষ্টি হলে তবেই ফুল বাড়ে।|Flowers grow only if it rains.
+d|A|태풍이 오면 하천의 물이 많아진다.|টাইফুন এলে নদীর পানি বাড়ে।|When a typhoon comes, the streams rise.
+d|A|미리 준비해야 피해를 줄일 수 있다.|আগে প্রস্তুত থাকলে তবেই ক্ষতি কমে।|You can cut the damage only if you prepare in advance.
+d|A|화분은 집 안으로 옮기는 것이 좋다.|ফুলের টব ঘরের ভেতরে নেওয়া ভালো।|It is best to bring flowerpots indoors.
+d|A|호수 옆길은 흐름이 빨라서 위험하다.|লেকের পাশের পথ স্রোত দ্রুত বলে বিপজ্জনক।|The path by the lake is dangerous because the flow is fast.
+d|A|햇빛이 나면 다시 밖에 나가도 된다.|রোদ উঠলে আবার বাইরে যাওয়া যাবে।|You can go out again when the sun shines.
+q|ফুলের টব কোথায় নেবে?|Where should flowerpots go?|ঘরের ভেতরে / indoors|লেকের পাশে / by the lake|ছাদে / on the roof
+=248|체력을 기르다|শক্তি বাড়ানো|Building up strength
+d|A|요즘 하품만 하고 피로가 안 풀려요.|আজকাল শুধু হাই তুলি, ক্লান্তি যায় না।|I just yawn these days and my tiredness won't go.
+d|B|체력이 떨어졌네요. 체중도 줄었어요?|শরীরের শক্তি কমেছে। ওজনও কমেছে?|Your stamina has dropped. Has your weight gone down too?
+d|A|네. 어제는 코피도 났어요.|হ্যাঁ। কাল নাক দিয়ে রক্তও পড়েছে।|Yes. I had a nosebleed yesterday too.
+d|B|깊게 호흡하고 물을 많이 드세요. 회복이 빨라요.|গভীর শ্বাস নিন, বেশি পানি খান। দ্রুত সারবেন।|Breathe deeply and drink plenty of water. You'll recover quickly.
+d|A|턱에 통증이 있어서 치과에도 가야 해요.|চোয়ালে ব্যথা, ডেন্টিস্টের কাছেও যেতে হবে।|My jaw hurts, so I have to see the dentist too.
+q|A-র ব্যথা কোথায়?|Where is A's pain?|চোয়ালে / the jaw|পায়ে / the foot|পেটে / the stomach
+=249|카레 만들기|কারি রান্না|Making curry
+g|-아/어 가면서|"করার ফাঁকে ফাঁকে"। একটা কাজ চালিয়ে আরেকটা মিলিয়ে নেওয়া।|Means doing one thing bit by bit while doing another.
+x|쉬어 가면서 일하세요.|ফাঁকে ফাঁকে বিশ্রাম নিয়ে কাজ করুন।|Take breaks as you work.
+x|맛을 봐 가면서 소금을 넣으세요.|চেখে চেখে লবণ দিন।|Add salt, tasting as you go.
+d|A|팬에 참기름을 넣고 채소를 볶으세요.|প্যানে তিলের তেল দিয়ে সবজি ভাজুন।|Put sesame oil in the pan and fry the vegetables.
+d|B|토마토하고 파도 넣을까요?|টমেটো আর পেঁয়াজপাতাও দেব?|Shall I add tomato and spring onion too?
+d|A|네. 저어 가면서 찬물을 조금씩 부으세요.|হ্যাঁ। নাড়তে নাড়তে অল্প অল্প ঠান্ডা পানি ঢালুন।|Yes. Pour in cold water little by little as you stir.
+d|B|앗, 카레를 태웠어요!|এই যা, কারি পুড়িয়ে ফেলেছি!|Oh no, I've burnt the curry!
+d|A|괜찮아요. 홍차 한잔 마시고 다시 해요.|সমস্যা নেই। এক কাপ লাল চা খেয়ে আবার করি।|It's OK. Let's have a cup of tea and try again.
+q|B কী পুড়িয়েছে?|What did B burn?|কারি / the curry|টমেটো / the tomato|হাত / a hand
+=250|현실을 파악하다|বাস্তবতা বোঝা|Understanding reality
+d|A|계획을 세우기 전에 현실을 파악해야 한다.|পরিকল্পনার আগে বাস্তবতা বুঝতে হবে।|You must understand reality before you make a plan.
+d|A|현실적인 목표는 성공의 토대가 된다.|বাস্তবসম্মত লক্ষ্য সফলতার ভিত্তি।|A realistic goal is the foundation of success.
+d|A|자기의 한계를 확인하는 것이 핵심이다.|নিজের সীমা যাচাই করাই মূল কথা।|The key is to check your own limits.
+d|A|형식보다 효과적인 방법을 찾아야 한다.|নিয়মরক্ষার চেয়ে কার্যকর উপায় খুঁজতে হবে।|You should look for effective ways rather than formality.
+d|A|마지막에는 결과를 평가할 필요성이 있다.|শেষে ফল মূল্যায়নের দরকার আছে।|In the end there is a need to evaluate the results.
+q|মূল কথা কী?|What is the key?|নিজের সীমা জানা / knowing your limits|টাকা / money|ভাগ্য / luck
