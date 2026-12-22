@@ -35,12 +35,12 @@ describe('shift', () => {
 describe('leaderboard', () => {
   const k1 = '11'.repeat(32), k2 = '22'.repeat(32), row = (name: string, xp: number) => JSON.stringify({ name, xp, avatar: 1 })
   it('keeps the newest true record per person and drops fakes', () => {
-    const old = sign(k1, row('রানা', 50), 'w', 100), now = sign(k1, row('রানা', 80), 'w', 200), two = sign(k2, row('Hakim', 120), 'w', 150)
-    const forged = { ...sign(k2, row('Hakim', 100), 'w', 300), content: row('Hakim', 9999) }, other = sign(k2, row('X', 5), 'other', 400)
-    expect(readRows([old, now, two, forged, other], 'w', now.pubkey).map(r => [r.name, r.xp, r.me])).toEqual([['Hakim', 120, false], ['রানা', 80, true]])
+    const old = sign(k1, row('রানা', 50), 'w', 100), now = sign(k1, row('রানা', 80), 'w', 200), two = sign(k2, row('Rahim', 120), 'w', 150)
+    const forged = { ...sign(k2, row('Rahim', 100), 'w', 300), content: row('Rahim', 9999) }, other = sign(k2, row('X', 5), 'other', 400)
+    expect(readRows([old, now, two, forged, other], 'w', now.pubkey).map(r => [r.name, r.xp, r.me])).toEqual([['Rahim', 120, false], ['রানা', 80, true]])
   })
   it('refuses impossible scores and broken data', () => {
     expect(readRows([sign(k1, row('A', 1e9), 'w'), sign(k2, 'not json', 'w'), {} as never], 'w', '')).toEqual([])
   })
-  it('cleans names', () => { expect(cleanName('  <b>হাকিম</b> https://x.y ')).toBe('bহাকিমb'); expect(cleanName('a'.repeat(40))).toHaveLength(16) })
+  it('cleans names', () => { expect(cleanName('  <b>রহিম</b> https://x.y ')).toBe('bরহিমb'); expect(cleanName('a'.repeat(40))).toHaveLength(16) })
 })

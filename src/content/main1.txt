@@ -31,11 +31,11 @@ w|뭐|কী|what|이거 뭐예요?|এটা কী?|What is this?
 w|누구|কে|who|누구세요?|কে আপনি?|Who is it?
 g|이에요 / 예요|মানে "হয়" (am/is/are)। নামের শেষে ব্যঞ্জন (받침) থাকলে 이에요, না থাকলে 예요। বাংলায় আমরা এটা বলি না, কিন্তু কোরিয়ানে বলতে হয়।|Means "am/is/are". Use 이에요 after a final consonant and 예요 after a vowel.
 x|저는 학생이에요.|আমি ছাত্র।|I am a student.
-x|제 이름은 하킴이에요.|আমার নাম হাকিম।|My name is Hakim.
+x|제 이름은 라힘이에요.|আমার নাম রহিম।|My name is Rahim.
 x|저는 라나예요.|আমি রানা।|I am Rana.
 s|이름이|이르미|নিচের ব্যঞ্জনের পরে স্বর এলে ব্যঞ্জনটা পরের অক্ষরে চলে যায়।|A final consonant slides over to the next vowel.
 d|A|이름이 뭐예요?|নাম কী?|What is your name?
-d|B|하킴이에요. 방글라데시에서 왔어요.|হাকিম। বাংলাদেশ থেকে এসেছি।|I'm Hakim. I came from Bangladesh.
+d|B|라힘이에요. 방글라데시에서 왔어요.|রহিম। বাংলাদেশ থেকে এসেছি।|I'm Rahim. I came from Bangladesh.
 d|A|학생이에요?|ছাত্র?|Are you a student?
 d|B|네, 대학교에 다녀요.|জি, বিশ্ববিদ্যালয়ে পড়ি।|Yes, I attend university.
 q|B কী করে?|What does B do?|বিশ্ববিদ্যালয়ে পড়ে / attends university|রেস্টুরেন্টে কাজ করে / works in a restaurant|কিছু করে না / nothing
@@ -199,7 +199,7 @@ x|매일 한국어를 공부해요.|প্রতিদিন কোরিয়�
 x|밥을 먹어요.|ভাত খাই।|I eat a meal.
 s|먹어요|머거요|ㄱ পরের স্বরে চলে যায়।|ㄱ links to the next vowel.
 d|A|주말에 뭐 해요?|সাপ্তাহিক ছুটিতে কী করেন?|What do you do on weekends?
-d|B|식당에서 일해요. 하킴 씨는요?|রেস্টুরেন্টে কাজ করি। হাকিম, আপনি?|I work at a restaurant. And you, Hakim?
+d|B|식당에서 일해요. 라힘 씨는요?|রেস্টুরেন্টে কাজ করি। রহিম, আপনি?|I work at a restaurant. And you, Rahim?
 d|A|저는 집에서 쉬어요.|আমি বাসায় বিশ্রাম নিই।|I rest at home.
 d|B|좋아요!|দারুণ!|Nice!
 q|সাপ্তাহিক ছুটিতে কে কাজ করে?|Who works on weekends?|B|A|কেউ না / nobody

@@ -66,6 +66,7 @@ export async function course(ids: string[], miss = 0.15) {
 /** Types the sample answer for every step of every talk. */
 export async function talks(ids: string[], samples: Record<string, string[]>) {
   const res: Record<string, string> = {}
+  location.hash = '/'; await wait(150)
   for (const id of ids) {
     location.hash = `/talk/${id}`; await wait(150)
     for (const s of samples[id]) { const f = $<HTMLFormElement>('.page form'); if (!f) break; type($<HTMLInputElement>('input', f)!, s); await wait(20); f.requestSubmit(); await wait(620) }

@@ -8,7 +8,7 @@ const s = (say: Tri, goal: { bn: string; en: string }, ok: RegExp[], sample: Tri
 
 export const MISSIONS: Mission[] = [
   { id: 'intro', ko: '자기소개', bn: 'নতুন মানুষের সাথে পরিচয়', en: 'Meeting someone new', who: g('নতুন সহপাঠী', 'A new classmate'), steps: [
-    s(t('안녕하세요! 이름이 뭐예요?', 'হ্যালো! নাম কী?', 'Hello! What is your name?'), g('নিজের নাম বলো', 'Say your name'), [/이에요|예요|입니다|이름|라고/], t('안녕하세요. 저는 하킴이에요.', 'হ্যালো। আমি হাকিম।', 'Hello. I am Hakim.')),
+    s(t('안녕하세요! 이름이 뭐예요?', 'হ্যালো! নাম কী?', 'Hello! What is your name?'), g('নিজের নাম বলো', 'Say your name'), [/이에요|예요|입니다|이름|라고/], t('안녕하세요. 저는 라힘이에요.', 'হ্যালো। আমি রহিম।', 'Hello. I am Rahim.')),
     s(t('어느 나라 사람이에요?', 'কোন দেশের মানুষ?', 'What country are you from?'), g('দেশ বলো', 'Say your country'), [/방글라데시|인도|네팔|파키스탄/], t('방글라데시 사람이에요.', 'আমি বাংলাদেশি।', 'I am Bangladeshi.')),
     s(t('한국에서 뭐 해요?', 'কোরিয়ায় কী করো?', 'What do you do in Korea?'), g('পড়া বা কাজের কথা বলো', 'Say you study or work'), [/학생|공부|대학|일해|일을|직원|다녀/], t('학생이에요. 한국어를 공부해요.', 'আমি ছাত্র। কোরিয়ান পড়ি।', 'I am a student. I study Korean.')),
     s(t('와, 반가워요! 내일 또 봐요.', 'বাহ, ভালো লাগল! কাল আবার দেখা হবে।', 'Nice to meet you! See you tomorrow.'), g('বিদায় জানাও', 'Say goodbye'), [/내일봐|안녕히|반가|반갑|또봐/], t('네, 반가워요. 내일 봐요.', 'জি, ভালো লাগল। কাল দেখা হবে।', 'Yes, nice to meet you. See you tomorrow.'))
@@ -32,7 +32,7 @@ export const MISSIONS: Mission[] = [
     s(t('그럼 내일 세 시에 면접 보러 오세요.', 'তাহলে কাল তিনটায় ইন্টারভিউতে আসুন।', 'Then come for an interview tomorrow at three.'), g('সময়টা আবার বলে নিশ্চিত করো', 'Repeat the time to confirm'), [/세시|3시|내일/, /네|알겠|가겠|갈게|뵙|감사/], t('네, 내일 세 시에 가겠습니다. 감사합니다.', 'জি, কাল তিনটায় আসব। ধন্যবাদ।', "Yes, I'll be there tomorrow at three. Thank you."))
   ] },
   { id: 'interview', ko: '면접', bn: 'চাকরির ইন্টারভিউ', en: 'Job interview', who: g('ম্যানেজার', 'The manager'), steps: [
-    s(t('자기소개를 해 주세요.', 'নিজের সম্পর্কে বলুন।', 'Please introduce yourself.'), g('নাম আর দেশ বলো', 'Say your name and country'), [/입니다|이에요|예요|이름/, /방글라데시|왔|사람/], t('저는 하킴입니다. 방글라데시에서 왔습니다.', 'আমি হাকিম। বাংলাদেশ থেকে এসেছি।', 'I am Hakim. I came from Bangladesh.')),
+    s(t('자기소개를 해 주세요.', 'নিজের সম্পর্কে বলুন।', 'Please introduce yourself.'), g('নাম আর দেশ বলো', 'Say your name and country'), [/입니다|이에요|예요|이름/, /방글라데시|왔|사람/], t('저는 라힘입니다. 방글라데시에서 왔습니다.', 'আমি রহিম। বাংলাদেশ থেকে এসেছি।', 'I am Rahim. I came from Bangladesh.')),
     s(t('한국말은 잘해요?', 'কোরিয়ান ভালো পারেন?', 'Is your Korean good?'), g('কতটা পারো বলো', 'Say how much you can speak'), [/조금|할수|배우|공부|잘|못/], t('조금 할 수 있어요. 열심히 공부하고 있어요.', 'একটু পারি। মন দিয়ে পড়ছি।', 'I can speak a little. I am studying hard.')),
     s(t('언제부터 일할 수 있어요?', 'কবে থেকে কাজ করতে পারবেন?', 'When can you start?'), g('আগে কাজের অনুমতি লাগবে বলো', 'Say you need a work permit first'), [/허가/, /받|필요|먼저/], t('먼저 시간제취업 허가를 받아야 해요.', 'আগে কাজের অনুমতি নিতে হবে।', 'First I have to get a work permit.')),
     s(t('네, 알겠어요. 질문 있어요?', 'আচ্ছা, বুঝেছি। কোনো প্রশ্ন আছে?', 'Okay. Any questions?'), g('ঘণ্টাপ্রতি বেতন জিজ্ঞেস করো', 'Ask about the hourly pay'), [/시급|월급|돈/, /얼마|어떻게/], t('네, 시급이 얼마예요?', 'জি, ঘণ্টায় বেতন কত?', 'Yes, how much is the hourly pay?')),

@@ -27,7 +27,7 @@ d|A|아니요, 처음이에요. 그런데 열심히 하겠습니다.|না, প
 d|B|그럼 내일 세 시에 면접 보러 오세요.|তাহলে কাল তিনটায় ইন্টারভিউতে আসুন।|Then come for an interview tomorrow at three.
 q|ইন্টারভিউ কখন?|When is the interview?|কাল ৩টায় / tomorrow at 3|আজ ৩টায় / today at 3|কাল ৪টায় / tomorrow at 4
 =J3|문자 보내기|মেসেজ লেখা|Texting the boss|find
-p|안녕하세요, 하킴입니다.|হ্যালো, আমি হাকিম।|Hello, this is Hakim.
+p|안녕하세요, 라힘입니다.|হ্যালো, আমি রহিম।|Hello, this is Rahim.
 p|연락 기다리겠습니다.|আপনার উত্তরের অপেক্ষায় থাকব।|I'll wait to hear from you.
 p|네, 확인했습니다.|জি, দেখেছি।|Yes, I've seen it.
 p|늦게 답장해서 죄송합니다.|দেরিতে উত্তর দেওয়ার জন্য দুঃখিত।|Sorry for the late reply.
@@ -35,11 +35,11 @@ p|내일 몇 시까지 갈까요?|কাল কয়টার মধ্যে �
 p|지금 가고 있습니다.|এখন আসছি।|I'm on my way.
 p|곧 도착합니다.|এখনই পৌঁছাচ্ছি।|I'll arrive soon.
 p|좋은 하루 보내세요.|দিনটা ভালো কাটুক।|Have a good day.
-d|A|안녕하세요, 하킴입니다. 내일 몇 시까지 갈까요?|হ্যালো, আমি হাকিম। কাল কয়টার মধ্যে আসব?|Hello, this is Hakim. What time should I come tomorrow?
+d|A|안녕하세요, 라힘입니다. 내일 몇 시까지 갈까요?|হ্যালো, আমি রহিম। কাল কয়টার মধ্যে আসব?|Hello, this is Rahim. What time should I come tomorrow?
 d|B|다섯 시까지 오세요. 검은색 바지를 입고 오세요.|পাঁচটার মধ্যে আসুন। কালো প্যান্ট পরে আসবেন।|Come by five. Please wear black trousers.
 d|A|네, 확인했습니다. 감사합니다.|জি, দেখেছি। ধন্যবাদ।|Yes, noted. Thank you.
 d|B|내일 봐요.|কাল দেখা হবে।|See you tomorrow.
-q|কী পরে আসতে হবে?|What should Hakim wear?|কালো প্যান্ট / black trousers|সাদা শার্ট / a white shirt|কালো জুতা / black shoes
+q|কী পরে আসতে হবে?|What should Rahim wear?|কালো প্যান্ট / black trousers|সাদা শার্ট / a white shirt|কালো জুতা / black shoes
 =J4|면접 1|ইন্টারভিউ ১: পরিচয়|Interview 1: about you|find
 p|면접 보러 왔습니다.|ইন্টারভিউ দিতে এসেছি।|I'm here for the interview.
 p|자기소개를 해 주세요.|নিজের সম্পর্কে বলুন।|Please introduce yourself.
@@ -50,7 +50,7 @@ p|집이 가까워요.|বাসা কাছেই।|I live nearby.
 p|빨리 배우겠습니다.|তাড়াতাড়ি শিখে নেব।|I will learn quickly.
 p|잘 부탁드립니다.|আপনার সহযোগিতা চাই।|I look forward to working with you.
 d|A|자기소개를 해 주세요.|নিজের সম্পর্কে বলুন।|Please introduce yourself.
-d|B|저는 하킴입니다. 방글라데시에서 왔고 대학교에 다닙니다.|আমি হাকিম। বাংলাদেশ থেকে এসেছি, বিশ্ববিদ্যালয়ে পড়ি।|I'm Hakim. I'm from Bangladesh and I attend university.
+d|B|저는 라힘입니다. 방글라데시에서 왔고 대학교에 다닙니다.|আমি রহিম। বাংলাদেশ থেকে এসেছি, বিশ্ববিদ্যালয়ে পড়ি।|I'm Rahim. I'm from Bangladesh and I attend university.
 d|A|집은 어디예요?|বাসা কোথায়?|Where do you live?
 d|B|여기에서 가까워요. 걸어서 십 분 걸려요.|এখান থেকে কাছে। হেঁটে দশ মিনিট।|Close to here. It's a ten-minute walk.
 q|বাসা থেকে কতক্ষণ লাগে?|How far does B live?|হেঁটে ১০ মিনিট / 10 min walk|বাসে ১০ মিনিট / 10 min by bus|হেঁটে ৩০ মিনিট / 30 min walk
@@ -119,7 +119,7 @@ p|주방 이모님|রান্নাঘরের আন্টি (সম্ম�
 p|점장님|ম্যানেজার|store manager
 p|매니저님, 안녕하세요.|ম্যানেজার, হ্যালো।|Hello, manager.
 p|식사하셨어요?|খেয়েছেন?|Have you eaten?
-d|A|안녕하세요. 오늘부터 일하게 된 하킴입니다.|হ্যালো। আমি হাকিম, আজ থেকে কাজ করছি।|Hello. I'm Hakim, starting today.
+d|A|안녕하세요. 오늘부터 일하게 된 라힘입니다.|হ্যালো। আমি রহিম, আজ থেকে কাজ করছি।|Hello. I'm Rahim, starting today.
 d|B|반가워요. 저는 매니저예요. 식사했어요?|ভালো লাগল। আমি ম্যানেজার। খেয়েছেন?|Nice to meet you. I'm the manager. Have you eaten?
 d|A|네, 먹고 왔습니다. 잘 부탁드립니다.|জি, খেয়ে এসেছি। আপনার সহযোগিতা চাই।|Yes, I ate before coming. I look forward to working with you.
 d|B|그래요. 모르면 물어보세요.|আচ্ছা। না জানলে জিজ্ঞেস করবেন।|Good. Ask if you don't know something.

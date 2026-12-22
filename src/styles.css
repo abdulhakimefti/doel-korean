@@ -204,3 +204,4 @@ label.lab { display: block; font-weight: 500; margin-bottom: 6px; }
 .foot { display: flex; align-items: center; justify-content: flex-end; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
 .foot .link { margin-right: auto; }
 @media (max-width: 520px) { .foot .btn { flex: 1; } .foot .link { flex-basis: 100%; order: 2; justify-content: center; } }
+.orderline .t { text-align: center; } .orderline .t small { display: block; font: 500 13px/1.4 var(--body); }

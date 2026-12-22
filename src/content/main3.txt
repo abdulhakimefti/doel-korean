@@ -179,7 +179,7 @@ d|A|언제부터 일할 거예요?|কবে থেকে কাজ করবে
 d|B|다음 주 월요일부터요.|আগামী সপ্তাহের সোমবার থেকে।|From next Monday.
 q|কবে থেকে শুরু?|When does it start?|আগামী সোমবার / next Monday|আগামী মাসে / next month|আজ / today
 =30|전화|ফোনে কথা|On the phone
-w|여보세요|হ্যালো (ফোনে)|hello (on the phone)|여보세요? 하킴입니다.|হ্যালো? হাকিম বলছি।|Hello? This is Hakim.
+w|여보세요|হ্যালো (ফোনে)|hello (on the phone)|여보세요? 라힘입니다.|হ্যালো? রহিম বলছি।|Hello? This is Rahim.
 w|전화를 받다|ফোন ধরা|to answer the phone|전화를 받아 주세요.|ফোনটা ধরুন।|Please answer the phone.
 w|문자|এসএমএস, মেসেজ|text message|문자를 보냈어요.|মেসেজ পাঠিয়েছি।|I sent a text.
 w|보내다|পাঠানো|to send|주소를 보내 주세요.|ঠিকানাটা পাঠান।|Please send the address.
@@ -193,7 +193,7 @@ g|-(으)ㄹ까요?|"করব কি? / চলুন করি?" অনুমত
 x|몇 시에 갈까요?|কয়টায় যাব?|What time shall I go?
 x|제가 도와 드릴까요?|আমি সাহায্য করব?|Shall I help you?
 s|몇 시에|멷 씨에|몇-এর পরে 시 জোরে 씨 শোনায়।|After 몇, 시 sounds tense, like 씨.
-d|A|여보세요? 하킴입니다. 지금 통화 괜찮으세요?|হ্যালো? হাকিম বলছি। এখন কথা বলা যাবে?|Hello? This is Hakim. Is now a good time?
+d|A|여보세요? 라힘입니다. 지금 통화 괜찮으세요?|হ্যালো? রহিম বলছি। এখন কথা বলা যাবে?|Hello? This is Rahim. Is now a good time?
 d|B|네, 말씀하세요.|জি, বলুন।|Yes, go ahead.
 d|A|내일 몇 시에 갈까요?|কাল কয়টায় যাব?|What time shall I come tomorrow?
 d|B|세 시까지 오세요. 주소를 문자로 보낼게요.|তিনটার মধ্যে আসুন। ঠিকানা মেসেজে পাঠাচ্ছি।|Come by three. I'll text you the address.

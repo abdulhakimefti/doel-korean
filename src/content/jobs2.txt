@@ -147,11 +147,11 @@ p|국자|ডালের চামচ, হাতা|ladle
 p|집게|চিমটা|tongs
 p|행주|মোছার কাপড়|dishcloth
 p|고무장갑|রাবারের গ্লাভস|rubber gloves
-d|A|하킴 씨, 큰 냄비 좀 갖다 주세요.|হাকিম, বড় হাঁড়িটা আনুন।|Hakim, bring me the big pot, please.
+d|A|라힘 씨, 큰 냄비 좀 갖다 주세요.|রহিম, বড় হাঁড়িটা আনুন।|Rahim, bring me the big pot, please.
 d|B|이거요?|এটা?|This one?
 d|A|아니요, 그 옆에 있는 거요. 그리고 국자도요.|না, তার পাশেরটা। আর হাতাও।|No, the one next to it. And the ladle too.
 d|B|네, 여기 있습니다.|জি, এই নিন।|Yes, here you are.
-q|কী কী আনতে হবে?|What should Hakim bring?|বড় হাঁড়ি ও হাতা / big pot and ladle|ছুরি ও বোর্ড / knife and board|ফ্রাইপ্যান / frying pan
+q|কী কী আনতে হবে?|What should Rahim bring?|বড় হাঁড়ি ও হাতা / big pot and ladle|ছুরি ও বোর্ড / knife and board|ফ্রাইপ্যান / frying pan
 =R12|야채 재료|সবজি|Vegetables|kitchen
 p|양파|পেঁয়াজ|onion
 p|마늘|রসুন|garlic
@@ -217,7 +217,7 @@ p|비켜 봐.|সর তো।|Move aside.
 p|이거 치워.|এটা সরা।|Clear this away.
 p|다 됐어?|হয়ে গেছে?|Is it done?
 p|알았어?|বুঝেছিস?|Got it?
-d|A|하킴아, 이리 와 봐. 이거 3번에 갖다 줘.|হাকিম, এদিকে আয়। এটা ৩ নম্বরে দিয়ে আয়।|Hakim, come here. Take this to number 3.
+d|A|라힘아, 이리 와 봐. 이거 3번에 갖다 줘.|রহিম, এদিকে আয়। এটা ৩ নম্বরে দিয়ে আয়।|Rahim, come here. Take this to number 3.
 d|B|네, 3번 테이블이요?|জি, ৩ নম্বর টেবিল?|Yes, table 3?
 d|A|응, 빨리. 그리고 5번 좀 치워.|হ্যাঁ, তাড়াতাড়ি। আর ৫ নম্বর পরিষ্কার কর।|Yeah, quick. And clear number 5.
 d|B|네, 알겠습니다!|জি, বুঝেছি!|Yes, understood!
