@@ -29,7 +29,7 @@ const read = () => decodeURIComponent(location.hash.replace(/^#\/?/, ''))
 function App() {
   const s = useStore(), [at, setAt] = useState(read)
   useEffect(() => { const f = () => setAt(read()); addEventListener('hashchange', f); return () => removeEventListener('hashchange', f) }, [])
-  useEffect(() => { void scrollTo(0, 0) }, [at])
+  useEffect(() => { void scrollTo(0, 0) }, [at, !s.name])
   useEffect(() => { document.documentElement.lang = s.lang }, [s.lang])
   if (!s.name) return <Welcome />
   const go = (h: string) => { if (h === at) scrollTo(0, 0); else location.hash = `/${h}` }
