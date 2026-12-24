@@ -1,0 +1,123 @@
+=R1|3|제 이름은 라나예요|আমার নাম রানা|My name is Rana
+t|안녕하세요.|হ্যালো।|Hello.
+t|제 이름은 라나예요.|আমার নাম রানা।|My name is Rana.
+t|저는 방글라데시 사람이에요.|আমি বাংলাদেশি।|I am Bangladeshi.
+t|저는 학생이에요.|আমি ছাত্র।|I am a student.
+t|대학교에 다녀요.|বিশ্ববিদ্যালয়ে পড়ি।|I attend university.
+t|한국이 좋아요.|কোরিয়া ভালো লাগে।|I like Korea.
+t|만나서 반갑습니다.|পরিচিত হয়ে ভালো লাগল।|Nice to meet you.
+q|রানা কোন দেশের মানুষ?|Where is Rana from?|বাংলাদেশ / Bangladesh|কোরিয়া / Korea|জাপান / Japan
+q|রানা কী করে?|What does Rana do?|বিশ্ববিদ্যালয়ে পড়ে / attends university|রেস্টুরেন্ট চালায় / runs a restaurant|ডাক্তার / is a doctor
+=R2|9|제 방|আমার ঘর|My room
+t|여기는 제 방이에요.|এটা আমার ঘর।|This is my room.
+t|방에 침대가 있어요.|ঘরে বিছানা আছে।|There is a bed in the room.
+t|책상도 있어요.|টেবিলও আছে।|There is a desk too.
+t|책상 위에 책이 세 권 있어요.|টেবিলের উপরে তিনটা বই আছে।|There are three books on the desk.
+t|텔레비전은 없어요.|টেলিভিশন নেই।|There is no television.
+t|창문 옆에 의자가 하나 있어요.|জানালার পাশে একটা চেয়ার আছে।|There is one chair next to the window.
+t|방이 작아요.|ঘরটা ছোট।|The room is small.
+t|그렇지만 저는 제 방이 좋아요.|কিন্তু আমার ঘর আমার ভালো লাগে।|But I like my room.
+q|টেবিলের উপরে কী আছে?|What is on the desk?|তিনটা বই / three books|টেলিভিশন / a television|একটা চেয়ার / a chair
+q|ঘরে কী নেই?|What is not in the room?|টেলিভিশন / a television|বিছানা / a bed|জানালা / a window
+=R3|14|라나의 하루|রানার একদিন|Rana's day
+t|저는 아침 일곱 시에 일어나요.|আমি সকাল সাতটায় উঠি।|I get up at seven in the morning.
+t|빵을 먹고 우유를 마셔요.|রুটি খাই আর দুধ খাই।|I eat bread and drink milk.
+t|아홉 시에 학교에 가요.|নয়টায় স্কুলে যাই।|I go to school at nine.
+t|학교에서 한국어를 공부해요.|স্কুলে কোরিয়ান ভাষা পড়ি।|I study Korean at school.
+t|열두 시에 친구하고 점심을 먹어요.|বারোটায় বন্ধুর সাথে দুপুরের খাবার খাই।|I eat lunch with a friend at twelve.
+t|오후에는 도서관에서 책을 읽어요.|বিকালে লাইব্রেরিতে বই পড়ি।|In the afternoon I read books in the library.
+t|저녁 여섯 시에 집에 와요.|সন্ধ্যা ছয়টায় বাসায় আসি।|I come home at six in the evening.
+t|밤 열한 시에 자요.|রাত এগারোটায় ঘুমাই।|I sleep at eleven at night.
+q|রানা কখন স্কুলে যায়?|When does Rana go to school?|নয়টায় / at nine|সাতটায় / at seven|বারোটায় / at twelve
+q|বিকালে রানা কী করে?|What does Rana do in the afternoon?|লাইব্রেরিতে বই পড়ে / reads in the library|কাজে যায় / goes to work|ঘুমায় / sleeps
+=R4|20|시장에 갔어요|বাজারে গিয়েছিলাম|I went to the market
+t|어제는 토요일이었어요.|গতকাল শনিবার ছিল।|Yesterday was Saturday.
+t|저는 친구와 시장에 갔어요.|আমি বন্ধুর সাথে বাজারে গিয়েছিলাম।|I went to the market with a friend.
+t|시장에 사람이 아주 많았어요.|বাজারে অনেক মানুষ ছিল।|There were very many people at the market.
+t|저는 사과 다섯 개하고 생선을 샀어요.|আমি পাঁচটা আপেল আর মাছ কিনেছি।|I bought five apples and fish.
+t|사과가 싸고 맛있었어요.|আপেল সস্তা আর মজার ছিল।|The apples were cheap and tasty.
+t|친구는 옷을 샀어요.|বন্ধু কাপড় কিনেছে।|My friend bought clothes.
+t|그리고 우리는 떡볶이를 먹었어요.|তারপর আমরা তকবোক্কি খেলাম।|And we ate tteokbokki.
+t|떡볶이는 너무 매웠어요.|তকবোক্কি খুব ঝাল ছিল।|The tteokbokki was too spicy.
+t|물을 많이 마셨어요.|অনেক পানি খেয়েছি।|I drank a lot of water.
+t|그래도 재미있었어요.|তবুও মজা হয়েছে।|Still, it was fun.
+q|রানা কী কিনেছে?|What did Rana buy?|আপেল আর মাছ / apples and fish|কাপড় / clothes|শুধু পানি / only water
+q|তকবোক্কি কেমন ছিল?|How was the tteokbokki?|খুব ঝাল / too spicy|ঠান্ডা / cold|দামি / expensive
+=R5|27|아르바이트를 시작했어요|পার্ট-টাইম কাজ শুরু করেছি|I started a part-time job
+t|저는 지난주에 아르바이트를 시작했어요.|আমি গত সপ্তাহে পার্ট-টাইম কাজ শুরু করেছি।|I started a part-time job last week.
+t|한국 식당에서 일해요.|কোরিয়ান রেস্টুরেন্টে কাজ করি।|I work at a Korean restaurant.
+t|월요일하고 수요일에 다섯 시간 일해요.|সোমবার আর বুধবার পাঁচ ঘণ্টা কাজ করি।|I work five hours on Monday and Wednesday.
+t|저는 그릇을 씻고 테이블을 닦아요.|আমি বাটি ধুই আর টেবিল মুছি।|I wash the dishes and wipe the tables.
+t|처음에는 한국말이 빨라서 힘들었어요.|প্রথমে কোরিয়ান কথা দ্রুত বলে কষ্ট হতো।|At first it was hard because the Korean was fast.
+t|그래서 사장님께 "천천히 말해 주세요."라고 했어요.|তাই বসকে বললাম "আস্তে বলুন"।|So I said to the boss, "Please speak slowly."
+t|사장님은 아주 친절하세요.|বস খুব দয়ালু।|The boss is very kind.
+t|지금은 주문도 받을 수 있어요.|এখন অর্ডারও নিতে পারি।|Now I can take orders too.
+t|저는 일을 더 잘하고 싶어요.|আমি কাজটা আরও ভালো করতে চাই।|I want to do the work better.
+q|রানা সপ্তাহে কয়দিন কাজ করে?|How many days a week does Rana work?|দুই দিন / two days|পাঁচ দিন / five days|প্রতিদিন / every day
+q|প্রথমে কেন কষ্ট হতো?|Why was it hard at first?|কোরিয়ানরা দ্রুত কথা বলত / the Korean was fast|বস রাগী ছিল / the boss was angry|রেস্টুরেন্ট দূরে ছিল / it was far away
+=R6|36|우리 가족|আমার পরিবার|My family
+t|우리 가족은 모두 다섯 명이에요.|আমার পরিবারে মোট পাঁচজন।|There are five people in my family.
+t|할머니, 부모님, 여동생, 그리고 저예요.|দাদি, মা-বাবা, ছোট বোন আর আমি।|My grandmother, my parents, my younger sister and me.
+t|가족은 지금 방글라데시에 살아요.|পরিবার এখন বাংলাদেশে থাকে।|My family lives in Bangladesh now.
+t|아버지는 회사에 다니시고 어머니는 선생님이세요.|বাবা অফিসে চাকরি করেন আর মা শিক্ষক।|My father works at a company and my mother is a teacher.
+t|여동생은 고등학생이에요.|ছোট বোন কলেজে পড়ে।|My younger sister is a high school student.
+t|동생은 한국 노래를 아주 좋아해요.|বোন কোরিয়ান গান খুব পছন্দ করে।|My sister likes Korean songs very much.
+t|저는 일요일마다 가족하고 전화해요.|আমি প্রতি রবিবার পরিবারের সাথে ফোনে কথা বলি।|I call my family every Sunday.
+t|어머니는 늘 "밥 먹었어?" 하고 물으세요.|মা সবসময় জিজ্ঞেস করেন "ভাত খেয়েছিস?"|My mother always asks, "Have you eaten?"
+t|가족이 보고 싶지만 전화를 하면 힘이 나요.|পরিবারের কথা মনে পড়ে, কিন্তু ফোন করলে শক্তি পাই।|I miss my family, but calling them gives me strength.
+q|রানার মা কী করেন?|What does Rana's mother do?|শিক্ষকতা / is a teacher|অফিসে চাকরি / works at a company|ছাত্রী / is a student
+q|রানা কখন পরিবারকে ফোন করে?|When does Rana call the family?|প্রতি রবিবার / every Sunday|প্রতিদিন সকালে / every morning|মাসে একবার / once a month
+f|나다|বের হওয়া, পাওয়া|to come out, to come
+=R7|45|한국의 가을|কোরিয়ার শরৎকাল|Autumn in Korea
+t|한국에는 봄, 여름, 가을, 겨울이 있습니다.|কোরিয়ায় বসন্ত, গ্রীষ্ম, শরৎ আর শীত আছে।|Korea has spring, summer, autumn and winter.
+t|저는 그중에서 가을을 제일 좋아합니다.|আমি তার মধ্যে শরৎ সবচেয়ে পছন্দ করি।|Of these I like autumn best.
+t|가을에는 하늘이 높고 날씨가 시원합니다.|শরতে আকাশ উঁচু আর আবহাওয়া ঠান্ডা-আরামের।|In autumn the sky is high and the weather is cool.
+t|산에 있는 나무들은 빨간색과 노란색이 됩니다.|পাহাড়ের গাছগুলো লাল আর হলুদ হয়ে যায়।|The trees on the mountains turn red and yellow.
+t|사람들은 주말에 산에 가서 사진을 찍습니다.|মানুষ ছুটির দিনে পাহাড়ে গিয়ে ছবি তোলে।|People go to the mountains at the weekend and take photos.
+t|방글라데시는 일 년 내내 따뜻하기 때문에 이런 색을 볼 수 없습니다.|বাংলাদেশে সারা বছর গরম, তাই এমন রং দেখা যায় না।|Bangladesh is warm all year, so you cannot see colours like this.
+t|그래서 저는 사진을 많이 찍어서 가족에게 보냈습니다.|তাই আমি অনেক ছবি তুলে পরিবারকে পাঠিয়েছি।|So I took many photos and sent them to my family.
+t|가을은 짧지만 정말 아름답습니다.|শরৎ ছোট, কিন্তু সত্যিই সুন্দর।|Autumn is short but truly beautiful.
+q|লেখক কোন ঋতু সবচেয়ে পছন্দ করে?|Which season does the writer like best?|শরৎ / autumn|বসন্ত / spring|শীত / winter
+q|লেখক ছবি দিয়ে কী করেছে?|What did the writer do with the photos?|পরিবারকে পাঠিয়েছে / sent them to family|দেয়ালে লাগিয়েছে / put them on a wall|বিক্রি করেছে / sold them
+=R8|55|병원에 간 날|হাসপাতালে যাওয়ার দিন|The day I went to the hospital
+t|어제 저녁부터 머리가 아프고 열이 났습니다.|গতকাল সন্ধ্যা থেকে মাথাব্যথা আর জ্বর ছিল।|I had a headache and a fever from yesterday evening.
+t|약을 먹었지만 좋아지지 않았습니다.|ওষুধ খেয়েছি, কিন্তু ভালো হয়নি।|I took medicine but did not get better.
+t|그래서 오늘 아침에 학교 앞에 있는 병원에 갔습니다.|তাই আজ সকালে স্কুলের সামনের হাসপাতালে গেলাম।|So this morning I went to the clinic in front of the school.
+t|병원에서 이름을 말하고 십 분쯤 기다렸습니다.|হাসপাতালে নাম বলে দশ মিনিটের মতো অপেক্ষা করলাম।|At the clinic I gave my name and waited about ten minutes.
+t|의사 선생님은 감기라고 하셨습니다.|ডাক্তার বললেন সর্দি-জ্বর।|The doctor said it was a cold.
+t|"물을 많이 드시고 푹 쉬세요."라고 말씀하셨습니다.|বললেন "বেশি করে পানি খান আর ভালোভাবে বিশ্রাম নিন"।|The doctor said, "Drink plenty of water and rest well."
+t|저는 약국에서 약을 받고 집으로 돌아왔습니다.|আমি ফার্মেসি থেকে ওষুধ নিয়ে বাসায় ফিরলাম।|I got medicine at the pharmacy and came home.
+t|오늘은 아르바이트도 쉬어야 합니다.|আজ পার্ট-টাইম কাজও বন্ধ রাখতে হবে।|Today I have to take a day off from my part-time job too.
+t|사장님께 전화하니까 걱정하지 말고 쉬라고 하셨습니다.|বসকে ফোন করতেই বললেন চিন্তা না করে বিশ্রাম নিতে।|When I called, the boss told me not to worry and to rest.
+q|লেখকের কী হয়েছিল?|What was wrong with the writer?|সর্দি-জ্বর / a cold|হাত কেটে গিয়েছিল / a cut hand|পেট খারাপ / a bad stomach
+q|ডাক্তার কী বললেন?|What did the doctor say?|পানি খেয়ে বিশ্রাম নিতে / drink water and rest|কাজে যেতে / go to work|হাসপাতালে থাকতে / stay in hospital
+f|열|জ্বর|fever
+F|푹|푹
+f|들다|খাওয়া (সম্মান)|to eat, drink (respectful)
+=R9|64|지하철에서|মেট্রোতে|On the subway
+t|한국의 지하철은 빠르고 깨끗합니다.|কোরিয়ার মেট্রো দ্রুত আর পরিষ্কার।|The Korean subway is fast and clean.
+t|저는 매일 지하철을 타고 학교에 갑니다.|আমি প্রতিদিন মেট্রোতে চড়ে স্কুলে যাই।|I take the subway to school every day.
+t|처음에는 역 이름이 어려워서 자주 잘못 내렸습니다.|প্রথমে স্টেশনের নাম কঠিন লাগত, তাই প্রায়ই ভুল জায়গায় নামতাম।|At first the station names were hard, so I often got off at the wrong stop.
+t|한번은 반대쪽으로 가는 지하철을 탔습니다.|একবার উল্টো দিকের মেট্রোতে উঠেছিলাম।|Once I took the subway going the opposite way.
+t|그때 옆에 있던 할머니께서 길을 가르쳐 주셨습니다.|তখন পাশে থাকা এক দাদি পথ বলে দিলেন।|Then an old lady next to me showed me the way.
+t|할머니는 제 한국말을 듣고 잘한다고 칭찬해 주셨습니다.|দাদি আমার কোরিয়ান শুনে প্রশংসা করে বললেন ভালো বলি।|She listened to my Korean and praised me, saying I spoke well.
+t|지하철에는 나이가 많은 분들을 위한 자리가 있습니다.|মেট্রোতে বয়স্ক মানুষদের জন্য আলাদা সিট আছে।|On the subway there are seats for older people.
+t|그 자리가 비어 있어도 젊은 사람들은 보통 앉지 않습니다.|সেই সিট খালি থাকলেও তরুণরা সাধারণত বসে না।|Even if those seats are empty, young people usually do not sit there.
+t|저는 이런 문화가 좋다고 생각합니다.|আমি মনে করি এমন সংস্কৃতি ভালো।|I think this is a good custom.
+q|একবার লেখকের কী হয়েছিল?|What happened once?|উল্টো দিকের মেট্রোতে উঠেছিল / took the subway the wrong way|টাকা হারিয়েছিল / lost money|মেট্রোতে ঘুমিয়ে পড়েছিল / fell asleep
+q|তরুণরা কোথায় বসে না?|Where do young people not sit?|বয়স্কদের সিটে / in the seats for older people|জানালার পাশে / by the window|দরজার কাছে / near the door
+f|타다|চড়া|to take, to ride
+=R10|73|김치찌개 만드는 법|কিমচি জিগে রান্নার নিয়ম|How to make kimchi stew
+t|오늘은 제가 자주 만드는 김치찌개를 소개하겠습니다.|আজ আমি প্রায়ই রাঁধি এমন কিমচি জিগের কথা বলব।|Today I will introduce the kimchi stew I often make.
+t|먼저 김치 한 컵과 두부, 양파를 준비합니다.|প্রথমে এক কাপ কিমচি, তোফু আর পেঁয়াজ তৈরি রাখুন।|First, prepare a cup of kimchi, tofu and onion.
+t|저는 고기를 넣지 않고 참치를 넣습니다.|আমি মাংস না দিয়ে টুনা মাছ দিই।|I put in tuna instead of meat.
+t|냄비에 기름을 조금 넣고 김치를 오 분 동안 볶습니다.|হাঁড়িতে একটু তেল দিয়ে কিমচি পাঁচ মিনিট ভাজুন।|Put a little oil in the pot and fry the kimchi for five minutes.
+t|그다음에 물을 두 컵 넣고 끓입니다.|তারপর দুই কাপ পানি দিয়ে ফোটান।|Next, add two cups of water and boil.
+t|물이 끓으면 참치와 양파를 넣으세요.|পানি ফুটলে টুনা আর পেঁয়াজ দিন।|When the water boils, add the tuna and onion.
+t|십 분 후에 두부를 넣고 조금 더 끓이면 됩니다.|দশ মিনিট পরে তোফু দিয়ে আরেকটু ফোটালেই হবে।|After ten minutes add the tofu and boil a little longer.
+t|너무 매우면 설탕을 조금 넣어 보세요.|বেশি ঝাল হলে একটু চিনি দিয়ে দেখুন।|If it is too spicy, try adding a little sugar.
+t|따뜻한 밥과 같이 먹으면 정말 맛있습니다.|গরম ভাতের সাথে খেলে সত্যিই মজা।|It is really tasty with warm rice.
+t|요리를 잘 못하는 사람도 쉽게 만들 수 있습니다.|যারা রান্না ভালো পারে না তারাও সহজে বানাতে পারবে।|Even people who are not good at cooking can make it easily.
+q|লেখক মাংসের বদলে কী দেয়?|What does the writer use instead of meat?|টুনা মাছ / tuna|ডিম / eggs|মুরগি / chicken
+q|তোফু কখন দিতে হবে?|When does the tofu go in?|সবার শেষে / last|সবার আগে / first|তেলের সাথে / with the oil
+q|বেশি ঝাল হলে কী করতে হবে?|What if it is too spicy?|একটু চিনি দিতে হবে / add a little sugar|লবণ দিতে হবে / add salt|ফেলে দিতে হবে / throw it away

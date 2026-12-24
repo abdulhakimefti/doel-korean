@@ -1,3 +1,4 @@
+import { Gloss } from '../ui/Break'
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { ArrowLeft, ArrowRight, Check, Clock, Headphones, PenLine, Play, X } from 'lucide-react'
 import { LISTENING, PAPERS_T, READING, TYPES, type QType, type TopikQ } from '../content/topik'
@@ -56,7 +57,8 @@ function Listen({ q, limit, script }: { q: TopikQ; limit?: number; script: boole
 function Question({ q, n, picked, shown, limit, pick }: { q: TopikQ; n?: number; picked?: number; shown: boolean; limit?: number; pick: (i: number) => void }) {
   return <div className="card tq"><p className="tq-ask" lang="ko">{n !== undefined && <b>{n}.</b>} {q.ask}</p>
     {q.skill === 'L' ? <Listen key={q.id} q={q} limit={limit} script={shown} /> : <Passage q={q} />}
-    <div className="tq-opts">{q.opts.map((o, i) => <button key={o} lang="ko" disabled={shown} aria-pressed={picked === i} className={`opt ${shown ? i === q.right ? 'yes' : i === picked ? 'no' : '' : picked === i ? 'sel' : ''}`} onClick={() => pick(i)}><span>{i + 1}</span>{o}</button>)}</div></div>
+    <div className="tq-opts">{q.opts.map((o, i) => <button key={o} lang="ko" disabled={shown} aria-pressed={picked === i} className={`opt ${shown ? i === q.right ? 'yes' : i === picked ? 'no' : '' : picked === i ? 'sel' : ''}`} onClick={() => pick(i)}><span>{i + 1}</span>{o}</button>)}</div>
+    {shown && <details className="det"><summary>{tt('প্রতিটা শব্দ ভেঙে দেখো', 'See every word explained')}</summary><div className="reader">{[...q.talk.map(t => t.ko), ...q.text.split('\n'), q.opts[q.right]].filter(x => /[가-힣]/.test(x)).map((ko, i) => <div key={i}><Gloss t={{ ko: ko.replace(/[[\]]/g, ''), bn: '', en: '' }} tran={false} all /></div>)}</div></details>}</div>
 }
 const Why = ({ q }: { q: TopikQ }) => <><p lang="bn">{q.why.bn}</p><p className="en small">{q.why.en}</p></>
 const Top = ({ v, left, close }: { v: number; left?: number; close: () => void }) => <div className="p-top"><button className="icon" aria-label={tt('বন্ধ করো', 'Close')} onClick={close}><X /></button><Bar v={v} label={tt('অগ্রগতি', 'Progress')} />{left !== undefined && <span className={`timer ${left < 300 ? 'late' : ''}`}><Clock />{clock(left)}</span>}</div>

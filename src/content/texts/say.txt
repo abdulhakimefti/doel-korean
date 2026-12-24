@@ -1,0 +1,110 @@
+=S1|5|이름이 뭐예요? 어느 나라 사람이에요?|নাম কী? কোন দেশের মানুষ?|What is your name? Where are you from?
+t|저는 라나예요.|আমি রানা।|I am Rana.
+t|방글라데시 사람이에요.|আমি বাংলাদেশি।|I am Bangladeshi.
+t|만나서 반갑습니다.|দেখা হয়ে ভালো লাগল।|Nice to meet you.
+=S2|15|아침에 보통 뭐 해요?|সকালে সাধারণত কী করো?|What do you usually do in the morning?
+t|저는 아침 일곱 시에 일어나요.|আমি সকাল সাতটায় উঠি।|I get up at seven in the morning.
+t|세수하고 빵을 먹어요.|মুখ ধুয়ে রুটি খাই।|I wash my face and eat bread.
+t|그리고 버스를 타고 학교에 가요.|তারপর বাসে করে স্কুলে যাই।|Then I take the bus to school.
+=S3|30|무슨 음식을 좋아해요? 왜 좋아해요?|কোন খাবার পছন্দ? কেন?|What food do you like? Why?
+t|저는 비빔밥을 제일 좋아해요.|আমার সবচেয়ে পছন্দ বিবিমবাপ।|I like bibimbap best.
+t|채소가 많아서 건강에 좋아요.|সবজি বেশি, তাই স্বাস্থ্যের জন্য ভালো।|It has many vegetables, so it is healthy.
+t|그리고 별로 비싸지 않아요.|আর তেমন দামিও না।|And it is not very expensive.
+=S4|45|가족을 소개해 주세요.|পরিবারের পরিচয় দাও।|Please introduce your family.
+t|우리 가족은 네 명이에요.|আমাদের পরিবারে চারজন।|There are four people in my family.
+t|아버지, 어머니, 형, 그리고 저예요.|বাবা, মা, বড় ভাই আর আমি।|My father, my mother, my older brother and me.
+t|형은 회사에 다녀요.|বড় ভাই অফিসে কাজ করে।|My brother works at a company.
+t|가족이 많이 보고 싶어요.|পরিবারকে খুব মনে পড়ে।|I miss my family a lot.
+=S5|58|지난 주말에 뭐 했어요?|গত ছুটির দিনে কী করেছ?|What did you do last weekend?
+t|토요일에는 식당에서 아르바이트를 했어요.|শনিবার রেস্টুরেন্টে কাজ করেছি।|On Saturday I worked at a restaurant.
+t|일요일에는 친구를 만나서 영화를 봤어요.|রবিবার বন্ধুর সাথে দেখা করে সিনেমা দেখেছি।|On Sunday I met a friend and saw a film.
+t|조금 피곤했지만 재미있었어요.|একটু ক্লান্ত লেগেছে, কিন্তু মজা হয়েছে।|I was a little tired, but it was fun.
+=S6|70|왜 한국에 왔어요?|কোরিয়ায় কেন এসেছ?|Why did you come to Korea?
+t|저는 대학교에서 공부하고 싶어서 한국에 왔어요.|বিশ্ববিদ্যালয়ে পড়তে চেয়ে কোরিয়ায় এসেছি।|I came to Korea because I want to study at university.
+t|한국어를 잘하면 좋은 회사에서 일할 수 있어요.|কোরিয়ান ভালো পারলে ভালো কোম্পানিতে কাজ করা যায়।|If my Korean is good, I can work at a good company.
+t|그래서 매일 열심히 공부해요.|তাই রোজ মন দিয়ে পড়ি।|So I study hard every day.
+=S7|80|한국에 와서 가장 힘든 점이 뭐예요?|কোরিয়ায় এসে সবচেয়ে কঠিন কী?|What has been hardest since you came to Korea?
+t|저는 음식이 제일 힘들었어요.|আমার কাছে খাবারই সবচেয়ে কঠিন ছিল।|For me, food was the hardest.
+t|돼지고기를 먹지 않아서 먹을 수 있는 음식이 적었어요.|শূকরের মাংস খাই না বলে খাওয়ার মতো খাবার কম ছিল।|I do not eat pork, so there was little I could eat.
+t|지금은 식당에서 "고기 빼고 주세요."라고 말할 수 있어서 괜찮아요.|এখন রেস্টুরেন্টে "মাংস ছাড়া দিন" বলতে পারি, তাই সমস্যা নেই।|Now I can say "without meat, please", so it is fine.
+=S8|92|한국 친구를 사귀는 좋은 방법이 뭐예요?|কোরিয়ান বন্ধু বানানোর ভালো উপায় কী?|What is a good way to make Korean friends?
+t|저는 동아리에 들어가는 것이 좋다고 생각해요.|আমার মতে ক্লাবে যোগ দেওয়া ভালো।|I think joining a club is good.
+t|같은 취미가 있으면 이야기하기가 쉬워요.|একই শখ থাকলে কথা বলা সহজ।|If you share a hobby, it is easy to talk.
+t|한국말을 틀려도 웃으면서 먼저 인사하면 돼요.|কোরিয়ান ভুল হলেও হেসে আগে কথা বললেই হয়।|Even if you make mistakes, just smile and say hello first.
+=S9|105|면접에서 자기소개를 해 보세요.|ইন্টারভিউয়ের মতো করে নিজের পরিচয় দাও।|Introduce yourself as in an interview.
+t|안녕하십니까? 저는 방글라데시에서 온 라나입니다.|শুভেচ্ছা। আমি বাংলাদেশ থেকে আসা রানা।|Hello. I am Rana from Bangladesh.
+t|지금 한국대학교에서 공부하고 있습니다.|এখন হানগুক বিশ্ববিদ্যালয়ে পড়ছি।|I am now studying at Hanguk University.
+t|식당에서 여섯 달 동안 일한 경험이 있습니다.|রেস্টুরেন্টে ছয় মাস কাজের অভিজ্ঞতা আছে।|I have six months of experience in a restaurant.
+t|일을 빨리 배우고 약속 시간을 잘 지킵니다.|কাজ তাড়াতাড়ি শিখি আর সময় মেনে চলি।|I learn quickly and I am always on time.
+=S10|118|아파서 일하러 못 갈 때 사장님께 어떻게 말해요?|অসুস্থ হয়ে কাজে যেতে না পারলে বসকে কী বলবে?|What do you tell the boss when you are too ill to work?
+t|사장님, 죄송합니다. 라나입니다.|বস, দুঃখিত। আমি রানা।|I am sorry, boss. This is Rana.
+t|어젯밤부터 열이 나고 머리가 많이 아픕니다.|কাল রাত থেকে জ্বর আর খুব মাথাব্যথা।|Since last night I have had a fever and a bad headache.
+t|오늘은 병원에 가야 해서 일을 못 할 것 같습니다.|আজ হাসপাতালে যেতে হবে, তাই কাজে আসতে পারব না মনে হয়।|I have to go to the clinic today, so I do not think I can work.
+t|내일 아침에 다시 연락드리겠습니다.|কাল সকালে আবার জানাব।|I will contact you again tomorrow morning.
+=S11|128|돈을 아끼는 방법을 말해 보세요.|টাকা বাঁচানোর উপায় বলো।|Tell us how you save money.
+t|저는 외식을 줄이고 집에서 요리를 해요.|বাইরে খাওয়া কমিয়ে বাসায় রান্না করি।|I eat out less and cook at home.
+t|그리고 물건을 사기 전에 꼭 필요한지 생각해 봐요.|আর কিছু কেনার আগে ভেবে দেখি সত্যিই দরকার কি না।|And before I buy something, I think about whether I really need it.
+t|이렇게 하면 한 달에 십만 원쯤 아낄 수 있어요.|এভাবে মাসে প্রায় এক লাখ ওন বাঁচে।|This way I can save about 100,000 won a month.
+=S12|140|방글라데시를 소개해 주세요.|বাংলাদেশের পরিচয় দাও।|Please introduce Bangladesh.
+t|방글라데시는 강이 많고 아름다운 나라예요.|বাংলাদেশ অনেক নদীর সুন্দর দেশ।|Bangladesh is a beautiful country with many rivers.
+t|사람들이 정이 많아서 손님이 오면 음식을 많이 줘요.|মানুষের মায়া বেশি, অতিথি এলে অনেক খাবার দেয়।|People are warm-hearted and give guests a lot of food.
+t|봄에는 새해 축제가 있는데 모두 예쁜 옷을 입고 거리로 나가요.|বসন্তে নববর্ষের উৎসব হয়, সবাই সুন্দর কাপড় পরে রাস্তায় বের হয়।|In spring there is a New Year festival, and everyone puts on pretty clothes and goes out into the streets.
+t|기회가 있으면 꼭 한번 가 보세요.|সুযোগ পেলে অবশ্যই একবার যাবেন।|If you have a chance, please visit.
+=S13|150|스트레스를 어떻게 풀어요?|মানসিক চাপ কীভাবে কমাও?|How do you relieve stress?
+t|저는 스트레스를 받으면 공원을 산책합니다.|চাপ লাগলে আমি পার্কে হাঁটি।|When I am stressed, I take a walk in the park.
+t|음악을 들으면서 걷다 보면 마음이 편해집니다.|গান শুনতে শুনতে হাঁটলে মনটা শান্ত হয়।|As I walk listening to music, my mind settles.
+t|집에만 있으면 나쁜 생각이 더 많아지기 때문에 밖에 나가려고 노력합니다.|শুধু বাসায় থাকলে খারাপ চিন্তা বাড়ে, তাই বাইরে যাওয়ার চেষ্টা করি।|If I just stay at home, I have more bad thoughts, so I try to go out.
+=S14|168|손님이 화를 내면 어떻게 하겠어요?|কাস্টমার রাগ করলে কী করবে?|What would you do if a customer got angry?
+t|먼저 "불편을 드려서 죄송합니다."라고 사과하겠습니다.|আগে বলব "অসুবিধার জন্য দুঃখিত"।|First I would apologise for the trouble.
+t|그리고 손님의 말씀을 끝까지 듣겠습니다.|তারপর কাস্টমারের কথা শেষ পর্যন্ত শুনব।|Then I would listen to the customer to the end.
+t|제가 해결할 수 있으면 바로 해결하고, 어려우면 사장님께 말씀드리겠습니다.|আমি পারলে সাথে সাথে মেটাব, না পারলে বসকে জানাব।|If I can solve it, I will do so at once, and if it is difficult, I will tell the boss.
+=S15|186|인터넷 쇼핑의 장점과 단점은 무엇입니까?|অনলাইনে কেনার ভালো আর খারাপ দিক কী?|What are the good and bad points of online shopping?
+t|인터넷 쇼핑의 장점은 시간을 아낄 수 있다는 것입니다.|অনলাইনে কেনার ভালো দিক হলো সময় বাঁচে।|The good point of online shopping is that it saves time.
+t|여러 가게의 가격을 쉽게 비교할 수도 있습니다.|অনেক দোকানের দাম সহজে মিলিয়েও দেখা যায়।|You can also easily compare prices from many shops.
+t|반면에 물건을 직접 볼 수 없어서 실망할 때도 있습니다.|অন্যদিকে জিনিস সামনে দেখা যায় না বলে কখনো হতাশ হতে হয়।|On the other hand, you cannot see the goods, so you are sometimes disappointed.
+t|그래서 저는 옷은 가게에서 입어 보고 사는 편입니다.|তাই আমি কাপড় সাধারণত দোকানে পরে দেখে কিনি।|So I tend to try clothes on in a shop before buying.
+=S16|204|기억에 남는 실수가 있습니까?|মনে থাকার মতো কোনো ভুল আছে?|Do you have a mistake you remember?
+t|처음 식당에서 일할 때 주문을 잘못 들은 적이 있습니다.|প্রথম রেস্টুরেন্টে কাজের সময় একবার অর্ডার ভুল শুনেছিলাম।|When I first worked in a restaurant, I once misheard an order.
+t|손님은 물을 달라고 했는데 저는 술을 가져다드렸습니다.|কাস্টমার পানি চেয়েছিলেন, আমি মদ এনে দিয়েছিলাম।|The customer asked for water, but I brought alcohol.
+t|그 후로는 주문을 받으면 꼭 다시 한번 확인합니다.|তারপর থেকে অর্ডার নিলে অবশ্যই আরেকবার মিলিয়ে নিই।|Since then I always confirm an order once more.
+=S17|225|외국어를 잘하려면 어떻게 해야 합니까?|বিদেশি ভাষা ভালো করতে কী করা উচিত?|What should you do to be good at a foreign language?
+t|외국어를 잘하려면 매일 조금씩 공부하는 습관이 필요합니다.|ভাষায় ভালো হতে রোজ একটু একটু পড়ার অভ্যাস দরকার।|To be good at a language, you need the habit of studying a little every day.
+t|단어만 외우지 말고 문장으로 외우는 것이 좋습니다.|শুধু শব্দ না, বাক্য ধরে মুখস্থ করা ভালো।|It is better to memorise sentences, not just words.
+t|무엇보다 틀리는 것을 두려워하지 않고 많이 말해야 합니다.|সবচেয়ে বড় কথা, ভুলের ভয় না করে অনেক কথা বলতে হবে।|Above all, you must speak a lot without fearing mistakes.
+=S18|245|환경을 지키기 위해 무엇을 할 수 있습니까?|পরিবেশ রক্ষায় কী করা যায়?|What can we do to protect the environment?
+t|우리가 할 수 있는 가장 쉬운 일은 쓰레기를 줄이는 것입니다.|সবচেয়ে সহজ কাজ হলো ময়লা কমানো।|The easiest thing we can do is to reduce rubbish.
+t|예를 들어 가게에 갈 때 장바구니를 가져가면 비닐봉지를 쓰지 않아도 됩니다.|যেমন, দোকানে যাওয়ার সময় বাজারের ব্যাগ নিলে পলিথিন লাগে না।|For example, if you take a shopping bag to the shop, you do not need a plastic bag.
+t|가까운 거리는 걸어서 다니는 것도 좋은 방법입니다.|কাছের পথ হেঁটে যাওয়াও ভালো উপায়।|Walking short distances is also a good way.
+t|작은 습관이 모이면 큰 변화를 만들 수 있다고 생각합니다.|আমার মতে ছোট অভ্যাস মিলে বড় বদল আনতে পারে।|I think small habits together can make a big change.
+f|들다|(উদাহরণ) দেওয়া|to give (an example)
+F|들어|들다
+=S19|258|일과 공부를 함께 하는 것에 대해 어떻게 생각합니까?|পড়ার সাথে কাজ করা নিয়ে তোমার মত কী?|What do you think of working while studying?
+t|저는 일과 공부를 함께 하는 것이 좋은 경험이 된다고 생각합니다.|আমার মতে পড়ার সাথে কাজ ভালো অভিজ্ঞতা।|I think working while studying is a good experience.
+t|책에서 배울 수 없는 말과 문화를 일터에서 배울 수 있기 때문입니다.|কারণ বইয়ে শেখা যায় না এমন ভাষা আর সংস্কৃতি কাজের জায়গায় শেখা যায়।|That is because at work you can learn language and culture that books do not teach.
+t|다만 일을 너무 많이 하면 공부에 집중하기 어렵습니다.|তবে বেশি কাজ করলে পড়ায় মন দেওয়া কঠিন।|Only, if you work too much, it is hard to focus on study.
+t|따라서 자신에게 맞는 시간을 정해 두는 것이 중요합니다.|তাই নিজের জন্য মানানসই সময় ঠিক করে রাখা জরুরি।|So it is important to set hours that suit you.
+f|따라서|তাই, কাজেই|therefore
+=S20|276|스마트폰은 우리 생활에 도움이 됩니까?|স্মার্টফোন কি জীবনে সাহায্য করে?|Do smartphones help our lives?
+t|스마트폰 덕분에 우리의 생활은 훨씬 편리해졌습니다.|স্মার্টফোনের কারণে জীবন অনেক সহজ হয়েছে।|Thanks to smartphones, our lives have become much more convenient.
+t|길을 찾거나 은행 일을 볼 때 큰 도움이 됩니다.|পথ খোঁজা বা ব্যাংকের কাজে অনেক সাহায্য হয়।|They help a lot when finding the way or doing banking.
+t|그러나 지나치게 사용하면 눈이 나빠질 뿐만 아니라 대화도 줄어듭니다.|কিন্তু বেশি ব্যবহার করলে চোখ খারাপ হয়, কথাবার্তাও কমে।|But overuse not only harms your eyes but also reduces conversation.
+t|그러므로 사용하는 시간을 스스로 조절해야 합니다.|তাই ব্যবহারের সময় নিজেকেই নিয়ন্ত্রণ করতে হবে।|Therefore we must control the time we use them ourselves.
+=S21|294|좋은 직장의 조건은 무엇이라고 생각합니까?|ভালো চাকরির শর্ত কী মনে করো?|What do you think makes a good workplace?
+t|월급도 중요하지만 저는 함께 일하는 사람이 더 중요하다고 생각합니다.|বেতন জরুরি, তবে আমার কাছে সহকর্মীরা আরও জরুরি।|Pay matters, but I think the people you work with matter more.
+t|서로 존중하는 분위기에서는 힘든 일도 견딜 수 있기 때문입니다.|একে অন্যকে সম্মান করা পরিবেশে কঠিন কাজও সহ্য করা যায়।|In an atmosphere of mutual respect, even hard work can be endured.
+t|또한 새로운 것을 배울 기회가 많은 곳이라면 더욱 좋겠습니다.|আর নতুন কিছু শেখার সুযোগ বেশি থাকলে আরও ভালো।|And it would be even better if there are many chances to learn new things.
+=S22|315|실패를 통해 배운 것이 있습니까?|ব্যর্থতা থেকে কী শিখেছ?|What have you learned from failure?
+t|저는 작년에 시험에 떨어진 적이 있습니다.|গত বছর আমি একবার পরীক্ষায় ফেল করেছিলাম।|Last year I failed an exam.
+t|처음에는 창피해서 아무에게도 말하지 못했습니다.|প্রথমে লজ্জায় কাউকে বলতে পারিনি।|At first I was so ashamed that I could not tell anyone.
+t|하지만 틀린 문제를 다시 보면서 제가 무엇이 부족한지 알게 되었습니다.|কিন্তু ভুল প্রশ্নগুলো আবার দেখে বুঝলাম কোথায় ঘাটতি।|But as I went over the questions I got wrong, I came to see what I lacked.
+t|실패는 끝이 아니라 다시 시작할 수 있는 기회라고 생각합니다.|আমার মতে ব্যর্থতা শেষ না, আবার শুরু করার সুযোগ।|I think failure is not the end but a chance to start again.
+=S23|340|외국인으로서 한국 회사에 어떤 도움을 줄 수 있습니까?|বিদেশি হিসেবে কোরিয়ান কোম্পানিকে কী দিতে পারো?|As a foreigner, how can you help a Korean company?
+t|저는 벵골어와 영어, 한국어를 모두 사용할 수 있습니다.|আমি বাংলা, ইংরেজি আর কোরিয়ান তিনটাই পারি।|I can use Bengali, English and Korean.
+t|따라서 해외 고객과 회사를 잇는 역할을 할 수 있습니다.|তাই বিদেশি গ্রাহক আর কোম্পানিকে জোড়ার কাজ করতে পারি।|So I can play the role of connecting overseas customers and the company.
+t|또한 다른 문화에서 자란 덕분에 새로운 시각으로 문제를 볼 수 있습니다.|আর অন্য সংস্কৃতিতে বড় হওয়ায় নতুন চোখে সমস্যা দেখতে পারি।|Also, having grown up in another culture, I can see problems from a new point of view.
+f|따라서|তাই, কাজেই|therefore
+=S24|362|십 년 후 자신의 모습을 이야기해 보세요.|দশ বছর পরের নিজেকে নিয়ে বলো।|Talk about yourself ten years from now.
+t|십 년 후에 저는 한국과 방글라데시를 오가며 일하고 있을 것입니다.|দশ বছর পর আমি কোরিয়া আর বাংলাদেশ যাতায়াত করে কাজ করব।|Ten years from now I will be working between Korea and Bangladesh.
+t|제가 받은 도움을 후배들에게 돌려주는 사람이 되고 싶습니다.|যে সাহায্য পেয়েছি তা ছোটদের ফিরিয়ে দিতে চাই।|I want to be a person who passes on to juniors the help I received.
+t|그 꿈을 이루기 위해서는 지금의 하루하루를 소중히 보내야 한다고 생각합니다.|সেই স্বপ্ন পূরণ করতে এখনকার প্রতিটা দিন যত্ন করে কাটানো দরকার।|To achieve that dream, I think I must make each day count now.
+f|오가다|যাওয়া-আসা করা|to come and go

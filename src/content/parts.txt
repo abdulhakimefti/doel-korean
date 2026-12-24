@@ -1,0 +1,275 @@
+P|은|은/는|বিষয় চিহ্ন: "...-এর কথা বললে"|topic marker: "as for..."
+P|는|은/는|বিষয় চিহ্ন: "...-এর কথা বললে"|topic marker: "as for..."
+P|ㄴ|은/는|는-এর ছোট রূপ, বিষয় চিহ্ন|short form of 는, topic marker
+P|이|이/가|কর্তা চিহ্ন: কাজটা কে বা কী করছে|subject marker: who or what does it
+P|가|이/가|কর্তা চিহ্ন: কাজটা কে বা কী করছে|subject marker: who or what does it
+P|을|을/를|কর্ম চিহ্ন: -কে, -টা|object marker
+P|를|을/를|কর্ম চিহ্ন: -কে, -টা|object marker
+P|ㄹ|을/를|를-এর ছোট রূপ, কর্ম চিহ্ন|short form of 를, object marker
+P|에|에|-এ, -তে (জায়গা বা সময়)|at, in, on, to (place or time)
+P|에서|에서|-এ, -তে (যেখানে কাজ হয়); থেকে|at, in (where it happens); from
+P|서|에서|에서-এর ছোট রূপ|short form of 에서
+P|에게|에게|-কে, -এর কাছে (মানুষ)|to (a person)
+P|에게서|에게서|-এর কাছ থেকে|from (a person)
+P|한테|한테|-কে, -এর কাছে (মুখের ভাষা)|to (a person, spoken)
+P|한테서|한테서|-এর কাছ থেকে|from (a person, spoken)
+P|께|께|-কে (সম্মান দিয়ে)|to (respectful)
+P|께서|께서|কর্তা চিহ্ন (সম্মান দিয়ে)|subject marker (respectful)
+P|와|와/과|এবং, সাথে|and, with
+P|과|와/과|এবং, সাথে|and, with
+P|하고|하고|এবং, সাথে|and, with
+P|랑|(이)랑|এবং, সাথে (মুখের ভাষা)|and, with (spoken)
+P|이랑|(이)랑|এবং, সাথে (মুখের ভাষা)|and, with (spoken)
+P|도|도|-ও|also, too, even
+P|만|만|শুধু|only
+P|까지|까지|পর্যন্ত|until, up to, even
+P|부터|부터|থেকে (শুরু)|from, starting at
+P|의|의|-এর|of, 's
+P|로|(으)로|দিয়ে; দিকে; হিসেবে|by, with; toward; as
+P|으로|(으)로|দিয়ে; দিকে; হিসেবে|by, with; toward; as
+P|로서|(으)로서|হিসেবে|as, in the role of
+P|으로서|(으)로서|হিসেবে|as, in the role of
+P|로써|(으)로써|দিয়ে, মাধ্যমে|by means of
+P|으로써|(으)로써|দিয়ে, মাধ্যমে|by means of
+P|보다|보다|-এর চেয়ে|than
+P|처럼|처럼|-এর মতো|like, as
+P|같이|같이|-এর মতো|like
+P|마다|마다|প্রতি|every, each
+P|밖에|밖에|ছাড়া (আর না)|nothing but, only
+P|나|(이)나|বা, অথবা; এতগুলো|or; as many as
+P|이나|(이)나|বা, অথবা; এতগুলো|or; as many as
+P|라도|(이)라도|অন্তত, হলেও|at least, even if only
+P|이라도|(이)라도|অন্তত, হলেও|at least, even if only
+P|나마|(이)나마|হলেও, অন্তত|even though only
+P|이나마|(이)나마|হলেও, অন্তত|even though only
+P|조차|조차|এমনকি ... -ও|even
+P|마저|마저|এমনকি (শেষটাও)|even (the last one)
+P|커녕|은/는커녕|তো দূরের কথা|far from, let alone
+P|치고|치고|-এর তুলনায়; যত ... সবাই|for a; every
+P|대로|대로|অনুযায়ী, যেমন|according to, as
+P|만큼|만큼|-এর মতো এতটা|as much as
+P|야말로|(이)야말로|এটাই তো আসল|is the very one
+P|이야말로|(이)야말로|এটাই তো আসল|is the very one
+P|요|요|ভদ্র শেষ|polite ending
+P|야|야|ডাক (বন্ধু, ছোট)|calling a friend or child
+P|아|아|ডাক (বন্ধু, ছোট)|calling a friend or child
+P|들|들|-রা, -গুলো (বহুবচন)|plural
+P|뿐|뿐|শুধু এটুকুই|only, nothing more
+P|씩|씩|করে (প্রতিবার এতটা)|each, at a time
+P|쯤|쯤|প্রায়|about, around
+P|정도|정도|প্রায়, মতো|about
+P|간|간|ধরে (সময়)|for (a period)
+P|째|째|-তম; ধরে|-th; for (so long)
+P|짜리|짜리|দামের বা মাপের|worth, sized
+P|적|적|-গত, -মূলক|-al, -ic
+P|님|님|সম্মানের শব্দ|respectful title
+P|씨|씨|সাহেব, জনাব|Mr, Ms
+P|에다가|에다가|-এর ওপর, সাথে আরও|on top of, onto
+P|에다|에다|-এর ওপর, সাথে আরও|on top of, onto
+P|이든|(이)든|যেটাই হোক|whichever
+P|든|(이)든|যেটাই হোক|whichever
+P|이든지|(이)든지|যেটাই হোক|whichever
+P|든지|(이)든지|যেটাই হোক|whichever
+P|이란|(이)란|মানে, যাকে বলে|what is called
+P|란|(이)란|মানে, যাকে বলে|what is called
+P|이라는|(이)라는|নামের, বলে|called, that says
+P|라는|(이)라는|নামের, বলে|called, that says
+P|이라고|(이)라고|বলে (উদ্ধৃতি)|that it is, called
+P|라고|(이)라고|বলে (উদ্ধৃতি)|that it is, called
+C|고|-고|এবং, করে|and
+C|고요|-고요|আর হ্যাঁ, (ভদ্র)|and also (polite)
+C|고서|-고서|করে তারপর|after doing
+C|고는|-고는|করে তারপর|and then
+C|고도|-고도|করেও|even after
+C|고자|-고자|করার উদ্দেশ্যে|in order to
+C|지만|-지만|কিন্তু|but
+C|지만요|-지만요|কিন্তু (ভদ্র)|but (polite)
+C|지|-지|না-বোধকের আগে; তাই না?|comes before "not"; right?
+C|지요|-지요|তাই না?|right?
+C|죠|-죠|তাই না?|right?
+C|지는|-지는|না-বোধকের আগে (জোর)|before "not" (stress)
+C|지도|-지도|-ও না|not even
+C|지를|-지를|না-বোধকের আগে|before "not"
+C|질|-지를|না-বোধকের আগে|before "not"
+C|는|-는|যে ... করে, করছে (বিশেষ্যের আগে)|that does, that is (before a noun)
+C|는데|-는데|কিন্তু; পটভূমি বলা|but; and (background)
+C|는데요|-는데요|কিন্তু; নরম শেষ|but; soft ending
+C|는데도|-는데도|তবুও|even though
+C|는지|-는지|কিনা, কীভাবে (জানি/জানি না)|whether, how
+C|는지도|-는지도|হয়তো|might
+C|는다|-ㄴ/는다|লেখার ভাষা, বর্তমান|written style, present
+C|는다고|-ㄴ/는다고|বলে যে (উদ্ধৃতি)|that (reported)
+C|는다는|-ㄴ/는다는|যে ... এই (কথা)|that (reported, before a noun)
+C|는다면|-ㄴ/는다면|যদি|if
+C|는가|-는가|কি? (লেখার ভাষা)|question (written)
+C|는구나|-는구나|ওহ, তাই!|oh, I see
+C|는군요|-는군요|ওহ, তাই!|oh, I see (polite)
+C|군요|-군요|ওহ, তাই!|oh, I see (polite)
+C|구나|-구나|ওহ, তাই!|oh, I see
+C|네요|-네요|বাহ, দেখছি!|oh, I notice
+C|네|-네|বাহ, দেখছি!|oh, I notice
+C|습니다|-ㅂ/습니다|আনুষ্ঠানিক ভদ্র শেষ|formal polite ending
+C|습니까|-ㅂ/습니까|আনুষ্ঠানিক প্রশ্ন|formal question
+C|습니다만|-ㅂ/습니다만|কিন্তু (আনুষ্ঠানিক)|but (formal)
+C|거나|-거나|অথবা|or
+C|거든요|-거든요|কারণ আসলে|you see, because
+C|거든|-거든|কারণ আসলে; যদি|you see; if
+C|게|-게|-ভাবে; যাতে|-ly; so that
+C|게요|-게요|(যাবেন) নাকি?|(are you) going to?
+C|게끔|-게끔|যাতে|so that
+C|기|-기|করা (ক্রিয়াকে বিশেষ্য করে)|doing (makes a noun)
+C|기에|-기에|কারণে; করার জন্য|because; for doing
+C|기에는|-기에는|করার পক্ষে|for doing (too...)
+C|기로|-기로|করার (সিদ্ধান্ত)|(decide) to
+C|길래|-길래|তাই, দেখে|so, because I saw
+C|느라|-느라고|করতে গিয়ে|because of doing
+C|느라고|-느라고|করতে গিয়ে|because of doing
+C|느니|-느니|করার চেয়ে|rather than
+C|도록|-도록|যাতে|so that
+C|던|-던|যে ... করত (আগে)|that used to, that was
+C|던데|-던데|দেখলাম যে|I noticed that
+C|던데요|-던데요|দেখলাম যে (ভদ্র)|I noticed that (polite)
+C|던가|-던가|ছিল কি? (মনে করা)|was it? (recalling)
+C|더니|-더니|আগে দেখলাম, তারপর|I saw, and then
+C|더라|-더라|দেখলাম যে|I found that
+C|더라고요|-더라고요|দেখলাম যে (ভদ্র)|I found that (polite)
+C|더라도|-더라도|হলেও, তবুও|even if
+C|더라면|-더라면|যদি (তখন) হতো|if it had been
+C|든지|-든지|যাই হোক, অথবা|or, whichever
+C|든|-든|যাই হোক|whichever
+C|잖아요|-잖아요|জানোই তো|as you know
+C|잖아|-잖아|জানোই তো|as you know
+C|자|-자|চলো (বন্ধুদের); করতেই|let's; as soon as
+C|자고|-자고|চলো বলে (উদ্ধৃতি)|let's (reported)
+C|자는|-자는|চলো বলার|that we should
+C|자면|-자면|যদি করতে হয়|if one wants to
+C|자마자|-자마자|করার সাথে সাথে|as soon as
+C|다|-다|লেখার ভাষা, অভিধানের রূপ|plain or dictionary form
+C|다가|-다가|করতে করতে (মাঝে)|while doing (then)
+C|다고|-다고|বলে যে (উদ্ধৃতি)|that (reported)
+C|다고요|-다고요|বলছি যে|I said that
+C|다는|-다는|যে ... এই (কথা)|that (reported, before a noun)
+C|다면|-다면|যদি|if
+C|다면서요|-다면서요|শুনলাম যে|I hear that
+C|다니|-다니|এমন যে!|to think that
+C|다시피|-다시피|যেমন (জানো)|as (you know)
+C|듯이|-듯이|যেমন, মতো|as if, like
+C|듯|-듯|যেমন, মতো|as if, like
+C|냐고|-냐고|কি না (জিজ্ঞেস)|whether (reported question)
+C|느냐고|-냐고|কি না (জিজ্ঞেস)|whether (reported question)
+C|나요|-나요?|কি? (নরম প্রশ্ন)|soft question
+C|나|-나|কি? (নিজেকে প্রশ্ন)|question to oneself
+C|거니와|-거니와|তো বটেই, আরও|not only that, but
+C|건|-건|যাই হোক|whether
+C|소|-소|পুরোনো শেষ|old-style ending
+C|므로|-(으)므로|কারণে (লেখার ভাষা)|because (written)
+C|려니|-(으)려니|করতে গিয়ে|when trying to
+E|ㄴ|-(으)ㄴ|যে ... করেছে; যেমন (বিশেষ্যের আগে)|that did; that is (before a noun)
+E|ㄴ데|-(으)ㄴ데|কিন্তু; পটভূমি বলা|but; and (background)
+E|ㄴ데요|-(으)ㄴ데요|কিন্তু; নরম শেষ|but; soft ending
+E|ㄴ데도|-(으)ㄴ데도|তবুও|even though
+E|ㄴ지|-(으)ㄴ지|কিনা; (কত) সময় হলো|whether; since
+E|ㄴ지도|-(으)ㄴ지도|হয়তো|might
+E|ㄴ다|-ㄴ/는다|লেখার ভাষা, বর্তমান|written style, present
+E|ㄴ다고|-ㄴ/는다고|বলে যে (উদ্ধৃতি)|that (reported)
+E|ㄴ다는|-ㄴ/는다는|যে ... এই (কথা)|that (reported, before a noun)
+E|ㄴ다면|-ㄴ/는다면|যদি|if
+E|ㄴ가요|-(으)ㄴ가요?|কি? (নরম প্রশ্ন)|soft question
+E|ㄴ가|-(으)ㄴ가|কি?|question
+E|ㄹ|-(으)ㄹ|যে ... করবে, করার (বিশেষ্যের আগে)|that will, to do (before a noun)
+E|ㄹ게요|-(으)ㄹ게요|করব (কথা দিচ্ছি)|I will (promise)
+E|ㄹ게|-(으)ㄹ게|করব (বন্ধুকে কথা দেওয়া)|I will (casual promise)
+E|ㄹ까요|-(으)ㄹ까요?|করি? করব কি?|shall we? will it?
+E|ㄹ까|-(으)ㄹ까|করব কি? হবে কি?|shall I? will it?
+E|ㄹ래요|-(으)ㄹ래요|করবে? করতে চাই|do you want to? I want to
+E|ㄹ래|-(으)ㄹ래|করবে? (বন্ধুকে)|do you want to? (casual)
+E|ㄹ수록|-(으)ㄹ수록|যত ... তত|the more ... the more
+E|ㄹ지|-(으)ㄹ지|করব কিনা|whether it will
+E|ㄹ지도|-(으)ㄹ지도|হয়তো হবে|might
+E|ㄹ지라도|-(으)ㄹ지라도|হলেও|even if
+E|ㄹ텐데|-(으)ㄹ 텐데|হওয়ার কথা|it would be
+E|ㅂ니다|-ㅂ/습니다|আনুষ্ঠানিক ভদ্র শেষ|formal polite ending
+E|ㅂ니다만|-ㅂ/습니다만|কিন্তু (আনুষ্ঠানিক)|but (formal)
+E|ㅂ니까|-ㅂ/습니까|আনুষ্ঠানিক প্রশ্ন|formal question
+E|ㅂ시다|-(으)ㅂ시다|চলুন ... করি|let's
+E|면|-(으)면|যদি, হলে|if, when
+E|면요|-(으)면요|যদি (ভদ্র)|if (polite)
+E|면서|-(으)면서|করতে করতে|while
+E|면서도|-(으)면서도|হয়েও, তবুও|even while
+E|며|-(으)며|এবং; করতে করতে|and; while
+E|니까|-(으)니까|কারণ, তাই|because, so
+E|니까요|-(으)니까요|কারণ (ভদ্র)|because (polite)
+E|니|-(으)니|তাই; কি? (বন্ধুকে)|so; question (casual)
+E|나|-(으)나|কিন্তু (লেখার ভাষা)|but (written)
+E|러|-(으)러|করতে (যাওয়া/আসা)|(go) in order to
+E|려고|-(으)려고|করার ইচ্ছায়|intending to
+E|려고요|-(으)려고요|করার ইচ্ছা আছে|I plan to
+E|려면|-(으)려면|করতে চাইলে|if you want to
+E|려던|-(으)려던|করতে যাচ্ছিল এমন|that was about to
+E|려다가|-(으)려다가|করতে গিয়ে (না করে)|was going to, but
+E|라고|-(으)라고|করতে বলে (আদেশ)|to do (reported order)
+E|라는|-(으)라는|করতে বলার|that says to do
+E|라면|-(으)라면|করতে বললে|if told to
+E|세요|-(으)세요|করুন; করেন (সম্মান)|please do; does (respect)
+E|셔요|-(으)세요|করুন; করেন (সম্মান)|please do; does (respect)
+E|십시오|-(으)십시오|করুন (আনুষ্ঠানিক)|please do (formal)
+E|소서|-(으)소서|করুন (প্রার্থনা)|please (prayer)
+E|ㅁ|-(으)ㅁ|করা (লেখায় বিশেষ্য করে)|doing (makes a noun, written)
+E|므로|-(으)므로|কারণে (লেখার ভাষা)|because (written)
+E|시|-(으)시-|সম্মান|respect
+E|ㄴ들|-(으)ㄴ들|হলেই বা|even if
+E|ㄹ지언정|-(으)ㄹ지언정|হলেও|even if
+E|ㄹ뿐더러|-(으)ㄹ뿐더러|শুধু তাই না|not only
+E|ㄹ걸|-(으)ㄹ걸|করলে ভালো হতো; হয়তো|should have; probably
+E|ㄹ걸요|-(으)ㄹ걸요|হয়তো|probably
+A||-아/어|জোড়া দেয়; বন্ধুর ভাষা|joins verbs; casual ending
+A|요|-아/어요|ভদ্র শেষ|polite ending
+A|서|-아/어서|তাই; করে তারপর|so; and then
+A|서요|-아/어서요|কারণ (ভদ্র)|because (polite)
+A|서는|-아/어서는|করলে তো (হবে না)|if you do (it won't do)
+A|서라도|-아/어서라도|করে হলেও|even by doing
+A|야|-아/어야|করতেই হবে; তবেই|must; only if
+A|야만|-아/어야만|তবেই|only if
+A|야지|-아/어야지|করা উচিত|should
+A|야지요|-아/어야지요|করা উচিত|should (polite)
+A|야죠|-아/어야죠|করা উচিত|should (polite)
+A|야겠다|-아/어야겠다|করতে হবে (ঠিক করলাম)|I had better
+A|야겠어요|-아/어야겠어요|করতে হবে (ঠিক করলাম)|I had better (polite)
+A|야겠습니다|-아/어야겠습니다|করতে হবে (ঠিক করলাম)|I had better (formal)
+A|야겠네요|-아/어야겠네요|করতে হবে দেখছি|I see I must
+A|야겠다고|-아/어야겠다고|করতে হবে বলে|that I must
+A|도|-아/어도|হলেও, করলেও|even if
+A|도요|-아/어도요|হলেও (ভদ্র)|even if (polite)
+A|라|-아/어라|করো (আদেশ)|do it (order)
+A|다가|-아/어다가|নিয়ে গিয়ে|and take it
+A|다|-아/어다|নিয়ে গিয়ে|and take it
+A|봤자|-아/어 봤자|করলেও লাভ নেই|even if you do
+A|ㅆ|-았/었-|অতীত|past
+P|끼리|끼리|নিজেদের মধ্যে|among themselves
+C|곤|-곤|প্রায়ই (করত)|often (did)
+C|대요|-대요|শুনেছি যে|they say
+C|대|-대|শুনেছি যে|they say (casual)
+C|는대요|-는대요|শুনেছি যে|they say
+C|냬요|-냬요|জিজ্ঞেস করছে|they ask
+C|재요|-재요|চলো বলছে|they suggest
+C|다니요|-다니요|কী বলছেন!|what do you mean
+C|기는|-기는|করা তো (জোর)|as for doing
+C|기는커녕|-기는커녕|তো দূরের কথা|far from doing
+C|건만|-건만|তবুও|although
+E|ㄴ대요|-ㄴ대요|শুনেছি যে|they say
+E|래요|-(으)래요|করতে বলছে|they say to
+E|려면요|-(으)려면요|করতে চাইলে|if you want to
+E|려는|-(으)려는|করতে চাওয়া|that intends to
+E|려나|-(으)려나|হবে নাকি?|I wonder if
+E|ㄹ뿐|-(으)ㄹ 뿐|শুধু এটুকু|only
+E|ㅂ시오|-(으)십시오|করুন|please do
+C|니|-니?|কি? (বন্ধুকে)|question (casual)
+C|다면서|-다면서|বলে (কথা জানিয়ে)|saying that
+C|자|-자|করতেই, চলো|as soon as; let's
+A|서야|-아/어서야|তবেই, তারপরই|only after
+E|라고요|-(으)라고요|করতে বলছি|I said to do
+E|되|-(으)되|তবে (শর্ত দিয়ে)|but (on condition)
+C|되|-(으)되|তবে (শর্ত দিয়ে)|but (on condition)
+C|긴|-기는|করা তো (জোর)|as for doing
+E|라며|-(으)라며|করতে বলে|telling someone to
+E|라면서|-(으)라면서|করতে বলে|telling someone to

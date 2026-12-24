@@ -1,0 +1,460 @@
+나|আমি|I
+너|তুমি|you (casual)
+저|আমি (ভদ্র)|I (polite)
+제|আমার (ভদ্র)|my (polite)
+제가|আমি (ভদ্র)|I (polite, subject)
+내|আমার|my
+내가|আমি|I (subject)
+네가|তুমি|you (subject)
+우리|আমরা, আমাদের|we, our
+저희|আমরা, আমাদের (ভদ্র)|we, our (polite)
+그|ওই, সেই; সে|that; he
+이|এই|this
+저것|ওটা|that one over there
+이것|এটা|this
+그것|ওটা, সেটা|that
+이거|এটা|this
+그거|ওটা, সেটা|that
+이건|এটা (বিষয়)|this (topic)
+그건|ওটা (বিষয়)|that (topic)
+이게|এটা (কর্তা)|this (subject)
+그게|ওটা (কর্তা)|that (subject)
+이걸|এটা (কর্ম)|this (object)
+그걸|ওটা (কর্ম)|that (object)
+거|জিনিস, যেটা|thing, one
+게|জিনিসটা (것이)|thing (것이, subject)
+걸|জিনিসটা (것을)|thing (것을, object)
+건|জিনিসটা (것은)|thing (것은, topic)
+것|জিনিস, যেটা; করা|thing; doing
+누가|কে|who (subject)
+뭐|কী|what
+뭘|কী (কর্ম)|what (object)
+뭔가|কিছু একটা|something
+무엇|কী|what
+여기|এখানে|here
+거기|ওখানে|there
+저기|ওইখানে|over there
+어디|কোথায়|where
+언제|কখন|when
+이다|হওয়া (হয়)|to be
+아니다|না হওয়া (নয়)|to not be
+있다|থাকা, আছে|to be, to have
+없다|না থাকা, নেই|to not be, to not have
+계시다|থাকা (সম্মান)|to be (respectful)
+싶다|চাওয়া (ইচ্ছা)|to want to
+않다|না করা|to not do
+못하다|না পারা|to not be able to
+같다|মনে হওয়া; একই|to seem; to be the same
+주다|দেওয়া|to give, to do for
+드리다|দেওয়া (সম্মান)|to give (respectful)
+보다|দেখা; করে দেখা|to see; to try
+알다|জানা|to know
+모르다|না জানা|to not know
+되다|হওয়া; চলা|to become; to be okay
+하다|করা; বলা|to do; to say
+오다|আসা|to come
+가다|যাওয়া|to go
+어떡하다|কী করা|to do what
+어쩌다|কী করা|to do what
+아무렇다|যেমন তেমন হওয়া|to be any way
+비롯하다|থেকে শুরু হওয়া|to begin with
+불구하다|সত্ত্বেও হওয়া|to be despite
+데|জায়গা; ব্যাপারে|place; in doing
+줄|উপায়; যে|how to; that
+수|উপায়, সম্ভাবনা|way, possibility
+적|সময়, অভিজ্ঞতা|time, experience
+지|সময় (থেকে)|time since
+번|বার; নম্বর|time(s); number
+개|টা (গণনা)|counter for things
+명|জন|counter for people
+분|জন (সম্মান); মিনিট|person (polite); minute
+시|টা (সময়)|o'clock
+시간|ঘণ্টা; সময়|hour; time
+원|ওন (টাকা)|won
+년|বছর|year
+월|মাস|month
+일|দিন, তারিখ; কাজ|day; work
+층|তলা|floor
+호|নম্বর|number
+잔|কাপ, গ্লাস|cup, glass
+권|টা (বই)|counter for books
+살|বছর (বয়স)|years old
+도|ডিগ্রি|degrees
+퍼센트|শতাংশ|per cent
+라나|রানা (নাম)|Rana (name)
+라힘|রহিম (নাম)|Rahim (name)
+카림|করিম (নাম)|Karim (name)
+민수|মিনসু (নাম)|Minsu (name)
+지우|জিউ (নাম)|Jiwoo (name)
+수진|সুজিন (নাম)|Sujin (name)
+다카|ঢাকা|Dhaka
+안|না (ক্রিয়ার আগে বসে)|not
+한|এক (গণনার আগে)|one (before a counter)
+두|দুই (গণনার আগে)|two (before a counter)
+세|তিন (গণনার আগে)|three (before a counter)
+네|জি, হ্যাঁ; চার (গণনার আগে)|yes; four (before a counter)
+하나|এক|one
+둘|দুই|two
+셋|তিন|three
+넷|চার|four
+다섯|পাঁচ|five
+여섯|ছয়|six
+일곱|সাত|seven
+여덟|আট|eight
+아홉|নয়|nine
+열|দশ|ten
+팔|আট; হাত (বাহু)|eight; arm
+오|পাঁচ|five
+공|শূন্য; বল|zero; ball
+일공|এক শূন্য|one zero
+주|সপ্তাহ|week
+토요일|শনিবার|Saturday
+이메일|ইমেইল|email
+버스비|বাস ভাড়া|bus fare
+교통비|যাতায়াত খরচ|transport cost
+여쭤보다|জিজ্ঞেস করা (সম্মান)|to ask (respectful)
+여쭙다|জিজ্ঞেস করা (সম্মান)|to ask (respectful)
+드시다|খাওয়া (সম্মান)|to eat (respectful)
+주무시다|ঘুমানো (সম্মান)|to sleep (respectful)
+빌려주다|ধার দেওয়া|to lend
+보여주다|দেখানো|to show
+알려주다|জানানো|to let know, to tell
+데려다주다|পৌঁছে দেওয়া|to take someone home
+부탁드리다|অনুরোধ করা (সম্মান)|to ask a favour (respectful)
+감사드리다|ধন্যবাদ জানানো (সম্মান)|to thank (respectful)
+인사드리다|সালাম জানানো (সম্মান)|to greet (respectful)
+연락드리다|যোগাযোগ করা (সম্মান)|to contact (respectful)
+말씀드리다|বলা (সম্মান)|to tell (respectful)
+지혜롭다|জ্ঞানী হওয়া|to be wise
+어른답다|বড়দের মতো হওয়া|to be grown-up
+의젓하다|গম্ভীর ও পরিণত হওয়া|to be composed
+머물다|থাকা|to stay
+깨닫다|বুঝতে পারা|to realise
+병나다|অসুস্থ হওয়া|to fall ill
+데다|ছ্যাঁকা লাগা|to get burnt
+베이다|কেটে যাওয়া|to get cut
+일다|ওঠা (ঢেউ, বাতাস)|to rise (waves, wind)
+맺히다|জমা (ফোঁটা)|to form (drops)
+널다|মেলে দেওয়া|to hang out (washing)
+짖다|ঘেউ ঘেউ করা|to bark
+긁히다|আঁচড় লাগা|to be scratched
+굴러가다|গড়িয়ে যাওয়া|to roll along
+야단치다|বকা দেওয়া|to scold
+직진하다|সোজা যাওয়া|to go straight
+결제하다|দাম মেটানো|to pay
+적립하다|পয়েন্ট জমানো|to collect points
+환기하다|বাতাস চলাচল করানো|to air the room
+기부하다|দান করা|to donate
+간직하다|যত্নে রাখা|to keep, to treasure
+발사하다|ছোড়া|to launch
+흥미롭다|মজার হওয়া|to be interesting
+답다|-এর মতো হওয়া|to be like, worthy of
+충전하다|চার্জ দেওয়া|to charge
+산책하다|হাঁটতে বের হওয়া|to take a walk
+수영하다|সাঁতার কাটা|to swim
+빨래하다|কাপড় ধোয়া|to do the laundry
+약속하다|কথা দেওয়া|to promise
+질문하다|প্রশ্ন করা|to ask a question
+도전하다|চ্যালেঞ্জ নেওয়া|to take on a challenge
+지각하다|দেরি করা|to be late
+겸|সাথে সাথে (দুই কাজ)|and also (two purposes)
+십상|প্রায়ই হয়|very likely
+막론하다|যাই হোক না কেন হওয়া|to be regardless
+비록|যদিও|although
+앗|আহ!|oh!
+마|মিটার (কাপড়)|yard (of cloth)
+누군가|কেউ একজন|someone
+무언가|কিছু একটা|something
+어디선가|কোথাও থেকে|from somewhere
+아무렇게나|যেমন তেমন|any old how
+무사히|নিরাপদে|safely
+활활|দাউ দাউ|(burning) fiercely
+술술|সহজে, গড়গড় করে|smoothly
+어쩔|কী করার|what to do
+케이크|কেক|cake
+셔츠|শার্ট|shirt
+토픽|টপিক পরীক্ষা|TOPIK
+궁|প্রাসাদ|palace
+비결|গোপন কৌশল|secret, key
+휴대폰|মোবাইল ফোন|mobile phone
+새것|নতুন জিনিস|new one
+책장|বইয়ের তাক|bookcase
+옆길|পাশের রাস্তা|side road
+빈집|খালি বাড়ি|empty house
+출산율|জন্মহার|birth rate
+후식|খাবারের পরের মিষ্টি|dessert
+끼리|নিজেদের মধ্যে|among themselves
+관|নল|pipe
+물감|রং|paint
+비자|ভিসা|visa
+앱|অ্যাপ|app
+세종|রাজা সেজং|King Sejong
+안심|নিশ্চিন্ত|relief, peace of mind
+거래|লেনদেন|deal, transaction
+거래처|ব্যবসার পার্টনার|business client
+관공서|সরকারি অফিস|public office
+물컵|পানির গ্লাস|water glass
+펜|কলম|pen
+증조할머니|প্রপিতামহী|great-grandmother
+왕|রাজা|king
+운전면허|ড্রাইভিং লাইসেন্স|driving licence
+고래|তিমি|whale
+돌고래|ডলফিন|dolphin
+상어|হাঙর|shark
+기러기|বুনো হাঁস|wild goose
+풍선|বেলুন|balloon
+법규|নিয়মকানুন|regulations
+이순신|ই সুন-শিন (নাম)|Yi Sun-sin (name)
+물병|পানির বোতল|water bottle
+조치|ব্যবস্থা|measures
+소방관|দমকল কর্মী|firefighter
+카펫|কার্পেট|carpet
+명동|মিয়ংদং (জায়গা)|Myeongdong (place)
+홍대|হংদে (জায়গা)|Hongdae (place)
+첫눈|প্রথম তুষার; প্রথম দেখা|first snow; first sight
+외투|কোট|overcoat
+손전등|টর্চ|torch
+배송비|ডেলিভারি খরচ|delivery fee
+은혜|উপকার|kindness, favour
+가시|কাঁটা|thorn
+억|দশ কোটি|hundred million
+치킨|ফ্রাইড চিকেন|fried chicken
+근로기준법|শ্রম আইন|Labour Standards Act
+제|নম্বর (ক্রম)|number (order)
+조|ধারা (আইন)|article (of law)
+이삿날|বাসা বদলের দিন|moving day
+반값|অর্ধেক দাম|half price
+육지|স্থলভাগ|land
+정책|নীতি|policy
+사항|বিষয়|item, matter
+흡연|ধূমপান|smoking
+신자|বিশ্বাসী|believer
+호두|আখরোট|walnut
+꽃병|ফুলদানি|vase
+밤길|রাতের রাস্তা|night road
+용접|ওয়েল্ডিং|welding
+눈밭|তুষারের মাঠ|snowfield
+안전띠|সিটবেল্ট|seat belt
+진보|প্রগতি|progress
+엘리자베스|এলিজাবেথ (নাম)|Elizabeth (name)
+배탈|পেট খারাপ|upset stomach
+회식|অফিসের খাওয়াদাওয়া|staff dinner
+세일|সেল, ছাড়|sale
+선착순|আগে এলে আগে|first come, first served
+호루라기|বাঁশি|whistle
+환불|টাকা ফেরত|refund
+빵집|বেকারি|bakery
+문틈|দরজার ফাঁক|gap in the door
+혈압|রক্তচাপ|blood pressure
+검진|স্বাস্থ্য পরীক্ষা|check-up
+위인|মহান মানুষ|great person
+들판|মাঠ|field
+항공사|এয়ারলাইন|airline
+캔|ক্যান|can
+마법사|জাদুকর|wizard
+관중|দর্শক|crowd
+얼룩|দাগ|stain
+동업|একসাথে ব্যবসা|business partnership
+걸레|মোছার কাপড়|cleaning cloth
+판매량|বিক্রির পরিমাণ|sales volume
+늦잠|দেরি করে ঘুম|sleeping in
+과녁|লক্ষ্যবস্তু|target
+시간제취업|পার্ট-টাইম কাজ (অনুমতি)|part-time work (permit)
+시간제|পার্ট-টাইম|part-time
+매니저|ম্যানেজার|manager
+선반|তাক|shelf
+밴드|ব্যান্ডেজ; ব্যান্ড|plaster; band
+알레르기|অ্যালার্জি|allergy
+보건증|স্বাস্থ্য সনদ|health certificate
+아메리카노|আমেরিকানো কফি|Americano
+진동벨|কাঁপা বেল|buzzer
+라떼|লাতে কফি|latte
+샷|শট (কফি)|shot (of coffee)
+시럽|সিরাপ|syrup
+쿠폰|কুপন|coupon
+기한|শেষ সময়|time limit
+신분증|পরিচয়পত্র|ID card
+수량|পরিমাণ|quantity
+앞줄|সামনের সারি|front row
+현금인출기|এটিএম|cash machine
+체크인|চেক-ইন|check-in
+객실|হোটেলের রুম|guest room
+프런트|রিসেপশন|front desk
+식탁보|টেবিলের কাপড়|tablecloth
+변기|টয়লেট|toilet bowl
+락스|ব্লিচ|bleach
+라벨|লেবেল|label
+자국|দাগ|mark
+불량|ত্রুটিপূর্ণ জিনিস|defect
+팔레트|প্যালেট|pallet
+산재|কাজের দুর্ঘটনা|work accident
+잔업|ওভারটাইম|overtime
+화기|আগুন|fire, flame
+엄금|কঠোর নিষেধ|strictly forbidden
+여|মহিলা|female
+리|কারণ, সম্ভাবনা|reason, chance
+터|পরিকল্পনা, অবস্থা|plan, situation
+테|হবে (터이)|will (터이)
+텐데|হওয়ার কথা (터인데)|it would be
+뭔데요|কী সেটা?|what is it?
+사급|লেভেল ৪|level 4
+법하다|হওয়ার মতো হওয়া|to be likely
+배|নৌকা, জাহাজ|boat, ship
+배|পেট|stomach
+배|নাশপাতি|pear
+짜장면|জাজাংমিয়ন (কালো নুডলস)|black bean noodles
+치열하다|তীব্র হওয়া|to be fierce
+책값|বইয়ের দাম|cost of books
+방값|ঘরভাড়া|room rent
+참치|টুনা মাছ|tuna
+지난겨울|গত শীত|last winter
+저금하다|টাকা জমানো|to save money
+자막|সাবটাইটেল|subtitles
+알아차리다|টের পাওয়া|to notice
+세뱃돈|নববর্ষের সালামি|New Year's money
+세배|নববর্ষের সালাম (নত হওয়া)|New Year's bow
+벨|ঘণ্টা, রিং|bell, ringtone
+명세서|হিসাবের কাগজ|statement, slip
+김장|সারা শীতের কিমচি বানানো|making kimchi for winter
+김장하다|সারা শীতের কিমচি বানানো|to make kimchi for winter
+거절|না বলা, প্রত্যাখ্যান|refusal
+거절하다|না বলা, ফিরিয়ে দেওয়া|to refuse
+그래요|হ্যাঁ, তাই|yes, is that so
+월요일|সোমবার|Monday
+화요일|মঙ্গলবার|Tuesday
+수요일|বুধবার|Wednesday
+목요일|বৃহস্পতিবার|Thursday
+금요일|শুক্রবার|Friday
+토요일|শনিবার|Saturday
+일요일|রবিবার|Sunday
+배달비|ডেলিভারির খরচ|delivery fee
+음식값|খাবারের দাম|cost of food
+인사|সালাম, অভিবাদন|greeting
+가지|রকম (গোনার শব্দ)|kind (counter)
+때|সময়, যখন|time, when
+전|আগে|before, ago
+달|মাস|month
+외식|বাইরে খাওয়া|eating out
+가져다드리다|এনে দেওয়া (সম্মান)|to bring to (respectful)
+하루하루|প্রতিটা দিন|each day
+장바구니|বাজারের ব্যাগ|shopping bag
+급여|বেতন|wages
+근무표|ডিউটির তালিকা|work schedule
+가격표|দামের লেবেল|price tag
+소화기|আগুন নেভানোর যন্ত্র|fire extinguisher
+작업복|কাজের পোশাক|work clothes
+안전화|নিরাপত্তা জুতা|safety shoes
+안전모|হেলমেট|safety helmet
+안내판|সাইনবোর্ড|notice board
+회의실|মিটিং রুম|meeting room
+진단서|ডাক্তারি সনদ|medical certificate
+비상벨|জরুরি ঘণ্টা|emergency bell
+계산대|ক্যাশ কাউন্টার|checkout counter
+비밀번호|পাসওয়ার্ড|password
+주간조|দিনের শিফট|day shift
+야간조|রাতের শিফট|night shift
+조이다|আঁট করা|to tighten
+끼임|আটকে যাওয়া|getting caught
+근로계약서|শ্রম চুক্তিপত্র|work contract
+계약서|চুক্তিপত্র|contract (paper)
+앞접시|ছোট প্লেট|small plate
+시간제취업|পার্ট-টাইম কাজ (অনুমতি)|part-time work (permit)
+주휴수당|সাপ্তাহিক ছুটির ভাতা|weekly holiday pay
+자기소개|নিজের পরিচয়|self-introduction
+무관|সম্পর্ক নেই, লাগে না|not required
+외국인종합안내센터|বিদেশিদের সাহায্য কেন্দ্র|help centre for foreigners
+삼|তিন|three
+칠|সাত|seven
+셀프|নিজে নেওয়া|self-service
+거스름돈|ফেরত টাকা|change (money)
+유통기한|মেয়াদ শেষের তারিখ|expiry date
+재고|মজুত মাল|stock
+구급차|অ্যাম্বুলেন্স|ambulance
+도와드리다|সাহায্য করা (সম্মান)|to help (respectful)
+사이즈|সাইজ|size
+디카페인|ক্যাফেইন ছাড়া|decaf
+원두|কফির দানা|coffee beans
+품절|শেষ হয়ে গেছে|sold out
+진열대|সাজানোর তাক|display shelf
+뒷자리|শেষের সংখ্যা|last digits
+키오스크|অর্ডারের মেশিন|kiosk
+텀블러|নিজের কাপ, ফ্লাস্ক|tumbler
+결제|টাকা দেওয়া|payment
+와이파이|ওয়াইফাই|Wi-Fi
+머신|মেশিন|machine
+플러스|প্লাস|plus
+실물|আসল জিনিস|the real thing
+미성년자|অপ্রাপ্তবয়স্ক|minor (under age)
+택배|পার্সেল|parcel delivery
+충전|চার্জ, টাকা ভরা|charging, top-up
+수당|ভাতা|allowance
+시시티브이|সিসিটিভি|CCTV
+잔돈|ভাংতি|small change
+폐기|ফেলে দেওয়ার মাল|disposal
+조식|সকালের নাশতা|breakfast
+시트|চাদর|sheet
+커버|কভার|cover
+가져다|এনে|bringing
+체크아웃|হোটেল ছাড়া|check-out
+분실물|হারানো জিনিস|lost item
+유니폼|ইউনিফর্ম|uniform
+빗자루|ঝাড়ু|broom
+쓰레받기|ময়লা তোলার ঝাড়ুদানি|dustpan
+양동이|বালতি|bucket
+솔|ব্রাশ|brush
+나사|স্ক্রু|screw
+전원|পাওয়ার, বিদ্যুৎ|power
+지게차|ফর্কলিফট|forklift
+특근|ছুটির দিনের কাজ|holiday work
+일점오|দেড়|1.5
+고압|উচ্চ চাপ|high voltage
+추락|নিচে পড়া|falling
+착용|পরা|wearing
+작동|চলা (মেশিন)|operation
+마시오|করবেন না|do not
+접수|জমা, নাম লেখানো|registration
+사인|সই, ইশারা|signature, sign
+대여소|ভাড়ার জায়গা|rental place
+신입|নতুন কর্মী|newcomer
+혼내다|বকা দেওয়া|to scold
+어르신|বয়স্ক মানুষ (সম্মান)|elderly person (respectful)
+푹신하다|নরম|to be soft
+벼룩시장|পুরোনো জিনিসের বাজার|flea market
+응급|জরুরি|emergency
+처치|প্রাথমিক চিকিৎসা|treatment
+곰팡이|ছত্রাক|mould
+기린|জিরাফ|giraffe
+나들이객|বেড়াতে আসা মানুষ|day-tripper
+몰리다|ভিড় জমা|to crowd in
+거북이걸음|কচ্ছপের গতি|snail's pace
+훨훨|ডানা মেলে|(flying) freely
+거르다|(খাবার) বাদ দেওয়া|to skip (a meal)
+회원증|সদস্য কার্ড|membership card
+억지로|জোর করে|by force
+집중력|মনোযোগের ক্ষমতা|concentration
+침침하다|ঝাপসা|to be dim, blurry
+또렷하다|স্পষ্ট|to be clear
+문어|অক্টোপাস|octopus
+불티|আগুনের ফুলকি|spark
+찜통더위|ভ্যাপসা গরম|sweltering heat
+검색하다|খোঁজা (ইন্টারনেটে)|to search
+수업료|ক্লাসের ফি|tuition
+매표소|টিকিট কাউন্টার|ticket office
+가계부|সংসারের হিসাবের খাতা|household accounts
+윗집|ওপরের বাসা|upstairs neighbour
+손맛|হাতের স্বাদ|taste of home cooking
+플러그|প্লাগ|plug
+빈방|খালি ঘর|empty room
+대상|যাদের জন্য|target, for whom
+무료|বিনামূল্যে|free of charge
+수영복|সাঁতারের পোশাক|swimsuit
+돌담|পাথরের দেয়াল|stone wall
+삐뚤빼뚤하다|আঁকাবাঁকা|to be crooked
+성분|উপাদান|ingredient
+짠맛|নোনতা স্বাদ|salty taste
+껑충|এক লাফে|with a leap
+동나다|ফুরিয়ে যাওয়া|to run out
+휠체어|হুইলচেয়ার|wheelchair
+경사로|ঢালু পথ|ramp
+유모차|শিশুর গাড়ি|pushchair
+배려|খেয়াল রাখা|consideration

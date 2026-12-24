@@ -1,5 +1,6 @@
 import { createEmptyCard, fsrs, Rating, type Card } from 'ts-fsrs'
 import { LESSONS, itemById, levelOf } from '../content'
+import { jobWordById, jobWords } from './jobwords'
 import { get, set, type CardLite, type ItemState, type State } from './store'
 import type { Item, Skill } from './types'
 
@@ -29,7 +30,7 @@ export function grade(id: string, skill: Skill, g: Grade, now = Date.now()) {
 export type Box = 'new' | 'red' | 'orange' | 'yellow' | 'green' | 'blue'
 const ORDER: Skill[] = ['R', 'L', 'W', 'S']
 /** Level 3 and 4 words come back in reading and listening only. That is what the exam asks of them, and it keeps reviews possible. */
-export const skillsOf = (id: string): Skill[] => { const m = /^M(\d+)\./.exec(id); return m && levelOf(Number(m[1])) > 2 ? ['R', 'L'] : ORDER }
+export const skillsOf = (id: string): Skill[] => { const m = /^M(\d+)\./.exec(id); return id.includes('~') || (m && levelOf(Number(m[1])) > 2) ? ['R', 'L'] : ORDER }
 export function box(st: ItemState | undefined, skills: Skill[] = ORDER): Box {
   if (!st || !Object.keys(st.sk).length) return st?.known ? 'green' : 'new'
   const c = Object.values(st.sk) as CardLite[]
@@ -42,7 +43,10 @@ export function box(st: ItemState | undefined, skills: Skill[] = ORDER): Box {
 /** Items that can be reviewed: finished lessons plus the learner's own words. */
 export function seenItems(s: State): Item[] {
   const own: Item[] = s.custom.map(c => ({ id: c.id, lesson: 'own', ko: c.ko, bn: c.bn, en: c.bn }))
-  return [...LESSONS.filter(l => s.done[l.id]).flatMap(l => l.items), ...own]
+  const done = LESSONS.filter(l => s.done[l.id]), base = done.flatMap(l => l.items), have = new Set(base.map(i => i.id)), extra: Item[] = []
+  // Words met in a job lesson come back too, once they have been practised.
+  for (const l of done) for (const w of jobWords(l)) if (!have.has(w.id) && Object.keys(s.items[w.id]?.sk ?? {}).length) { have.add(w.id); extra.push(itemById.get(w.id) ?? w) }
+  return [...base, ...extra, ...own]
 }
 /** The one skill to practise now: something due, or the next skill not yet started once the word is known for a day. */
 export function dueSkill(st: ItemState | undefined, now = Date.now(), skills: Skill[] = ORDER): Skill | undefined {
@@ -68,4 +72,4 @@ function findDue(s: State, now: number): Due {
   return seenItems(s).flatMap(item => { const skill = dueSkill(s.items[item.id], now, skillsOf(item.id)); return skill ? [{ item, skill }] : [] })
     .sort((a, b) => rank[box(s.items[a.item.id])] - rank[box(s.items[b.item.id])])
 }
-export const findItem = (id: string, s: State = get()): Item | undefined => itemById.get(id) ?? seenItems(s).find(i => i.id === id)
+export const findItem = (id: string, s: State = get()): Item | undefined => itemById.get(id) ?? jobWordById(id) ?? seenItems(s).find(i => i.id === id)

@@ -1,0 +1,302 @@
+=L13|148|교통 정보|ট্রাফিকের খবর|Traffic news
+t|퇴근길 교통 정보를 전해 드리겠습니다.|অফিস ছুটির সময়ের রাস্তার খবর জানাচ্ছি।|Here is the traffic news for the way home from work.
+t|현재 강변도로에서 승용차 두 대가 부딪히는 사고가 났습니다.|এখন নদীর পাড়ের রাস্তায় দুইটা গাড়ির ধাক্কা লেগেছে।|Two cars have collided on the riverside road.
+t|다행히 크게 다친 사람은 없지만 길이 많이 막히고 있습니다.|ভাগ্য ভালো, কেউ গুরুতর আহত হয়নি, কিন্তু রাস্তায় অনেক জ্যাম।|Luckily nobody is badly hurt, but traffic is heavy.
+t|이 길을 이용하시려던 분들은 다른 길로 돌아가시는 것이 좋겠습니다.|যারা এই রাস্তায় যাচ্ছিলেন, ঘুরে অন্য রাস্তায় গেলে ভালো।|If you were planning to use this road, it is best to go another way.
+t|또한 저녁 여덟 시부터 시청 앞에서 행사가 열리기 때문에 버스가 다니지 않습니다.|তাছাড়া রাত আটটা থেকে সিটি হলের সামনে অনুষ্ঠান, তাই বাস চলবে না।|Also, there is an event in front of City Hall from eight, so buses will not run there.
+t|시청 근처로 가실 분들은 지하철을 이용해 주시기 바랍니다.|সিটি হলের দিকে গেলে মেট্রো ব্যবহার করুন।|If you are going near City Hall, please use the subway.
+t|비가 내려서 길이 미끄러우니 안전하게 운전하십시오.|বৃষ্টিতে রাস্তা পিচ্ছিল, সাবধানে গাড়ি চালান।|It is raining and the roads are slippery, so drive safely.
+q|রাস্তায় জ্যাম কেন?|Why is traffic heavy?|দুই গাড়ির ধাক্কা / two cars collided|রাস্তা মেরামত / road repairs|তুষারপাত / snow
+q|সিটি হলে যেতে কী ব্যবহার করতে বলা হলো?|How should you go to City Hall?|মেট্রো / by subway|বাস / by bus|ট্যাক্সি / by taxi
+q|বাস কেন চলবে না?|Why will buses not run?|অনুষ্ঠান আছে / there is an event|বৃষ্টি / the rain|দুর্ঘটনা / the accident
+f|퇴근길|অফিস থেকে ফেরার পথ|way home from work
+f|강변도로|নদীর পাড়ের রাস্তা|riverside road
+f|승용차|গাড়ি|car
+f|대|টা (গাড়ি)|counter for vehicles
+f|부딪히다|ধাক্কা লাগা|to collide
+f|시청|সিটি হল|city hall
+f|돌아가다|ঘুরে যাওয়া|to go round
+f|바라다|অনুরোধ করা, চাওয়া|to hope, to request
+f|분|মানুষ (সম্মান)|person (polite)
+F|열리기|열리다
+=L14|166|건강 상담|স্বাস্থ্য পরামর্শ|Health advice
+t|요즘 잠을 잘 못 주무신다는 분이 많습니다.|ইদানীং অনেকেই বলছেন ঠিকমতো ঘুম হয় না।|Many people say they cannot sleep well these days.
+t|잠이 안 올 때 침대에서 휴대폰을 보는 분이 많은데, 이것이 가장 나쁜 습관입니다.|ঘুম না এলে অনেকে বিছানায় মোবাইল দেখেন, এটাই সবচেয়ে খারাপ অভ্যাস।|Many look at their phone in bed when sleep does not come, and this is the worst habit.
+t|밝은 빛을 보면 머리가 아직 낮이라고 생각하기 때문입니다.|কারণ উজ্জ্বল আলো দেখলে মস্তিষ্ক ভাবে এখনো দিন।|When you see bright light, your brain thinks it is still day.
+t|잠자기 한 시간 전에는 휴대폰을 끄고 방을 어둡게 해 보세요.|ঘুমের এক ঘণ্টা আগে মোবাইল বন্ধ করে ঘর অন্ধকার করে দেখুন।|An hour before bed, turn off your phone and make the room dark.
+t|커피는 오후 두 시 이후에는 마시지 않는 것이 좋습니다.|দুপুর দুইটার পর কফি না খাওয়াই ভালো।|It is best not to drink coffee after two in the afternoon.
+t|따뜻한 물로 샤워를 하거나 가벼운 운동을 하는 것도 도움이 됩니다.|গরম পানিতে গোসল বা হালকা ব্যায়ামও কাজে দেয়।|A warm shower or light exercise also helps.
+t|그래도 한 달 이상 잠을 못 자면 병원에 가 보셔야 합니다.|তবু এক মাসের বেশি ঘুম না হলে ডাক্তার দেখাতে হবে।|If you still cannot sleep for over a month, you should see a doctor.
+q|সবচেয়ে খারাপ অভ্যাস কোনটা?|What is the worst habit?|বিছানায় মোবাইল দেখা / looking at a phone in bed|রাতে ব্যায়াম / exercise at night|গরম পানিতে গোসল / a warm shower
+q|কফি কখন পর্যন্ত খাওয়া যায়?|Until when is coffee fine?|দুপুর দুইটা / two in the afternoon|সন্ধ্যা ছয়টা / six in the evening|সকাল দশটা / ten in the morning
+q|এক মাসের বেশি ঘুম না হলে?|What if it lasts over a month?|ডাক্তার দেখাতে হবে / see a doctor|ওষুধ কিনতে হবে / buy medicine|ঘর বদলাতে হবে / change rooms
+f|머리|মাথা, মস্তিষ্ক|head, brain
+f|잠자다|ঘুমানো|to sleep
+f|샤워|গোসল|shower
+F|잠자기|잠자다
+f|끄다|বন্ধ করা|to turn off
+f|이상|তার বেশি|or more
+f|분|মানুষ (সম্মান)|person (polite)
+=L15|184|동아리 소개|ক্লাবের পরিচয়|Introducing a club
+t|안녕하세요. 저희는 외국인 학생과 한국인 학생이 함께하는 요리 동아리입니다.|হ্যালো। আমরা বিদেশি আর কোরিয়ান ছাত্রদের একসাথে করা রান্নার ক্লাব।|Hello. We are a cooking club where foreign and Korean students get together.
+t|매주 목요일 저녁에 학생회관 부엌에서 모입니다.|প্রতি বৃহস্পতিবার সন্ধ্যায় ছাত্র কেন্দ্রের রান্নাঘরে বসি।|We meet every Thursday evening in the student centre kitchen.
+t|한 주는 한국 음식을 만들고, 그다음 주는 다른 나라 음식을 만듭니다.|এক সপ্তাহ কোরিয়ান খাবার, পরের সপ্তাহে অন্য দেশের খাবার বানাই।|One week we make Korean food, and the next week food from another country.
+t|지난주에는 방글라데시 친구가 비리야니를 가르쳐 줬는데 인기가 아주 많았습니다.|গত সপ্তাহে বাংলাদেশি বন্ধু বিরিয়ানি শিখিয়েছে, সবাই খুব পছন্দ করেছে।|Last week a Bangladeshi friend taught us biryani, and it was very popular.
+t|요리를 못해도 걱정하지 마세요.|রান্না না পারলেও চিন্তা নেই।|Do not worry if you cannot cook.
+t|재료비는 한 달에 만오천 원이고, 앞치마는 저희가 준비합니다.|উপকরণের খরচ মাসে পনেরো হাজার ওন, এপ্রন আমরাই দেব।|Ingredients cost 15,000 won a month, and we provide aprons.
+t|같이 먹다 보면 한국말도 금방 늡니다.|একসাথে খেতে খেতে কোরিয়ানও তাড়াতাড়ি ভালো হয়।|As you eat together, your Korean improves quickly too.
+t|관심이 있으신 분은 이번 주 금요일까지 신청해 주세요.|আগ্রহী হলে এই শুক্রবারের মধ্যে নাম দিন।|If you are interested, please sign up by this Friday.
+q|ক্লাব কবে বসে?|When does the club meet?|বৃহস্পতিবার / Thursday|শুক্রবার / Friday|রবিবার / Sunday
+q|গত সপ্তাহে কী বানানো হয়েছিল?|What was made last week?|বিরিয়ানি / biryani|কিমচি / kimchi|কেক / cake
+q|মাসে কত খরচ?|What does it cost a month?|পনেরো হাজার ওন / 15,000 won|পাঁচ হাজার ওন / 5,000 won|ফ্রি / free
+f|동아리|ক্লাব|club
+f|학생회관|ছাত্র কেন্দ্র|student centre
+f|비리야니|বিরিয়ানি|biryani
+f|재료비|উপকরণের খরচ|cost of ingredients
+f|앞치마|এপ্রন|apron
+f|함께하다|একসাথে করা|to do together
+f|늘다|বাড়া, উন্নতি হওয়া|to improve
+f|한국인|কোরিয়ান মানুষ|Korean person
+f|매주|প্রতি সপ্তাহে|every week
+F|늡니다|늘다
+=L16|202|분실물 안내|হারানো জিনিসের ঘোষণা|Lost and found
+t|안내 말씀 드리겠습니다.|একটি ঘোষণা।|May I have your attention.
+t|오늘 오후 두 시쯤 삼 층 화장실에서 검은색 가방을 발견했습니다.|আজ দুপুর দুইটার দিকে তিনতলার টয়লেটে একটা কালো ব্যাগ পাওয়া গেছে।|At about two this afternoon a black bag was found in the third-floor toilet.
+t|가방 안에는 노트북과 파란색 필통이 들어 있습니다.|ব্যাগে একটা ল্যাপটপ আর নীল পেনসিল বক্স আছে।|Inside are a laptop and a blue pencil case.
+t|가방을 잃어버리신 분은 일 층 안내 데스크로 와 주시기 바랍니다.|যার ব্যাগ হারিয়েছে তিনি নিচতলার তথ্য ডেস্কে আসুন।|If you have lost this bag, please come to the information desk on the first floor.
+t|찾으러 오실 때에는 신분증을 가져오셔야 합니다.|নিতে আসার সময় পরিচয়পত্র আনতে হবে।|You must bring ID when you come to collect it.
+t|저희는 저녁 아홉 시까지 가방을 보관하고, 그 이후에는 경찰서로 보낼 예정입니다.|আমরা রাত নয়টা পর্যন্ত ব্যাগ রাখব, তারপর থানায় পাঠিয়ে দেব।|We will keep the bag until nine this evening, and after that it will be sent to the police.
+t|감사합니다.|ধন্যবাদ।|Thank you.
+q|ব্যাগ কোথায় পাওয়া গেছে?|Where was the bag found?|তিনতলার টয়লেটে / in the third-floor toilet|নিচতলার ডেস্কে / at the desk|গাড়ি পার্কে / in the car park
+q|নিতে কী লাগবে?|What is needed to collect it?|পরিচয়পত্র / ID|টাকা / money|ছবি / a photo
+q|নয়টার পর কী হবে?|What happens after nine?|থানায় পাঠানো হবে / it goes to the police|ফেলে দেওয়া হবে / it is thrown away|দোকানে থাকবে / it stays in the shop
+f|노트북|ল্যাপটপ|laptop
+f|필통|পেনসিল বক্স|pencil case
+f|데스크|ডেস্ক|desk
+f|발견하다|খুঁজে পাওয়া|to find
+f|안내|তথ্য, ঘোষণা|information, notice
+f|들다|ভেতরে থাকা|to be inside
+f|일|এক|one
+f|분|মানুষ (সম্মান)|person (polite)
+f|바라다|অনুরোধ করা, চাওয়া|to hope, to request
+f|이후|তার পরে|afterwards
+f|경찰서|থানা|police station
+=L17|220|아르바이트 회의|কাজের মিটিং|A staff meeting
+t|바쁘실 텐데 모여 주셔서 감사합니다.|ব্যস্ততার মধ্যেও আসার জন্য ধন্যবাদ।|Thank you for coming even though you are busy.
+t|다음 달부터 바뀌는 것이 두 가지 있습니다.|আগামী মাস থেকে দুইটা জিনিস বদলাবে।|Two things will change from next month.
+t|첫째, 영업시간이 한 시간 늘어납니다.|প্রথমত, দোকান খোলার সময় এক ঘণ্টা বাড়বে।|First, opening hours will be one hour longer.
+t|지금은 밤 열 시에 문을 닫지만 앞으로는 열한 시까지 엽니다.|এখন রাত দশটায় বন্ধ করি, সামনে এগারোটা পর্যন্ত খোলা থাকবে।|We now close at ten, but from now on we will open until eleven.
+t|늦게까지 일하시는 분께는 교통비를 따로 드리겠습니다.|যারা দেরি পর্যন্ত কাজ করবেন তাদের আলাদা যাতায়াত ভাড়া দেব।|Those who work late will be paid extra for transport.
+t|둘째, 근무표를 종이가 아니라 휴대폰으로 확인하게 됩니다.|দ্বিতীয়ত, শিফটের তালিকা কাগজে না, মোবাইলে দেখতে হবে।|Second, you will check the rota on your phone instead of on paper.
+t|근무를 바꾸고 싶으면 적어도 사흘 전에 신청하세요.|শিফট বদলাতে চাইলে অন্তত তিন দিন আগে আবেদন করবেন।|If you want to change a shift, apply at least three days before.
+t|갑자기 말하면 다른 사람이 힘들어지기 때문입니다.|হঠাৎ বললে অন্যদের কষ্ট হয়।|If you say so suddenly, it becomes hard for others.
+t|질문이 있으시면 지금 편하게 말씀해 주세요.|প্রশ্ন থাকলে এখনই নিঃসংকোচে বলুন।|If you have questions, please feel free to ask now.
+q|নতুন বন্ধের সময় কখন?|What is the new closing time?|রাত এগারোটা / eleven at night|রাত দশটা / ten at night|রাত নয়টা / nine at night
+q|দেরি পর্যন্ত কাজ করলে কী পাওয়া যাবে?|What do late workers get?|যাতায়াত ভাড়া / transport money|রাতের খাবার / dinner|ছুটি / a day off
+q|শিফট বদলাতে কত আগে বলতে হবে?|How early must you ask to change a shift?|তিন দিন / three days|একদিন / one day|এক সপ্তাহ / one week
+f|영업시간|দোকান খোলা থাকার সময়|opening hours
+f|근무표|শিফটের তালিকা|rota
+f|근무|ডিউটি, শিফট|shift, duty
+f|사흘|তিন দিন|three days
+f|적어도|অন্তত|at least
+f|열다|খোলা|to open
+f|힘들어지다|কষ্টের হয়ে যাওয়া|to become hard
+f|따로|আলাদা করে|separately
+f|바뀌다|বদলে যাওয়া|to change
+F|엽니다|열다
+f|달|মাস|month
+f|열한|এগারো (গণনার আগে)|eleven (before a counter)
+f|열|দশ|ten
+F|적어도|적어도
+=L18|240|박물관 안내|জাদুঘরের গাইড|A museum guide
+t|박물관에 오신 것을 환영합니다.|জাদুঘরে স্বাগতম।|Welcome to the museum.
+t|이 박물관에서는 옛날 사람들이 어떻게 살았는지 볼 수 있습니다.|এই জাদুঘরে দেখা যায় আগের দিনের মানুষ কীভাবে থাকত।|Here you can see how people lived long ago.
+t|지금 여러분 앞에 있는 것은 이백 년쯤 된 부엌입니다.|এখন আপনাদের সামনে প্রায় দুইশ বছরের পুরোনো একটা রান্নাঘর।|In front of you is a kitchen about two hundred years old.
+t|요리를 하면서 불의 열로 방을 따뜻하게 했습니다.|রান্নার সময় আগুনের তাপেই ঘর গরম করা হতো।|While cooking, they warmed the room with the heat of the fire.
+t|이것을 온돌이라고 하는데, 지금도 한국 집의 바닥이 따뜻한 것은 이 전통 때문입니다.|একে "ওনদোল" বলে, আর এখনো কোরিয়ান বাড়ির মেঝে গরম থাকে এই ঐতিহ্যের কারণে।|This is called ondol, and Korean floors are still warm today because of this tradition.
+t|전시된 물건은 손으로 만지지 마시고, 사진은 불빛 없이 찍어 주세요.|সাজানো জিনিস হাতে ধরবেন না, আর ছবি ফ্ল্যাশ ছাড়া তুলবেন।|Please do not touch the exhibits, and take photos without flash.
+t|이 층에서는 전통 옷을 직접 입어 볼 수 있습니다.|দোতলায় ঐতিহ্যবাহী পোশাক নিজে পরে দেখা যায়।|On the second floor you can try on traditional clothes.
+t|체험은 무료이지만 한 사람에 십 분으로 정해져 있습니다.|এটা ফ্রি, তবে একজনের জন্য দশ মিনিট ঠিক করা।|It is free but limited to ten minutes per person.
+q|"ওনদোল" কী?|What is ondol?|মেঝে গরম রাখার ব্যবস্থা / a way of heating the floor|পুরোনো পোশাক / old clothes|রান্নার পাত্র / a cooking pot
+q|ছবি কীভাবে তুলতে হবে?|How may photos be taken?|ফ্ল্যাশ ছাড়া / without flash|টাকা দিয়ে / for a fee|তোলা নিষেধ / not at all
+q|দোতলায় কী করা যায়?|What can you do on the second floor?|ঐতিহ্যবাহী পোশাক পরা / try on traditional clothes|রান্না শেখা / learn to cook|সিনেমা দেখা / watch a film
+f|온돌|মেঝে গরমের ব্যবস্থা|ondol floor heating
+f|불빛|আলো, ফ্ল্যাশ|light, flash
+f|전시되다|প্রদর্শনে রাখা হওয়া|to be on display
+f|체험|নিজে করে দেখা|hands-on experience
+f|열|তাপ|heat
+f|층|তলা|floor
+f|불|আগুন|fire
+f|된|হওয়া (বয়স)|that has become (old)
+F|된|되다
+f|이층|দোতলা|second floor
+=L19|256|뉴스: 외국인 주민|খবর: বিদেশি বাসিন্দা|News: foreign residents
+t|다음 소식입니다.|পরের খবর।|Next in the news.
+t|한 지방 도시가 외국인 주민을 위한 상담 센터를 새로 열었습니다.|একটি আঞ্চলিক শহর বিদেশি বাসিন্দাদের জন্য নতুন সহায়তা কেন্দ্র খুলেছে।|A regional city has opened a new support centre for foreign residents.
+t|이 센터에서는 임금 문제나 주거 문제에 대해 무료로 상담을 받을 수 있습니다.|এই কেন্দ্রে বেতন বা বাসস্থানের সমস্যা নিয়ে ফ্রি পরামর্শ পাওয়া যায়।|There you can get free advice on pay or housing problems.
+t|상담은 한국어를 포함하여 여덟 개 언어로 제공됩니다.|কোরিয়ানসহ আটটা ভাষায় পরামর্শ দেওয়া হয়।|Advice is given in eight languages, including Korean.
+t|평일에 일하는 사람들을 고려하여 일요일에도 문을 엽니다.|কাজের দিনে যারা কাজ করেন তাদের কথা ভেবে রবিবারও খোলা থাকে।|It is open on Sundays too, for people who work on weekdays.
+t|센터를 찾은 한 노동자는 말이 통하지 않아서 포기했던 문제를 해결할 수 있게 되었다고 말했습니다.|কেন্দ্রে আসা এক শ্রমিক বললেন, ভাষার কারণে যে সমস্যা ছেড়ে দিয়েছিলেন তা এখন সমাধান করতে পারছেন।|A worker who visited said they could now solve a problem they had given up on because of the language.
+t|시 관계자는 앞으로 한국어 수업도 마련할 계획이라고 밝혔습니다.|শহরের কর্মকর্তা জানিয়েছেন সামনে কোরিয়ান ভাষার ক্লাসও চালু করার পরিকল্পনা আছে।|A city official said they also plan to offer Korean classes.
+q|কেন্দ্রে কী নিয়ে পরামর্শ পাওয়া যায়?|What advice does the centre give?|বেতন ও বাসস্থান / pay and housing|রান্না / cooking|ভ্রমণ / travel
+q|কেন রবিবার খোলা?|Why is it open on Sundays?|কাজের দিনে ব্যস্ত মানুষের জন্য / for people who work weekdays|শনিবার বন্ধ বলে / because it closes on Saturdays|কর্মী বেশি বলে / there are many staff
+q|সামনে কী পরিকল্পনা?|What is planned?|কোরিয়ান ক্লাস / Korean classes|নতুন ভবন / a new building|চাকরির মেলা / a job fair
+f|센터|কেন্দ্র|centre
+f|임금|বেতন, মজুরি|wage
+f|주거|বাসস্থান|housing
+f|관계자|দায়িত্বে থাকা কর্মকর্তা|official in charge
+f|시|শহর|city
+f|제공되다|দেওয়া হওয়া|to be provided
+f|통하다|(কথা) বোঝা যাওয়া|to get across
+f|고려하다|বিবেচনা করা|to consider
+f|열다|খোলা|to open
+F|엽니다|열다
+f|지방|অঞ্চল|region
+f|찾다|আসা, খোঁজা|to visit, to look for
+f|밝히다|জানানো|to state
+f|노동자|শ্রমিক|worker
+f|한|এক|one
+=L20|274|강연: 실패의 가치|বক্তৃতা: ব্যর্থতার মূল্য|A talk: the value of failure
+t|여러분은 실패를 어떻게 생각하십니까?|আপনারা ব্যর্থতাকে কীভাবে দেখেন?|What do you think of failure?
+t|저는 작은 빵집을 열었다가 일 년 만에 문을 닫은 적이 있습니다.|আমি একটা ছোট বেকারি খুলে এক বছরের মাথায় বন্ধ করেছিলাম।|I once opened a small bakery and closed it after just a year.
+t|맛에는 자신이 있었지만 손님이 무엇을 원하는지 물어보지 않았던 것입니다.|স্বাদ নিয়ে আত্মবিশ্বাস ছিল, কিন্তু কাস্টমার কী চায় জিজ্ঞেস করিনি।|I was confident in the taste, but I had not asked what customers wanted.
+t|가게를 정리하던 날, 저는 실패한 이유를 스무 가지나 적었습니다.|দোকান গোটানোর দিন ব্যর্থতার বিশটা কারণ লিখেছিলাম।|On the day I cleared out the shop, I wrote down as many as twenty reasons for my failure.
+t|그 종이가 없었더라면 지금의 가게도 없었을 것입니다.|সেই কাগজটা না থাকলে আজকের দোকানও হতো না।|Without that sheet of paper, my shop today would not exist.
+t|두 번째 가게를 열 때는 매일 손님 열 명에게 의견을 물었습니다.|দ্বিতীয় দোকান খোলার সময় রোজ দশজন কাস্টমারের মতামত নিতাম।|When I opened my second shop, I asked ten customers a day for their opinion.
+t|실패는 끝이 아니라 다음에 무엇을 고쳐야 하는지 알려 주는 안내문입니다.|ব্যর্থতা শেষ না, বরং পরের বার কী ঠিক করতে হবে তার নির্দেশনা।|Failure is not the end but a notice that tells you what to fix next time.
+t|그러니 넘어지는 것을 너무 두려워하지 마십시오.|তাই পড়ে যাওয়াকে বেশি ভয় পাবেন না।|So do not be too afraid of falling.
+q|প্রথম দোকান কেন বন্ধ হলো?|Why did the first shop close?|কাস্টমার কী চায় জানা হয়নি / did not ask what customers wanted|স্বাদ খারাপ ছিল / the taste was bad|ভাড়া বেশি ছিল / the rent was high
+q|বন্ধের দিন বক্তা কী করলেন?|What did the speaker do on the closing day?|ব্যর্থতার কারণ লিখলেন / wrote down the reasons|কাঁদলেন / cried|নতুন দোকান খুললেন / opened a new shop
+q|বক্তার কাছে ব্যর্থতা কী?|What is failure to the speaker?|কী ঠিক করতে হবে তার নির্দেশনা / a guide to what to fix|সবকিছুর শেষ / the end|লজ্জার ব্যাপার / a shame
+f|안내문|নির্দেশনার কাগজ|notice
+f|만|মধ্যে, মাথায়|after just (time)
+f|자신|আত্মবিশ্বাস|confidence
+f|열다|খোলা|to open
+f|정리하다|গোটানো, গোছানো|to clear out, to tidy
+f|적다|লেখা|to write down
+f|열|দশ|ten
+F|열|열
+F|두려워하지|두렵다
+f|적|সময়, অভিজ্ঞতা|time, experience
+=L21|290|상담 전화|কাস্টমার সেন্টারের ফোন|A customer service call
+t|고객님, 불편을 드려서 진심으로 사과드립니다.|প্রিয় গ্রাহক, অসুবিধার জন্য আন্তরিকভাবে দুঃখিত।|Dear customer, we sincerely apologise for the inconvenience.
+t|말씀하신 냉장고는 확인해 보니 배송 중에 문제가 생긴 것으로 보입니다.|আপনি যে ফ্রিজের কথা বললেন, দেখে মনে হচ্ছে ডেলিভারির সময় সমস্যা হয়েছে।|Having checked, the fridge you mentioned seems to have been damaged during delivery.
+t|원하시면 새 제품으로 교환해 드리거나 전액 환불해 드릴 수 있습니다.|চাইলে নতুন পণ্য দিয়ে বদলে দিতে পারি, অথবা পুরো টাকা ফেরত দিতে পারি।|If you wish, we can exchange it for a new one or refund you in full.
+t|교환을 선택하시면 이번 주 토요일에 기사님이 방문할 예정입니다.|বদল চাইলে এই শনিবার আমাদের লোক যাবেন।|If you choose an exchange, our technician will visit this Saturday.
+t|기존 제품은 그때 가져가니 따로 보내실 필요가 없습니다.|আগের পণ্যটা তখনই নিয়ে যাবেন, আলাদা পাঠাতে হবে না।|We will take the old one then, so you do not need to send it separately.
+t|환불의 경우에는 카드 회사에 따라 사흘에서 일주일 정도 걸립니다.|টাকা ফেরতে কার্ড কোম্পানি অনুযায়ী তিন দিন থেকে এক সপ্তাহ লাগে।|For a refund, it takes three days to a week depending on the card company.
+t|어느 쪽이 편하신지 말씀해 주시면 바로 처리하겠습니다.|কোনটা সুবিধা বললে সাথে সাথে ব্যবস্থা করছি।|Tell us which suits you, and we will handle it at once.
+t|다시는 이런 일이 없도록 주의하겠습니다.|এমন যাতে আর না হয় সেদিকে খেয়াল রাখব।|We will take care that this does not happen again.
+q|সমস্যাটা কীসে?|What is the problem with?|ফ্রিজ / a fridge|টেলিভিশন / a television|মোবাইল / a phone
+q|বদল চাইলে কবে লোক আসবে?|When will someone come for an exchange?|শনিবার / Saturday|কাল / tomorrow|এক সপ্তাহ পরে / in a week
+q|টাকা ফেরতে কত সময় লাগে?|How long does a refund take?|তিন দিন থেকে এক সপ্তাহ / three days to a week|সাথে সাথে / at once|এক মাস / a month
+f|고객님|প্রিয় গ্রাহক|dear customer
+f|전액|পুরো টাকা|the full amount
+f|제품|পণ্য|product
+f|기존|আগের|existing
+f|배송|ডেলিভারি|delivery
+f|사흘|তিন দিন|three days
+f|교환하다|বদলে দেওয়া|to exchange
+f|환불하다|টাকা ফেরত দেওয়া|to refund
+f|사과드리다|ক্ষমা চাওয়া (সম্মান)|to apologise (respectful)
+f|기사님|টেকনিশিয়ান, চালক|technician, driver
+f|생기다|তৈরি হওয়া|to arise
+f|이번|এই, এবারের|this (time)
+f|경우|ক্ষেত্র|case
+f|편하다|সুবিধার হওয়া|to be convenient
+=L22|310|라디오: 외국어 공부|রেডিও: ভাষা শেখা|Radio: learning a language
+t|외국어를 십 년 배워도 입이 안 떨어진다는 분들이 많습니다.|দশ বছর বিদেশি ভাষা শিখেও মুখ খোলে না, এমন মানুষ অনেক।|Many people say they cannot open their mouth even after ten years of study.
+t|저도 한때 그런 사람 중 하나였습니다.|আমিও একসময় তাদের একজন ছিলাম।|I too was once one of them.
+t|책으로는 어려운 문장도 척척 풀었지만 외국인 앞에만 서면 머리가 하얘졌습니다.|বইয়ে কঠিন বাক্যও ঝটপট পারতাম, কিন্তু বিদেশির সামনে দাঁড়ালেই মাথা ফাঁকা।|On paper I could breeze through hard sentences, but in front of a foreigner my mind went blank.
+t|그러다가 방법을 바꿨습니다.|তারপর পদ্ধতি বদলালাম।|Then I changed my method.
+t|하루에 문장 다섯 개만 골라서 실제로 말하듯이 큰 소리로 스무 번씩 읽은 것입니다.|দিনে মাত্র পাঁচটা বাক্য বেছে, সত্যি কথা বলার মতো করে জোরে বিশবার করে পড়তাম।|I picked just five sentences a day and read each aloud twenty times as if really speaking.
+t|처음에는 이게 무슨 도움이 될까 싶었는데 석 달이 지나자 입이 먼저 움직였습니다.|প্রথমে ভাবতাম এতে কী হবে, কিন্তু তিন মাস যেতেই মুখ আগে চলতে শুরু করল।|At first I wondered what good it would do, but after three months my mouth moved first.
+t|외국어는 머리로 외우는 지식이라기보다 몸에 익히는 운동에 가깝습니다.|বিদেশি ভাষা মাথায় মুখস্থ করা জ্ঞানের চেয়ে শরীরে রপ্ত করা ব্যায়ামের মতো।|A foreign language is closer to exercise learned by the body than knowledge memorised by the head.
+t|오늘 밤, 여러분도 문장 다섯 개로 시작해 보시는 건 어떨까요?|আজ রাতে আপনারাও পাঁচটা বাক্য দিয়ে শুরু করে দেখুন না?|Tonight, how about you too start with five sentences?
+q|বক্তার আগের সমস্যা কী ছিল?|What was the speaker's old problem?|বিদেশির সামনে কথা বের হতো না / could not speak to foreigners|পড়তে পারতেন না / could not read|সময় ছিল না / had no time
+q|নতুন পদ্ধতি কী?|What was the new method?|পাঁচটা বাক্য বিশবার জোরে পড়া / read five sentences aloud twenty times|সিনেমা দেখা / watch films|শব্দ লেখা / write words
+q|ভাষা শেখা কীসের মতো?|What is language learning like?|ব্যায়ামের মতো / exercise|গণিতের মতো / maths|রান্নার মতো / cooking
+f|척척|ঝটপট|smoothly, without a hitch
+f|하얘지다|ফাঁকা (সাদা) হয়ে যাওয়া|to go blank, white
+f|풀다|সমাধান করা|to solve
+f|떨어지다|খোলা, আলাদা হওয়া|to come open, to come off
+f|입|মুখ|mouth
+f|한때|একসময়|once, at one time
+f|석|তিন (গণনার আগে)|three (before a counter)
+f|달|মাস|month
+f|바꾸다|বদলানো|to change
+f|익히다|রপ্ত করা|to master
+f|지식|জ্ঞান|knowledge
+f|이게|এটা|this
+f|건|(하는 것은) ব্যাপারটা|thing, doing (topic)
+F|하얘졌습니다|하얘지다
+F|지나자|지나다
+f|그러다가|এরপর, এর মধ্যে|then, after that
+f|싶다|মনে হওয়া|to wonder, to feel
+f|중|মধ্যে|among
+=L23|340|재난 안내 방송|দুর্যোগের ঘোষণা|An emergency broadcast
+t|주민 여러분께 알려 드립니다.|বাসিন্দাদের জানানো যাচ্ছে।|This is a notice to all residents.
+t|오늘 밤 태풍이 우리 지역을 지나갈 것으로 예상됩니다.|আজ রাতে আমাদের এলাকার ওপর দিয়ে টাইফুন যাওয়ার সম্ভাবনা আছে।|A typhoon is expected to pass over our area tonight.
+t|강한 바람과 함께 많은 비가 내릴 것으로 보이니 외출을 삼가 주시기 바랍니다.|জোরালো বাতাসের সাথে প্রচুর বৃষ্টি হতে পারে, তাই বাইরে যাওয়া থেকে বিরত থাকুন।|Heavy rain with strong wind is expected, so please avoid going out.
+t|창문을 모두 닫고 베란다에 있는 화분은 안으로 옮기십시오.|সব জানালা বন্ধ করে বারান্দার ফুলের টব ভেতরে আনুন।|Close all windows and bring flowerpots on the balcony inside.
+t|지하에 사시는 분들은 물이 들어올 우려가 있으므로 즉시 높은 곳으로 이동하셔야 합니다.|যারা বেজমেন্টে থাকেন, পানি ঢোকার ভয় আছে, তাই এখনই উঁচু জায়গায় যেতে হবে।|If you live in a basement, water may come in, so you must move to higher ground at once.
+t|대피할 곳은 초등학교 체육관이며, 담요와 식수가 준비되어 있습니다.|আশ্রয়ের জায়গা প্রাইমারি স্কুলের জিমনেসিয়াম, সেখানে কম্বল আর খাবার পানি রাখা আছে।|The shelter is the primary school gym, where blankets and drinking water are ready.
+t|위급한 상황이 생기면 망설이지 말고 일일구에 신고하십시오.|জরুরি অবস্থা হলে দ্বিধা না করে ১১৯-এ ফোন করুন।|In an emergency, do not hesitate to call 119.
+q|কী আসছে?|What is coming?|টাইফুন / a typhoon|ভূমিকম্প / an earthquake|তুষারঝড় / a snowstorm
+q|বেজমেন্টের মানুষ কী করবে?|What must basement residents do?|উঁচু জায়গায় যাবে / move to higher ground|জানালা খুলবে / open windows|ঘরে থাকবে / stay in
+q|আশ্রয় কোথায়?|Where is the shelter?|প্রাইমারি স্কুলের জিম / the primary school gym|হাসপাতাল / a hospital|মেট্রো স্টেশন / a subway station
+f|삼가다|বিরত থাকা|to refrain from
+f|베란다|বারান্দা|balcony
+f|화분|ফুলের টব|flowerpot
+f|대피하다|নিরাপদ জায়গায় যাওয়া|to take shelter
+f|체육관|জিমনেসিয়াম|gym
+f|담요|কম্বল|blanket
+f|식수|খাবার পানি|drinking water
+f|위급하다|জরুরি অবস্থা হওয়া|to be an emergency
+f|일일구|১১৯ (জরুরি নম্বর)|119 (emergency number)
+f|예상되다|আশা করা হওয়া|to be expected
+f|준비되다|তৈরি থাকা|to be ready
+f|망설이다|দ্বিধা করা|to hesitate
+f|재난|দুর্যোগ|disaster
+f|지역|এলাকা|area
+f|지나가다|পার হওয়া|to pass over
+f|바라다|অনুরোধ করা, চাওয়া|to hope, to request
+f|지하|মাটির নিচতলা|basement
+f|강하다|জোরালো হওয়া|to be strong
+f|바람|বাতাস|wind
+f|외출|বাইরে যাওয়া|going out
+f|생기다|তৈরি হওয়া|to arise
+F|삼가|삼가다
+f|옮기다|সরানো|to move
+=L24|362|토론: 짧은 근무 시간|বিতর্ক: কম কাজের দিন|A debate: a shorter week
+t|오늘은 일주일에 나흘만 일하는 제도에 대해 이야기해 보겠습니다.|আজ সপ্তাহে মাত্র চার দিন কাজের ব্যবস্থা নিয়ে কথা বলব।|Today we will talk about a four-day working week.
+t|찬성하는 쪽에서는 충분히 쉬어야 일의 능률이 오른다고 주장합니다.|যারা পক্ষে, তারা বলে যথেষ্ট বিশ্রাম পেলেই কাজের গতি বাড়ে।|Supporters argue that work becomes more efficient only when people rest enough.
+t|실제로 이 제도를 도입한 뒤 직원들의 만족도가 높아졌다는 회사도 있습니다.|আসলেই এই ব্যবস্থা চালুর পর কর্মীদের সন্তুষ্টি বেড়েছে বলে এমন কোম্পানিও আছে।|In fact, some companies say staff satisfaction rose after they introduced it.
+t|반면에 반대하는 쪽은 모든 직업에 똑같이 적용하기 어렵다고 말합니다.|অন্যদিকে যারা বিপক্ষে, তারা বলে সব পেশায় একইভাবে চালু করা কঠিন।|Opponents, on the other hand, say it is hard to apply equally to every job.
+t|병원이나 식당처럼 쉬지 않고 문을 열어야 하는 곳은 사람을 더 뽑아야 하기 때문입니다.|কারণ হাসপাতাল বা রেস্টুরেন্টের মতো সবসময় খোলা রাখতে হয় এমন জায়গায় আরও লোক নিতে হবে।|Places such as hospitals and restaurants, which must stay open, would have to hire more people.
+t|또 일하는 시간이 줄어든 만큼 월급이 깎일지도 모른다는 걱정도 있습니다.|আবার কাজের সময় কমলে বেতনও কাটা যেতে পারে, এই ভয়ও আছে।|There is also the worry that pay may be cut as hours fall.
+t|양쪽의 의견을 들으니 어느 한쪽만 옳다고 하기는 어렵습니다.|দুই পক্ষের কথা শুনে শুধু এক পক্ষকে ঠিক বলা কঠিন।|Having heard both sides, it is hard to say only one is right.
+t|중요한 것은 시간의 길이보다 사람을 존중하는 태도가 아닐까요?|আসল কথা কি সময়ের দৈর্ঘ্য, নাকি মানুষকে সম্মান করার মনোভাব?|Is not the important thing an attitude of respect for people, rather than the length of time?
+q|পক্ষের লোকেরা কী বলে?|What do supporters say?|বিশ্রামে কাজের গতি বাড়ে / rest makes work more efficient|বেতন বাড়বে / pay will rise|মানুষ কম লাগবে / fewer people are needed
+q|বিপক্ষের যুক্তি কী?|What do opponents say?|সব পেশায় চালু করা কঠিন / hard to apply to every job|কর্মীরা চায় না / staff do not want it|খরচ কমে / it cuts costs
+q|বক্তার কাছে কোনটা জরুরি?|What matters most to the speaker?|মানুষকে সম্মান করা / respect for people|কম সময় কাজ / shorter hours|বেশি বেতন / higher pay
+f|나흘|চার দিন|four days
+f|능률|কাজের দক্ষতা|efficiency
+f|만족도|সন্তুষ্টির মাত্রা|level of satisfaction
+f|양쪽|দুই পক্ষ|both sides
+f|한쪽|এক পক্ষ|one side
+f|깎이다|কাটা যাওয়া|to be cut
+f|제도|ব্যবস্থা, নিয়ম|system
+f|도입하다|চালু করা|to introduce
+f|뽑다|বাছাই করে নেওয়া|to hire, to pick
+f|적용하다|প্রয়োগ করা|to apply
+f|태도|মনোভাব|attitude
+f|쪽|পক্ষ, দিক|side
+f|열다|খোলা|to open
+f|옳다|সঠিক হওয়া|to be right
+f|존중하다|সম্মান করা|to respect
+f|높아지다|বাড়া|to rise
+f|뒤|পরে|after
+f|오르다|বাড়া|to rise
+F|적용하기|적용하다
+F|하기는|하다

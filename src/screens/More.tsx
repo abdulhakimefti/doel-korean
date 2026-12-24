@@ -7,6 +7,7 @@ import { ITEMS } from '../content'
 import { box, seenItems, skillsOf, type Box } from '../lib/srs'
 import { dayKey, fresh, get, replaceAll, serialize, set, streak, totalXp, useStore, weekXp } from '../lib/store'
 import type { Skill } from '../lib/types'
+import { Focus } from './Learn'
 import { Bar, Bird, Face, num, Page, Say, tt } from '../ui/kit'
 
 export function Welcome() {
@@ -67,8 +68,8 @@ export function Me({ go }: { go: (h: string) => void }) {
   return <Page title={s.name} lead={tt(`মোট ${num(totalXp(s))} XP, স্ট্রিক ${num(streak(s))} দিন, ${num(Object.keys(s.done).length)}টা লেসন শেষ।`, `${totalXp(s)} XP in total, ${streak(s)}-day streak, ${Object.keys(s.done).length} lessons done.`)}>
     <section><h2 style={{ marginBottom: 14 }}>{tt('গত ৭ দিনের XP', 'XP in the last 7 days')}</h2><div className="week">{days.map((d, i) => { const v = s.xp[dayKey(d)] ?? 0; return <div key={d} className={i === 6 ? 'today' : ''}><span>{v ? num(v) : ''}</span><i style={{ height: `${(v / max) * 100}%` }} /><span>{new Date(d).toLocaleDateString(s.lang === 'bn' ? 'bn-BD' : 'en-US', { weekday: 'short' })}</span></div> })}</div></section>
     <section className="sect"><h2>{tt('চারটা স্কিল', 'The four skills')}</h2><div className="skills">{SK.map(([k, a, b], i) => { const [r, t] = s.skill[k]; return <div key={k} className={['tone-cobalt', 'tone-forest', 'tone-wine', 'tone-plum'][i]}><span>{tt(a, b)}</span><Bar v={t ? r / t : 0} label={b} /><span>{t ? `${num(Math.round(100 * r / t))}%` : tt('শুরু হয়নি', 'None')}</span></div> })}</div><p className="small muted" style={{ marginTop: 10 }}>{tt('প্রথমবারেই কতগুলো ঠিক হয়েছে তার হার।', 'How often your first answer was right.')}</p></section>
-    <section className="sect"><h2>{tt('আরও', 'More')}</h2><div className="row">{([['words', 'আমার শব্দ', 'My words'], ['work', 'কাজ', 'Work'], ['shift', 'শিফট', 'Shift'], ['phrases', 'পকেট বাক্য', 'Pocket phrases'], ['student', 'ছাত্র ভিসা', 'Student visa'], ['hangul', 'হানগুল', 'Hangul'], ['placement', 'লেভেল টেস্ট', 'Level test']] as const).map(([h, a, b]) => <button key={h} className="chip" onClick={() => go(h)}>{tt(a, b)}</button>)}</div></section>
-    <section className="sect" style={{ display: 'grid', gap: 18 }}><h2>{tt('সেটিংস', 'Settings')}</h2><Faces />
+    <section className="sect"><h2>{tt('আরও', 'More')}</h2><div className="row">{([['board', 'লিডারবোর্ড', 'Leaderboard'], ['words', 'আমার শব্দ', 'My words'], ['work', 'কাজ', 'Work'], ['shift', 'শিফট', 'Shift'], ['phrases', 'পকেট বাক্য', 'Pocket phrases'], ['student', 'ছাত্র ভিসা', 'Student visa'], ['hangul', 'হানগুল', 'Hangul'], ['placement', 'লেভেল টেস্ট', 'Level test']] as const).map(([h, a, b]) => <button key={h} className="chip" onClick={() => go(h)}>{tt(a, b)}</button>)}</div></section>
+    <section className="sect" style={{ display: 'grid', gap: 18 }}><h2>{tt('সেটিংস', 'Settings')}</h2><Faces /><Focus />
       <div><p className="lab">{tt('অ্যাপের ভাষা', 'App language')}</p><div className="row"><button className={`chip ${s.lang === 'bn' ? 'on' : ''}`} onClick={() => set({ lang: 'bn' })}>বাংলা</button><button className={`chip ${s.lang === 'en' ? 'on' : ''}`} onClick={() => set({ lang: 'en' })}>English</button></div></div>
       <div style={{ maxWidth: 340 }}><label className="lab" htmlFor="rt">{tt('কণ্ঠের গতি', 'Voice speed')}: {num(s.rate)}x</label><input id="rt" type="range" min="0.6" max="1.2" step="0.1" value={s.rate} style={{ width: '100%', accentColor: 'var(--wine-7)' }} onChange={e => set({ rate: Number(e.target.value) })} /></div>
       <label className="row"><input type="checkbox" style={{ width: 22, height: 22, accentColor: 'var(--wine-7)' }} checked={s.sound} onChange={() => set({ sound: !s.sound })} />{tt('ঠিক-ভুলের শব্দ', 'Answer sounds')}</label>

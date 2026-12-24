@@ -1,0 +1,411 @@
+=D13|152|월급이 달라요|বেতন মিলছে না|The pay is different
+d|A|사장님, 잠깐 이야기할 수 있을까요?|বস, একটু কথা বলা যাবে?|Boss, could I talk to you for a moment?
+d|B|그래요, 무슨 일이에요?|হ্যাঁ, কী ব্যাপার?|Sure, what is it?
+d|A|이번 달 월급을 확인해 보니까 제가 계산한 것과 조금 달라서요.|এ মাসের বেতন মিলিয়ে দেখলাম আমার হিসাবের সাথে একটু আলাদা।|I checked this month's pay, and it's a little different from what I calculated.
+d|B|그래요? 얼마나 차이가 나요?|তাই? কত ফারাক?|Really? How big is the difference?
+d|A|육만 원 정도 적게 들어왔어요.|প্রায় ষাট হাজার ওন কম এসেছে।|It's about 60,000 won short.
+d|A|제가 일한 시간을 날짜별로 적어 두었는데 한번 봐 주시겠어요?|কাজের সময় তারিখ ধরে লিখে রেখেছি, একবার দেখবেন?|I wrote down my hours by date. Could you take a look?
+d|B|어디 봅시다. 아, 십오일에 늦게까지 일한 게 빠졌네요.|দেখি তো। ওহ, পনেরো তারিখে দেরি পর্যন্ত কাজেরটা বাদ পড়েছে।|Let me see. Ah, the late shift on the fifteenth was left out.
+d|A|네, 그날 갑자기 손님이 많아서 두 시간 더 일했어요.|জি, সেদিন হঠাৎ কাস্টমার বেশি হওয়ায় দুই ঘণ্টা বেশি করেছি।|Yes, it was suddenly busy that day, so I worked two more hours.
+d|B|미안해요. 내가 깜빡했어요. 내일까지 넣어 줄게요.|দুঃখিত। আমি ভুলে গিয়েছিলাম। কালকের মধ্যে দিয়ে দেব।|I'm sorry, I forgot. I'll pay it in by tomorrow.
+d|A|감사합니다. 그럼 앞으로는 늦게까지 일하면 문자로도 알려 드릴게요.|ধন্যবাদ। তাহলে এখন থেকে দেরি পর্যন্ত কাজ করলে মেসেজেও জানাব।|Thank you. From now on, I'll also text you whenever I work late.
+d|B|그게 좋겠네요. 꼼꼼해서 믿음이 가요.|সেটাই ভালো। এত যত্নশীল বলে ভরসা হয়।|That would be good. You're careful, so I can trust you.
+q|বেতন কত কম এসেছে?|How much is missing?|ষাট হাজার ওন / 60,000 won|পনেরো হাজার ওন / 15,000 won|দুই লাখ ওন / 200,000 won
+q|কেন কম এসেছে?|Why was it short?|দেরি পর্যন্ত কাজের হিসাব বাদ পড়েছে / the late hours were left out|কর কেটেছে / tax was taken|ছুটি নিয়েছিল / a day off
+q|এখন থেকে কী করবে?|What will change?|দেরি পর্যন্ত কাজ করলে মেসেজ দেবে / text after late work|দেরি পর্যন্ত কাজ করবে না / not work late|কাজ ছেড়ে দেবে / quit
+f|날짜별|তারিখ ধরে|by date
+f|게|জিনিসটা (것이)|thing (것이, subject)
+f|빠지다|বাদ পড়া|to be left out
+f|깜빡하다|ভুলে যাওয়া|to forget for a moment
+f|십오일|পনেরো তারিখ|the fifteenth
+f|차이|ফারাক|difference
+f|나다|হওয়া|to arise
+f|달|মাস|month
+f|적다|কম হওয়া; লেখা|to be few; to write down
+f|문자|মেসেজ|text message
+f|믿음|বিশ্বাস|trust
+f|들어오다|ভেতরে আসা, জমা হওয়া|to come in
+F|봅시다|보다
+F|적어|적다
+=D14|168|윗집 소음|ওপরতলার শব্দ|Noise from upstairs
+d|A|안녕하세요. 아래층에 사는 사람인데요.|হ্যালো। আমি নিচতলায় থাকি।|Hello. I live downstairs.
+d|B|아, 네. 무슨 일이세요?|ও, জি। কী ব্যাপার?|Oh, yes. What's the matter?
+d|A|죄송하지만 밤에 쿵쿵 소리가 나서 잠을 잘 수가 없어요.|মাফ করবেন, রাতে ধুপধাপ শব্দ হয়, তাই ঘুমাতে পারি না।|I'm sorry, but there's a thumping noise at night and I can't sleep.
+d|B|정말요? 전혀 몰랐어요. 몇 시쯤에 그래요?|সত্যি? একদমই জানতাম না। কয়টার দিকে?|Really? I had no idea. Around what time?
+d|A|보통 밤 열한 시가 넘어서 들려요.|সাধারণত রাত এগারোটার পর শোনা যায়।|I usually hear it after eleven.
+d|B|아마 제가 운동하는 소리인 것 같아요. 퇴근이 늦어서 그 시간에 하거든요.|সম্ভবত আমার ব্যায়ামের শব্দ। দেরিতে ছুটি হয় বলে তখন করি।|It's probably me exercising. I finish work late, so I do it then.
+d|A|그러시군요. 저도 이해하지만 아침 일찍 일을 나가야 해서요.|ও আচ্ছা। আমিও বুঝি, কিন্তু সকালে তাড়াতাড়ি কাজে যেতে হয়।|I see. I understand, but I have to leave for work early in the morning.
+d|B|정말 죄송합니다. 앞으로는 밖에서 운동할게요. 바닥에 매트도 깔겠습니다.|সত্যিই দুঃখিত। এখন থেকে বাইরে ব্যায়াম করব। মেঝেতে ম্যাটও বিছাব।|I'm really sorry. I'll exercise outside from now on, and I'll put down a mat too.
+d|A|그렇게 해 주시면 정말 고맙겠습니다.|তাহলে সত্যিই কৃতজ্ঞ থাকব।|I'd be really grateful.
+d|B|다음에 또 시끄러우면 바로 말씀해 주세요.|আবার শব্দ হলে সাথে সাথে বলবেন।|If it's noisy again, please tell me right away.
+q|শব্দটা কীসের?|What was the noise?|ব্যায়াম / exercise|গান / music|বাচ্চার খেলা / a child playing
+q|ওপরতলার মানুষ কী করবে?|What will the neighbour upstairs do?|বাইরে ব্যায়াম করবে / exercise outside|বাসা বদলাবে / move out|আগে ঘুমাবে / sleep earlier
+f|쿵쿵|ধুপধাপ|thump thump
+f|매트|ম্যাট|mat
+f|윗집|ওপরের বাসা|the flat upstairs
+f|아래층|নিচতলা|downstairs
+f|깔다|বিছানো|to spread, to lay
+f|넘다|পার হওয়া|to pass, to be over
+f|열한|এগারো (গণনার আগে)|eleven (before a counter)
+f|들리다|শোনা যাওয়া|to be heard
+f|나다|(শব্দ) হওয়া|to be made (of sound)
+f|수|উপায়, সম্ভাবনা|way, possibility
+f|그러다|তেমন হওয়া|to be so, to do so
+f|시|টা (সময়)|o'clock
+F|나서|나다
+f|그래요|(শব্দটা) হয়|does it happen
+=D15|186|교수님과 상담|শিক্ষকের সাথে কথা|Talking to a professor
+d|A|교수님, 과제 때문에 상담을 받고 싶어서 왔습니다.|স্যার, অ্যাসাইনমেন্ট নিয়ে কথা বলতে এসেছি।|Professor, I came to ask for advice about the assignment.
+d|B|어서 와요. 어떤 점이 어려워요?|এসো। কোথায় সমস্যা?|Come in. What are you finding difficult?
+d|A|주제가 너무 넓어서 무엇부터 써야 할지 모르겠습니다.|বিষয়টা এত বড় যে কোথা থেকে লিখব বুঝছি না।|The topic is so broad that I don't know where to start.
+d|B|처음부터 다 쓰려고 하지 말고 관심 있는 문제 하나만 골라 보세요.|শুরুতেই সব লেখার চেষ্টা না করে পছন্দের একটা সমস্যা বেছে নাও।|Don't try to write everything; pick just one problem that interests you.
+d|A|저는 외국인 학생의 아르바이트 문제에 관심이 있습니다.|আমার আগ্রহ বিদেশি ছাত্রদের পার্ট-টাইম কাজের সমস্যায়।|I'm interested in the part-time work problems of foreign students.
+d|B|좋은 주제네요. 직접 경험한 것도 있으니까 잘 쓸 수 있을 거예요.|ভালো বিষয়। নিজের অভিজ্ঞতাও আছে, ভালো লিখতে পারবে।|That's a good topic. You have your own experience, so you'll write it well.
+d|A|그런데 제 한국어 문장이 어색할까 봐 걱정입니다.|কিন্তু আমার কোরিয়ান বাক্য বেমানান হবে বলে ভয় হচ্ছে।|But I'm worried my Korean sentences will be awkward.
+d|B|글쓰기 센터에 가면 문장을 고쳐 줘요. 내용이 더 중요하니까 너무 걱정하지 마세요.|রাইটিং সেন্টারে গেলে বাক্য ঠিক করে দেয়। বিষয়বস্তু বেশি জরুরি, এত চিন্তা কোরো না।|The writing centre will correct your sentences. The content matters more, so don't worry too much.
+d|A|혹시 제출 날짜를 며칠만 미룰 수 있을까요?|জমার তারিখ কয়েক দিন পেছানো যাবে?|Could the deadline possibly be moved back by a few days?
+d|B|금요일까지는 기다려 줄게요. 그 대신 수요일에 초안을 보여 주세요.|শুক্রবার পর্যন্ত সময় দেব। বদলে বুধবার খসড়া দেখাবে।|I'll wait until Friday. In return, show me a draft on Wednesday.
+q|ছাত্র কোন বিষয় বেছে নিল?|Which topic did the student choose?|বিদেশি ছাত্রের পার্ট-টাইম কাজ / foreign students' part-time work|কোরিয়ান খাবার / Korean food|পরিবেশ / the environment
+q|বুধবার কী দেখাতে হবে?|What is due on Wednesday?|খসড়া / a draft|পুরো লেখা / the full paper|ছবি / pictures
+f|초안|খসড়া|draft
+f|글쓰기|লেখালেখি|writing
+f|센터|কেন্দ্র|centre
+f|과제|অ্যাসাইনমেন্ট|assignment
+f|미루다|পেছানো|to postpone
+f|어색하다|বেমানান হওয়া|to be awkward
+f|제출|জমা দেওয়া|handing in
+f|점|বিষয়, দিক|point
+f|주제|বিষয়|topic
+f|교수님|প্রফেসর (সম্মান)|professor (polite)
+f|며칠|কয়েক দিন|a few days
+f|내용|বিষয়বস্তু|content
+=D16|204|환불해 주세요|টাকা ফেরত দিন|Asking for a refund
+d|A|이틀 전에 산 이어폰이 고장 난 것 같아요. 왼쪽에서 소리가 안 나요.|দুই দিন আগে কেনা ইয়ারফোনটা নষ্ট মনে হচ্ছে। বাঁ পাশে শব্দ নেই।|The earphones I bought two days ago seem to be broken. There's no sound on the left.
+d|B|불편을 드려 죄송합니다. 물에 빠뜨리신 적은 없으세요?|অসুবিধার জন্য দুঃখিত। পানিতে পড়েনি তো?|I'm sorry for the trouble. You haven't dropped them in water?
+d|A|아니요, 상자에서 꺼낸 다음 날부터 안 들렸어요.|না, বাক্স থেকে বের করার পরদিন থেকেই শোনা যাচ্ছে না।|No, it stopped working the day after I took them out of the box.
+d|B|확인해 보겠습니다. 정말 한쪽이 안 들리네요.|দেখছি। সত্যিই এক পাশে শোনা যায় না।|Let me check. You're right, one side doesn't work.
+d|B|새 제품으로 바꿔 드리면 어떨까요?|নতুন পণ্য দিয়ে বদলে দিলে কেমন হয়?|How about we exchange them for new ones?
+d|A|같은 문제가 또 생길까 봐 환불을 받고 싶어요.|আবার একই সমস্যা হতে পারে, তাই টাকা ফেরত চাই।|I'm afraid the same thing will happen again, so I'd like a refund.
+d|B|포장을 뜯은 제품은 원래 환불이 어려운데, 고장이 확인되었으니 해 드리겠습니다.|প্যাকেট খোলা পণ্যে এমনিতে টাকা ফেরত হয় না, কিন্তু নষ্ট প্রমাণিত, তাই দিচ্ছি।|Opened products are normally hard to refund, but since the fault is confirmed, we'll do it.
+d|A|감사합니다. 현금으로 샀는데 현금으로 받을 수 있나요?|ধন্যবাদ। নগদে কিনেছি, নগদে পাব?|Thank you. I paid in cash. Can I get cash back?
+d|B|네, 영수증만 보여 주시면 바로 드리겠습니다.|জি, শুধু রসিদ দেখালেই এখনই দিচ্ছি।|Yes, just show me the receipt and I'll give it to you right away.
+q|ইয়ারফোনের সমস্যা কী?|What is wrong with the earphones?|এক পাশে শব্দ নেই / one side has no sound|রং ভুল / the wrong colour|ছিঁড়ে গেছে / they are torn
+q|কেন বদলাতে চায় না?|Why not exchange them?|আবার একই সমস্যা হতে পারে / it may happen again|দাম বেশি / too expensive|নতুনটা পছন্দ না / does not like the new one
+q|টাকা ফেরতে কী লাগবে?|What is needed for the refund?|রসিদ / the receipt|কার্ড / the card|বাক্স / the box
+f|이어폰|ইয়ারফোন|earphones
+f|빠뜨리다|ফেলে দেওয়া|to drop in
+f|고장|নষ্ট|breakdown
+f|나다|হওয়া, (শব্দ) বের হওয়া|to happen, to come out
+f|들리다|শোনা যাওয়া|to be heard
+f|한쪽|এক পাশ|one side
+f|뜯다|ছেঁড়া, খোলা|to tear open
+f|제품|পণ্য|product
+f|확인되다|প্রমাণিত হওয়া|to be confirmed
+f|영수증|রসিদ|receipt
+f|이틀|দুই দিন|two days
+f|포장|প্যাকেট|packaging
+f|왼쪽|বাঁ পাশ|the left
+f|현금|নগদ|cash
+f|생기다|তৈরি হওয়া|to arise
+f|날|দিন|day
+f|꺼내다|বের করা|to take out
+f|불편|অসুবিধা|inconvenience
+F|난|나다
+F|산|사다
+=D17|222|회식 자리에서|অফিসের খাওয়াদাওয়ায়|At a team dinner
+d|A|라나 씨, 한잔해요. 오늘 고생 많았어요.|রানা, এক গ্লাস হোক। আজ অনেক খেটেছ।|Rana, have a drink. You worked hard today.
+d|B|감사합니다. 그런데 저는 종교 때문에 술을 못 마십니다.|ধন্যবাদ। তবে ধর্মের কারণে আমি মদ খাই না।|Thank you, but I don't drink alcohol because of my religion.
+d|A|아, 그랬군요. 몰랐네요. 그럼 콜라를 시킬까요?|ও আচ্ছা। জানতাম না। তাহলে কোলা অর্ডার করি?|Oh, I see. I didn't know. Shall we order a cola, then?
+d|B|네, 콜라 좋습니다. 고기도 돼지고기는 안 먹습니다.|জি, কোলা ভালো। শূকরের মাংসও খাই না।|Yes, cola is great. I also don't eat pork.
+d|A|그러면 해물찌개를 하나 더 주문하죠.|তাহলে একটা সামুদ্রিক খাবারের জিগে আরও দিই।|Then let's order a seafood stew as well.
+d|B|신경 써 주셔서 감사합니다. 그래도 분위기는 저도 아주 좋아해요.|খেয়াল রাখার জন্য ধন্যবাদ। তবে পরিবেশটা আমারও খুব ভালো লাগে।|Thank you for being so thoughtful. I really enjoy the atmosphere, though.
+d|A|한국의 회식은 처음이에요?|কোরিয়ার এমন খাওয়াদাওয়া এই প্রথম?|Is this your first Korean team dinner?
+d|B|네, 다 같이 고기를 구워 먹으니까 가족 같은 느낌이 들어요.|জি, সবাই মিলে মাংস গ্রিল করে খেলে পরিবারের মতো লাগে।|Yes, grilling meat together makes it feel like a family.
+d|A|하하, 듣기 좋은 말이네요. 자, 콜라로 건배합시다!|হা হা, শুনতে ভালো লাগল। চলো, কোলা দিয়েই চিয়ার্স!|Haha, that's nice to hear. Now, let's toast with cola!
+d|B|건배! 앞으로도 잘 부탁드립니다.|চিয়ার্স! সামনেও দোয়া আর সাহায্য চাই।|Cheers! I look forward to working with you.
+q|রানা কেন মদ খায় না?|Why does Rana not drink?|ধর্মের কারণে / because of religion|গাড়ি চালাবে / driving|অসুস্থ / ill
+q|আর কী অর্ডার হলো?|What else was ordered?|সামুদ্রিক খাবারের জিগে / a seafood stew|শূকরের মাংস / pork|ভাত / rice
+f|한잔하다|এক গ্লাস খাওয়া|to have a drink
+f|해물찌개|সামুদ্রিক খাবারের জিগে|seafood stew
+f|건배하다|চিয়ার্স করা|to toast
+f|건배|চিয়ার্স|cheers
+f|하하|হা হা|haha
+f|신경|খেয়াল, মনোযোগ|care, attention
+f|콜라|কোলা|cola
+f|들다|(অনুভূতি) আসা|to come (of a feeling)
+f|종교|ধর্ম|religion
+f|굽다|ভাজা, গ্রিল করা|to grill
+f|분위기|পরিবেশ|atmosphere
+f|그러다|তেমন হওয়া|to be so
+f|씨|সাহেব, জনাব|Mr, Ms
+f|자|এই তো, চলো|now then
+f|말|কথা|words
+f|쓰다|(মন) দেওয়া, ব্যবহার করা|to use, to pay (attention)
+f|시키다|অর্ডার করা|to order
+f|자리|জায়গা, আসর|occasion, seat
+F|듣기|듣다
+=D18|244|집주인과 통화|বাড়িওয়ালার সাথে ফোন|Calling the landlord
+d|A|여보세요, 삼백이 호에 사는 라나입니다.|হ্যালো, তিনশ দুই নম্বরের রানা বলছি।|Hello, this is Rana from room 302.
+d|B|네, 라나 씨. 무슨 일 있어요?|হ্যাঁ রানা। কিছু হয়েছে?|Yes, Rana. Is something wrong?
+d|A|보일러가 고장 나서 어제부터 따뜻한 물이 안 나와요.|বয়লার নষ্ট, কাল থেকে গরম পানি আসছে না।|The boiler is broken, and there's been no hot water since yesterday.
+d|B|이 추운 날씨에 큰일이네요. 화면에 숫자가 나와요?|এই শীতে তো মুশকিল। স্ক্রিনে কোনো নম্বর দেখায়?|That's terrible in this cold. Is there a number on the screen?
+d|A|네, 삼이라는 숫자가 계속 깜빡거려요.|জি, তিন সংখ্যাটা বারবার জ্বলছে-নিভছে।|Yes, the number three keeps flashing.
+d|B|그럼 부품을 갈아야 할 것 같네요. 바로 기사를 부를게요.|তাহলে পার্টস বদলাতে হবে মনে হয়। এখনই মিস্ত্রি ডাকছি।|Then a part probably needs replacing. I'll call a technician right away.
+d|A|수리비는 제가 내야 하나요?|মেরামতের খরচ কি আমাকে দিতে হবে?|Do I have to pay for the repair?
+d|B|아니요, 오래돼서 고장 난 거니까 내가 내야죠.|না, পুরোনো হয়ে নষ্ট হয়েছে, তাই আমিই দেব।|No, it broke because it's old, so I should pay.
+d|A|다행이네요. 저는 다섯 시 이후에 집에 있습니다.|বাঁচলাম। আমি পাঁচটার পর বাসায় থাকব।|That's a relief. I'll be home after five.
+d|B|알겠어요. 그 시간에 맞춰서 보낼게요. 하루만 더 참아 주세요.|ঠিক আছে। সেই সময়েই পাঠাব। আর একদিন সহ্য করো।|All right. I'll send someone then. Please bear with it for one more day.
+q|সমস্যা কী?|What is the problem?|গরম পানি আসছে না / no hot water|বিদ্যুৎ নেই / no electricity|দরজা খোলে না / the door will not open
+q|মেরামতের খরচ কে দেবে?|Who will pay for the repair?|বাড়িওয়ালা / the landlord|রানা / Rana|দুজনে মিলে / both
+f|보일러|বয়লার (ঘর গরমের যন্ত্র)|boiler
+f|삼백이|তিনশ দুই|three hundred and two
+f|삼|তিন|three
+f|깜빡거리다|জ্বলা-নেভা|to flash
+f|부품|পার্টস|part
+f|갈다|বদলানো|to replace
+f|수리비|মেরামতের খরচ|repair cost
+f|기사|মিস্ত্রি|technician
+f|고장|নষ্ট|breakdown
+f|나다|হওয়া|to happen
+f|화면|স্ক্রিন|screen
+f|오래되다|পুরোনো হওয়া|to be old
+f|호|নম্বর (ঘর)|room number
+f|나오다|বের হওয়া|to come out
+f|통화|ফোনে কথা|phone call
+f|집주인|বাড়িওয়ালা|landlord
+f|큰일|বড় সমস্যা|serious problem
+f|맞추다|মেলানো|to match, to fit
+f|날씨|আবহাওয়া|weather
+f|씨|সাহেব, জনাব|Mr, Ms
+f|다행|ভাগ্য ভালো|a relief
+F|난|나다
+F|나서|나다
+F|오래돼서|오래되다
+=D19|258|근로 계약서|কাজের চুক্তিপত্র|The work contract
+d|A|계약서를 준비했으니 읽어 보고 서명해 주세요.|চুক্তিপত্র তৈরি, পড়ে সই করে দিন।|I've prepared the contract, so please read it and sign.
+d|B|네, 천천히 읽어 봐도 될까요? 모르는 말이 있으면 여쭤보겠습니다.|জি, সময় নিয়ে পড়তে পারি? না বুঝলে জিজ্ঞেস করব।|Yes, may I read it slowly? I'll ask if there's a word I don't know.
+d|A|물론이죠. 궁금한 점은 뭐든지 물어보세요.|অবশ্যই। যা জানতে চান জিজ্ঞেস করুন।|Of course. Ask me anything.
+d|B|여기 '수습 기간'이라는 말은 무슨 뜻인가요?|এখানে "수습 기간" কথাটার মানে কী?|What does "probation period" mean here?
+d|A|처음 석 달 동안 일을 배우는 기간이라는 뜻이에요.|মানে প্রথম তিন মাস কাজ শেখার সময়।|It means the first three months, when you learn the job.
+d|B|그 기간에도 시급은 똑같습니까?|তখনও কি ঘণ্টার মজুরি একই?|Is the hourly pay the same during that time?
+d|A|네, 똑같이 드립니다. 그 부분을 계약서에도 적어 놓았어요.|জি, একই দেব। চুক্তিপত্রেও লেখা আছে।|Yes, it's the same. I've written that in the contract too.
+d|B|휴식 시간은 적혀 있지 않은 것 같은데요.|বিরতির সময় তো লেখা নেই মনে হচ্ছে।|It doesn't seem to mention break times.
+d|A|아, 빠뜨렸네요. 네 시간마다 삼십 분씩 쉰다고 써넣겠습니다.|ওহ, বাদ পড়েছে। প্রতি চার ঘণ্টায় আধা ঘণ্টা বিরতি লিখে দিচ্ছি।|Ah, I left it out. I'll add that you get thirty minutes for every four hours.
+d|B|감사합니다. 그럼 서명하고 나서 한 부는 제가 가져가도 되지요?|ধন্যবাদ। তাহলে সই করে এক কপি আমি নিতে পারি তো?|Thank you. Then after signing, I may keep one copy, right?
+d|A|그럼요. 한 부씩 나누어 가지는 게 원칙이에요.|অবশ্যই। এক কপি করে রাখাই নিয়ম।|Certainly. The rule is that each of us keeps a copy.
+q|"수습 기간" মানে কী?|What does the term mean?|কাজ শেখার সময় / a learning period|ছুটির সময় / a holiday period|বেতনের দিন / payday
+q|চুক্তিতে কী বাদ পড়েছিল?|What was missing from the contract?|বিরতির সময় / break times|ঘণ্টার মজুরি / the hourly pay|নাম / the name
+q|সই করার পর কী হবে?|What happens after signing?|দুজনেই এক কপি রাখবে / each keeps a copy|শুধু বস রাখবে / only the boss keeps it|কপি লাগবে না / no copy is needed
+f|수습|কাজ শেখা, শিক্ষানবিশি|probation, training
+f|석|তিন (গণনার আগে)|three (before a counter)
+f|부|কপি|copy
+f|써넣다|লিখে ঢোকানো|to write in
+f|빠뜨리다|বাদ দেওয়া|to leave out
+f|적히다|লেখা থাকা|to be written
+f|시급|ঘণ্টার মজুরি|hourly pay
+f|서명하다|সই করা|to sign
+f|계약서|চুক্তিপত্র|contract
+f|근로|শ্রম, কাজ|labour, work
+f|달|মাস|month
+f|네|চার; জি|four; yes
+f|기간|সময়কাল|period
+f|뭐|কী, যা-ই|what, anything
+f|점|বিষয়|point
+f|부분|অংশ|part
+f|적다|লেখা|to write down
+f|원칙|নিয়ম|principle
+f|그럼|তাহলে; অবশ্যই|then; of course
+f|게|ব্যাপারটা (것이)|thing (것이, subject)
+F|네|네
+=D20|276|다쳤을 때|চোট লাগলে|After an accident
+d|A|팀장님, 상자를 옮기다가 허리를 다친 것 같습니다.|টিম লিডার, বাক্স সরাতে গিয়ে কোমরে চোট লেগেছে মনে হয়।|Team leader, I think I hurt my back while moving boxes.
+d|B|괜찮아요? 움직일 수는 있어요?|ঠিক আছেন? নড়তে পারছেন?|Are you all right? Can you move?
+d|A|걸을 수는 있는데 허리를 굽히면 심하게 아픕니다.|হাঁটতে পারি, কিন্তু কোমর বাঁকালে খুব ব্যথা।|I can walk, but it hurts badly when I bend.
+d|B|일단 일을 멈추고 여기 앉으세요. 언제 다쳤어요?|আগে কাজ থামিয়ে এখানে বসুন। কখন লেগেছে?|Stop work for now and sit here. When did it happen?
+d|A|십 분 전쯤입니다. 카림 씨가 옆에서 봤습니다.|মিনিট দশেক আগে। করিম পাশে ছিল, দেখেছে।|About ten minutes ago. Karim was next to me and saw it.
+d|B|참지 않고 바로 말해 줘서 다행이에요. 병원에 같이 갑시다.|চেপে না রেখে তখনই বলেছেন, ভালো করেছেন। চলুন হাসপাতালে যাই।|I'm glad you told me at once and didn't just bear it. Let's go to the hospital together.
+d|A|치료비가 많이 나올까 봐 걱정이 됩니다.|চিকিৎসার খরচ বেশি আসবে বলে চিন্তা হচ্ছে।|I'm worried the medical bill will be high.
+d|B|일하다가 다친 거니까 산재 신청을 할 수 있어요. 서류는 회사에서 도와줄게요.|কাজ করতে গিয়ে লেগেছে, তাই কর্ম-দুর্ঘটনার আবেদন করা যায়। কাগজপত্রে কোম্পানি সাহায্য করবে।|You were hurt at work, so you can apply for work accident cover. The company will help with the paperwork.
+d|A|의사 선생님께도 일하다가 다쳤다고 말씀드려야 하지요?|ডাক্তারকেও বলতে হবে তো যে কাজে লেগেছে?|I should also tell the doctor that it happened at work, right?
+d|B|네, 꼭 그렇게 말하세요. 다친 곳 사진도 찍어 둡시다.|হ্যাঁ, অবশ্যই বলবেন। চোটের জায়গার ছবিও তুলে রাখি।|Yes, be sure to say so. Let's take photos of the place too.
+q|কীভাবে চোট লাগল?|How did the injury happen?|বাক্স সরাতে গিয়ে / moving boxes|সিঁড়ি থেকে পড়ে / falling on stairs|মেশিনে / with a machine
+q|ডাক্তারকে কী বলতে হবে?|What must the doctor be told?|কাজে গিয়ে লেগেছে / it happened at work|বাসায় লেগেছে / it happened at home|কিছু না / nothing
+q|কে দেখেছে?|Who saw it?|করিম / Karim|টিম লিডার / the team leader|কেউ না / nobody
+f|팀장님|টিম লিডার|team leader
+f|굽히다|বাঁকানো|to bend
+f|치료비|চিকিৎসার খরচ|medical costs
+f|산재|কাজের দুর্ঘটনা|work accident
+f|일단|আগে, আপাতত|first, for now
+f|허리|কোমর|lower back
+f|참다|সহ্য করা, চেপে রাখা|to bear
+f|옮기다|সরানো|to move
+f|일하다|কাজ করা|to work
+f|서류|কাগজপত্র|documents
+f|신청|আবেদন|application
+f|씨|সাহেব, জনাব|Mr, Ms
+f|나오다|আসা, বের হওয়া|to come out
+f|곳|জায়গা|place
+f|거|জিনিস, যেটা|thing, one
+f|다행|ভাগ্য ভালো|a relief
+F|둡시다|두다
+f|두다|রাখা|to keep, to leave
+=D21|294|의견이 다를 때|মত না মিললে|When opinions differ
+d|A|이번 행사를 야외에서 하면 어떨까요?|এবারের অনুষ্ঠান খোলা জায়গায় করলে কেমন হয়?|How about holding the event outdoors this time?
+d|B|좋은 생각이긴 한데, 비가 올 경우를 생각하면 위험하지 않을까요?|ভালো ভাবনা, তবে বৃষ্টির কথা ভাবলে ঝুঁকি না?|It's a good idea, but isn't it risky if it rains?
+d|A|그 점은 저도 고민했습니다. 천막을 빌리면 해결될 것 같습니다.|সেটা আমিও ভেবেছি। তাঁবু ভাড়া নিলে মিটে যাবে মনে হয়।|I thought about that too. I think renting tents would solve it.
+d|B|천막까지 빌리면 예산을 넘지 않을까요?|তাঁবুও নিলে বাজেট ছাড়িয়ে যাবে না?|Wouldn't renting tents put us over budget?
+d|A|실내 장소를 빌리는 비용보다는 오히려 적게 듭니다. 여기 표를 봐 주세요.|ভেতরের জায়গা ভাড়ার চেয়ে উল্টো কম লাগে। এই তালিকাটা দেখুন।|It actually costs less than renting an indoor place. Please look at this table.
+d|B|그렇군요. 제가 미처 몰랐던 부분이네요.|তাই তো। এটা আমার জানা ছিল না।|I see. I wasn't aware of that.
+d|B|그렇다면 야외로 하되, 노인분들을 위해 의자를 넉넉히 준비합시다.|তাহলে বাইরেই হোক, তবে বয়স্কদের জন্য যথেষ্ট চেয়ার রাখি।|In that case, let's do it outdoors but prepare plenty of chairs for older people.
+d|A|좋은 의견입니다. 그 부분은 생각하지 못했습니다.|ভালো পরামর্শ। এটা ভাবিনি।|That's a good suggestion. I hadn't thought of that.
+d|B|서로 이야기하니까 더 나은 방법이 나오네요.|কথা বললে আরও ভালো উপায় বের হয়।|Talking it over brings out a better way.
+q|প্রথমে কী নিয়ে চিন্তা ছিল?|What was the first worry?|বৃষ্টি / rain|মানুষ কম / few people|দূরত্ব / distance
+q|শেষে কী ঠিক হলো?|What was decided?|বাইরে, যথেষ্ট চেয়ারসহ / outdoors with plenty of chairs|ভেতরে / indoors|অনুষ্ঠান বাতিল / cancel it
+f|천막|তাঁবু|tent
+f|예산|বাজেট|budget
+f|야외|খোলা জায়গা|outdoors
+f|실내|ঘরের ভেতর|indoors
+f|노인분|বয়স্ক মানুষ (সম্মান)|older person (polite)
+f|해결되다|সমাধান হওয়া|to be solved
+f|표|তালিকা|table
+f|미처|আগে থেকে (না)|(not) yet, beforehand
+f|비용|খরচ|cost
+f|들다|(টাকা) লাগা|to cost
+f|낫다|বেশি ভালো হওয়া|to be better
+f|넉넉히|যথেষ্ট করে|plentifully
+f|점|বিষয়|point
+f|경우|ক্ষেত্র|case
+f|이번|এই, এবারের|this (time)
+f|넘다|ছাড়িয়ে যাওয়া|to go over
+f|장소|জায়গা|place
+f|나오다|বের হওয়া|to come out
+f|서로|একে অন্যের সাথে|each other
+f|적다|কম হওয়া|to be few
+f|부분|অংশ|part
+F|나은|낫다
+F|하되|하다
+F|생각이긴|생각
+=D22|316|보증금 문제|জামানতের সমস্যা|The deposit problem
+d|A|다음 달 말에 계약이 끝나서 이사하려고 합니다.|আগামী মাসের শেষে চুক্তি শেষ, তাই বাসা ছাড়ব ভাবছি।|My contract ends at the end of next month, so I plan to move out.
+d|B|그래요? 아쉽네요. 언제쯤 나갈 예정이에요?|তাই? আফসোস। কবে নাগাদ যাবেন?|Really? That's a pity. When do you plan to leave?
+d|A|삼십일에 짐을 뺄 생각입니다. 보증금은 그날 받을 수 있을까요?|ত্রিশ তারিখে জিনিস সরাব। জামানত কি সেদিনই পাব?|I plan to move my things on the thirtieth. Can I get the deposit back that day?
+d|B|새로 들어올 사람이 구해져야 줄 수 있을 것 같은데요.|নতুন ভাড়াটিয়া পেলে তবেই দিতে পারব মনে হয়।|I think I can only pay it once a new tenant is found.
+d|A|제가 알기로는 계약이 끝나는 날 돌려주시는 것이 원칙입니다.|আমি যতদূর জানি, চুক্তি শেষের দিনই ফেরত দেওয়া নিয়ম।|As far as I know, the rule is to return it on the day the contract ends.
+d|A|저도 새집에 보증금을 내야 해서 늦어지면 곤란합니다.|আমাকেও নতুন বাসায় জামানত দিতে হবে, দেরি হলে বিপদ।|I also have to pay a deposit on my new place, so a delay would be a problem.
+d|B|사정은 알겠어요. 그럼 방 상태를 확인하고 나서 그날 바로 보내 줄게요.|বুঝলাম। তাহলে ঘরের অবস্থা দেখে সেদিনই পাঠিয়ে দেব।|I understand. Then I'll check the room and send it that very day.
+d|A|감사합니다. 처음 이사 올 때 찍어 둔 사진도 있으니 같이 보시지요.|ধন্যবাদ। আসার সময় তোলা ছবিও আছে, একসাথে দেখি।|Thank you. I have photos from when I moved in, so let's look at them together.
+d|B|준비를 철저히 했네요. 그동안 깨끗하게 써 줘서 고마워요.|দারুণ প্রস্তুতি তো। এতদিন পরিষ্কার রাখার জন্য ধন্যবাদ।|You're well prepared. Thank you for keeping it clean all this time.
+d|A|약속하신 내용을 문자로도 한번 보내 주시면 감사하겠습니다.|যা বললেন তা একবার মেসেজেও পাঠালে কৃতজ্ঞ থাকব।|I'd be grateful if you could also text me what you promised.
+q|বাড়িওয়ালা প্রথমে কী বলল?|What did the landlord say at first?|নতুন মানুষ পেলে দেবে / only when a new tenant is found|সেদিনই দেবে / that day|দেবে না / never
+q|ভাড়াটিয়ার কাছে কী প্রমাণ আছে?|What proof does the tenant have?|আসার সময়ের ছবি / photos from moving in|ভিডিও / a video|সাক্ষী / a witness
+q|শেষে কী অনুরোধ করল?|What is the last request?|কথাটা মেসেজে পাঠাতে / to put the promise in a text|ভাড়া কমাতে / to lower the rent|সময় বাড়াতে / to extend the time
+f|보증금|জামানত|deposit
+f|구해지다|পাওয়া যাওয়া|to be found
+f|철저히|ভালোভাবে, পুরোপুরি|thoroughly
+f|늦어지다|দেরি হওয়া|to be delayed
+f|빼다|সরানো|to take out
+f|삼십일|ত্রিশ তারিখ|the thirtieth
+f|달|মাস|month
+f|말|শেষ (সময়ের)|end (of a period)
+f|곤란하다|বিপদ, মুশকিল হওয়া|to be difficult, awkward
+f|사정|পরিস্থিতি|circumstances
+f|상태|অবস্থা|condition
+f|원칙|নিয়ম|principle
+f|쓰다|ব্যবহার করা|to use
+f|나가다|বের হওয়া, ছাড়া|to leave, to go out
+f|아쉽다|আফসোস হওয়া|to be a pity
+f|계약|চুক্তি|contract
+f|새집|নতুন বাসা|new home
+f|돌려주다|ফেরত দেওয়া|to give back
+f|문자|মেসেজ|text message
+f|내용|বিষয়|content
+f|짐|জিনিসপত্র|luggage, things
+F|둔|두다
+f|두다|রাখা|to keep, to leave
+F|알기로는|알다
+F|구해져야|구해지다
+F|써|쓰다
+=D23|338|최종 면접|শেষ ইন্টারভিউ|The final interview
+d|A|우리 회사에 지원한 동기가 무엇입니까?|আমাদের কোম্পানিতে আবেদনের কারণ কী?|What is your reason for applying to our company?
+d|B|저는 한국과 방글라데시를 잇는 일을 하고 싶습니다. 귀사가 최근 방글라데시에 공장을 세웠다는 기사를 읽고 지원하게 되었습니다.|আমি কোরিয়া আর বাংলাদেশকে জোড়ার কাজ করতে চাই। আপনাদের কোম্পানি সম্প্রতি বাংলাদেশে কারখানা করেছে, সেই খবর পড়ে আবেদন করেছি।|I want to do work that connects Korea and Bangladesh. I applied after reading that your company recently built a factory in Bangladesh.
+d|A|본인의 장점과 단점을 말씀해 주시겠습니까?|নিজের ভালো দিক আর দুর্বলতা বলবেন?|Could you tell us your strengths and weaknesses?
+d|B|장점은 맡은 일을 끝까지 해내는 책임감입니다. 반면에 완벽하게 하려다가 시간이 오래 걸리는 것이 단점입니다.|ভালো দিক, নেওয়া কাজ শেষ করার দায়িত্ববোধ। আর দুর্বলতা, নিখুঁত করতে গিয়ে বেশি সময় লেগে যায়।|My strength is a sense of responsibility: I finish what I take on. My weakness is that I take a long time trying to do it perfectly.
+d|A|그 단점을 고치기 위해 어떤 노력을 하고 있습니까?|সেই দুর্বলতা কাটাতে কী করছেন?|What are you doing to correct that weakness?
+d|B|일을 시작하기 전에 순서를 정하고, 중요한 일부터 처리하는 습관을 기르고 있습니다.|কাজ শুরুর আগে ক্রম ঠিক করে জরুরি কাজ আগে করার অভ্যাস করছি।|I am building the habit of setting an order before I start and handling important tasks first.
+d|A|외국인으로서 한국 회사에서 일하는 것이 힘들지 않겠습니까?|বিদেশি হিসেবে কোরিয়ান কোম্পানিতে কাজ করা কঠিন হবে না?|Won't it be hard to work at a Korean company as a foreigner?
+d|B|물론 쉽지 않을 것입니다. 하지만 사 년 동안 공부와 아르바이트를 함께하면서 한국의 직장 문화를 몸으로 배웠습니다.|অবশ্যই সহজ হবে না। কিন্তু চার বছর পড়া আর কাজ একসাথে করে কোরিয়ার কাজের সংস্কৃতি নিজে শিখেছি।|Of course it will not be easy. But over four years of studying and working part-time, I have learned Korean work culture first-hand.
+d|A|마지막으로 하고 싶은 말이 있습니까?|শেষে কিছু বলতে চান?|Is there anything you would like to say last?
+d|B|기회를 주신다면 반드시 필요한 사람이 되겠습니다. 오늘 귀한 시간을 내 주셔서 감사합니다.|সুযোগ দিলে অবশ্যই দরকারি একজন মানুষ হব। আজ মূল্যবান সময় দেওয়ার জন্য ধন্যবাদ।|If you give me the chance, I will become someone you truly need. Thank you for your valuable time today.
+q|রানা কেন আবেদন করেছে?|Why did the candidate apply?|দুই দেশকে জোড়ার কাজ করতে / to connect the two countries|বেশি বেতনের জন্য / for higher pay|বাসার কাছে বলে / it is near home
+q|দুর্বলতা কী?|What is the weakness?|বেশি সময় নেয় / takes a long time|দেরিতে আসে / comes late|কথা কম বলে / speaks little
+q|কোরিয়ার কাজের সংস্কৃতি কীভাবে শিখেছে?|How was the work culture learned?|পড়া আর কাজ করে / by studying and working|বই পড়ে / from books|বন্ধুর কাছে / from a friend
+f|말|কথা|words
+f|귀사|আপনাদের কোম্পানি (সম্মান)|your company (formal)
+f|동기|কারণ, প্রেরণা|motive
+f|본인|নিজে|oneself
+f|해내다|শেষ করে দেখানো|to accomplish
+f|책임감|দায়িত্ববোধ|sense of responsibility
+f|함께하다|একসাথে করা|to do together
+f|세우다|তৈরি করা|to build, to set up
+f|기사|খবর|news article
+f|지원하다|আবেদন করা|to apply
+f|잇다|জোড়া দেওয়া|to connect
+f|귀하다|মূল্যবান হওয়া|to be precious
+f|내다|(সময়) দেওয়া|to make (time)
+f|최종|শেষ|final
+f|단점|দুর্বলতা|weakness
+f|장점|ভালো দিক|strength
+f|기르다|(অভ্যাস) গড়া|to build (a habit)
+f|처리하다|সামলানো|to handle
+f|맡다|দায়িত্ব নেওয়া|to take charge of
+f|사|চার|four
+f|걸리다|(সময়) লাগা|to take (time)
+f|문화|সংস্কৃতি|culture
+f|몸|শরীর|body
+f|공부|পড়াশোনা|study
+f|최근|সম্প্রতি|recently
+f|정하다|ঠিক করা|to decide
+F|고치기|고치다
+F|시작하기|시작하다
+=D24|360|갈등을 풀다|ঝামেলা মেটানো|Settling a conflict
+d|A|요즘 우리 사이가 좀 어색해진 것 같아서 이야기를 하고 싶었어요.|ইদানীং আমাদের মধ্যে কেমন একটা দূরত্ব হয়েছে মনে হয়, তাই কথা বলতে চেয়েছিলাম।|Things have felt a bit awkward between us lately, so I wanted to talk.
+d|B|사실 저도 마음이 불편했어요. 먼저 말해 줘서 고마워요.|সত্যি বলতে আমারও খারাপ লাগছিল। আগে বলার জন্য ধন্যবাদ।|To be honest, I felt uneasy too. Thank you for speaking first.
+d|A|지난번 회의에서 제 의견을 듣지도 않고 반대하셔서 섭섭했어요.|গত মিটিংয়ে আমার কথা না শুনেই বিপক্ষে বলায় মন খারাপ হয়েছিল।|I was hurt at the last meeting when you opposed my idea without even hearing it.
+d|B|그렇게 느끼셨다면 미안해요. 마감이 급해서 여유가 없었거든요.|তেমন লেগে থাকলে দুঃখিত। শেষ সময় কাছে ছিল, তাই ধৈর্য ছিল না।|I'm sorry if you felt that way. The deadline was close, and I had no patience to spare.
+d|A|바쁜 건 이해해요. 그래도 끝까지 들어 주셨으면 좋았을 거예요.|ব্যস্ততা বুঝি। তবু শেষ পর্যন্ত শুনলে ভালো লাগত।|I understand you were busy. Still, I would have liked you to hear me out.
+d|B|맞는 말씀이에요. 솔직히 저도 서운한 게 있었어요.|ঠিক বলেছেন। সত্যি বলতে আমারও একটা কষ্ট ছিল।|You're right. Honestly, I was hurt about something too.
+d|B|제가 혼자 늦게까지 자료를 만들 때 아무도 묻지 않아서 외로웠어요.|একা দেরি পর্যন্ত কাগজ বানাচ্ছিলাম, কেউ খোঁজ নেয়নি, একা লেগেছে।|When I was making the materials alone until late, nobody asked, and I felt lonely.
+d|A|그런 줄 몰랐어요. 도와 달라고 하지 그랬어요.|জানতাম না। সাহায্য চাইতে পারতেন তো।|I didn't know. You should have asked for help.
+d|B|부담을 줄까 봐 말을 못 했어요. 앞으로는 서로 솔직하게 말하기로 해요.|চাপ দেব ভেবে বলিনি। এখন থেকে দুজনেই খোলাখুলি বলব।|I couldn't say it in case it was a burden. Let's agree to be honest with each other from now on.
+d|A|좋아요. 이렇게 털어놓으니까 속이 시원하네요. 같이 점심 먹으러 갈까요?|ভালো। এভাবে বলে ফেলে মন হালকা লাগছে। চলেন একসাথে দুপুরের খাবার খাই?|Good. Now that it's all out, I feel relieved. Shall we go for lunch together?
+q|A-র মন খারাপ কেন ছিল?|Why was A hurt?|কথা না শুনেই বিপক্ষে বলেছে / opposed without listening|দেরি করেছে / came late|টাকা ফেরত দেয়নি / did not repay money
+q|B কেন সাহায্য চায়নি?|Why did B not ask for help?|চাপ দেওয়ার ভয় / feared being a burden|দরকার ছিল না / did not need it|সময় ছিল না / had no time
+q|দুজনে কী ঠিক করল?|What did they agree?|খোলাখুলি কথা বলা / to be honest with each other|আলাদা কাজ করা / to work apart|মিটিং বন্ধ করা / to stop meetings
+f|어색하다|বেমানান, দূরের লাগা|to be awkward
+f|섭섭하다|মনে কষ্ট পাওয়া|to feel hurt
+f|서운하다|মনে কষ্ট পাওয়া|to feel hurt
+f|털어놓다|মনের কথা খুলে বলা|to open up, to confide
+f|지난번|গতবার|last time
+f|마감|শেষ সময়|deadline
+f|급하다|তাড়া থাকা|to be urgent
+f|여유|ফুরসত|time to spare
+f|속|মন, ভেতর|inside, heart
+f|갈등|ঝামেলা, দ্বন্দ্ব|conflict
+f|자료|তথ্য, কাগজপত্র|materials
+f|달다|(দিতে) চাওয়া|to ask to be given
+f|건|ব্যাপারটা|thing (topic)
+f|게|ব্যাপারটা (것이)|thing (것이, subject)
+f|맞다|ঠিক হওয়া|to be right
+f|사이|সম্পর্ক, মাঝখান|relationship, between
+f|그러다|তেমন করা|to do so
+f|의견|মতামত|opinion
+f|시원하다|হালকা, ঠান্ডা লাগা|to feel relieved, cool
+f|풀다|মেটানো, খোলা|to settle, to undo
+f|부담|চাপ, বোঝা|burden
+f|줄|যে (জানা/না জানা)|that (know or not)
+F|달라고|달다
+F|줄까|주다
+F|건|건
+F|들어|듣다
+F|먹으러|먹다
+F|먹|먹다

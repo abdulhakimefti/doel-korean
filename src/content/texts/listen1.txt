@@ -1,0 +1,175 @@
+=L1|6|전화번호|ফোন নম্বর|A phone number
+t|여보세요? 저는 라나예요.|হ্যালো? আমি রানা।|Hello? This is Rana.
+t|제 전화번호는 공일공, 이삼사오, 육칠팔구예요.|আমার নম্বর শূন্য এক শূন্য, দুই তিন চার পাঁচ, ছয় সাত আট নয়।|My number is 010-2345-6789.
+t|지금 학교에 있어요.|এখন স্কুলে আছি।|I am at school now.
+t|내일 전화해 주세요.|কাল ফোন করবেন।|Please call me tomorrow.
+t|감사합니다.|ধন্যবাদ।|Thank you.
+q|রানা এখন কোথায়?|Where is Rana now?|স্কুলে / at school|বাসায় / at home|দোকানে / at a shop
+q|কখন ফোন করতে বলল?|When should you call?|কাল / tomorrow|আজ / today|এখনই / right now
+=L2|13|카페 안내|ক্যাফের ঘোষণা|A cafe notice
+t|손님 여러분, 안녕하세요.|প্রিয় কাস্টমারগণ, শুভেচ্ছা।|Hello, dear customers.
+t|오늘은 커피가 삼천 원입니다.|আজ কফি তিন হাজার ওন।|Today coffee is 3,000 won.
+t|케이크는 오천 원입니다.|কেক পাঁচ হাজার ওন।|Cake is 5,000 won.
+t|커피하고 케이크를 같이 사면 칠천 원입니다.|কফি আর কেক একসাথে কিনলে সাত হাজার ওন।|If you buy coffee and cake together, it is 7,000 won.
+t|화장실은 이 층에 있습니다.|টয়লেট দোতলায়।|The toilet is on the second floor.
+t|감사합니다.|ধন্যবাদ।|Thank you.
+q|কফি আর কেক একসাথে কত?|How much are coffee and cake together?|সাত হাজার ওন / 7,000 won|আট হাজার ওন / 8,000 won|পাঁচ হাজার ওন / 5,000 won
+q|টয়লেট কোথায়?|Where is the toilet?|দোতলায় / on the second floor|নিচতলায় / on the ground floor|বাইরে / outside
+f|이|দুই|two
+f|여러분|সবাই|everyone
+=L3|23|내일 날씨|কালকের আবহাওয়া|Tomorrow's weather
+t|내일 날씨입니다.|কালকের আবহাওয়া।|Here is tomorrow's weather.
+t|서울은 아침에 춥고 바람이 많이 불겠습니다.|সিউলে সকালে ঠান্ডা থাকবে আর জোরে বাতাস বইবে।|Seoul will be cold in the morning with strong wind.
+t|오후에는 비가 오겠습니다.|বিকালে বৃষ্টি হবে।|It will rain in the afternoon.
+t|밖에 나가시는 분들은 우산을 준비하세요.|যারা বাইরে যাবেন ছাতা সাথে রাখুন।|If you go out, take an umbrella.
+t|부산은 하루 종일 맑고 따뜻하겠습니다.|বুসানে সারাদিন পরিষ্কার আর গরম থাকবে।|Busan will be clear and warm all day.
+q|সিউলে বিকালে কী হবে?|What will happen in Seoul in the afternoon?|বৃষ্টি / rain|তুষার / snow|রোদ / sunshine
+q|বুসানের আবহাওয়া কেমন?|How is the weather in Busan?|পরিষ্কার আর গরম / clear and warm|ঠান্ডা / cold|বৃষ্টি / rainy
+f|분|মানুষ (সম্মান)|person (polite)
+=L4|33|사장님의 메시지|বসের বার্তা|A message from the boss
+t|라나 씨, 안녕하세요. 식당 사장이에요.|রানা, শুভেচ্ছা। রেস্টুরেন্টের বস বলছি।|Hello, Rana. This is the boss from the restaurant.
+t|내일은 손님이 많을 거예요.|কাল অনেক কাস্টমার হবে।|There will be many customers tomorrow.
+t|그래서 한 시간 일찍 와 주세요.|তাই এক ঘণ্টা আগে আসবেন।|So please come one hour early.
+t|다섯 시가 아니고 네 시예요.|পাঁচটা না, চারটা।|Not five o'clock but four.
+t|검은색 바지를 입고 오세요.|কালো প্যান্ট পরে আসবেন।|Please wear black trousers.
+t|메시지를 들으면 전화 주세요.|বার্তা শুনলে ফোন দেবেন।|Call me when you hear this message.
+q|রানাকে কয়টায় আসতে হবে?|What time must Rana come?|চারটায় / at four|পাঁচটায় / at five|ছয়টায় / at six
+q|কী পরে আসতে হবে?|What must Rana wear?|কালো প্যান্ট / black trousers|সাদা শার্ট / a white shirt|কালো জুতা / black shoes
+f|네|চার|four
+F|네|네
+f|씨|সাহেব, জনাব|Mr, Ms
+f|사장|বস, মালিক|boss
+=L5|49|지하철 안내 방송|মেট্রোর ঘোষণা|A subway announcement
+t|이번 역은 시청, 시청역입니다.|এই স্টেশন সিটি হল।|This stop is City Hall.
+t|내리실 문은 오른쪽입니다.|নামার দরজা ডান দিকে।|The doors open on the right.
+t|일 호선으로 갈아타실 분은 이번 역에서 내리시기 바랍니다.|এক নম্বর লাইনে বদলাতে চাইলে এই স্টেশনে নামুন।|If you are changing to Line 1, please get off here.
+t|열차와 승강장 사이가 넓으니 발을 조심하십시오.|ট্রেন আর প্ল্যাটফর্মের মাঝে ফাঁক বেশি, পা সাবধানে রাখুন।|There is a wide gap between the train and the platform, so watch your step.
+t|두고 내리는 물건이 없는지 다시 한번 확인해 주십시오.|কিছু ফেলে যাচ্ছেন কি না আরেকবার দেখে নিন।|Please check once more that you have not left anything behind.
+q|কোন দিকের দরজা দিয়ে নামতে হবে?|Which side do the doors open?|ডান / right|বাঁ / left|দুই দিক / both
+q|কোন লাইনে বদলানো যায়?|Which line can you change to?|এক নম্বর / Line 1|দুই নম্বর / Line 2|চার নম্বর / Line 4
+f|승강장|প্ল্যাটফর্ম|platform
+f|시청|সিটি হল|city hall
+f|시청역|সিটি হল স্টেশন|City Hall station
+f|호선|নম্বর লাইন|line number
+f|일|এক|one
+f|열차|ট্রেন|train
+f|갈아타다|বদলে ওঠা|to change (trains)
+f|분|মানুষ (সম্মান)|person (polite)
+f|바라다|অনুরোধ করা, চাওয়া|to hope, to request
+f|이번|এই, এবারের|this (time)
+=L6|67|주말에 뭐 했어요?|ছুটির দিনে কী করলেন?|What did you do at the weekend?
+t|저는 지난 주말에 친구들과 한강 공원에 갔어요.|গত ছুটিতে বন্ধুদের সাথে হান নদীর পার্কে গিয়েছিলাম।|Last weekend I went to the Han River park with friends.
+t|날씨가 좋아서 사람이 정말 많았어요.|আবহাওয়া ভালো ছিল, তাই অনেক মানুষ ছিল।|The weather was good, so there were really many people.
+t|우리는 자전거를 빌려서 한 시간쯤 탔어요.|আমরা সাইকেল ভাড়া নিয়ে ঘণ্টাখানেক চালালাম।|We rented bikes and rode for about an hour.
+t|그다음에 치킨을 시켜서 강 옆에서 먹었어요.|তারপর চিকেন অর্ডার করে নদীর পাশে খেলাম।|Then we ordered chicken and ate it by the river.
+t|저녁에는 다리에 불이 켜져서 아주 아름다웠어요.|সন্ধ্যায় সেতুতে আলো জ্বলে উঠল, খুব সুন্দর লাগল।|In the evening the bridge lit up and was very beautiful.
+t|다음에는 가족하고 같이 가고 싶어요.|পরের বার পরিবারের সাথে যেতে চাই।|Next time I want to go with my family.
+q|পার্কে কী ভাড়া নিল?|What did they rent?|সাইকেল / bikes|নৌকা / a boat|গাড়ি / a car
+q|কী খেল?|What did they eat?|চিকেন / chicken|বিবিমবাপ / bibimbap|নুডলস / noodles
+f|다리|সেতু|bridge
+f|한강|হান নদী|Han River
+f|켜지다|জ্বলে ওঠা|to be lit
+f|불|আলো|light
+=L7|78|마트 할인 방송|সুপারশপের ছাড়ের ঘোষণা|A supermarket sale
+t|고객 여러분, 저희 마트를 찾아 주셔서 감사합니다.|প্রিয় ক্রেতাগণ, আমাদের সুপারশপে আসার জন্য ধন্যবাদ।|Dear customers, thank you for visiting our store.
+t|지금부터 한 시간 동안 과일을 싸게 팝니다.|এখন থেকে এক ঘণ্টা ফল সস্তায় বিক্রি হবে।|For one hour from now, fruit is on sale.
+t|사과 한 봉지에 만 원 하던 것을 칠천 원에 드립니다.|এক ব্যাগ আপেল যা দশ হাজার ওন ছিল, তা সাত হাজারে দিচ্ছি।|A bag of apples that was 10,000 won is now 7,000 won.
+t|우유는 두 개를 사시면 하나를 더 드립니다.|দুইটা দুধ কিনলে আরেকটা ফ্রি।|Buy two cartons of milk and get one more.
+t|과일 코너는 지하 일 층, 엘리베이터 옆에 있습니다.|ফলের জায়গা বেজমেন্ট এক তলায়, লিফটের পাশে।|The fruit section is on basement level one, next to the lift.
+t|할인은 여섯 시에 끝나니까 서두르세요.|ছাড় ছয়টায় শেষ, তাই তাড়াতাড়ি করুন।|The sale ends at six, so hurry.
+t|즐거운 쇼핑 되십시오.|কেনাকাটা আনন্দের হোক।|Enjoy your shopping.
+q|আপেলের দাম এখন কত?|How much are the apples now?|সাত হাজার ওন / 7,000 won|দশ হাজার ওন / 10,000 won|ছয় হাজার ওন / 6,000 won
+q|দুধ কিনলে কী সুবিধা?|What is the milk offer?|দুইটায় একটা ফ্রি / buy two, get one|অর্ধেক দাম / half price|ব্যাগ ফ্রি / a free bag
+q|ছাড় কখন শেষ?|When does the sale end?|ছয়টায় / at six|সাতটায় / at seven|রাত দশটায় / at ten at night
+f|고객|ক্রেতা|customer
+f|코너|অংশ, কর্নার|section
+f|일|এক|one
+f|지하|মাটির নিচতলা|basement
+f|봉지|ব্যাগ|bag
+f|찾다|আসা, খোঁজা|to visit, to look for
+F|되십시오|되다
+=L8|90|택배 기사님의 전화|কুরিয়ারের ফোন|A call from the courier
+t|안녕하세요, 택배입니다.|হ্যালো, কুরিয়ার থেকে বলছি।|Hello, this is the delivery service.
+t|지금 집 앞에 왔는데 아무도 안 계시네요.|এখন বাসার সামনে এসেছি, কিন্তু কেউ নেই দেখছি।|I am in front of your home, but nobody is in.
+t|상자가 좀 크고 무겁습니다.|বাক্সটা একটু বড় আর ভারী।|The box is rather big and heavy.
+t|문 앞에 놓고 가도 될까요?|দরজার সামনে রেখে যাব?|May I leave it at the door?
+t|비가 올 것 같아서 젖을까 봐 걱정이 됩니다.|বৃষ্টি হতে পারে, ভিজে যাবে কি না ভয় হচ্ছে।|It looks like rain, and I am worried it will get wet.
+t|괜찮으시면 일 층 편의점에 맡겨 두겠습니다.|আপত্তি না থাকলে নিচতলার দোকানে জমা রেখে যাব।|If you don't mind, I will leave it at the convenience store on the first floor.
+t|문자를 보시면 답장 부탁드립니다.|মেসেজ দেখলে উত্তর দেবেন।|Please reply when you see my text.
+q|কুরিয়ার কেন ফোন করেছে?|Why did the courier call?|বাসায় কেউ নেই / nobody is home|ঠিকানা ভুল / wrong address|টাকা বাকি / money is owed
+q|বাক্স কোথায় রাখতে চায়?|Where does the courier want to leave it?|নিচতলার দোকানে / at the shop downstairs|ছাদে / on the roof|অফিসে / at the office
+f|택배|কুরিয়ার, পার্সেল|parcel delivery
+f|일|এক|one
+f|맡기다|জমা রাখা|to leave with someone
+=L9|103|병원 예약 안내|হাসপাতালের অ্যাপয়েন্টমেন্ট|A clinic appointment
+t|안녕하세요, 한국치과입니다.|হ্যালো, হানগুক ডেন্টাল থেকে বলছি।|Hello, this is Hanguk Dental Clinic.
+t|라나 님의 예약이 내일 오후 세 시로 되어 있습니다.|রানা সাহেবের অ্যাপয়েন্টমেন্ট কাল বিকাল তিনটায়।|Rana's appointment is set for three tomorrow afternoon.
+t|처음 오시는 분은 십 분 일찍 오셔서 서류를 써 주셔야 합니다.|যারা প্রথম আসছেন তাদের দশ মিনিট আগে এসে ফর্ম পূরণ করতে হবে।|First-time patients should come ten minutes early to fill in a form.
+t|외국인 등록증과 보험 카드를 꼭 가지고 오세요.|বিদেশি কার্ড আর ইনস্যুরেন্স কার্ড অবশ্যই আনবেন।|Be sure to bring your alien registration card and insurance card.
+t|치료 전에는 식사를 하고 이를 닦고 오시는 것이 좋습니다.|চিকিৎসার আগে খেয়ে দাঁত মেজে আসা ভালো।|It is best to eat and brush your teeth before treatment.
+t|시간을 바꾸고 싶으시면 오늘 여섯 시까지 전화해 주세요.|সময় বদলাতে চাইলে আজ ছয়টার মধ্যে ফোন করবেন।|If you want to change the time, please call by six today.
+q|অ্যাপয়েন্টমেন্ট কখন?|When is the appointment?|কাল বিকাল তিনটা / tomorrow at 3 pm|আজ ছয়টা / today at six|কাল সকাল দশটা / tomorrow at 10 am
+q|কী আনতে হবে?|What must be brought?|দুইটা কার্ড / two cards|ওষুধ / medicine|ছবি / a photo
+q|প্রথমবার এলে কী করতে হবে?|What must first-time patients do?|দশ মিনিট আগে আসা / come ten minutes early|টাকা আগে দেওয়া / pay in advance|না খেয়ে আসা / come without eating
+f|이|দাঁত|tooth
+f|한국치과|হানগুক ডেন্টাল (নাম)|Hanguk Dental (name)
+f|등록증|রেজিস্ট্রেশন কার্ড|registration card
+f|보험|ইনস্যুরেন্স|insurance
+f|서류|কাগজপত্র|documents
+f|분|মানুষ (সম্মান)|person (polite)
+f|님|সাহেব (সম্মান)|Mr, Ms (respectful)
+=L10|114|첫날 안내|প্রথম দিনের নির্দেশ|First-day instructions
+t|오늘 처음 오신 분들, 반갑습니다.|আজ যারা প্রথম এসেছেন, স্বাগতম।|Welcome to those who are here for the first time today.
+t|저는 주방을 맡고 있는 김민수입니다.|আমি রান্নাঘরের দায়িত্বে থাকা কিম মিনসু।|I am Kim Minsu, in charge of the kitchen.
+t|먼저 옷을 갈아입고 손을 깨끗하게 씻으세요.|আগে কাপড় বদলে ভালো করে হাত ধোবেন।|First, change your clothes and wash your hands well.
+t|머리가 길면 묶고 모자를 써야 합니다.|চুল লম্বা হলে বেঁধে টুপি পরতে হবে।|If your hair is long, tie it back and wear a cap.
+t|칼은 쓰고 나서 바로 씻어서 제자리에 놓으세요.|ছুরি ব্যবহারের পর সাথে সাথে ধুয়ে জায়গায় রাখবেন।|After using a knife, wash it at once and put it back in its place.
+t|휴대폰은 쉬는 시간에만 볼 수 있습니다.|মোবাইল শুধু বিরতির সময় দেখা যাবে।|You may look at your phone only during breaks.
+t|모르는 것이 있으면 혼자 하지 말고 꼭 물어보세요.|কিছু না জানলে একা না করে অবশ্যই জিজ্ঞেস করবেন।|If there is something you do not know, do not do it alone but ask.
+t|그럼 열 시에 시작하겠습니다.|তাহলে দশটায় শুরু করছি।|Then we will start at ten.
+q|সবার আগে কী করতে হবে?|What must be done first?|কাপড় বদলে হাত ধোয়া / change and wash hands|ছুরি ধোয়া / wash the knives|টেবিল মোছা / wipe tables
+q|মোবাইল কখন দেখা যাবে?|When can phones be used?|বিরতির সময় / during breaks|যেকোনো সময় / any time|কখনো না / never
+q|কিছু না জানলে?|What if you do not know something?|জিজ্ঞেস করতে হবে / ask|নিজে চেষ্টা করতে হবে / try alone|বাদ দিতে হবে / skip it
+f|제자리|নিজের জায়গা|its proper place
+f|묶다|বাঁধা|to tie
+f|김민수|কিম মিনসু (নাম)|Kim Minsu (name)
+f|쓰다|ব্যবহার করা; পরা (টুপি)|to use; to wear (a cap)
+f|맡다|দায়িত্বে থাকা|to be in charge of
+f|머리|চুল|hair
+f|열|দশ|ten
+=L11|126|라디오 사연|রেডিওর চিঠি|A letter to the radio
+t|오늘은 부산에 사는 유학생이 보내 주신 편지를 읽어 드리겠습니다.|আজ বুসানে থাকা এক বিদেশি ছাত্রের পাঠানো চিঠি পড়ে শোনাব।|Today I will read a letter from a foreign student living in Busan.
+t|"저는 작년에 한국에 왔습니다.|"আমি গত বছর কোরিয়ায় এসেছি।|"I came to Korea last year.
+t|처음 생일을 혼자 보내야 해서 아주 외로웠습니다.|প্রথম জন্মদিনটা একা কাটাতে হবে বলে খুব একা লাগছিল।|I had to spend my first birthday here alone, and I was very lonely.
+t|그런데 저녁에 문을 여니까 하숙집 아주머니가 미역국을 들고 서 계셨습니다.|কিন্তু সন্ধ্যায় দরজা খুলে দেখি বোর্ডিংয়ের আন্টি সামুদ্রিক শৈবালের স্যুপ হাতে দাঁড়িয়ে।|But when I opened the door in the evening, my boarding house lady was standing there with seaweed soup.
+t|한국에서는 생일에 미역국을 먹는다고 하시면서요.|বললেন কোরিয়ায় জন্মদিনে এই স্যুপ খায়।|She said that in Korea people eat seaweed soup on their birthday.
+t|그 국은 제가 먹어 본 음식 중에서 제일 따뜻했습니다."|সেই স্যুপ আমার খাওয়া সব খাবারের মধ্যে সবচেয়ে উষ্ণ ছিল।"|That soup was the warmest food I have ever eaten."
+t|참 좋은 이야기지요? 노래 한 곡 듣고 다시 오겠습니다.|খুব সুন্দর গল্প, তাই না? একটা গান শুনে আবার আসছি।|A lovely story, isn't it? We'll be back after a song.
+q|চিঠির লেখকের কেন একা লাগছিল?|Why was the writer lonely?|জন্মদিনে একা ছিল / alone on the birthday|পরীক্ষায় ফেল করেছে / failed an exam|বাসা হারিয়েছে / lost the home
+q|আন্টি কী এনেছিলেন?|What did the lady bring?|শৈবালের স্যুপ / seaweed soup|কেক / a cake|উপহার / a present
+f|미역국|সামুদ্রিক শৈবালের স্যুপ|seaweed soup
+f|국|স্যুপ|soup
+f|하숙집|বোর্ডিং বাড়ি|boarding house
+f|들다|হাতে নেওয়া|to hold
+f|곡|টা (গান)|counter for songs
+f|열다|খোলা|to open
+F|여니까|열다
+=L12|138|기숙사 규칙|হোস্টেলের নিয়ম|Dormitory rules
+t|기숙사에 새로 들어온 학생들에게 몇 가지 규칙을 알려 드립니다.|হোস্টেলে নতুন আসা ছাত্রদের কয়েকটা নিয়ম জানাচ্ছি।|Here are a few rules for students new to the dormitory.
+t|기숙사 문은 밤 열두 시에 닫고 아침 다섯 시에 엽니다.|হোস্টেলের গেট রাত বারোটায় বন্ধ হয় আর সকাল পাঁচটায় খোলে।|The doors close at midnight and open at five in the morning.
+t|늦게 들어와야 할 때는 미리 사무실에 말씀해 주세요.|দেরিতে ফিরতে হলে আগে অফিসে জানাবেন।|If you have to come in late, tell the office in advance.
+t|방에서 요리를 하거나 담배를 피우면 안 됩니다.|ঘরে রান্না করা বা সিগারেট খাওয়া যাবে না।|You must not cook or smoke in the rooms.
+t|요리는 일 층에 있는 부엌에서 할 수 있습니다.|রান্না নিচতলার রান্নাঘরে করা যাবে।|You can cook in the kitchen on the first floor.
+t|세탁기는 한 번에 천 원이고 카드로만 낼 수 있습니다.|ওয়াশিং মেশিন একবারে এক হাজার ওন, শুধু কার্ডে দেওয়া যায়।|The washing machine is 1,000 won a time, by card only.
+t|밤 열 시 이후에는 다른 학생들을 위해 조용히 해 주시기 바랍니다.|রাত দশটার পর অন্যদের জন্য চুপচাপ থাকবেন।|After ten at night, please be quiet for the other students.
+q|গেট কখন বন্ধ হয়?|When do the doors close?|রাত বারোটায় / at midnight|রাত দশটায় / at ten|সকাল পাঁচটায় / at five am
+q|কোথায় রান্না করা যায়?|Where can you cook?|নিচতলার রান্নাঘরে / in the first-floor kitchen|নিজের ঘরে / in your room|ছাদে / on the roof
+q|ওয়াশিং মেশিনের টাকা কীভাবে দিতে হয়?|How do you pay for the washing machine?|শুধু কার্ডে / by card only|নগদে / in cash|মাসে একবার / once a month
+f|열두|বারো (গণনার আগে)|twelve (before a counter)
+f|일|এক|one
+f|기숙사|হোস্টেল|dormitory
+f|세탁기|ওয়াশিং মেশিন|washing machine
+f|바라다|অনুরোধ করা, চাওয়া|to hope, to request
+f|열다|খোলা|to open
+f|사무실|অফিস|office
+F|엽니다|열다

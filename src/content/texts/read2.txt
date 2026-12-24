@@ -1,0 +1,184 @@
+=R11|80|이사하는 날|বাসা বদলের দিন|Moving day
+t|지난 토요일에 새 집으로 이사했습니다.|গত শনিবার নতুন বাসায় উঠেছি।|Last Saturday I moved to a new home.
+t|전에 살던 방은 학교에서 가까웠지만 너무 좁고 어두웠습니다.|আগের ঘরটা স্কুলের কাছে ছিল, কিন্তু খুব ছোট আর অন্ধকার।|My old room was close to school but too small and dark.
+t|새 집은 조금 멀지만 창문이 커서 아침마다 햇빛이 들어옵니다.|নতুন বাসা একটু দূরে, কিন্তু জানালা বড়, তাই রোজ সকালে রোদ আসে।|The new one is a little far, but it has a big window, so the sun comes in every morning.
+t|짐이 많지 않아서 친구 두 명이 도와주었습니다.|জিনিসপত্র বেশি ছিল না, তাই দুই বন্ধু সাহায্য করেছে।|I did not have many things, so two friends helped me.
+t|민수는 무거운 책상을 옮기고 카림은 부엌을 청소했습니다.|মিনসু ভারী টেবিল সরাল আর করিম রান্নাঘর পরিষ্কার করল।|Minsu moved the heavy desk and Karim cleaned the kitchen.
+t|일이 끝난 후에 우리는 방바닥에 앉아서 짜장면을 먹었습니다.|কাজ শেষে আমরা মেঝেতে বসে জাজাংমিয়ন খেলাম।|After the work we sat on the floor and ate jajangmyeon.
+t|한국 사람들은 이사하는 날 짜장면을 자주 시켜 먹는다고 합니다.|শুনেছি কোরিয়ানরা বাসা বদলের দিন প্রায়ই জাজাংমিয়ন অর্ডার করে খায়।|They say Koreans often order jajangmyeon on moving day.
+t|빨리 배달되고 그릇 하나로 간단하게 먹을 수 있기 때문입니다.|কারণ তাড়াতাড়ি ডেলিভারি আসে আর এক বাটিতেই সহজে খাওয়া যায়।|That is because it comes quickly and is easy to eat from one bowl.
+t|저녁에는 옆집에 가서 인사도 했습니다.|সন্ধ্যায় পাশের বাসায় গিয়ে পরিচয়ও করলাম।|In the evening I also went next door to say hello.
+t|이웃 아주머니께서 과일을 주시면서 반갑다고 하셨습니다.|পাশের বাসার আন্টি ফল দিয়ে বললেন পরিচিত হয়ে খুশি।|The lady next door gave me fruit and said she was glad to meet me.
+t|새 동네가 벌써 마음에 듭니다.|নতুন পাড়াটা এখনই ভালো লেগে গেছে।|I already like my new neighbourhood.
+q|নতুন বাসার ভালো দিক কী?|What is good about the new home?|রোদ আসে / it gets sunlight|স্কুলের কাছে / it is close to school|রান্নাঘর বড় / the kitchen is big
+q|কে রান্নাঘর পরিষ্কার করেছে?|Who cleaned the kitchen?|করিম / Karim|মিনসু / Minsu|পাশের বাসার আন্টি / the neighbour
+q|কেন বাসা বদলের দিন জাজাংমিয়ন খায়?|Why do people eat jajangmyeon on moving day?|তাড়াতাড়ি আসে, খাওয়া সহজ / it is quick and easy|সবচেয়ে সস্তা বলে / it is the cheapest|পাশের বাসায় দেয় বলে / neighbours give it
+f|들다|মনে ধরা, পছন্দ হওয়া|to suit, to please
+=R12|87|한국의 배달 문화|কোরিয়ার ডেলিভারি সংস্কৃতি|Delivery in Korea
+t|한국에서는 거의 모든 음식을 집에서 받을 수 있습니다.|কোরিয়ায় প্রায় সব খাবার ঘরে বসেই পাওয়া যায়।|In Korea you can get almost any food at home.
+t|휴대폰으로 음식을 고르고 주소를 쓰면 보통 한 시간 안에 도착합니다.|মোবাইলে খাবার বেছে ঠিকানা লিখলে সাধারণত এক ঘণ্টার মধ্যে চলে আসে।|You choose food on your phone and enter your address, and it usually arrives within an hour.
+t|집뿐만 아니라 공원이나 강 옆에서도 음식을 시킬 수 있습니다.|শুধু বাসায় না, পার্ক বা নদীর পাশেও খাবার অর্ডার করা যায়।|You can order not only at home but also in a park or by the river.
+t|저도 처음에는 이런 문화가 아주 신기했습니다.|আমার কাছেও প্রথমে এই ব্যাপারটা খুব অবাক লেগেছিল।|At first this seemed very surprising to me too.
+t|하지만 배달 음식을 너무 자주 먹으면 돈이 많이 듭니다.|কিন্তু ডেলিভারির খাবার খুব বেশি খেলে অনেক টাকা লাগে।|But if you eat delivered food too often, it costs a lot.
+t|음식값에 배달비까지 내야 하기 때문입니다.|কারণ খাবারের দামের সাথে ডেলিভারি খরচও দিতে হয়।|You have to pay the delivery fee on top of the food.
+t|그리고 플라스틱 그릇이 많이 나와서 환경에도 좋지 않습니다.|আর অনেক প্লাস্টিকের বাটি জমে, তাই পরিবেশের জন্যও ভালো না।|It also creates many plastic containers, which is not good for the environment.
+t|그래서 저는 평일에는 집에서 요리를 하고 주말에만 배달을 시킵니다.|তাই আমি কাজের দিনে বাসায় রান্না করি আর শুধু ছুটির দিনে অর্ডার করি।|So I cook at home on weekdays and order only at weekends.
+t|편리한 것도 좋지만 건강과 돈도 생각해야 합니다.|সুবিধা ভালো, কিন্তু স্বাস্থ্য আর টাকার কথাও ভাবতে হয়।|Convenience is good, but you must think about health and money too.
+q|বেশি অর্ডার করলে সমস্যা কী?|What is the problem with ordering often?|টাকা বেশি খরচ হয় / it costs a lot|খাবার ঠান্ডা আসে / the food is cold|দেরি হয় / it is slow
+q|লেখক কখন অর্ডার করে?|When does the writer order?|শুধু ছুটির দিনে / only at weekends|প্রতিদিন / every day|কখনো না / never
+q|লেখকের মূল কথা কী?|What is the main point?|স্বাস্থ্য আর টাকার কথাও ভাবা উচিত / think of health and money too|ডেলিভারি বন্ধ হওয়া উচিত / delivery should stop|পার্কে খাওয়া ভালো / it is good to eat in parks
+f|들다|(টাকা) লাগা|to cost
+f|거의|প্রায়|almost
+f|안|ভেতরে, মধ্যে|within, inside
+=R13|94|첫 월급|প্রথম বেতন|My first pay
+t|어제 아르바이트를 시작하고 처음으로 월급을 받았습니다.|কাজ শুরু করার পর গতকাল প্রথম বেতন পেলাম।|Yesterday I got my first pay since starting my part-time job.
+t|통장에 들어온 돈을 보고 정말 기뻤습니다.|অ্যাকাউন্টে আসা টাকা দেখে সত্যিই খুশি হয়েছি।|I was really happy to see the money in my account.
+t|많은 돈은 아니지만 제가 일해서 번 돈이라서 더 소중하게 느껴졌습니다.|বেশি টাকা না, কিন্তু নিজে খেটে আয় করেছি বলে আরও দামি মনে হলো।|It was not much, but it felt precious because I had earned it by working.
+t|저는 먼저 월급 명세서를 확인했습니다.|আমি প্রথমে বেতনের হিসাবের কাগজটা মিলিয়ে দেখলাম।|First I checked the pay slip.
+t|일한 시간과 받은 돈이 맞는지 보는 것이 중요하기 때문입니다.|কারণ কাজের ঘণ্টা আর পাওয়া টাকা মেলে কি না দেখা জরুরি।|It is important to see whether the hours worked and the money match.
+t|다행히 모두 맞았습니다.|ভাগ্য ভালো, সব ঠিক ছিল।|Luckily, everything was right.
+t|저는 월급의 반을 저금하고 나머지로 방값과 책값을 내기로 했습니다.|ঠিক করলাম বেতনের অর্ধেক জমাব, আর বাকিটা দিয়ে ঘর ভাড়া ও বইয়ের দাম দেব।|I decided to save half of the pay and use the rest for rent and books.
+t|그리고 부모님께 드릴 선물도 샀습니다.|আর মা-বাবার জন্য উপহারও কিনেছি।|And I bought a present for my parents.
+t|어머니께는 따뜻한 장갑을, 아버지께는 모자를 보낼 겁니다.|মাকে গরম দস্তানা আর বাবাকে টুপি পাঠাব।|I will send my mother warm gloves and my father a hat.
+t|한국에서는 첫 월급을 받으면 부모님께 선물을 하는 사람이 많습니다.|কোরিয়ায় প্রথম বেতন পেলে অনেকেই মা-বাবাকে উপহার দেয়।|In Korea many people give their parents a present when they get their first pay.
+t|저도 그 마음을 이제 알 것 같습니다.|আমিও এখন সেই অনুভূতিটা বুঝতে পারছি মনে হয়।|I think I understand that feeling now.
+q|লেখক প্রথমে কী করল?|What did the writer do first?|বেতনের হিসাব মিলিয়ে দেখল / checked the pay slip|উপহার কিনল / bought presents|মাকে ফোন করল / called home
+q|বেতনের অর্ধেক দিয়ে কী করবে?|What will half of the pay be used for?|জমাবে / savings|ঘর ভাড়া দেবে / rent|দস্তানা কিনবে / gloves
+q|কেন টাকাটা দামি মনে হলো?|Why did the money feel precious?|নিজে কাজ করে আয় করেছে / the writer earned it|অনেক বেশি টাকা / it was a lot|মা-বাবা দিয়েছেন / it came from the parents
+f|나머지|বাকিটা|the rest
+f|맞다|ঠিক হওয়া, মেলা|to be right, to match
+=R14|101|할머니의 시장|দাদির বাজার|Grandmother's market
+t|우리 동네에는 오래된 시장이 하나 있습니다.|আমাদের পাড়ায় একটা পুরোনো বাজার আছে।|There is an old market in our neighbourhood.
+t|그 시장에는 삼십 년 동안 채소를 파신 할머니가 계십니다.|সেই বাজারে একজন দাদি আছেন যিনি ত্রিশ বছর ধরে সবজি বিক্রি করেন।|In that market there is an old lady who has sold vegetables for thirty years.
+t|할머니는 새벽 네 시에 일어나서 제일 신선한 채소를 골라 오십니다.|দাদি ভোর চারটায় উঠে সবচেয়ে টাটকা সবজি বেছে আনেন।|She gets up at four in the morning and picks the freshest vegetables.
+t|저는 마트보다 할머니의 가게에 가는 것을 더 좋아합니다.|সুপারশপের চেয়ে দাদির দোকানে যেতে আমার বেশি ভালো লাগে।|I like going to her stall more than to the supermarket.
+t|값도 싸고 할머니와 이야기를 나눌 수 있기 때문입니다.|কারণ দামও কম আর দাদির সাথে গল্প করা যায়।|It is cheaper, and I can chat with her.
+t|할머니는 제가 갈 때마다 "학생, 밥은 먹고 다녀?" 하고 물으십니다.|আমি গেলেই দাদি জিজ্ঞেস করেন "বাবা, ঠিকমতো ভাত খাও তো?"|Every time I go she asks, "Student, are you eating properly?"
+t|그리고 고추나 파를 조금 더 넣어 주십니다.|আর একটু বেশি মরিচ বা পেঁয়াজপাতা দিয়ে দেন।|And she puts in a few extra chillies or spring onions.
+t|한국 사람들은 이것을 덤이라고 합니다.|কোরিয়ানরা এটাকে "덤" মানে ফাউ বলে।|Koreans call this "deom", a little extra.
+t|덤에는 돈으로 살 수 없는 정이 들어 있습니다.|ফাউয়ের মধ্যে এমন মায়া থাকে যা টাকায় কেনা যায় না।|In that little extra there is a warmth that money cannot buy.
+t|요즘은 큰 마트가 많아져서 시장을 찾는 사람이 줄고 있습니다.|আজকাল বড় সুপারশপ বেড়েছে বলে বাজারে মানুষ কমছে।|These days there are more big supermarkets, so fewer people visit the market.
+t|이런 시장이 오래오래 남아 있으면 좋겠습니다.|এমন বাজার অনেক দিন টিকে থাকলে ভালো হতো।|I hope markets like this stay for a long, long time.
+q|দাদি কতদিন ধরে সবজি বিক্রি করেন?|How long has she sold vegetables?|ত্রিশ বছর / thirty years|চার বছর / four years|তিন বছর / three years
+q|"덤" মানে কী?|What is "deom"?|ফাউ, বাড়তি একটু / a little extra|দাম কমানো / a discount|পুরোনো বাজার / an old market
+q|লেখকের ইচ্ছা কী?|What does the writer hope?|এমন বাজার টিকে থাকুক / that such markets last|বড় সুপারশপ হোক / for big supermarkets|সবজির দাম কমুক / for cheaper vegetables
+f|덤|ফাউ, বাড়তি একটু|a little extra, thrown in free
+f|정|মায়া, টান|warmth, affection
+f|파|পেঁয়াজপাতা|spring onion
+f|고추|মরিচ|chilli
+f|들다|ভেতরে থাকা|to be inside
+=R15|108|면접 보는 날|ইন্টারভিউয়ের দিন|Interview day
+t|오늘 편의점에서 아르바이트 면접을 봤습니다.|আজ একটা কনভিনিয়েন্স স্টোরে পার্ট-টাইম কাজের ইন্টারভিউ দিলাম।|Today I had an interview for a part-time job at a convenience store.
+t|늦으면 안 되니까 약속 시간보다 이십 분 일찍 도착했습니다.|দেরি করা চলবে না, তাই সময়ের বিশ মিনিট আগে পৌঁছালাম।|I could not be late, so I arrived twenty minutes early.
+t|밖에서 기다리는 동안 준비한 대답을 다시 연습했습니다.|বাইরে অপেক্ষার সময় তৈরি করা উত্তরগুলো আবার অনুশীলন করলাম।|While waiting outside I practised my prepared answers again.
+t|점장님은 먼저 왜 이 일을 하고 싶은지 물어보셨습니다.|ম্যানেজার প্রথমে জিজ্ঞেস করলেন কেন এই কাজ করতে চাই।|First the store manager asked why I wanted this job.
+t|저는 "한국말을 많이 쓰면서 일하고 싶습니다."라고 대답했습니다.|আমি বললাম "কোরিয়ান ভাষা বেশি ব্যবহার করে কাজ করতে চাই"।|I answered, "I want to work while using a lot of Korean."
+t|그다음에 언제 일할 수 있는지, 전에 일해 본 적이 있는지도 물어보셨습니다.|তারপর জিজ্ঞেস করলেন কখন কাজ করতে পারব আর আগে কাজ করেছি কি না।|Next I was asked when I could work and whether I had worked before.
+t|저는 식당에서 육 개월 동안 일했다고 말했습니다.|আমি বললাম রেস্টুরেন্টে ছয় মাস কাজ করেছি।|I said I had worked at a restaurant for six months.
+t|모르는 말이 하나 있었지만 "죄송하지만 다시 한번 말씀해 주시겠어요?"라고 물어봤습니다.|একটা কথা বুঝিনি, কিন্তু জিজ্ঞেস করলাম "মাফ করবেন, আরেকবার বলবেন?"|There was one word I did not know, but I asked, "I'm sorry, could you say that again?"
+t|점장님은 웃으시면서 쉬운 말로 다시 설명해 주셨습니다.|ম্যানেজার হেসে সহজ কথায় আবার বুঝিয়ে দিলেন।|The manager smiled and explained again in easy words.
+t|면접이 끝나고 나오는데 다리가 떨렸습니다.|ইন্টারভিউ শেষে বের হওয়ার সময় পা কাঁপছিল।|When I came out after the interview, my legs were shaking.
+t|저녁에 "내일부터 나올 수 있어요?"라는 전화를 받았습니다.|সন্ধ্যায় ফোন পেলাম "কাল থেকে আসতে পারবেন?"|In the evening I got a call: "Can you come from tomorrow?"
+q|লেখক কত আগে পৌঁছাল?|How early did the writer arrive?|বিশ মিনিট / twenty minutes|এক ঘণ্টা / an hour|ঠিক সময়ে / exactly on time
+q|কথা না বুঝে লেখক কী করল?|What did the writer do with an unknown word?|আবার বলতে অনুরোধ করল / asked to hear it again|চুপ করে থাকল / stayed silent|বের হয়ে গেল / left
+q|ফল কী হলো?|What was the result?|কাজ পেয়ে গেছে / got the job|কাজ পায়নি / did not get it|আরেকটা ইন্টারভিউ দিতে হবে / needs another interview
+f|점장|দোকানের ম্যানেজার|store manager
+F|나오는데|나오다
+=R16|115|비 오는 날의 우산|বৃষ্টির দিনের ছাতা|An umbrella on a rainy day
+t|어느 날 수업이 끝났는데 갑자기 비가 많이 왔습니다.|একদিন ক্লাস শেষ হতেই হঠাৎ খুব বৃষ্টি নামল।|One day, when class ended, it suddenly rained hard.
+t|저는 우산이 없어서 학교 문 앞에 서 있었습니다.|আমার ছাতা ছিল না, তাই স্কুলের গেটের সামনে দাঁড়িয়ে ছিলাম।|I had no umbrella, so I was standing at the school gate.
+t|그때 모르는 여학생이 다가와서 어디까지 가는지 물었습니다.|তখন এক অচেনা ছাত্রী এসে জিজ্ঞেস করল কোথায় যাব।|Then a girl I did not know came up and asked how far I was going.
+t|제가 지하철역까지 간다고 하니까 같이 쓰고 가자고 했습니다.|আমি মেট্রো স্টেশনে যাব বলতেই বলল চলো একসাথে ছাতা মাথায় দিয়ে যাই।|When I said the subway station, she suggested we share her umbrella.
+t|우리는 작은 우산을 같이 쓰고 천천히 걸었습니다.|আমরা ছোট ছাতাটা ভাগ করে আস্তে আস্তে হাঁটলাম।|We shared the small umbrella and walked slowly.
+t|그 학생의 이름은 수진이었고 저와 같은 수업을 듣고 있었습니다.|ওর নাম সুজিন, আর আমার সাথে একই ক্লাস করত।|Her name was Sujin, and she was taking the same class as me.
+t|역에 도착했을 때 수진 씨의 한쪽 어깨가 다 젖어 있었습니다.|স্টেশনে পৌঁছে দেখি সুজিনের এক কাঁধ পুরো ভেজা।|When we reached the station, one of Sujin's shoulders was all wet.
+t|저에게 우산을 더 많이 씌워 주었기 때문입니다.|কারণ ও আমার দিকেই ছাতা বেশি ধরেছিল।|It was because she had held the umbrella more over me.
+t|미안하고 고마워서 다음 날 따뜻한 커피를 한 잔 사 주었습니다.|লজ্জা আর কৃতজ্ঞতায় পরদিন এক কাপ গরম কফি কিনে দিলাম।|I felt sorry and grateful, so the next day I bought her a warm coffee.
+t|그날부터 우리는 좋은 친구가 되었습니다.|সেদিন থেকে আমরা ভালো বন্ধু।|From that day we became good friends.
+t|지금도 비가 오면 그 작은 우산이 생각납니다.|এখনো বৃষ্টি হলে সেই ছোট ছাতাটার কথা মনে পড়ে।|Even now, when it rains, I think of that small umbrella.
+q|সুজিনের কাঁধ কেন ভেজা ছিল?|Why was Sujin's shoulder wet?|লেখকের দিকে ছাতা বেশি ধরেছিল / she held the umbrella over the writer|ছাতা ছেঁড়া ছিল / the umbrella was torn|দৌড়ে এসেছিল / she had run
+q|লেখক পরদিন কী করল?|What did the writer do the next day?|কফি কিনে দিল / bought her coffee|ছাতা কিনে দিল / bought her an umbrella|ক্লাসে গেল না / missed class
+q|তারা এখন কী?|What are they now?|ভালো বন্ধু / good friends|সহকর্মী / colleagues|অচেনা / strangers
+f|쓰다|(ছাতা) মাথায় দেওয়া|to use, to hold (an umbrella)
+f|씌우다|মাথার ওপর ধরা|to cover, to hold over
+f|듣다|(ক্লাস) করা, শোনা|to take (a class), to listen
+f|한쪽|এক পাশ|one side
+=R17|121|설날 아침|নববর্ষের সকাল|Seollal morning
+t|설날은 음력으로 새해의 첫날입니다.|সললাল হলো চান্দ্র বছরের প্রথম দিন।|Seollal is the first day of the lunar new year.
+t|올해 저는 민수 씨 집에서 설날을 보냈습니다.|এ বছর আমি মিনসুর বাসায় সললাল কাটিয়েছি।|This year I spent Seollal at Minsu's home.
+t|아침에 온 가족이 모여서 할아버지와 할머니께 세배를 드렸습니다.|সকালে পুরো পরিবার একসাথে হয়ে দাদা-দাদিকে নত হয়ে সালাম করল।|In the morning the whole family gathered and bowed to the grandparents.
+t|세배는 어른께 큰절을 하면서 새해 인사를 하는 것입니다.|세배 মানে বড়দের পুরো নত হয়ে নতুন বছরের শুভেচ্ছা জানানো।|Sebae is wishing elders a happy new year with a deep bow.
+t|저도 민수 씨에게 배운 대로 절을 했습니다.|আমিও মিনসুর কাছে শেখা মতো সালাম করলাম।|I too bowed the way Minsu had taught me.
+t|할아버지께서는 "새해 복 많이 받아라." 하시면서 세뱃돈을 주셨습니다.|দাদা "নতুন বছরে অনেক সৌভাগ্য হোক" বলে সালামি দিলেন।|The grandfather said, "May you have much luck in the new year," and gave me New Year money.
+t|방글라데시의 이드 때 어른들이 주시는 돈과 비슷해서 반가웠습니다.|বাংলাদেশে ঈদে বড়রা যে সালামি দেন, তার মতো বলে ভালো লাগল।|I was pleased because it was like the money elders give at Eid in Bangladesh.
+t|그다음에 우리는 떡국을 먹었습니다.|তারপর আমরা তকগুক (চালের পিঠার স্যুপ) খেলাম।|Then we ate rice cake soup.
+t|한국에서는 떡국을 먹어야 한 살을 더 먹는다고 말합니다.|কোরিয়ায় বলে, তকগুক খেলেই বয়স এক বছর বাড়ে।|In Korea they say you only turn a year older once you eat rice cake soup.
+t|저는 두 그릇을 먹어서 두 살이 많아졌다고 모두 웃었습니다.|আমি দুই বাটি খেয়েছি বলে সবাই হেসে বলল দুই বছর বেড়ে গেছি।|I ate two bowls, so everyone laughed that I was now two years older.
+t|고향은 멀지만 가족과 함께 있는 것처럼 따뜻한 하루였습니다.|দেশ দূরে, তবু পরিবারের সাথে থাকার মতোই উষ্ণ একটা দিন ছিল।|Home is far away, but it was a warm day, as if I were with my family.
+q|세배 মানে কী?|What is sebae?|বড়দের নত হয়ে নতুন বছরের সালাম / a new year bow to elders|নতুন বছরের খাবার / new year food|নতুন জামা / new clothes
+q|সালামির সাথে লেখক কী মেলাল?|What did the writer compare the money to?|ঈদের সালামি / Eid money|জন্মদিনের উপহার / a birthday present|বেতন / pay
+q|সবাই কেন হাসল?|Why did everyone laugh?|লেখক দুই বাটি খেয়েছে / the writer ate two bowls|লেখক পড়ে গেছে / the writer fell|লেখক ভুল নাম বলেছে / the writer said a wrong name
+f|이드|ঈদ|Eid
+f|복|সৌভাগ্য|luck, blessing
+f|절|নত হয়ে সালাম|bow
+f|온|পুরো|whole
+f|때|সময়|time, when
+f|큰절|পুরো নত হয়ে সালাম|deep bow
+f|떡국|চালের পিঠার স্যুপ|rice cake soup
+f|음력|চান্দ্র পঞ্জিকা|lunar calendar
+=R18|128|돈을 아끼는 방법|টাকা বাঁচানোর উপায়|Ways to save money
+t|유학생에게 돈 관리는 공부만큼 중요합니다.|বিদেশি ছাত্রের কাছে টাকার হিসাব পড়াশোনার মতোই জরুরি।|For a student abroad, managing money matters as much as studying.
+t|오늘은 제가 일 년 동안 해 본 방법 세 가지를 소개하려고 합니다.|আজ আমি এক বছর ধরে করে দেখা তিনটা উপায় বলব।|Today I want to introduce three methods I have tried for a year.
+t|첫째, 쓴 돈을 매일 적습니다.|প্রথমত, খরচের টাকা রোজ লিখে রাখি।|First, I write down what I spend every day.
+t|커피 한 잔도 빼놓지 않고 적으면 어디에 돈을 많이 쓰는지 알 수 있습니다.|এক কাপ কফিও বাদ না দিয়ে লিখলে বোঝা যায় কোথায় বেশি খরচ হচ্ছে।|If you note even a cup of coffee, you can see where the money goes.
+t|둘째, 장을 볼 때는 살 것을 미리 정해 놓고 갑니다.|দ্বিতীয়ত, বাজারে যাওয়ার আগে কী কিনব ঠিক করে যাই।|Second, I decide what to buy before I go shopping.
+t|배가 고플 때 마트에 가면 필요 없는 것까지 사게 되기 때문입니다.|কারণ খিদে নিয়ে দোকানে গেলে অপ্রয়োজনীয় জিনিসও কেনা হয়ে যায়।|If you go to the shop hungry, you end up buying things you do not need.
+t|셋째, 저녁 여덟 시 이후에 마트에 가 보세요.|তৃতীয়ত, রাত আটটার পরে সুপারশপে গিয়ে দেখুন।|Third, try going to the supermarket after eight in the evening.
+t|빵이나 반찬처럼 오래 둘 수 없는 음식을 싸게 파는 곳이 많습니다.|রুটি বা তরকারির মতো বেশিদিন না থাকা খাবার অনেক জায়গায় সস্তায় বিক্রি হয়।|Many places sell food that does not keep, such as bread and side dishes, cheaply.
+t|이렇게 해서 저는 한 달에 십만 원쯤 아낄 수 있었습니다.|এভাবে আমি মাসে প্রায় এক লাখ ওন বাঁচাতে পেরেছি।|This way I was able to save about 100,000 won a month.
+t|무조건 안 쓰는 것보다 꼭 필요한 곳에 쓰는 것이 더 중요합니다.|একদম খরচ না করার চেয়ে দরকারি জায়গায় খরচ করা বেশি জরুরি।|Spending on what you truly need matters more than never spending.
+t|아낀 돈으로는 가끔 친구들과 맛있는 것을 먹으러 갑니다.|বাঁচানো টাকায় মাঝে মাঝে বন্ধুদের সাথে ভালো কিছু খেতে যাই।|With the money I save, I sometimes go out for good food with friends.
+q|কেন খিদে নিয়ে দোকানে যাওয়া ঠিক না?|Why not go shopping hungry?|অপ্রয়োজনীয় জিনিস কেনা হয় / you buy things you do not need|দাম বেশি থাকে / prices are higher|দোকান বন্ধ থাকে / the shop is closed
+q|রাত আটটার পরে কী হয়?|What happens after eight?|কিছু খাবার সস্তায় বিক্রি হয় / some food is sold cheaply|দোকান খোলে / the shop opens|ভিড় বাড়ে / it gets crowded
+q|লেখকের মতে কোনটা বেশি জরুরি?|What matters more to the writer?|দরকারি জায়গায় খরচ করা / spending on what you need|একদম খরচ না করা / never spending|বেশি আয় করা / earning more
+f|장|বাজার করা|shopping for food, market
+f|배|পেট|stomach
+f|고프다|খিদে পাওয়া|to be hungry
+=R19|135|한국 사람의 "빨리빨리"|কোরিয়ানদের "তাড়াতাড়ি"|"Quickly, quickly" in Korea
+t|한국에 온 외국인이 제일 먼저 배우는 말 중의 하나가 "빨리빨리"입니다.|কোরিয়ায় আসা বিদেশিরা সবার আগে যে কথাগুলো শেখে, তার একটা "빨리빨리"।|One of the first words foreigners in Korea learn is "ppalli-ppalli".
+t|식당에서도, 회사에서도, 길에서도 이 말을 자주 들을 수 있습니다.|রেস্টুরেন্টে, অফিসে, রাস্তায়, সব জায়গায় এই কথা শোনা যায়।|You can hear it often in restaurants, at work and on the street.
+t|한국 사람들은 엘리베이터 문이 닫히는 몇 초도 기다리지 못하고 단추를 누릅니다.|কোরিয়ানরা লিফটের দরজা বন্ধ হওয়ার কয়েক সেকেন্ডও অপেক্ষা না করে বোতাম চাপে।|Koreans cannot wait even the few seconds for a lift door to close, and press the button.
+t|저는 처음에 이런 모습이 조금 무서웠습니다.|আমার প্রথমে এটা একটু ভয়ের লেগেছিল।|At first this scared me a little.
+t|식당에서 일할 때 사장님이 "빨리!"라고 하시면 화가 나신 줄 알았습니다.|রেস্টুরেন্টে কাজের সময় বস "জলদি!" বললে ভাবতাম রেগে গেছেন।|When I worked in a restaurant and the boss said "Quick!", I thought the boss was angry.
+t|그런데 시간이 지나면서 그 말의 뜻을 알게 되었습니다.|কিন্তু সময়ের সাথে সাথে কথাটার মানে বুঝলাম।|But as time passed I came to understand what it meant.
+t|화를 내는 것이 아니라 손님을 기다리게 하고 싶지 않은 마음이었습니다.|রাগ নয়, কাস্টমারকে অপেক্ষা করাতে না চাওয়ার মন ছিল সেটা।|It was not anger but not wanting to keep the guests waiting.
+t|빨리빨리 문화 덕분에 인터넷과 배달이 아주 빠르고 편리합니다.|এই তাড়াতাড়ি সংস্কৃতির কারণেই ইন্টারনেট আর ডেলিভারি এত দ্রুত ও সুবিধার।|Thanks to this culture, the internet and delivery are fast and convenient.
+t|하지만 너무 서두르면 실수를 하거나 다칠 수도 있습니다.|কিন্তু বেশি তাড়াহুড়া করলে ভুল হতে পারে বা চোটও লাগতে পারে।|But if you hurry too much, you may make mistakes or get hurt.
+t|특히 부엌에서 일할 때는 빠른 것보다 안전한 것이 먼저입니다.|বিশেষ করে রান্নাঘরে কাজের সময় গতির চেয়ে নিরাপত্তা আগে।|Especially in a kitchen, safety comes before speed.
+t|저는 요즘 빠르게 움직이지만 마음은 천천히 가지려고 합니다.|আমি এখন দ্রুত চলি, কিন্তু মনটা শান্ত রাখার চেষ্টা করি।|These days I move quickly but try to keep a calm mind.
+q|বস "빨리!" বললে আসলে কী বোঝাতেন?|What did the boss really mean by "Quick!"?|কাস্টমারকে অপেক্ষা করানো যাবে না / guests should not wait|তিনি রেগে গেছেন / the boss was angry|বাড়ি যাও / go home
+q|এই সংস্কৃতির ভালো দিক কী?|What is good about this culture?|ইন্টারনেট আর ডেলিভারি দ্রুত / fast internet and delivery|ভুল কম হয় / fewer mistakes|সবাই ধীরে চলে / everyone is slow
+q|রান্নাঘরে কোনটা আগে?|What comes first in a kitchen?|নিরাপত্তা / safety|গতি / speed|কাস্টমার / guests
+f|단추|বোতাম|button
+f|화|রাগ|anger
+f|가지다|রাখা|to have, to keep
+F|가지려고|가지다
+=R20|142|한국어를 배우는 이유|কোরিয়ান শেখার কারণ|Why I learn Korean
+t|사람들은 저에게 왜 한국어를 배우느냐고 자주 묻습니다.|মানুষ আমাকে প্রায়ই জিজ্ঞেস করে কেন কোরিয়ান শিখি।|People often ask me why I learn Korean.
+t|처음에는 한국 드라마를 자막 없이 보고 싶어서 시작했습니다.|শুরু করেছিলাম সাবটাইটেল ছাড়া কোরিয়ান নাটক দেখব বলে।|I began because I wanted to watch Korean dramas without subtitles.
+t|그런데 한국에 와서 살아 보니까 이유가 달라졌습니다.|কিন্তু কোরিয়ায় এসে থেকে দেখি কারণটা বদলে গেছে।|But after coming to live in Korea, my reason changed.
+t|한국어를 모르면 은행이나 병원에서 아무것도 할 수 없었습니다.|কোরিয়ান না জানলে ব্যাংকে বা হাসপাতালে কিছুই করতে পারতাম না।|Without Korean I could do nothing at the bank or the hospital.
+t|아르바이트를 구할 때도 말을 잘하는 사람이 좋은 자리를 얻었습니다.|পার্ট-টাইম কাজ খোঁজার সময়ও যারা ভালো কথা বলতে পারত তারা ভালো কাজ পেত।|When looking for part-time work too, people who spoke well got the good jobs.
+t|그래서 저는 하루에 단어를 스무 개씩 외우기로 했습니다.|তাই ঠিক করলাম দিনে বিশটা করে শব্দ মুখস্থ করব।|So I decided to memorise twenty words a day.
+t|버스를 기다리면서 단어를 듣고, 자기 전에 배운 문장을 소리 내서 읽었습니다.|বাসের অপেক্ষায় শব্দ শুনতাম, আর ঘুমের আগে শেখা বাক্য জোরে পড়তাম।|I listened to words while waiting for the bus and read sentences aloud before bed.
+t|처음 석 달은 실력이 늘지 않는 것 같아서 답답했습니다.|প্রথম তিন মাস মনে হতো উন্নতি হচ্ছে না, তাই হতাশ লাগত।|For the first three months I felt frustrated because I did not seem to improve.
+t|그러던 어느 날 옆에 앉은 사람들의 이야기가 갑자기 들리기 시작했습니다.|তারপর একদিন পাশে বসা মানুষদের কথা হঠাৎ বুঝতে শুরু করলাম।|Then one day I suddenly began to understand the people sitting next to me.
+t|그때의 기쁨은 지금도 잊을 수 없습니다.|সেই মুহূর্তের আনন্দ এখনো ভুলতে পারি না।|I still cannot forget the joy of that moment.
+t|지금 저에게 한국어는 시험 과목이 아니라 새로운 세상으로 들어가는 문입니다.|এখন আমার কাছে কোরিয়ান কোনো পরীক্ষার বিষয় না, নতুন জগতে ঢোকার দরজা।|Now, for me, Korean is not an exam subject but a door into a new world.
+q|লেখক প্রথমে কেন শেখা শুরু করেছিল?|Why did the writer first start?|সাবটাইটেল ছাড়া নাটক দেখতে / to watch dramas without subtitles|ব্যাংকে কাজ করতে / to work at a bank|পরীক্ষা দিতে / for an exam
+q|লেখক ঘুমের আগে কী করত?|What did the writer do before bed?|বাক্য জোরে পড়ত / read sentences aloud|নাটক দেখত / watched dramas|গান শুনত / listened to songs
+q|প্রথম তিন মাস কেমন লেগেছিল?|How were the first three months?|হতাশ / frustrating|খুব সহজ / very easy|মজার / fun
+F|들리기|들리다
+f|들리다|শোনা যাওয়া|to be heard
+f|내다|বের করা|to make (a sound), to let out
+f|늘다|বাড়া, উন্নতি হওয়া|to increase, to improve

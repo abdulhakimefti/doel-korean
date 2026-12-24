@@ -1,0 +1,34 @@
+=J3
+F|시까지|시
+=J4
+f|년|বছর|year
+=J6
+f|부|কপি|copy
+=J10
+f|갖다|এনে, নিয়ে|bringing, taking
+=J12
+f|데다|ছ্যাঁকা লাগা|to get burnt
+=R5
+F|삼|삼
+=R15
+f|타다|পুড়ে যাওয়া|to burn
+=R16
+f|갖다|এনে|bringing
+=H1
+F|칠|칠
+=H3
+F|가져다|가져다
+=S4
+F|들어|들다
+f|들다|ভেতরে থাকা|to be inside
+=L1
+f|돌리다|(মেশিন) চালানো|to run (a machine)
+=L4
+f|조|দল|team
+=F5
+f|단|স্তর, থাক|layer
+f|내리다|নামানো|to unload
+=F6
+F|데려다|데리다
+=F7
+f|배|গুণ|times (as much)

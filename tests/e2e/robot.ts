@@ -1,5 +1,7 @@
 /** A robot learner for the dev server: import it from the browser console to play lessons through the real screen. */
 import { ITEMS as ALL, LESSONS as EVERY, byId } from '../../src/content'
+import { lessonSentences } from '../../src/lib/exercises'
+import { jobWords } from '../../src/lib/jobwords'
 
 /** The lesson on screen comes first, because the same meaning can appear in several lessons. */
 const here = () => byId.get(location.hash.split('/').pop() ?? '')
@@ -12,7 +14,7 @@ const text = (q: string, root: ParentNode = document) => $(q, root)?.textContent
 export async function play(stop = '', miss = 0, max = 600) {
   const seen: Record<string, number> = {}, say = (k: string) => { seen[k] = (seen[k] ?? 0) + 1 }
   let lowest = 5
-  const l0 = here(), ITEMS = l0 ? [...l0.items, ...ALL] : ALL, LESSONS = l0 ? [l0, ...EVERY] : EVERY
+  const l0 = here(), ITEMS = l0 ? [...jobWords(l0), ...l0.items, ...(l0.kind === 'job' ? lessonSentences(l0) : []), ...ALL] : ALL, LESSONS = l0 ? [l0, ...EVERY] : EVERY
   for (let n = 0; n < max; n++) {
     await wait(6)
     const p = $('.player')
@@ -26,17 +28,24 @@ export async function play(stop = '', miss = 0, max = 600) {
     const foot = $('.p-foot .btn', p); if (foot) { foot.click(); continue }
     lowest = Math.min(lowest, '০১২৩৪৫'.indexOf(text('.lives', p)))
     const wrong = Math.random() < miss, card = $('.card', p)!, opts = [...card.querySelectorAll<HTMLButtonElement>('.opt')], check = () => [...card.querySelectorAll<HTMLButtonElement>('.btn')].at(-1)!
+    if ($('.gap-opts', card)) {
+      const bn = text('.mean', card), names = opts.map(o => text('b', o)), t = [...ITEMS.flatMap(i => [i.ex, i]), ...LESSONS.flatMap(l => l.dialog)].find(x => x?.bn === bn && names.some(n => x.ko.includes(n)))
+      const right = names.findIndex(n => t && t.ko === [...card.querySelectorAll('.word > span')].map(x => ($('.hole', x) ? x.textContent!.replace($('.hole', x)!.textContent!, n) : x.textContent!).trim()).join(' '))
+      if (right < 0) throw new Error(`no gap word for ${bn}`)
+      say('gap'); opts[wrong ? (right + 1) % 4 : right].click(); await wait(10); check().click(); continue
+    }
     if (opts.length) {
-      const word = text('.word', card), mean = text('.mean', card), names = opts.map(o => text('b', o))
+      const word = text('p.word', card), mean = text('.mean', card), names = opts.map(o => text('b', o))
       const it = ITEMS.find(i => (word ? i.ko === word : i.bn === mean) && names.some(x => x === i.ko || x === i.bn)), q = LESSONS.find(l => l.question && names.every(x => l.question!.options.some(o => o.bn === x)))
       const right = opts.findIndex((_, i) => (it ? names[i] === (word ? it.bn : it.ko) : names[i] === q?.question?.options[0].bn))
       if (right < 0) throw new Error(`no right option: ${word || mean} / ${names.join(' | ')}`)
       say(q && !it ? 'dialog' : word ? 'read' : 'recall'); opts[wrong ? (right + 1) % opts.length : right].click(); await wait(10); check().click(); continue
     }
+    if ($('.trace', card)) { say('trace'); $('.foot .link', card)!.click(); continue }
     const input = $<HTMLInputElement>('input.field', card)
     if (input) { const it = ITEMS.find(i => i.bn === text('.mean', card)); if (!it) throw new Error(`no word for ${text('.mean', card)}`); say('type'); type(input, wrong ? '가나다라' : it.ko); await wait(10); check().click(); continue }
     if ($('.tiles', card)) {
-      const bn = text('.mean', card), tiles = [...card.querySelectorAll('.tile')].map(x => x.textContent ?? ''), t = [...ITEMS.flatMap(i => [i, i.ex]), ...LESSONS.flatMap(l => [...(l.grammar?.examples ?? []), ...l.dialog])].find(x => x?.bn === bn && x.ko.split(' ').every(w => tiles.includes(w))); if (!t) throw new Error(`no sentence for ${bn}`)
+      const bn = text('.mean', card) || $('[data-bn]', card)!.getAttribute('data-bn')!, tiles = [...card.querySelectorAll('.tile')].map(x => x.textContent ?? ''), t = [...ITEMS.flatMap(i => [i, i.ex]), ...LESSONS.flatMap(l => [...(l.grammar?.examples ?? []), ...l.dialog])].find(x => x?.bn === bn && x.ko.split(' ').every(w => tiles.includes(w))); if (!t) throw new Error(`no sentence for ${bn}`)
       say('build'); const words = t.ko.split(' '); if (wrong) words.pop()
       const old = $('.slot .tile', card); if (old) { while ($('.slot .tile', card)) { $('.slot .tile', card)!.click(); await wait(5) } }
       for (const w of words) { [...card.querySelectorAll<HTMLButtonElement>('.tiles .tile:not(.used)')].find(b => b.textContent === w)!.click(); await wait(5) }
@@ -50,20 +59,21 @@ export async function play(stop = '', miss = 0, max = 600) {
 
 /** Plays the given lessons in order and reports anything that did not end with a pass. */
 export async function course(ids: string[], miss = 0.15) {
-  const bad: unknown[] = [], totals: Record<string, number> = {}; let repairs = 0
+  const bad: unknown[] = [], totals: Record<string, number> = {}; let repairs = 0, words = 0
   for (const id of ids) {
     location.hash = `/lesson/${id}`; await wait(80)
     const b = [...document.querySelectorAll<HTMLButtonElement>('.page .btn')][0]
     if (!$('.list') || !b) { bad.push([id, 'closed']); continue }
     b.click(); await wait(40)
     try {
-      const r = await play('', miss, 3000) as Record<string, string | number>
+      let r = await play('', miss, 3000) as Record<string, string | number>
+      if (r.ended === 'সব শব্দ পাকা!') { words++; $('.stage .btn')!.click(); await wait(40); r = await play('', miss, 3000) as Record<string, string | number> }
       for (const [k, v] of Object.entries(r)) if (typeof v === 'number' && k !== 'n' && k !== 'lowest') totals[k] = (totals[k] ?? 0) + v
       if (r.lowest === 0) repairs++
       if (r.ended !== 'স্টেশন পার!') bad.push([id, r])
     } catch (e) { bad.push([id, String(e)]) }
   }
-  return { played: ids.length, bad, repairs, totals }
+  return { played: ids.length, words, bad, repairs, totals }
 }
 
 /** Types the sample answer for every step of every talk. */

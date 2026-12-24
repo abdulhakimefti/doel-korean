@@ -1,0 +1,265 @@
+=R21|150|김치의 비밀|কিমচির রহস্য|The secret of kimchi
+t|김치는 한국 사람의 밥상에서 빠질 수 없는 음식이다.|কিমচি কোরিয়ানদের খাবার টেবিলে না থাকলেই নয় এমন খাবার।|Kimchi is a food that cannot be missing from a Korean table.
+t|옛날에는 겨울에 신선한 채소를 구하기가 어려웠다.|আগেকার দিনে শীতকালে টাটকা সবজি পাওয়া কঠিন ছিল।|In the old days it was hard to get fresh vegetables in winter.
+t|그래서 사람들은 가을에 배추를 소금에 절여서 겨울 동안 먹을 음식을 만들었다.|তাই মানুষ শরতে বাঁধাকপি লবণে মাখিয়ে সারা শীতের খাবার বানাত।|So in autumn people salted cabbage and made food to eat through the winter.
+t|이렇게 온 가족이 모여서 김치를 많이 만드는 일을 김장이라고 한다.|এভাবে পুরো পরিবার মিলে অনেক কিমচি বানানোর কাজকে গিমজাং বলে।|This work of the whole family making a lot of kimchi together is called gimjang.
+t|김장하는 날에는 이웃들도 서로 도와주고, 갓 만든 김치를 나누어 먹었다.|গিমজাংয়ের দিন প্রতিবেশীরাও একে অন্যকে সাহায্য করত আর সদ্য বানানো কিমচি ভাগ করে খেত।|On gimjang day neighbours helped each other and shared the freshly made kimchi.
+t|김치는 시간이 지날수록 맛이 달라진다.|যত সময় যায়, কিমচির স্বাদ তত বদলায়।|The taste of kimchi changes as time passes.
+t|처음에는 아삭아삭하고 신선하지만 며칠이 지나면 조금씩 신맛이 난다.|প্রথমে মচমচে আর টাটকা থাকে, কিন্তু কয়েক দিন পর একটু একটু টক হয়।|At first it is crisp and fresh, but after a few days it slowly turns sour.
+t|이것은 김치가 상한 것이 아니라 익은 것이다.|এর মানে কিমচি নষ্ট হয়নি, বরং পেকেছে।|This does not mean the kimchi has gone bad but that it has ripened.
+t|잘 익은 김치로는 찌개나 볶음밥을 만들어 먹는다.|ভালো পাকা কিমচি দিয়ে জিগে বা ভাজা ভাত রেঁধে খায়।|Well-ripened kimchi is used to make stew or fried rice.
+t|요즘은 직접 김장을 하는 집이 줄어들고 있다.|আজকাল নিজে গিমজাং করে এমন পরিবার কমছে।|These days fewer homes make their own kimchi.
+t|바쁜 직장인들은 마트나 인터넷에서 김치를 사 먹는 경우가 많다.|ব্যস্ত চাকরিজীবীরা অনেক সময় সুপারশপ বা ইন্টারনেট থেকে কিমচি কিনে খায়।|Busy workers often buy kimchi from supermarkets or online.
+t|그렇지만 아직도 많은 사람들이 어머니의 김치 맛을 가장 그리워한다.|তবু এখনো অনেকে মায়ের হাতের কিমচির স্বাদ সবচেয়ে মিস করে।|Even so, many people still miss the taste of their mother's kimchi most.
+q|আগে কেন কিমচি বানানো হতো?|Why was kimchi made in the past?|শীতে টাটকা সবজি পাওয়া কঠিন ছিল / fresh vegetables were rare in winter|বিক্রি করার জন্য / to sell it|সবজি খুব দামি ছিল / vegetables were expensive
+q|কিমচি টক হলে তার মানে কী?|What does it mean when kimchi turns sour?|পেকেছে / it has ripened|নষ্ট হয়েছে / it has gone bad|লবণ কম / it lacks salt
+q|আজকাল কী হচ্ছে?|What is happening these days?|নিজে বানানো পরিবার কমছে / fewer homes make their own|কেউ কিমচি খায় না / nobody eats it|সবাই গিমজাং করে / everyone makes it
+f|절이다|লবণে মাখিয়ে রাখা|to salt, to pickle
+f|갓|সদ্য|just, freshly
+f|익다|পাকা (গেঁজে ওঠা)|to ripen, to ferment
+f|상하다|নষ্ট হওয়া|to go bad
+f|밥상|খাবার টেবিল|dining table
+f|신맛|টক স্বাদ|sour taste
+f|아삭아삭하다|মচমচে হওয়া|to be crisp
+F|상한|상하다
+F|익은|익다
+=R22|161|분리수거, 어렵지 않아요|ময়লা আলাদা করা কঠিন না|Sorting waste is not hard
+t|한국에 처음 온 외국인들이 자주 당황하는 것 중 하나가 쓰레기를 버리는 방법이다.|কোরিয়ায় নতুন আসা বিদেশিরা যেসব ব্যাপারে ঘাবড়ে যায়, তার একটা হলো ময়লা ফেলার নিয়ম।|One thing that often confuses newcomers to Korea is how to throw away rubbish.
+t|한국에서는 쓰레기를 종류에 따라 나누어서 버려야 한다.|কোরিয়ায় ময়লা ধরন অনুযায়ী আলাদা করে ফেলতে হয়।|In Korea you must sort rubbish by type.
+t|먼저 일반 쓰레기는 정해진 봉투에 넣어야 한다.|প্রথমত, সাধারণ ময়লা নির্ধারিত ব্যাগে ভরতে হয়।|First, general waste must go into the official bags.
+t|이 봉투는 편의점이나 마트에서 살 수 있고, 동네마다 다르다.|এই ব্যাগ কনভিনিয়েন্স স্টোর বা সুপারশপে কেনা যায়, আর এলাকা অনুযায়ী আলাদা।|You can buy these bags at convenience stores or supermarkets, and they differ by area.
+t|음식물 쓰레기는 따로 모아서 전용 통에 버린다.|খাবারের ময়লা আলাদা জমিয়ে নির্দিষ্ট ড্রামে ফেলতে হয়।|Food waste is collected separately and thrown into its own bin.
+t|종이, 플라스틱, 병, 캔은 재활용할 수 있기 때문에 종류별로 나눈다.|কাগজ, প্লাস্টিক, বোতল, ক্যান রিসাইকেল করা যায়, তাই ধরন অনুযায়ী ভাগ করতে হয়।|Paper, plastic, bottles and cans can be recycled, so they are divided by kind.
+t|이때 병이나 플라스틱은 물로 한 번 씻어서 버리는 것이 좋다.|তখন বোতল বা প্লাস্টিক একবার পানি দিয়ে ধুয়ে ফেলা ভালো।|It is best to rinse bottles and plastic with water once before throwing them out.
+t|안에 음식이 남아 있으면 재활용이 안 될 수도 있다.|ভেতরে খাবার লেগে থাকলে রিসাইকেল নাও হতে পারে।|If food is left inside, it may not be recyclable.
+t|쓰레기를 버리는 요일과 시간이 정해져 있는 곳도 많으니까 이웃이나 집주인에게 물어보는 것이 가장 정확하다.|অনেক জায়গায় ময়লা ফেলার দিন আর সময়ও ঠিক করা থাকে, তাই প্রতিবেশী বা বাড়িওয়ালাকে জিজ্ঞেস করাই সবচেয়ে সঠিক।|Many places have set days and times, so asking a neighbour or your landlord is the surest way.
+t|규칙을 지키지 않으면 벌금을 낼 수도 있다.|নিয়ম না মানলে জরিমানাও দিতে হতে পারে।|If you do not follow the rules, you may have to pay a fine.
+t|처음에는 귀찮게 느껴지지만 한 달만 해 보면 습관이 된다.|প্রথমে ঝামেলা মনে হয়, কিন্তু এক মাস করলেই অভ্যাস হয়ে যায়।|At first it feels like a bother, but after just a month it becomes a habit.
+t|작은 노력이 모여서 깨끗한 동네를 만드는 것이다.|ছোট ছোট চেষ্টা মিলেই একটা পরিষ্কার পাড়া তৈরি হয়।|Small efforts come together to make a clean neighbourhood.
+q|সাধারণ ময়লা কোথায় ফেলতে হয়?|Where does general waste go?|নির্ধারিত ব্যাগে / in the official bags|যেকোনো ব্যাগে / in any bag|কাগজের বাক্সে / in a paper box
+q|বোতল ফেলার আগে কী করা ভালো?|What is best before throwing out a bottle?|পানি দিয়ে ধোয়া / rinse it|ভেঙে ফেলা / break it|কাগজে মোড়ানো / wrap it
+q|কাকে জিজ্ঞেস করা সবচেয়ে ভালো?|Who is best to ask?|প্রতিবেশী বা বাড়িওয়ালা / a neighbour or the landlord|দোকানদার / a shopkeeper|শিক্ষক / a teacher
+f|통|ড্রাম, পাত্র|bin, container
+f|분리수거|ময়লা আলাদা করা|sorting waste
+f|전용|শুধু এর জন্য নির্দিষ্ট|for this use only
+f|종류별|ধরন অনুযায়ী|by kind
+f|집주인|বাড়িওয়ালা|landlord
+f|음식물|খাবার|food
+f|모이다|জমা হওয়া|to come together
+=R23|172|편의점의 밤|কনভিনিয়েন্স স্টোরের রাত|Night at the convenience store
+t|나는 일주일에 세 번 편의점에서 밤에 일한다.|আমি সপ্তাহে তিনবার কনভিনিয়েন্স স্টোরে রাতে কাজ করি।|I work nights at a convenience store three times a week.
+t|밤 열한 시가 넘으면 거리는 조용해지지만 편의점은 여전히 밝다.|রাত এগারোটার পর রাস্তা চুপচাপ হয়ে যায়, কিন্তু দোকানে তখনও আলো।|After eleven at night the streets grow quiet, but the store is still bright.
+t|이 시간에는 여러 종류의 손님을 만난다.|এই সময়ে নানা ধরনের কাস্টমারের দেখা পাই।|At this hour I meet many kinds of customers.
+t|늦게까지 공부한 학생은 삼각김밥과 우유를 산다.|দেরি পর্যন্ত পড়া ছাত্র ত্রিকোণ কিমবাপ আর দুধ কেনে।|A student who has studied late buys a triangle kimbap and milk.
+t|퇴근이 늦은 회사원은 컵라면을 먹으면서 한숨을 쉰다.|দেরিতে ছুটি পাওয়া অফিস কর্মী কাপ নুডলস খেতে খেতে দীর্ঘশ্বাস ফেলে।|An office worker who finished late sighs while eating cup noodles.
+t|택시 기사 아저씨는 늘 따뜻한 캔 커피를 고른다.|ট্যাক্সি ড্রাইভার চাচা সবসময় গরম ক্যান কফি নেন।|The taxi driver always picks a warm can of coffee.
+t|처음에는 계산만 하기에도 바빠서 손님의 얼굴을 볼 여유가 없었다.|প্রথমে শুধু হিসাব করতেই ব্যস্ত থাকতাম, কাস্টমারের মুখ দেখার ফুরসত ছিল না।|At first I was so busy just taking payment that I had no time to look at faces.
+t|그런데 일이 익숙해지면서 자주 오는 손님들을 기억하게 되었다.|কিন্তু কাজে অভ্যস্ত হতে হতে নিয়মিত কাস্টমারদের চিনে গেলাম।|But as I got used to the work I came to remember the regulars.
+t|어느 날 택시 기사 아저씨가 커피를 두 개 사서 하나를 나에게 주셨다.|একদিন ট্যাক্সি ড্রাইভার চাচা দুইটা কফি কিনে একটা আমাকে দিলেন।|One day the taxi driver bought two coffees and gave one to me.
+t|"외국에서 고생이 많지? 힘내."라는 짧은 말이 큰 힘이 되었다.|"বিদেশে অনেক কষ্ট, তাই না? সাহস রাখো," এই ছোট কথাটাই বড় শক্তি দিল।|"It must be hard abroad. Cheer up." Those short words gave me great strength.
+t|밤에 일하는 것은 물론 피곤하다.|রাতে কাজ করা অবশ্যই ক্লান্তিকর।|Working at night is tiring, of course.
+t|하지만 모두가 자는 시간에도 누군가는 일하고 있고, 그 사람들에게 작은 불빛이 되어 준다고 생각하면 기분이 좋아진다.|কিন্তু সবাই যখন ঘুমায় তখনও কেউ না কেউ কাজ করছে, আর তাদের জন্য আমি ছোট্ট একটা আলো, এটা ভাবলে মন ভালো হয়ে যায়।|But when I think that someone is working even while everyone sleeps, and that I am a small light for them, I feel better.
+q|ট্যাক্সি ড্রাইভার সবসময় কী কেনেন?|What does the taxi driver always buy?|গরম ক্যান কফি / a warm can of coffee|কাপ নুডলস / cup noodles|দুধ / milk
+q|প্রথমে লেখক কেন মুখ দেখতে পেত না?|Why could the writer not look at faces at first?|হিসাব নিয়ে ব্যস্ত ছিল / busy taking payment|আলো কম ছিল / it was dark|ভয় পেত / was afraid
+q|লেখকের কেন ভালো লাগে?|What makes the writer feel better?|রাতে কাজ করা মানুষের জন্য আলো হতে পারা / being a light for people who work at night|বেশি বেতন পাওয়া / the higher pay|ঘুমাতে পারা / being able to sleep
+f|삼각김밥|ত্রিকোণ কিমবাপ|triangle kimbap
+f|컵라면|কাপ নুডলস|cup noodles
+f|불빛|আলো|light
+f|여유|ফুরসত|time to spare
+f|힘내다|সাহস রাখা|to cheer up
+f|넘다|পার হওয়া|to pass, to be over
+f|거리|রাস্তা|street
+f|쉬다|(শ্বাস) ফেলা; বিশ্রাম নেওয়া|to breathe out; to rest
+=R24|183|한국의 존댓말|কোরিয়ানের সম্মানের ভাষা|Polite language in Korean
+t|한국어를 배우는 사람에게 가장 어려운 것은 무엇일까?|কোরিয়ান শেখা মানুষের কাছে সবচেয়ে কঠিন জিনিস কী?|What is hardest for people learning Korean?
+t|문법이나 발음이라고 대답하는 사람도 있지만, 나는 존댓말이라고 생각한다.|কেউ বলে ব্যাকরণ বা উচ্চারণ, কিন্তু আমার মতে সম্মানের ভাষা।|Some say grammar or pronunciation, but I think it is polite speech.
+t|한국어에서는 상대방의 나이나 관계에 따라 말이 달라진다.|কোরিয়ানে সামনের মানুষের বয়স বা সম্পর্ক অনুযায়ী কথা বদলে যায়।|In Korean, speech changes according to the other person's age and your relationship.
+t|친구에게는 "밥 먹었어?"라고 하지만 할아버지께는 "진지 드셨어요?"라고 해야 한다.|বন্ধুকে বলা যায় "ভাত খেয়েছিস?", কিন্তু দাদাকে বলতে হয় "খাবার খেয়েছেন?"|To a friend you say "Did you eat?", but to a grandfather you must use the respectful form.
+t|사실 벵골어에도 비슷한 문화가 있다.|আসলে বাংলা ভাষাতেও একই রকম ব্যাপার আছে।|In fact Bengali has a similar custom.
+t|우리는 어른에게 "아프니"를 쓰고 친구에게는 "투미"를 쓴다.|আমরা বড়দের "আপনি" আর বন্ধুদের "তুমি" বলি।|We use "apni" for elders and "tumi" for friends.
+t|그래서 존댓말의 뜻을 이해하는 것은 어렵지 않았다.|তাই সম্মানের ভাষার অর্থ বোঝা কঠিন ছিল না।|So it was not hard to understand the idea of polite speech.
+t|그러나 나이를 모르는 사람을 처음 만났을 때 어떤 말을 써야 할지 고민이 되었다.|কিন্তু বয়স না জানা কারও সাথে প্রথম দেখায় কোন ভাষা বলব তা নিয়ে চিন্তায় পড়তাম।|But when I first met someone whose age I did not know, I worried about which form to use.
+t|선생님께서는 그럴 때 무조건 존댓말을 쓰라고 가르쳐 주셨다.|শিক্ষক শিখিয়েছেন এমন সময় সবসময় সম্মানের ভাষা বলতে।|My teacher taught me to always use the polite form in such cases.
+t|존댓말을 써서 기분이 나쁜 사람은 없지만, 반말을 들으면 기분이 상하는 사람은 많기 때문이다.|কারণ সম্মান দিয়ে বললে কেউ মন খারাপ করে না, কিন্তু "তুমি" শুনে অনেকে কষ্ট পায়।|Nobody is upset by polite speech, but many are hurt by casual speech.
+t|특히 일하는 곳에서는 나이가 어린 동료에게도 존댓말을 쓰는 것이 안전하다.|বিশেষ করে কাজের জায়গায় ছোট সহকর্মীকেও সম্মান দিয়ে বলা নিরাপদ।|Especially at work, it is safer to use polite speech even with younger colleagues.
+t|말은 그 사람의 마음을 보여 주는 거울과 같다.|কথা মানুষের মনের আয়নার মতো।|Words are like a mirror that shows a person's heart.
+q|লেখকের মতে কোনটা সবচেয়ে কঠিন?|What does the writer find hardest?|সম্মানের ভাষা / polite speech|উচ্চারণ / pronunciation|বানান / spelling
+q|বয়স না জানলে কী করা উচিত?|What should you do if you do not know someone's age?|সম্মান দিয়ে বলা / use polite speech|বয়স জিজ্ঞেস করা / ask the age|চুপ থাকা / say nothing
+q|বাংলার সাথে মিল কোথায়?|How is Bengali similar?|আপনি আর তুমি আলাদা / it has apni and tumi|শব্দ একই / the words are the same|বর্ণমালা একই / the alphabet is the same
+f|벵골어|বাংলা ভাষা|Bengali language
+f|아프니|আপনি|apni (polite "you")
+f|투미|তুমি|tumi (casual "you")
+f|진지|খাবার (সম্মান)|meal (respectful)
+f|상하다|(মন) খারাপ হওয়া|to be hurt
+f|거울|আয়না|mirror
+F|그럴|그렇다
+F|상하는|상하다
+=R25|194|작은 친절|ছোট একটা উপকার|A small kindness
+t|지난겨울, 버스에서 지갑을 잃어버린 적이 있다.|গত শীতে একবার বাসে মানিব্যাগ হারিয়েছিলাম।|Last winter I once lost my wallet on a bus.
+t|지갑 안에는 외국인 등록증과 한 달 생활비가 들어 있었다.|মানিব্যাগে বিদেশি কার্ড আর এক মাসের খরচের টাকা ছিল।|Inside were my alien registration card and a month's living money.
+t|버스에서 내린 지 십 분이 지나서야 지갑이 없다는 것을 알았다.|বাস থেকে নামার দশ মিনিট পরে টের পেলাম মানিব্যাগ নেই।|Only ten minutes after getting off did I notice the wallet was gone.
+t|추운 날씨인데도 땀이 나고 다리에 힘이 빠졌다.|শীতের মধ্যেও ঘাম ছুটল আর পায়ের জোর চলে গেল।|Though it was cold, I sweated and my legs went weak.
+t|나는 버스 회사에 전화를 걸어서 떨리는 목소리로 상황을 설명했다.|বাস কোম্পানিতে ফোন করে কাঁপা গলায় ঘটনাটা বললাম।|I called the bus company and explained the situation in a shaking voice.
+t|직원은 천천히 말해도 괜찮다고 하면서 버스 번호와 내린 시간을 물었다.|কর্মী বললেন আস্তে বললেও চলবে, আর বাসের নম্বর ও নামার সময় জিজ্ঞেস করলেন।|The clerk said I could speak slowly and asked for the bus number and the time I got off.
+t|한 시간쯤 지났을 때 전화가 왔다.|ঘণ্টাখানেক পরে ফোন এল।|About an hour later the phone rang.
+t|어떤 고등학생이 지갑을 주워서 기사님께 맡겼다는 것이다.|কোনো এক স্কুলছাত্র মানিব্যাগটা কুড়িয়ে ড্রাইভারের কাছে জমা দিয়েছে।|A high school student had picked up the wallet and left it with the driver.
+t|지갑을 찾으러 가 보니 돈도 카드도 모두 그대로 있었다.|মানিব্যাগ আনতে গিয়ে দেখি টাকা, কার্ড সব যেমন ছিল তেমনই আছে।|When I went to collect it, the money and cards were all still there.
+t|고마운 마음을 전하고 싶었지만 그 학생은 이름도 남기지 않았다.|ধন্যবাদ জানাতে চেয়েছিলাম, কিন্তু ছাত্রটা নামও রেখে যায়নি।|I wanted to say thank you, but the student had not even left a name.
+t|그 뒤로 나는 길에서 누군가 떨어뜨린 물건을 보면 꼭 주인을 찾아 준다.|তারপর থেকে রাস্তায় কারও পড়ে যাওয়া জিনিস দেখলে আমি অবশ্যই মালিককে খুঁজে দিই।|Since then, whenever I see something dropped on the street, I always find its owner.
+t|받은 친절을 다른 사람에게 돌려주는 것이 가장 좋은 인사라고 믿기 때문이다.|কারণ আমার বিশ্বাস, পাওয়া উপকার অন্যকে ফিরিয়ে দেওয়াই সেরা ধন্যবাদ।|I believe that passing on the kindness you received is the best thanks.
+q|লেখক কখন টের পেল মানিব্যাগ নেই?|When did the writer notice?|নামার দশ মিনিট পরে / ten minutes after getting off|বাসে বসেই / while on the bus|বাসায় ফিরে / after getting home
+q|মানিব্যাগ কে পেয়েছিল?|Who found the wallet?|এক স্কুলছাত্র / a high school student|বাসের ড্রাইভার / the driver|লেখকের বন্ধু / a friend
+q|এখন লেখক কী করে?|What does the writer do now?|পড়ে থাকা জিনিসের মালিক খুঁজে দেয় / finds the owners of lost things|বাসে ওঠে না / avoids buses|টাকা সাথে রাখে না / carries no cash
+f|등록증|রেজিস্ট্রেশন কার্ড|registration card
+f|기사|চালক|driver
+f|기사님|ড্রাইভার সাহেব|driver (polite)
+f|맡기다|জমা রাখা|to leave with someone
+f|떨어뜨리다|ফেলে দেওয়া|to drop
+f|걸다|(ফোন) করা|to make (a call)
+f|빠지다|চলে যাওয়া|to drain away
+f|주인|মালিক|owner
+F|지났을|지나다
+F|지나서야|지나다
+=R26|205|커피 공화국|কফির দেশ|A nation of coffee
+t|한국의 거리를 걷다 보면 카페가 정말 많다는 것을 느낄 수 있다.|কোরিয়ার রাস্তায় হাঁটলে বোঝা যায় ক্যাফে সত্যিই অনেক।|Walking along a Korean street, you notice how many cafes there are.
+t|한 건물에 카페가 두세 개 있는 경우도 드물지 않다.|এক বিল্ডিংয়ে দুই-তিনটা ক্যাফে থাকাও বিরল না।|It is not rare to see two or three cafes in one building.
+t|한국 사람들에게 카페는 커피만 마시는 곳이 아니다.|কোরিয়ানদের কাছে ক্যাফে শুধু কফি খাওয়ার জায়গা না।|For Koreans a cafe is not just a place to drink coffee.
+t|학생들은 카페에서 공부하고, 회사원들은 회의를 하고, 친구들은 몇 시간씩 이야기를 나눈다.|ছাত্ররা ক্যাফেতে পড়ে, অফিসের লোকেরা মিটিং করে, বন্ধুরা ঘণ্টার পর ঘণ্টা গল্প করে।|Students study there, office workers hold meetings, and friends talk for hours.
+t|집이 좁거나 친구를 집에 부르기 불편한 사람에게 카페는 거실과 같은 역할을 한다.|যাদের বাসা ছোট বা বন্ধুকে বাসায় ডাকা অসুবিধা, তাদের কাছে ক্যাফে বসার ঘরের মতো।|For people with small homes, or who find it awkward to invite friends, a cafe acts as a living room.
+t|또 하나 재미있는 것은 한국 사람들이 겨울에도 차가운 커피를 마신다는 점이다.|আরেকটা মজার ব্যাপার, কোরিয়ানরা শীতকালেও ঠান্ডা কফি খায়।|Another interesting thing is that Koreans drink cold coffee even in winter.
+t|"얼어 죽어도 아이스 아메리카노"라는 말이 있을 정도이다.|এমনকি একটা কথাও আছে, "জমে মরলেও আইস আমেরিকানো"।|There is even a saying, "Iced Americano even if I freeze to death."
+t|이유를 물어보니 빨리 마실 수 있고 정신이 번쩍 들어서 좋다고 했다.|কারণ জিজ্ঞেস করলে বলল, তাড়াতাড়ি খাওয়া যায় আর মাথা একদম পরিষ্কার হয়ে যায়।|When I asked why, they said it is quick to drink and wakes them right up.
+t|한편 카페가 많아지면서 문제도 생겼다.|অন্যদিকে ক্যাফে বাড়ার সাথে সমস্যাও তৈরি হয়েছে।|On the other hand, more cafes have brought problems too.
+t|한 번 쓰고 버리는 컵이 너무 많이 나오는 것이다.|একবার ব্যবহার করে ফেলা কাপ খুব বেশি জমছে।|Far too many cups are used once and thrown away.
+t|그래서 자기 컵을 가져오면 값을 깎아 주는 카페가 늘고 있다.|তাই নিজের কাপ আনলে দাম কমায় এমন ক্যাফে বাড়ছে।|So more cafes give a discount if you bring your own cup.
+t|나도 가방에 늘 컵을 넣고 다닌다.|আমিও সবসময় ব্যাগে কাপ রাখি।|I too always carry a cup in my bag.
+t|커피값도 아끼고 환경도 지킬 수 있으니 한 번에 두 가지를 얻는 셈이다.|কফির টাকাও বাঁচে, পরিবেশও রক্ষা হয়, মানে এক ঢিলে দুই পাখি।|I save money and protect the environment, so I gain two things at once.
+q|ক্যাফে কাদের কাছে বসার ঘরের মতো?|For whom is a cafe like a living room?|যাদের বাসা ছোট / people with small homes|যারা কফি খায় না / people who do not drink coffee|যারা দেশে নতুন / newcomers
+q|শীতে ঠান্ডা কফি কেন?|Why cold coffee in winter?|তাড়াতাড়ি খাওয়া যায়, ঘুম কাটে / quick to drink and wakes you up|দাম কম / it is cheaper|গরম কফি পাওয়া যায় না / hot coffee is not sold
+q|নিজের কাপ আনলে কী হয়?|What if you bring your own cup?|দাম কমে / you get a discount|কফি বেশি দেয় / you get more coffee|সিট পাওয়া যায় / you get a seat
+f|공화국|প্রজাতন্ত্র|republic
+f|아이스|বরফ দেওয়া|iced
+f|번쩍|চট করে, এক ঝলকে|in a flash
+f|커피값|কফির দাম|price of coffee
+f|두세|দুই-তিন|two or three
+f|들다|(হুঁশ) আসা|to come (to one's senses)
+f|셈|হিসাব; মানে দাঁড়ায়|as good as
+f|깎다|দাম কমানো|to cut (the price)
+f|정신|হুঁশ, মন|mind, senses
+f|얼다|জমে যাওয়া|to freeze
+f|자기|নিজের|one's own
+f|늘|সবসময়|always
+f|값|দাম|price
+=R27|216|스마트폰 없는 하루|স্মার্টফোন ছাড়া একদিন|A day without a smartphone
+t|지난 일요일에 나는 특별한 실험을 했다.|গত রবিবার আমি একটা অদ্ভুত পরীক্ষা করলাম।|Last Sunday I did an unusual experiment.
+t|아침부터 저녁까지 스마트폰을 쓰지 않고 지내 보기로 한 것이다.|সকাল থেকে সন্ধ্যা পর্যন্ত স্মার্টফোন ছাড়া থাকব ঠিক করলাম।|I decided to spend the day, morning to evening, without my smartphone.
+t|요즘 잠자기 전까지 휴대폰을 보느라고 늘 피곤했기 때문이다.|কারণ ইদানীং ঘুমের আগ পর্যন্ত ফোন দেখতে গিয়ে সবসময় ক্লান্ত থাকতাম।|I had been tired all the time because I kept looking at my phone until bedtime.
+t|처음 한 시간은 정말 힘들었다.|প্রথম এক ঘণ্টা সত্যিই কষ্টের ছিল।|The first hour was really hard.
+t|나도 모르게 손이 자꾸 주머니로 갔다.|নিজের অজান্তেই হাত বারবার পকেটে যাচ্ছিল।|Without my knowing it, my hand kept going to my pocket.
+t|아무 연락도 오지 않았는데 벨이 울린 것 같은 느낌도 들었다.|কোনো ফোন আসেনি, তবু মনে হচ্ছিল রিং বেজেছে।|No one had contacted me, yet I felt as if the phone had rung.
+t|그러나 점심때가 지나자 마음이 점점 편안해졌다.|কিন্তু দুপুর পার হতেই মনটা ধীরে ধীরে শান্ত হয়ে এল।|But once lunchtime passed, my mind grew more and more at ease.
+t|나는 오랫동안 읽지 못한 책을 꺼내서 끝까지 읽었다.|অনেক দিন পড়া হয়নি এমন একটা বই বের করে শেষ পর্যন্ত পড়লাম।|I took out a book I had not read for ages and finished it.
+t|공원을 산책하면서 꽃과 사람들의 표정도 천천히 구경했다.|পার্কে হাঁটতে হাঁটতে ফুল আর মানুষের মুখের ভাবও ধীরে ধীরে দেখলাম।|Walking in the park, I slowly took in the flowers and people's faces.
+t|저녁에 친구를 만났을 때는 이야기에 더 집중할 수 있었다.|সন্ধ্যায় বন্ধুর সাথে দেখা হলে কথায় বেশি মন দিতে পারলাম।|When I met a friend in the evening I could focus more on our talk.
+t|물론 불편한 점도 있었다.|অবশ্য অসুবিধাও ছিল।|Of course there were inconvenient things too.
+t|길을 찾을 수 없어서 약속 장소에 십 분 늦게 도착했다.|পথ খুঁজে না পেয়ে দেখা করার জায়গায় দশ মিনিট দেরিতে পৌঁছালাম।|I could not find the way and arrived ten minutes late.
+t|스마트폰은 분명히 편리한 도구이지만 우리가 도구의 주인이 되어야 한다.|স্মার্টফোন নিশ্চয়ই সুবিধার যন্ত্র, কিন্তু যন্ত্রের মালিক হতে হবে আমাদেরই।|A smartphone is certainly a handy tool, but we must be the masters of our tools.
+t|앞으로 일요일 오전만이라도 휴대폰을 꺼 두려고 한다.|এখন থেকে অন্তত রবিবার সকালটা ফোন বন্ধ রাখব ভাবছি।|From now on I plan to keep my phone off at least on Sunday mornings.
+q|লেখক কেন এই পরীক্ষা করল?|Why did the writer do this?|ফোন দেখে সবসময় ক্লান্ত থাকত / was always tired from the phone|ফোন নষ্ট হয়েছিল / the phone was broken|বন্ধু বলেছিল / a friend suggested it
+q|অসুবিধা কী ছিল?|What was inconvenient?|পথ খুঁজে না পেয়ে দেরি হয়েছে / got lost and was late|বই পাওয়া যায়নি / no book to read|বন্ধু রাগ করেছে / the friend was angry
+q|এখন লেখকের পরিকল্পনা কী?|What is the plan from now on?|রবিবার সকালে ফোন বন্ধ রাখা / phone off on Sunday mornings|ফোন বিক্রি করা / sell the phone|নতুন ফোন কেনা / buy a new phone
+f|스마트폰|স্মার্টফোন|smartphone
+f|들다|(অনুভূতি) আসা|to come (of a feeling)
+f|끄다|বন্ধ করা|to turn off
+F|꺼|끄다
+f|점심때|দুপুরের খাবারের সময়|lunchtime
+f|잠자다|ঘুমানো|to sleep
+f|장소|জায়গা|place
+F|지나자|지나다
+=R28|227|안전한 일터|নিরাপদ কাজের জায়গা|A safe workplace
+t|일을 시작하기 전에 꼭 알아야 할 것이 있다.|কাজ শুরুর আগে একটা জিনিস অবশ্যই জানা দরকার।|There is something you must know before you start work.
+t|바로 자신의 몸을 지키는 방법이다.|সেটা হলো নিজের শরীর রক্ষার উপায়।|It is how to protect your own body.
+t|부엌에서는 칼과 뜨거운 기름 때문에 다치는 사람이 많다.|রান্নাঘরে ছুরি আর গরম তেলে অনেকে আহত হয়।|In kitchens many people are hurt by knives and hot oil.
+t|칼을 들고 이동할 때는 칼끝을 아래로 하고 "칼이요!"라고 말해서 다른 사람에게 알려야 한다.|ছুরি হাতে চলার সময় ডগা নিচের দিকে রেখে "ছুরি!" বলে অন্যদের জানাতে হয়।|When you walk with a knife, point it down and call "Knife!" to warn others.
+t|바닥에 물이나 기름이 떨어지면 바로 닦아야 한다.|মেঝেতে পানি বা তেল পড়লে সাথে সাথে মুছতে হয়।|If water or oil falls on the floor, wipe it up at once.
+t|나중에 닦으려고 하다가 누군가 미끄러질 수 있기 때문이다.|কারণ পরে মুছব ভাবতে ভাবতে কেউ পিছলে পড়তে পারে।|If you leave it for later, someone may slip.
+t|공장에서는 기계를 만지기 전에 전원이 꺼져 있는지 반드시 확인해야 한다.|কারখানায় মেশিন ধরার আগে বিদ্যুৎ বন্ধ আছে কি না অবশ্যই দেখতে হয়।|In a factory, always check that the power is off before touching a machine.
+t|덥고 답답하더라도 안전모와 장갑을 벗으면 안 된다.|গরম আর অস্বস্তি লাগলেও হেলমেট আর দস্তানা খোলা যাবে না।|Even if it is hot and stuffy, you must not take off your helmet and gloves.
+t|만약 일하다가 다쳤다면 참지 말고 즉시 책임자에게 말해야 한다.|কাজ করতে গিয়ে চোট পেলে চেপে না রেখে তখনই দায়িত্বে থাকা মানুষকে বলতে হয়।|If you are hurt at work, do not bear it in silence but tell the person in charge at once.
+t|언제, 어디에서, 어떻게 다쳤는지 적어 두고 사진도 찍어 두는 것이 좋다.|কখন, কোথায়, কীভাবে চোট লেগেছে লিখে রাখা আর ছবি তুলে রাখা ভালো।|It is wise to write down when, where and how it happened, and to take photos.
+t|말이 서툴러서 설명하기 어려우면 외국인을 돕는 상담 센터에 전화하면 된다.|ভাষা দুর্বল বলে বোঝাতে কষ্ট হলে বিদেশিদের সাহায্য কেন্দ্রে ফোন করা যায়।|If your Korean is weak and explaining is hard, you can call a support centre for foreigners.
+t|열심히 일하는 것도 중요하지만 건강하게 집에 돌아가는 것이 제일 중요하다.|মন দিয়ে কাজ করা জরুরি, কিন্তু সুস্থ অবস্থায় বাসায় ফেরা সবচেয়ে জরুরি।|Working hard matters, but going home in good health matters most.
+q|মেঝেতে তেল পড়লে কী করতে হবে?|What if oil falls on the floor?|সাথে সাথে মুছতে হবে / wipe it at once|কাজ শেষে মুছতে হবে / wipe it after work|বসকে ডাকতে হবে / call the boss
+q|মেশিন ধরার আগে কী দেখতে হবে?|What to check before touching a machine?|বিদ্যুৎ বন্ধ কি না / that the power is off|মেশিন পরিষ্কার কি না / that it is clean|কেউ দেখছে কি না / that someone is watching
+q|কাজে চোট পেলে কী করতে হবে?|What if you are hurt at work?|তখনই দায়িত্বের মানুষকে বলা / tell the person in charge at once|চুপচাপ সহ্য করা / bear it quietly|পরদিন বলা / say it the next day
+f|일터|কাজের জায়গা|workplace
+f|칼끝|ছুরির ডগা|tip of the knife
+f|안전모|হেলমেট|safety helmet
+f|전원|বিদ্যুৎ সংযোগ|power
+f|책임자|দায়িত্বে থাকা মানুষ|person in charge
+f|서투르다|কাঁচা হওয়া|to be clumsy, poor at
+f|들다|হাতে নেওয়া|to hold
+f|꺼지다|বন্ধ হওয়া|to go off
+f|미끄러지다|পিছলে যাওয়া|to slip
+f|센터|কেন্দ্র|centre
+f|바로|সেটাই; সাথে সাথে|exactly; at once
+F|답답하더라도|답답하다
+=R29|238|다시 태어난 골목|নতুন জীবন পাওয়া গলি|The alley that was born again
+t|서울에는 오래된 골목이 많이 남아 있다.|সিউলে এখনো অনেক পুরোনো গলি রয়ে গেছে।|Many old alleys remain in Seoul.
+t|그중에는 한때 사람들이 떠나서 거의 비어 있던 곳도 있었다.|তার মধ্যে এমন জায়গাও ছিল, যেখান থেকে একসময় মানুষ চলে গিয়ে প্রায় খালি হয়ে গিয়েছিল।|Among them were places that people had once left, almost empty.
+t|젊은 사람들은 새 아파트로 이사했고 작은 가게들은 하나둘 문을 닫았다.|তরুণরা নতুন ফ্ল্যাটে চলে গেল আর ছোট দোকানগুলো একে একে বন্ধ হলো।|Young people moved to new flats and small shops closed one by one.
+t|그런데 몇 년 전부터 이런 골목에 변화가 생기기 시작했다.|কিন্তু কয়েক বছর আগে থেকে এমন গলিতে বদল আসতে শুরু করল।|But from a few years ago, change began to come to such alleys.
+t|예술가들이 빈집을 싸게 빌려서 작업실을 만들었다.|শিল্পীরা খালি বাড়ি সস্তায় ভাড়া নিয়ে কাজের ঘর বানালেন।|Artists rented empty houses cheaply and made studios.
+t|낡은 벽에는 아름다운 그림이 그려졌고 작은 카페와 책방도 문을 열었다.|পুরোনো দেয়ালে সুন্দর ছবি আঁকা হলো, ছোট ক্যাফে আর বইয়ের দোকানও খুলল।|Beautiful pictures were painted on old walls, and small cafes and bookshops opened.
+t|소문이 나자 주말마다 사진을 찍으러 오는 사람들로 골목이 붐볐다.|খবর ছড়াতেই ছুটির দিনে ছবি তুলতে আসা মানুষে গলি ভরে গেল।|Once word spread, the alley was crowded every weekend with people coming to take photos.
+t|주민들은 동네가 살아났다고 기뻐했다.|বাসিন্দারা খুশি হলো যে পাড়াটা বেঁচে উঠেছে।|Residents were happy that the neighbourhood had come back to life.
+t|하지만 좋은 일만 있는 것은 아니었다.|তবে শুধু ভালোই হয়নি।|But it was not all good.
+t|관광객들이 늦은 밤까지 떠들어서 잠을 잘 수 없다고 불평하는 사람도 생겼다.|পর্যটকরা গভীর রাত পর্যন্ত হৈচৈ করায় ঘুমানো যায় না বলে অভিযোগও উঠল।|Some complained that tourists were noisy until late and they could not sleep.
+t|가게 임대료가 너무 올라서 오히려 떠나야 하는 예술가도 있었다.|দোকান ভাড়া এত বেড়ে গেল যে উল্টো চলে যেতে হলো এমন শিল্পীও ছিলেন।|Shop rents rose so much that some artists had to leave after all.
+t|골목을 살리는 것만큼 그곳에 사는 사람들의 생활을 지키는 것도 중요하다.|গলি বাঁচানোর মতোই সেখানকার মানুষের জীবন রক্ষা করাও জরুরি।|Protecting the lives of those who live there matters as much as reviving the alley.
+t|여행할 때 조금만 조용히 걸어도 우리는 좋은 손님이 될 수 있다.|বেড়াতে গিয়ে একটু চুপচাপ হাঁটলেই আমরা ভালো অতিথি হতে পারি।|If we walk just a little more quietly when we travel, we can be good guests.
+q|গলিতে কে প্রথম বদল আনল?|Who first brought change to the alleys?|শিল্পীরা / artists|পর্যটকরা / tourists|সরকার / the government
+q|বাসিন্দাদের অভিযোগ কী ছিল?|What did residents complain about?|রাতে হৈচৈ / noise at night|দেয়ালের ছবি / the wall paintings|ক্যাফের দাম / cafe prices
+q|কিছু শিল্পী কেন চলে গেলেন?|Why did some artists leave?|ভাড়া বেড়ে গেছে / rents rose|কাজ শেষ / their work was done|বাড়ি ভেঙে গেছে / the houses collapsed
+f|작업실|কাজের ঘর|studio
+f|책방|বইয়ের দোকান|bookshop
+f|임대료|ভাড়া|rent
+f|한때|একসময়|once, at one time
+f|하나둘|একে একে|one by one
+f|그려지다|আঁকা হওয়া|to be drawn, painted
+f|떠들다|হৈচৈ করা|to make noise
+f|살아나다|বেঁচে ওঠা|to come back to life
+f|비다|খালি থাকা|to be empty
+f|낡다|পুরোনো হওয়া|to be old, worn
+F|생기기|생기다
+F|나자|나다
+f|나다|ছড়ানো, বের হওয়া|to get out, to come out
+=R30|249|실수가 준 선물|ভুল থেকে পাওয়া উপহার|A gift from a mistake
+t|식당에서 일을 시작한 지 두 달쯤 되었을 때의 일이다.|রেস্টুরেন্টে কাজ শুরুর মাস দুয়েক পরের কথা।|This happened about two months after I started at a restaurant.
+t|금요일 저녁이라서 식당은 손님으로 가득했다.|শুক্রবার সন্ধ্যা, তাই রেস্টুরেন্ট কাস্টমারে ভরা।|It was Friday evening, so the restaurant was full.
+t|나는 서두르다가 삼 번 테이블의 음식을 팔 번 테이블에 가져다주고 말았다.|তাড়াহুড়া করতে গিয়ে তিন নম্বর টেবিলের খাবার আট নম্বরে দিয়ে ফেললাম।|In a hurry I ended up taking table three's food to table eight.
+t|팔 번 손님이 이미 음식을 먹기 시작한 뒤에야 실수를 알아차렸다.|আট নম্বরের কাস্টমার খাওয়া শুরু করার পরই ভুলটা ধরলাম।|I noticed only after table eight had begun to eat.
+t|삼 번 손님은 삼십 분이나 기다렸다면서 화를 내셨다.|তিন নম্বরের কাস্টমার আধা ঘণ্টা অপেক্ষা করেছেন বলে রেগে গেলেন।|The customer at table three was angry, having waited thirty minutes.
+t|얼굴이 빨개지고 머릿속이 하얘졌다.|মুখ লাল হয়ে গেল আর মাথা একদম ফাঁকা।|My face went red and my mind went blank.
+t|도망가고 싶었지만 나는 먼저 고개를 숙이고 "제 실수입니다. 정말 죄송합니다."라고 말했다.|পালাতে ইচ্ছে করছিল, কিন্তু আগে মাথা নিচু করে বললাম "আমার ভুল। সত্যিই দুঃখিত।"|I wanted to run away, but first I bowed my head and said, "It is my mistake. I am truly sorry."
+t|그리고 바로 주방에 가서 사실대로 이야기했다.|তারপর সোজা রান্নাঘরে গিয়ে যা হয়েছে সত্যি বললাম।|Then I went straight to the kitchen and told the truth.
+t|요리사님은 아무 말 없이 가장 빨리 음식을 다시 만들어 주셨다.|বাবুর্চি কিছু না বলে সবচেয়ে তাড়াতাড়ি আবার খাবার বানিয়ে দিলেন।|The cook said nothing and quickly made the food again.
+t|일이 끝난 후 사장님께서 나를 부르셨다.|কাজ শেষে বস আমাকে ডাকলেন।|After work the boss called me.
+t|혼날 줄 알았는데 사장님은 뜻밖의 말씀을 하셨다.|ভেবেছিলাম বকা খাব, কিন্তু বস অন্য কথা বললেন।|I thought I would be scolded, but the boss said something unexpected.
+t|"실수는 누구나 해. 그런데 바로 인정하는 사람은 많지 않아."|"ভুল সবাই করে। কিন্তু সাথে সাথে মেনে নেয় এমন মানুষ বেশি নেই।"|"Everyone makes mistakes. But not many admit them at once."
+t|그날 이후 나는 음식을 나르기 전에 테이블 번호를 소리 내어 한 번 더 확인한다.|সেদিন থেকে খাবার নেওয়ার আগে টেবিল নম্বর জোরে বলে আরেকবার মিলিয়ে নিই।|Since then I say the table number aloud and check once more before carrying food.
+t|실수를 숨기지 않은 덕분에 나는 믿음이라는 선물을 받았다.|ভুল না লুকানোর কারণেই আমি বিশ্বাস নামের উপহারটা পেলাম।|Because I did not hide my mistake, I was given the gift of trust.
+q|লেখক কী ভুল করেছিল?|What was the mistake?|ভুল টেবিলে খাবার দিয়েছে / served the wrong table|খাবার ফেলে দিয়েছে / dropped the food|দাম ভুল নিয়েছে / charged the wrong price
+q|বস কী নিয়ে প্রশংসা করলেন?|What did the boss praise?|সাথে সাথে ভুল মেনে নেওয়া / admitting it at once|দ্রুত কাজ করা / working fast|ভালো রান্না / good cooking
+q|এখন লেখক কী করে?|What does the writer do now?|টেবিল নম্বর জোরে বলে মিলিয়ে নেয় / says and checks the table number|খাবার আর নেয় না / no longer serves|ধীরে হাঁটে / walks slowly
+f|머릿속|মাথার ভেতর|inside one's head
+f|하얘지다|ফাঁকা (সাদা) হয়ে যাওয়া|to go blank, white
+f|요리사|বাবুর্চি|cook
+f|팔|আট|eight
+f|나르다|বয়ে নেওয়া|to carry
+f|말다|(ভুল করে) করে ফেলা|to end up doing
+f|혼나다|বকা খাওয়া|to be scolded
+f|덕분|কারণে (ভালো)|thanks to
+f|번|নম্বর|number
+F|하얘졌다|하얘지다
+F|기다렸다면서|기다리다

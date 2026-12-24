@@ -1,0 +1,262 @@
+=D1|7|카페에서|ক্যাফেতে|At a cafe
+d|A|어서 오세요. 주문하시겠어요?|আসুন। অর্ডার করবেন?|Welcome. Would you like to order?
+d|B|네, 아이스 커피 한 잔 주세요.|জি, এক কাপ ঠান্ডা কফি দিন।|Yes, one iced coffee, please.
+d|A|큰 거요, 작은 거요?|বড়টা, না ছোটটা?|Large or small?
+d|B|작은 거 주세요. 얼마예요?|ছোটটা দিন। কত?|Small, please. How much is it?
+d|A|사천 원입니다. 여기서 드세요?|চার হাজার ওন। এখানে খাবেন?|It's 4,000 won. Is it for here?
+d|B|아니요, 가지고 갈 거예요.|না, নিয়ে যাব।|No, I'll take it with me.
+d|A|네, 잠깐만 기다려 주세요.|জি, একটু অপেক্ষা করুন।|Okay, please wait a moment.
+d|B|감사합니다.|ধন্যবাদ।|Thank you.
+q|কাস্টমার কী নিল?|What did the customer order?|ছোট ঠান্ডা কফি / a small iced coffee|বড় ঠান্ডা কফি / a large iced coffee|গরম কফি / a hot coffee
+q|কোথায় খাবে?|Where will the customer drink it?|বাইরে নিয়ে / take away|ক্যাফেতে বসে / in the cafe|অফিসে / at the office
+f|아이스|বরফ দেওয়া|iced
+f|드시다|খাওয়া (সম্মান)|to eat, drink (respectful)
+F|드세요|드시다
+F|큰|크다
+F|잠깐만|잠깐
+=D2|18|길을 물어봐요|পথ জিজ্ঞেস করি|Asking the way
+d|A|저기요, 지하철역이 어디에 있어요?|শুনুন, মেট্রো স্টেশন কোথায়?|Excuse me, where is the subway station?
+d|B|이 길로 똑바로 가세요.|এই রাস্তা ধরে সোজা যান।|Go straight along this road.
+d|A|네, 똑바로요. 그다음에는요?|জি, সোজা। তারপর?|Okay, straight. And then?
+d|B|은행에서 오른쪽으로 가세요.|ব্যাংকের কাছে ডানে যান।|Turn right at the bank.
+d|A|여기에서 멀어요?|এখান থেকে দূরে?|Is it far from here?
+d|B|아니요, 걸어서 오 분쯤 걸려요.|না, হেঁটে পাঁচ মিনিটের মতো লাগে।|No, it takes about five minutes on foot.
+d|A|죄송하지만 한 번 더 말해 주세요.|মাফ করবেন, আরেকবার বলুন।|Sorry, please say it once more.
+d|B|똑바로 가서 은행에서 오른쪽이에요.|সোজা গিয়ে ব্যাংকের কাছে ডানে।|Go straight, and it's right at the bank.
+d|A|아, 알겠어요. 정말 감사합니다.|আচ্ছা, বুঝেছি। অনেক ধন্যবাদ।|Ah, I see. Thank you very much.
+q|ব্যাংকের কাছে কোন দিকে যেতে হবে?|Which way at the bank?|ডানে / right|বাঁয়ে / left|সোজা / straight on
+q|হেঁটে কতক্ষণ?|How long on foot?|পাঁচ মিনিট / five minutes|পনেরো মিনিট / fifteen minutes|এক ঘণ্টা / an hour
+f|똑바로|সোজা|straight
+f|번|বার|time(s)
+=D3|29|아르바이트 전화|কাজের জন্য ফোন|Calling about a job
+d|A|여보세요, 한국식당입니다.|হ্যালো, হানগুক রেস্টুরেন্ট।|Hello, Hanguk Restaurant.
+d|B|안녕하세요. 아르바이트 광고를 보고 전화했어요.|হ্যালো। কাজের বিজ্ঞাপন দেখে ফোন করেছি।|Hello. I'm calling about the part-time job ad.
+d|A|아, 네. 어느 나라 분이세요?|ও আচ্ছা। কোন দেশের?|Oh, yes. Where are you from?
+d|B|방글라데시 사람이에요. 학생이에요.|আমি বাংলাদেশি। ছাত্র।|I'm from Bangladesh. I'm a student.
+d|A|식당에서 일해 봤어요?|রেস্টুরেন্টে কাজ করেছেন?|Have you worked in a restaurant?
+d|B|아니요, 처음이에요. 하지만 열심히 할 수 있어요.|না, এবারই প্রথম। কিন্তু মন দিয়ে করতে পারব।|No, it's my first time. But I can work hard.
+d|A|언제 일할 수 있어요?|কখন কাজ করতে পারবেন?|When can you work?
+d|B|월요일하고 수요일 저녁에 할 수 있어요.|সোম আর বুধবার সন্ধ্যায় পারব।|I can work Monday and Wednesday evenings.
+d|A|그럼 내일 세 시에 식당으로 오세요.|তাহলে কাল তিনটায় রেস্টুরেন্টে আসুন।|Then come to the restaurant at three tomorrow.
+d|B|네, 내일 세 시에 가겠습니다. 감사합니다.|জি, কাল তিনটায় আসব। ধন্যবাদ।|Yes, I'll be there at three tomorrow. Thank you.
+q|আগে রেস্টুরেন্টে কাজ করেছে?|Has the caller worked in a restaurant before?|না, এবারই প্রথম / no, it is the first time|হ্যাঁ, এক বছর / yes, for a year|হ্যাঁ, বাংলাদেশে / yes, in Bangladesh
+q|কাল কয়টায় যেতে হবে?|What time tomorrow?|তিনটায় / at three|পাঁচটায় / at five|একটায় / at one
+f|한국식당|হানগুক রেস্টুরেন্ট (নাম)|Hanguk Restaurant (name)
+f|광고|বিজ্ঞাপন|advertisement
+f|분|মানুষ (সম্মান)|person (polite)
+=D4|41|방을 구해요|ঘর খুঁজছি|Looking for a room
+d|A|안녕하세요. 방을 보러 왔어요.|হ্যালো। ঘর দেখতে এসেছি।|Hello. I've come to see a room.
+d|B|네, 어떤 방을 찾으세요?|জি, কেমন ঘর খুঁজছেন?|Yes, what kind of room are you looking for?
+d|A|학교에서 가깝고 조용한 방이 좋아요.|স্কুলের কাছে আর নিরিবিলি হলে ভালো।|I'd like a quiet room near the school.
+d|B|이 방은 어때요? 창문이 커서 밝아요.|এই ঘরটা কেমন? জানালা বড়, তাই আলো আসে।|How about this one? It has a big window, so it's bright.
+d|A|좋네요. 한 달에 얼마예요?|ভালো তো। মাসে কত?|It's nice. How much is it a month?
+d|B|월세는 사십만 원이고 보증금은 삼백만 원이에요.|ভাড়া চার লাখ ওন আর জামানত ত্রিশ লাখ ওন।|The rent is 400,000 won and the deposit is 3,000,000 won.
+d|A|전기 요금도 월세에 있어요?|বিদ্যুৎ বিলও কি ভাড়ার মধ্যে?|Is electricity included in the rent?
+d|B|아니요, 전기하고 가스는 따로 내야 해요.|না, বিদ্যুৎ আর গ্যাস আলাদা দিতে হবে।|No, you have to pay electricity and gas separately.
+d|A|조금 비싸네요. 생각해 보고 전화할게요.|একটু দামি। ভেবে ফোন করব।|It's a little expensive. I'll think about it and call you.
+d|B|네, 천천히 생각해 보세요.|জি, সময় নিয়ে ভাবুন।|Sure, take your time.
+q|মাসের ভাড়া কত?|How much is the monthly rent?|চার লাখ ওন / 400,000 won|ত্রিশ লাখ ওন / 3,000,000 won|তিন লাখ ওন / 300,000 won
+q|বিদ্যুৎ বিল কীভাবে?|What about electricity?|আলাদা দিতে হবে / paid separately|ভাড়ার মধ্যে / included|ফ্রি / free
+f|월세|মাসিক ভাড়া|monthly rent
+f|보증금|জামানত|deposit
+f|요금|বিল|charge, fee
+f|따로|আলাদা|separately
+f|가스|গ্যাস|gas
+f|어떠다|কেমন হওয়া|to be how
+f|전기|বিদ্যুৎ|electricity
+=D5|54|병원에서|হাসপাতালে|At the clinic
+d|A|어디가 아프세요?|কোথায় কষ্ট?|What's the matter?
+d|B|어제부터 배가 아프고 열이 나요.|গতকাল থেকে পেট ব্যথা আর জ্বর।|Since yesterday my stomach hurts and I have a fever.
+d|A|어제 뭘 드셨어요?|কাল কী খেয়েছেন?|What did you eat yesterday?
+d|B|점심에 김밥하고 우유를 먹었어요.|দুপুরে কিমবাপ আর দুধ খেয়েছি।|I had kimbap and milk for lunch.
+d|A|토하거나 설사를 했어요?|বমি বা পাতলা পায়খানা হয়েছে?|Have you vomited or had diarrhoea?
+d|B|네, 어젯밤에 설사를 세 번 했어요.|জি, কাল রাতে তিনবার পাতলা পায়খানা হয়েছে।|Yes, I had diarrhoea three times last night.
+d|A|음식 때문인 것 같아요. 약을 사흘 드릴게요.|খাবারের কারণে মনে হচ্ছে। তিন দিনের ওষুধ দিচ্ছি।|It seems to be the food. I'll give you medicine for three days.
+d|B|밥은 먹어도 돼요?|ভাত খাওয়া যাবে?|Can I eat rice?
+d|A|오늘은 죽만 드시고 물을 많이 드세요.|আজ শুধু জাউ খান আর বেশি করে পানি খান।|Today eat only porridge and drink plenty of water.
+d|B|네, 알겠습니다. 감사합니다.|জি, বুঝেছি। ধন্যবাদ।|Okay, I understand. Thank you.
+q|কেন অসুখ হয়েছে মনে হচ্ছে?|What seems to be the cause?|খাবার / food|ঠান্ডা / a cold|বেশি কাজ / overwork
+q|আজ কী খাওয়া যাবে?|What can be eaten today?|শুধু জাউ / only porridge|কিমবাপ / kimbap|কিছুই না / nothing
+f|열|জ্বর|fever
+f|배|পেট|stomach
+f|죽|জাউ|rice porridge
+f|토하다|বমি করা|to vomit
+f|설사|পাতলা পায়খানা|diarrhoea
+f|사흘|তিন দিন|three days
+f|어젯밤|গত রাত|last night
+f|나다|(জ্বর) আসা|to have (a fever), to come out
+f|번|বার|time(s)
+F|드셨어요|드시다
+F|드세요|드시다
+F|드시고|드시다
+=D6|66|옷 바꾸기|কাপড় বদলানো|Exchanging clothes
+d|A|어제 여기에서 이 바지를 샀는데 좀 작아요.|কাল এখান থেকে এই প্যান্ট কিনেছি, একটু ছোট।|I bought these trousers here yesterday, but they're a bit small.
+d|B|그러세요? 영수증 가지고 계세요?|তাই? রসিদ আছে?|I see. Do you have the receipt?
+d|A|네, 여기 있어요. 한 번도 안 입었어요.|জি, এই নিন। একবারও পরিনি।|Yes, here it is. I haven't worn them at all.
+d|B|네, 바꿔 드릴게요. 무슨 사이즈로 드릴까요?|আচ্ছা, বদলে দিচ্ছি। কোন সাইজ দেব?|Okay, I'll exchange them. What size would you like?
+d|A|한 사이즈 큰 걸로 주세요.|এক সাইজ বড় দিন।|One size bigger, please.
+d|B|죄송합니다. 검은색은 큰 사이즈가 없어요. 파란색은 어떠세요?|দুঃখিত। কালোতে বড় সাইজ নেই। নীল হলে চলবে?|I'm sorry. We don't have a larger size in black. How about blue?
+d|A|파란색은 별로 안 좋아해요. 그럼 환불할 수 있어요?|নীল তেমন পছন্দ না। তাহলে টাকা ফেরত পাওয়া যাবে?|I don't really like blue. Can I get a refund, then?
+d|B|네, 됩니다. 어제 계산하신 카드를 주세요.|জি, হবে। কাল যে কার্ডে দাম দিয়েছেন সেটা দিন।|Yes, you can. Please give me the card you paid with yesterday.
+d|A|여기 있어요. 고맙습니다.|এই নিন। ধন্যবাদ।|Here you are. Thank you.
+q|প্যান্টের সমস্যা কী?|What is wrong with the trousers?|ছোট / too small|ছেঁড়া / torn|দামি / too expensive
+q|শেষে কী হলো?|What happened in the end?|টাকা ফেরত / a refund|নীল প্যান্ট নিল / took blue ones|বড় কালোটা নিল / took larger black ones
+f|사이즈|সাইজ|size
+f|영수증|রসিদ|receipt
+f|별로|তেমন (না)|(not) really
+f|한|এক|one
+f|걸|জিনিসটা|thing (one)
+f|번|বার|time(s)
+f|되다|সম্ভব হওয়া|to be possible, okay
+f|환불하다|টাকা ফেরত নেওয়া|to get a refund
+F|큰|크다
+=D7|82|은행에서 통장 만들기|ব্যাংকে অ্যাকাউন্ট খোলা|Opening a bank account
+d|A|어떻게 오셨어요?|কী কাজে এসেছেন?|How can I help you?
+d|B|통장을 만들고 싶은데요.|অ্যাকাউন্ট খুলতে চাই।|I'd like to open an account.
+d|A|신분증 가지고 오셨어요?|পরিচয়পত্র এনেছেন?|Did you bring ID?
+d|B|네, 외국인 등록증하고 여권을 가져왔어요.|জি, বিদেশি কার্ড আর পাসপোর্ট এনেছি।|Yes, I brought my alien registration card and passport.
+d|A|통장을 만드시는 이유가 뭐예요?|কেন অ্যাকাউন্ট খুলছেন?|What do you need the account for?
+d|B|아르바이트 월급을 받으려고 해요.|পার্ট-টাইম কাজের বেতন নেওয়ার জন্য।|To receive my part-time pay.
+d|A|그러면 일하는 곳의 계약서도 필요합니다.|তাহলে কাজের জায়গার চুক্তিপত্রও লাগবে।|Then I also need your work contract.
+d|B|휴대폰에 사진이 있는데 괜찮을까요?|মোবাইলে ছবি আছে, চলবে?|I have a photo on my phone. Is that all right?
+d|A|네, 이메일로 보내 주시면 됩니다. 여기에 이름과 주소를 써 주세요.|জি, ইমেইলে পাঠালেই হবে। এখানে নাম আর ঠিকানা লিখুন।|Yes, just email it to me. Please write your name and address here.
+d|B|카드도 같이 만들 수 있어요?|কার্ডও একসাথে করা যাবে?|Can I get a card at the same time?
+d|A|그럼요. 비밀번호 네 자리를 눌러 주세요.|অবশ্যই। চার সংখ্যার পিন চাপুন।|Of course. Please enter a four-digit PIN.
+q|কেন অ্যাকাউন্ট দরকার?|Why is the account needed?|বেতন নিতে / to receive pay|টাকা পাঠাতে / to send money|জমাতে / to save
+q|আর কী কাগজ লাগবে?|What other paper is needed?|কাজের চুক্তিপত্র / the work contract|ছবি / a photo|স্কুলের সনদ / a school certificate
+f|통장|ব্যাংক অ্যাকাউন্ট|bank account
+f|등록증|রেজিস্ট্রেশন কার্ড|registration card
+f|계약서|চুক্তিপত্র|contract
+f|비밀번호|পিন, পাসওয়ার্ড|PIN, password
+f|자리|সংখ্যার ঘর|digit
+f|네|চার; জি|four; yes
+f|가져오다|নিয়ে আসা|to bring
+f|그럼|অবশ্যই|of course
+f|이유|কারণ|reason
+f|만들다|বানানো, খোলা|to make, to open
+=D8|93|면접|ইন্টারভিউ|A job interview
+d|A|자기소개를 해 보세요.|নিজের পরিচয় দিন।|Please introduce yourself.
+d|B|안녕하십니까? 저는 방글라데시에서 온 라나입니다. 대학교에서 경영학을 공부하고 있습니다.|শুভেচ্ছা। আমি বাংলাদেশ থেকে আসা রানা। বিশ্ববিদ্যালয়ে ব্যবসায় প্রশাসন পড়ছি।|Hello. I'm Rana from Bangladesh. I'm studying business at university.
+d|A|한국말을 잘하시네요. 얼마나 배웠어요?|কোরিয়ান তো ভালো বলেন। কতদিন শিখেছেন?|Your Korean is good. How long have you studied?
+d|B|일 년 반 정도 배웠습니다. 아직 부족하지만 매일 공부합니다.|প্রায় দেড় বছর। এখনো কাঁচা, তবে রোজ পড়ি।|About a year and a half. I still have a lot to learn, but I study every day.
+d|A|전에 일해 본 적이 있어요?|আগে কাজ করেছেন?|Have you worked before?
+d|B|네, 카페에서 여섯 달 동안 일한 적이 있습니다.|জি, ক্যাফেতে ছয় মাস কাজ করেছি।|Yes, I worked in a cafe for six months.
+d|A|주말에도 일할 수 있어요?|ছুটির দিনেও কাজ করতে পারবেন?|Can you work at weekends too?
+d|B|토요일은 가능하지만 일요일은 어렵습니다.|শনিবার পারব, কিন্তু রবিবার কঠিন।|Saturdays are possible, but Sundays are difficult.
+d|A|손님이 화를 내면 어떻게 하겠어요?|কাস্টমার রাগ করলে কী করবেন?|What will you do if a customer gets angry?
+d|B|먼저 사과하고 이야기를 끝까지 듣겠습니다. 그리고 사장님께 말씀드리겠습니다.|আগে মাফ চেয়ে পুরো কথা শুনব। তারপর বসকে জানাব।|First I'll apologise and listen to the end. Then I'll tell the boss.
+d|A|좋습니다. 결과는 이번 주 안에 전화로 알려 드릴게요.|ভালো। এই সপ্তাহের মধ্যে ফোনে ফল জানাব।|Good. I'll let you know by phone within this week.
+q|রানা কবে কাজ করতে পারবে না?|When can Rana not work?|রবিবার / Sunday|শনিবার / Saturday|সোমবার / Monday
+q|কাস্টমার রাগ করলে রানা প্রথমে কী করবে?|What will Rana do first with an angry customer?|মাফ চাইবে / apologise|বসকে ডাকবে / call the boss|চুপ থাকবে / stay silent
+q|আগের কাজ কোথায় ছিল?|Where was the earlier job?|ক্যাফেতে / in a cafe|রেস্টুরেন্টে / in a restaurant|কারখানায় / in a factory
+f|경영학|ব্যবসায় প্রশাসন|business studies
+f|자기소개|নিজের পরিচয়|self-introduction
+f|화|রাগ|anger
+f|달|মাস|month
+f|안|ভেতরে, মধ্যে|within, inside
+f|일|এক|one
+f|부족하다|কম হওয়া, কাঁচা হওয়া|to be lacking
+f|주|সপ্তাহ|week
+f|끝|শেষ|end
+F|일|일
+=D9|105|근무 바꾸기|শিফট বদলানো|Swapping a shift
+d|A|민수 씨, 부탁이 하나 있는데요.|মিনসু, একটা অনুরোধ ছিল।|Minsu, I have a favour to ask.
+d|B|네, 말씀하세요.|হ্যাঁ, বলুন।|Sure, go ahead.
+d|A|이번 주 금요일에 시험이 있어서 일을 못 할 것 같아요.|এই শুক্রবার পরীক্ষা, তাই কাজে আসতে পারব না মনে হয়।|I have an exam this Friday, so I don't think I can work.
+d|A|혹시 저하고 근무를 바꿔 줄 수 있어요?|আমার সাথে শিফট বদলাতে পারবেন?|Could you possibly swap shifts with me?
+d|B|금요일 몇 시부터 몇 시까지예요?|শুক্রবার কয়টা থেকে কয়টা?|From what time to what time on Friday?
+d|A|여섯 시부터 열 시까지예요. 대신 제가 일요일에 일할게요.|ছয়টা থেকে দশটা। বদলে আমি রবিবার কাজ করব।|From six to ten. In return I'll work on Sunday.
+d|B|저도 일요일에 쉬고 싶었는데 잘됐네요. 바꿔요.|আমিও রবিবার ছুটি চাইছিলাম, ভালোই হলো। বদলাই।|I wanted Sunday off, so that's perfect. Let's swap.
+d|A|정말 고마워요! 사장님께는 제가 말씀드릴게요.|অনেক ধন্যবাদ! বসকে আমি বলব।|Thank you so much! I'll tell the boss.
+d|B|네, 시험 잘 보세요.|আচ্ছা, পরীক্ষা ভালো দিন।|Okay, good luck with your exam.
+q|কেন শিফট বদলাতে চায়?|Why swap the shift?|পরীক্ষা আছে / there is an exam|অসুস্থ / illness|বেড়াতে যাবে / a trip
+q|বদলে কবে কাজ করবে?|Which day will be worked instead?|রবিবার / Sunday|শনিবার / Saturday|সোমবার / Monday
+q|বসকে কে জানাবে?|Who will tell the boss?|যে অনুরোধ করেছে / the one who asked|মিনসু / Minsu|কেউ না / nobody
+f|씨|সাহেব, জনাব|Mr, Ms
+f|근무|ডিউটি, শিফট|shift, duty
+f|잘되다|ভালো হওয়া|to turn out well
+f|보다|(পরীক্ষা) দেওয়া|to take (an exam)
+f|주|সপ্তাহ|week
+f|대신|বদলে|instead
+f|열|দশ|ten
+f|하나|একটা|one
+F|열|열
+=D10|117|잘못 온 음식|ভুল খাবার এসেছে|The wrong food
+d|A|저기요, 이거 제가 시킨 음식이 아닌데요.|শুনুন, এটা তো আমার অর্ডার না।|Excuse me, this isn't what I ordered.
+d|B|아, 죄송합니다. 무엇을 주문하셨어요?|ওহ, দুঃখিত। কী অর্ডার করেছিলেন?|Oh, I'm sorry. What did you order?
+d|A|된장찌개를 시켰는데 김치찌개가 나왔어요.|সয়াবিন জিগে চেয়েছিলাম, কিমচি জিগে এসেছে।|I ordered soybean stew, but kimchi stew came.
+d|B|정말 죄송합니다. 바로 다시 해 드리겠습니다.|সত্যিই দুঃখিত। এখনই আবার বানিয়ে দিচ্ছি।|I'm really sorry. We'll make it again right away.
+d|A|얼마나 걸려요? 시간이 별로 없어요.|কতক্ষণ লাগবে? সময় বেশি নেই।|How long will it take? I don't have much time.
+d|B|오 분만 기다려 주시면 됩니다.|মাত্র পাঁচ মিনিট অপেক্ষা করলেই হবে।|Just five minutes, please.
+d|A|네, 그런데 고기는 빼 주세요.|আচ্ছা, তবে মাংস দেবেন না।|Okay, but please leave out the meat.
+d|B|알겠습니다. 고기 없이 해 드리겠습니다.|বুঝেছি। মাংস ছাড়া দিচ্ছি।|Understood. We'll make it without meat.
+d|B|기다리시는 동안 음료수를 하나 드릴게요. 서비스예요.|অপেক্ষার মধ্যে একটা পানীয় দিচ্ছি। ফ্রি।|While you wait, here's a drink. It's on the house.
+d|A|고맙습니다.|ধন্যবাদ।|Thank you.
+q|কাস্টমার কী অর্ডার করেছিল?|What had the customer ordered?|সয়াবিন জিগে / soybean stew|কিমচি জিগে / kimchi stew|বিবিমবাপ / bibimbap
+q|কাস্টমার আলাদা কী বলল?|What special request was made?|মাংস ছাড়া / no meat|ঝাল কম / less spicy|বেশি ভাত / more rice
+f|별로|তেমন (না)|(not) much
+f|빼다|বাদ দেওয়া|to leave out
+f|서비스|ফ্রি, সেবা|free extra, service
+f|음료수|পানীয়|drink
+f|되다|চলা, হওয়া|to be okay
+f|시키다|অর্ডার করা|to order
+f|바로|সাথে সাথে|right away
+f|나오다|আসা, বের হওয়া|to come out
+=D11|129|출입국 사무소에서|ইমিগ্রেশন অফিসে|At the immigration office
+d|A|번호표 이십삼 번 손님, 이쪽으로 오세요.|তেইশ নম্বর টোকেন, এদিকে আসুন।|Number twenty-three, this way please.
+d|B|안녕하세요. 비자를 연장하러 왔습니다.|হ্যালো। ভিসার মেয়াদ বাড়াতে এসেছি।|Hello. I've come to extend my visa.
+d|A|예약하셨어요?|বুকিং দিয়েছেন?|Do you have a booking?
+d|B|네, 지난주에 인터넷으로 예약했습니다.|জি, গত সপ্তাহে ইন্টারনেটে বুকিং দিয়েছি।|Yes, I booked online last week.
+d|A|신청서하고 여권, 등록증을 주세요.|আবেদনপত্র, পাসপোর্ট আর কার্ড দিন।|Please give me the form, your passport and your registration card.
+d|B|여기 있습니다. 학교에서 받은 서류도 가져왔어요.|এই নিন। স্কুলের কাগজপত্রও এনেছি।|Here they are. I also brought the documents from my school.
+d|A|주소가 바뀌었네요. 이사하셨어요?|ঠিকানা বদলেছে দেখছি। বাসা বদলেছেন?|Your address has changed. Have you moved?
+d|B|네, 두 달 전에 이사했습니다. 신고는 벌써 했습니다.|জি, দুই মাস আগে। জানানো হয়ে গেছে।|Yes, I moved two months ago. I have already reported it.
+d|A|네, 확인했습니다. 결과는 문자로 알려 드립니다.|জি, দেখেছি। ফল মেসেজে জানানো হবে।|Yes, I've checked. We'll text you the result.
+d|B|혹시 얼마나 걸리는지 알 수 있을까요?|কতদিন লাগবে জানতে পারি?|May I ask how long it will take?
+d|A|사람마다 다르지만 보통 이삼 주 걸립니다.|একেকজনের একেক রকম, তবে সাধারণত দুই-তিন সপ্তাহ।|It varies, but usually two to three weeks.
+q|কেন এসেছে?|Why has the person come?|ভিসা বাড়াতে / to extend a visa|পাসপোর্ট বানাতে / to get a passport|কাজ খুঁজতে / to find a job
+q|ঠিকানা নিয়ে কী জানা গেল?|What about the address?|বদলেছে, জানানো হয়েছে / changed and already reported|ভুল লেখা / written wrongly|একই আছে / still the same
+q|ফল কীভাবে জানাবে?|How will the result come?|মেসেজে / by text|চিঠিতে / by letter|ফোনে / by phone call
+f|번호표|নম্বরের টোকেন|number ticket
+f|연장하다|মেয়াদ বাড়ানো|to extend
+f|신청서|আবেদনপত্র|application form
+f|등록증|রেজিস্ট্রেশন কার্ড|registration card
+f|이삼|দুই-তিন|two or three
+f|신고|জানানো, রিপোর্ট|report, notification
+f|출입국|দেশে আসা-যাওয়া|immigration
+f|이쪽|এই দিক|this way
+f|문자|মেসেজ|text message
+f|달|মাস|month
+f|주|সপ্তাহ|week
+f|서류|কাগজপত্র|documents
+f|번|নম্বর|number
+f|바뀌다|বদলে যাওয়া|to change
+=D12|140|집들이|নতুন বাসার দাওয়াত|A housewarming
+d|A|어서 와요! 집 찾기 어렵지 않았어요?|এসো এসো! বাসা খুঁজতে কষ্ট হয়নি তো?|Come in! Was it hard to find?
+d|B|아니요, 지도를 보고 쉽게 찾았어요. 이거 받으세요.|না, ম্যাপ দেখে সহজেই পেয়েছি। এটা নিন।|No, I found it easily with a map. This is for you.
+d|A|뭘 이런 걸 사 왔어요. 고마워요.|এসব আবার আনতে গেলে কেন। ধন্যবাদ।|You shouldn't have. Thank you.
+d|B|휴지예요. 한국에서는 이사한 집에 휴지를 선물한다고 들었어요.|টিস্যু। শুনেছি কোরিয়ায় নতুন বাসায় টিস্যু উপহার দেয়।|It's tissue. I heard that in Korea people give tissue as a housewarming gift.
+d|A|맞아요. 일이 술술 풀리라는 뜻이에요.|ঠিক। মানে সব কাজ যেন সহজে খুলে যায়।|That's right. It means "may everything go smoothly".
+d|B|재미있네요. 방글라데시에서는 보통 단것을 가져가요.|মজার তো। বাংলাদেশে সাধারণত মিষ্টি নিয়ে যাই।|How interesting. In Bangladesh we usually take sweets.
+d|A|그것도 좋네요. 자, 앉으세요. 차린 건 없지만 많이 드세요.|সেটাও ভালো। বসুন। তেমন কিছু করিনি, তবু পেট ভরে খান।|That's nice too. Please sit down. It's not much, but help yourself.
+d|B|와, 이걸 다 혼자 만들었어요?|বাহ, এসব সব একা বানিয়েছেন?|Wow, did you make all this by yourself?
+d|A|네, 불고기에는 돼지고기를 안 넣었으니까 걱정하지 마세요.|হ্যাঁ, বুলগোগিতে শূকরের মাংস দিইনি, তাই চিন্তা করবেন না।|Yes, and there's no pork in the bulgogi, so don't worry.
+d|B|그런 것까지 생각해 주셔서 정말 감사해요. 잘 먹겠습니다!|এটুকুও ভেবেছেন, সত্যিই ধন্যবাদ। খাওয়া শুরু করছি!|Thank you so much for even thinking of that. Thank you for the meal!
+q|অতিথি কী উপহার এনেছে?|What did the guest bring?|টিস্যু / tissue|মিষ্টি / sweets|ফুল / flowers
+q|টিস্যু দেওয়ার মানে কী?|What does tissue mean as a gift?|কাজ সহজে হোক / may things go smoothly|ঘর পরিষ্কার থাকুক / keep the home clean|আবার আসব / I will come again
+q|বুলগোগিতে কী নেই?|What is not in the bulgogi?|শূকরের মাংস / pork|পেঁয়াজ / onion|লবণ / salt
+f|휴지|টিস্যু|tissue
+f|풀리다|খুলে যাওয়া, সহজ হওয়া|to come undone, to go well
+f|차리다|(খাবার) সাজানো|to set out (food)
+f|단것|মিষ্টি|sweets
+f|맞다|ঠিক হওয়া|to be right
+f|건|জিনিসটা|thing (topic)
+f|지도|মানচিত্র|map
+f|드시다|খাওয়া (সম্মান)|to eat (respectful)
+f|풀다|খোলা|to undo
+f|뭘|কী (কর্ম)|what (object)
+f|이걸|এটা (কর্ম)|this (object)
+f|술술|সহজে, গড়গড় করে|smoothly
+f|자|এই তো, আচ্ছা|here, now then
+F|찾기|찾다
+F|드세요|드시다

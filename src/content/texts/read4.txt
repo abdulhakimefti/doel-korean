@@ -1,0 +1,372 @@
+=R31|260|인공지능 시대의 공부|এআই যুগের পড়াশোনা|Studying in the age of AI
+t|인공지능이 우리의 생활을 빠르게 바꾸고 있다.|কৃত্রিম বুদ্ধিমত্তা আমাদের জীবন দ্রুত বদলে দিচ্ছে।|Artificial intelligence is quickly changing our lives.
+t|모르는 문장을 넣으면 몇 초 만에 번역해 주고, 어려운 문제도 친절하게 설명해 준다.|না জানা বাক্য দিলে কয়েক সেকেন্ডে অনুবাদ করে দেয়, কঠিন প্রশ্নও যত্ন করে বুঝিয়ে দেয়।|Enter a sentence you do not know and it is translated in seconds, and hard questions are kindly explained.
+t|그렇다면 이제 외국어를 배울 필요가 없는 것일까?|তাহলে কি এখন আর বিদেশি ভাষা শেখার দরকার নেই?|Does this mean we no longer need to learn foreign languages?
+t|나는 그렇게 생각하지 않는다.|আমি তা মনে করি না।|I do not think so.
+t|번역기는 말의 뜻은 전달할 수 있을지라도 그 말에 담긴 마음까지 전하기는 어렵다.|অনুবাদ যন্ত্র কথার অর্থ পৌঁছে দিতে পারলেও কথার ভেতরের মনটা পৌঁছানো কঠিন।|A translator may convey the meaning of words, but it can hardly convey the feeling in them.
+t|식당에서 급하게 주문을 받을 때마다 휴대폰을 꺼낼 수도 없는 노릇이다.|রেস্টুরেন্টে তাড়াহুড়ায় অর্ডার নেওয়ার সময় প্রতিবার ফোন বের করাও তো সম্ভব না।|And you can hardly take out your phone each time you take an order in a rush.
+t|무엇보다 외국어를 배우는 과정에서 우리는 다른 방식으로 생각하는 법을 익히게 된다.|সবচেয়ে বড় কথা, বিদেশি ভাষা শেখার মধ্য দিয়ে আমরা অন্যভাবে ভাবতে শিখি।|Above all, in learning a language we come to master a different way of thinking.
+t|그렇다고 해서 인공지능을 멀리할 필요는 없다.|তাই বলে এআই থেকে দূরে থাকারও দরকার নেই।|That does not mean we need to keep away from AI.
+t|잘 사용하기만 하면 언제든지 질문할 수 있는 훌륭한 선생님이 되기 때문이다.|ঠিকমতো ব্যবহার করলে এটা এমন এক চমৎকার শিক্ষক, যাকে যেকোনো সময় প্রশ্ন করা যায়।|Used well, it becomes an excellent teacher whom you can ask at any time.
+t|다만 답을 바로 보기 전에 스스로 먼저 생각해 보는 습관이 중요하다.|তবে উত্তর দেখার আগে নিজে ভেবে দেখার অভ্যাস জরুরি।|Only, the habit of thinking for yourself before looking at the answer is important.
+t|남이 대신 운동해 준다고 해서 내 몸이 튼튼해지지 않는 것과 같은 이치이다.|অন্য কেউ আমার হয়ে ব্যায়াম করলে যেমন আমার শরীর শক্ত হয় না, এটাও তেমনই।|It is the same as how my body does not grow strong if someone else exercises for me.
+t|또한 인공지능의 답이 항상 옳은 것은 아니므로 중요한 내용은 다시 확인해야 한다.|তাছাড়া এআইয়ের উত্তর সবসময় ঠিক হয় না, তাই জরুরি বিষয় আবার যাচাই করতে হয়।|Also, AI answers are not always right, so important matters must be checked again.
+t|결국 도구가 아무리 발전해도 배우고자 하는 마음을 대신할 수는 없다.|শেষ পর্যন্ত যন্ত্র যতই উন্নত হোক, শেখার ইচ্ছার জায়গা নিতে পারে না।|In the end, however much tools advance, they cannot replace the will to learn.
+t|인공지능 시대일수록 스스로 묻고 생각하는 힘이 더욱 필요할 것이다.|এআই যুগ বলেই নিজে প্রশ্ন করার আর ভাবার শক্তি আরও বেশি দরকার হবে।|The more we live in an age of AI, the more we will need the power to ask and think for ourselves.
+q|লেখকের মতে অনুবাদ যন্ত্র কী পারে না?|What can a translator hardly do?|কথার ভেতরের মন পৌঁছাতে / convey feeling|শব্দ অনুবাদ করতে / translate words|দ্রুত কাজ করতে / work fast
+q|এআই ব্যবহারে কোন অভ্যাস জরুরি?|Which habit matters when using AI?|আগে নিজে ভাবা / thinking first yourself|সাথে সাথে উত্তর দেখা / checking the answer at once|একদম ব্যবহার না করা / not using it at all
+q|লেখকের মূল কথা কী?|What is the main point?|নিজে ভাবার শক্তি আরও দরকার / we need our own thinking even more|ভাষা শেখার দরকার নেই / no need to learn languages|এআই বিপজ্জনক / AI is dangerous
+f|노릇|ব্যাপার, কাজ|matter, situation
+f|이치|নিয়ম, যুক্তি|principle, reason
+f|번역기|অনুবাদ যন্ত্র|translator (machine)
+f|훌륭하다|চমৎকার হওয়া|to be excellent
+f|멀리하다|দূরে রাখা|to keep away from
+f|익히다|আয়ত্ত করা|to master
+f|담기다|ভেতরে থাকা|to be contained
+f|남|অন্য মানুষ|others
+f|내|আমার|my
+f|만|মধ্যে; শুধু|in (time); only
+f|인공지능|কৃত্রিম বুদ্ধিমত্তা|artificial intelligence
+f|법|উপায়|way
+f|옳다|সঠিক হওয়া|to be right
+F|되기|되다
+F|튼튼해지지|튼튼하다
+=R32|272|혼자 사는 사람들|একা থাকা মানুষেরা|People who live alone
+t|요즘 한국에서는 혼자 사는 사람이 크게 늘어났다.|ইদানীং কোরিয়ায় একা থাকা মানুষ অনেক বেড়েছে।|These days the number of people living alone in Korea has grown greatly.
+t|과거에는 결혼할 때까지 부모와 함께 사는 것이 당연하게 여겨졌다.|আগে বিয়ের আগ পর্যন্ত মা-বাবার সাথে থাকাই স্বাভাবিক ধরা হতো।|In the past it was taken for granted that you lived with your parents until marriage.
+t|그러나 이제는 직장이나 학교 때문에, 혹은 자유롭게 살고 싶어서 독립하는 젊은이가 많다.|কিন্তু এখন চাকরি বা পড়ার জন্য, কিংবা স্বাধীনভাবে থাকতে চেয়ে অনেক তরুণ আলাদা থাকে।|But now many young people move out for work or study, or because they want to live freely.
+t|배우자와 헤어지거나 사별한 후 혼자 지내는 노인도 적지 않다.|স্বামী বা স্ত্রীর সাথে বিচ্ছেদ বা মৃত্যুর পর একা থাকা বয়স্ক মানুষও কম না।|There are also not a few older people who live alone after separation or the death of a spouse.
+t|이러한 변화에 따라 시장의 모습도 달라졌다.|এই বদলের সাথে বাজারের চেহারাও পাল্টেছে।|With this change the look of the market has changed too.
+t|마트에서는 양파 한 개, 고기 백 그램처럼 적은 양으로 포장된 식품을 쉽게 볼 수 있다.|সুপারশপে একটা পেঁয়াজ, একশ গ্রাম মাংস, এমন অল্প পরিমাণে মোড়ানো খাবার সহজেই দেখা যায়।|In supermarkets you can easily see food packed in small amounts, such as one onion or 100 grams of meat.
+t|혼자 온 손님을 위해 일 인용 식탁을 마련한 식당도 많아졌다.|একা আসা কাস্টমারের জন্য একজনের টেবিল রাখা রেস্টুরেন্টও বেড়েছে।|More restaurants now have tables for one for guests who come alone.
+t|예전에는 식당에서 혼자 밥을 먹으면 외로워 보인다고 했지만, 이제는 자연스러운 일이 되었다.|আগে রেস্টুরেন্টে একা খেলে একাকী দেখায় বলত, কিন্তু এখন সেটা স্বাভাবিক।|People used to say you looked lonely eating alone, but now it is natural.
+t|혼자 사는 생활에는 분명히 장점이 있다.|একা থাকার নিশ্চয়ই সুবিধা আছে।|Living alone certainly has advantages.
+t|누구의 눈치도 보지 않고 자기 시간을 마음대로 쓸 수 있다.|কারও মুখ না চেয়ে নিজের সময় ইচ্ছামতো কাটানো যায়।|You can use your time as you please without worrying what others think.
+t|반면에 아플 때 돌봐 줄 사람이 없고 생활비 부담도 크다.|অন্যদিকে অসুস্থ হলে দেখার কেউ থাকে না, আর খরচের চাপও বেশি।|On the other hand, there is no one to look after you when you are ill, and living costs are a heavy burden.
+t|특히 혼자 지내는 노인의 외로움은 사회가 함께 해결해야 할 문제이다.|বিশেষ করে একা থাকা বয়স্কদের একাকীত্ব সমাজকে মিলে সমাধান করতে হবে।|In particular, the loneliness of older people living alone is a problem society must solve together.
+t|이웃끼리 안부를 묻는 작은 관심이 큰 도움이 될 수 있다.|প্রতিবেশীদের একে অন্যের খোঁজ নেওয়ার ছোট্ট মনোযোগ বড় সাহায্য হতে পারে।|A little attention, such as neighbours asking after each other, can be a great help.
+t|혼자 살더라도 서로 연결되어 있는 사회가 건강한 사회일 것이다.|একা থাকলেও একে অন্যের সাথে যুক্ত থাকে যে সমাজ, সেটাই সুস্থ সমাজ।|A healthy society is one where people are connected even if they live alone.
+q|বাজারে কী বদল এসেছে?|How has the market changed?|অল্প পরিমাণে মোড়ানো খাবার / food in small packs|দাম কমেছে / prices fell|বড় প্যাকেট বেড়েছে / bigger packs
+q|একা থাকার অসুবিধা কী?|What is a drawback of living alone?|অসুস্থ হলে দেখার কেউ নেই / no one to care for you when ill|নিজের সময় নেই / no time for yourself|ঘর ছোট / a small home
+q|লেখক কী পরামর্শ দেয়?|What does the writer suggest?|প্রতিবেশীর খোঁজ নেওয়া / asking after neighbours|সবার বিয়ে করা / everyone should marry|মা-বাবার সাথে থাকা / living with parents
+f|사별하다|মৃত্যুতে হারানো|to be widowed
+f|그램|গ্রাম|gram
+f|인용|জনের জন্য|for ... person(s)
+f|눈치|অন্যের মনের ভাব|what others think
+f|안부|কুশল|how someone is
+f|배우자|স্বামী বা স্ত্রী|spouse
+f|양|পরিমাণ|amount
+f|여겨지다|মনে করা হওয়া|to be considered
+f|식품|খাবারের জিনিস|food product
+f|마음대로|ইচ্ছামতো|as one pleases
+f|되다|হওয়া|to become
+f|젊은이|তরুণ|young person
+=R33|284|거절도 능력이다|না বলাও একটা দক্ষতা|Saying no is a skill too
+t|부탁을 받았을 때 싫다고 말하지 못해서 후회한 적이 있는가?|কেউ অনুরোধ করলে না বলতে না পেরে কখনো আফসোস করেছ?|Have you ever regretted not being able to say no to a request?
+t|나는 유학 생활을 시작했을 때 거절을 전혀 하지 못하는 사람이었다.|বিদেশে পড়া শুরুর সময় আমি একদমই না বলতে পারতাম না।|When I began studying abroad, I could not say no at all.
+t|아르바이트 동료가 근무를 바꿔 달라고 하면 시험 전날인데도 그러겠다고 대답했다.|সহকর্মী শিফট বদলাতে বললে পরীক্ষার আগের দিন হলেও হ্যাঁ বলতাম।|If a co-worker asked me to swap shifts, I said yes even on the day before an exam.
+t|외국인이라서 나쁜 인상을 줄까 봐 두려웠던 것이다.|বিদেশি বলে খারাপ ধারণা তৈরি হবে, এই ভয় ছিল।|As a foreigner I was afraid of making a bad impression.
+t|그 결과 시험을 망쳤을 뿐만 아니라 몸도 아팠다.|ফলে পরীক্ষা তো খারাপ হলোই, শরীরও খারাপ হলো।|As a result I not only did badly in the exam but also fell ill.
+t|더 큰 문제는 부탁한 동료를 속으로 원망하게 되었다는 점이다.|আরও বড় সমস্যা, মনে মনে সেই সহকর্মীর ওপর রাগ জমতে লাগল।|The bigger problem was that I came to resent the co-worker inside.
+t|웃으면서 들어준 부탁이 오히려 관계를 나쁘게 만든 셈이다.|হেসে রাখা অনুরোধ উল্টো সম্পর্কটাই খারাপ করল।|The favour I had granted with a smile had in fact made our relationship worse.
+t|상담 선생님은 거절에도 순서가 있다고 알려 주셨다.|কাউন্সেলর বললেন, না বলারও একটা নিয়ম আছে।|The counsellor told me there is an order to refusing too.
+t|먼저 부탁해 줘서 고맙다는 마음을 표현하고, 그다음에 할 수 없는 이유를 짧고 분명하게 말한다.|আগে জানাতে হবে যে বলার জন্য ধন্যবাদ, তারপর কেন পারব না সেটা ছোট করে পরিষ্কার বলতে হবে।|First express thanks for being asked, then say briefly and clearly why you cannot.
+t|마지막으로 가능하다면 다른 방법을 제안한다.|শেষে সম্ভব হলে অন্য উপায় প্রস্তাব করতে হবে।|Last, if possible, suggest another way.
+t|며칠 뒤 같은 부탁을 받았을 때 나는 용기를 내어 말했다.|কয়েক দিন পর একই অনুরোধ এলে সাহস করে বললাম।|A few days later, when I got the same request, I gathered my courage and spoke.
+t|"미안하지만 내일 시험이 있어서 어려울 것 같아요. 다음 주라면 바꿔 드릴 수 있어요."|"মাফ করবেন, কাল পরীক্ষা আছে, তাই কঠিন হবে। পরের সপ্তাহে হলে বদলে দিতে পারব।"|"I'm sorry, I have an exam tomorrow, so it would be hard. If it is next week, I can swap."
+t|놀랍게도 동료는 시험을 잘 보라며 웃어 주었다.|অবাক ব্যাপার, সহকর্মী হেসে বলল পরীক্ষা ভালো দিও।|To my surprise, the co-worker smiled and wished me luck.
+t|솔직한 거절은 관계를 끊는 칼이 아니라 관계를 오래 지켜 주는 울타리라는 것을 그때 깨달았다.|তখন বুঝলাম, সৎভাবে না বলা সম্পর্ক কাটার ছুরি না, বরং সম্পর্ক টিকিয়ে রাখার বেড়া।|I realised then that an honest refusal is not a knife that cuts a relationship but a fence that protects it.
+q|লেখক আগে কেন না বলত না?|Why did the writer never refuse before?|খারাপ ধারণা হবে বলে ভয় / fear of a bad impression|টাকা দরকার ছিল / needed money|কাজ পছন্দ ছিল / liked the work
+q|না বলার প্রথম ধাপ কী?|What is the first step in refusing?|ধন্যবাদ জানানো / express thanks|কারণ বলা / give the reason|অন্য উপায় বলা / suggest another way
+q|সহকর্মীর প্রতিক্রিয়া কেমন ছিল?|How did the co-worker react?|হেসে শুভকামনা দিল / smiled and wished luck|রেগে গেল / got angry|কথা বন্ধ করল / stopped talking
+f|원망하다|মনে মনে দোষ দেওয়া|to resent
+f|울타리|বেড়া|fence
+f|망치다|নষ্ট করা|to ruin
+f|들어주다|(অনুরোধ) রাখা|to grant (a request)
+f|속|ভেতর, মন|inside
+f|전날|আগের দিন|the day before
+f|근무|ডিউটি, শিফট|shift, duty
+f|주다|দেওয়া|to give
+f|셈|মানে দাঁড়ায়|as good as
+f|보다|(পরীক্ষা) দেওয়া|to take (an exam)
+f|달다|(দিতে) চাওয়া|to ask to be given
+F|달라고|달다
+F|그러겠다고|그러다
+f|그러다|তেমন করা|to do so
+f|능력|দক্ষতা|ability
+F|보라며|보다
+=R34|296|플라스틱 바다|প্লাস্টিকের সাগর|The plastic sea
+t|여름휴가 때 친구들과 바닷가에 놀러 갔다가 충격적인 장면을 보았다.|গরমের ছুটিতে বন্ধুদের সাথে সাগরপাড়ে গিয়ে একটা ধাক্কা খাওয়ার মতো দৃশ্য দেখলাম।|On our summer holiday my friends and I went to the seaside and saw a shocking scene.
+t|아름다운 모래사장 위에 플라스틱 병과 비닐봉지가 가득 쌓여 있었던 것이다.|সুন্দর বালুর ওপর প্লাস্টিকের বোতল আর পলিথিন স্তূপ হয়ে ছিল।|Plastic bottles and bags were piled all over the beautiful sand.
+t|우리가 버린 플라스틱은 쉽게 사라지지 않는다.|আমাদের ফেলা প্লাস্টিক সহজে মিলিয়ে যায় না।|The plastic we throw away does not easily disappear.
+t|바다로 흘러 들어간 플라스틱은 햇빛과 파도에 의해 아주 작은 조각으로 부서진다.|সাগরে ভেসে যাওয়া প্লাস্টিক রোদ আর ঢেউয়ে খুব ছোট ছোট টুকরায় ভেঙে যায়।|Plastic that flows into the sea is broken into tiny pieces by sunlight and waves.
+t|물고기는 그것을 먹이로 착각하여 삼키고, 그 물고기는 다시 우리의 식탁에 오른다.|মাছ সেটা খাবার ভেবে গিলে ফেলে, আর সেই মাছ আবার আমাদের খাবার টেবিলে ওঠে।|Fish mistake it for food and swallow it, and those fish come back to our tables.
+t|결국 우리가 버린 것을 우리가 먹게 되는 것이다.|শেষমেশ আমাদের ফেলা জিনিস আমরাই খাই।|In the end we eat what we threw away.
+t|방글라데시에서도 강에 버려진 쓰레기 때문에 어부들이 어려움을 겪고 있다.|বাংলাদেশেও নদীতে ফেলা ময়লার কারণে জেলেরা কষ্টে আছে।|In Bangladesh too, fishermen are struggling because of rubbish thrown into rivers.
+t|환경 문제는 어느 한 나라만의 문제가 아니라 지구 전체의 문제인 만큼 모두가 책임을 나누어야 한다.|পরিবেশের সমস্যা কোনো এক দেশের না, পুরো পৃথিবীর, তাই সবাইকে দায়িত্ব ভাগ করে নিতে হবে।|Since environmental problems belong not to one country but to the whole Earth, everyone must share the responsibility.
+t|그날 우리는 놀이를 그만두고 두 시간 동안 쓰레기를 주웠다.|সেদিন আমরা খেলা বাদ দিয়ে দুই ঘণ্টা ময়লা কুড়ালাম।|That day we gave up playing and picked up rubbish for two hours.
+t|큰 봉투 다섯 개가 금방 가득 찼다.|বড় পাঁচটা ব্যাগ নিমেষেই ভরে গেল।|Five large bags were soon full.
+t|옆에서 지켜보던 아이들도 하나둘 다가와 돕기 시작했다.|পাশে দাঁড়িয়ে দেখা বাচ্চারাও একে একে এসে সাহায্য শুরু করল।|Children who had been watching came over one by one and began to help.
+t|물론 우리가 주운 양은 바다 전체에 비하면 아주 적을 뿐이다.|অবশ্য পুরো সাগরের তুলনায় আমরা যা তুলেছি তা খুবই সামান্য।|Of course, what we picked up is very little compared with the whole sea.
+t|그러나 한 사람의 행동이 다른 사람의 마음을 움직인다는 것을 분명히 느꼈다.|কিন্তু একজনের কাজ যে আরেকজনের মন নাড়া দেয়, সেটা পরিষ্কার বুঝলাম।|But I clearly felt that one person's action moves the heart of another.
+t|바다를 살리는 일은 거창한 계획보다 오늘 컵 하나를 덜 쓰는 데에서 시작된다.|সাগর বাঁচানোর কাজ বড় পরিকল্পনা থেকে না, আজ একটা কাপ কম ব্যবহার থেকেই শুরু হয়।|Saving the sea begins not with a grand plan but with using one cup less today.
+q|প্লাস্টিক কীভাবে আমাদের কাছে ফিরে আসে?|How does plastic come back to us?|মাছের মাধ্যমে / through fish|বৃষ্টির মাধ্যমে / through rain|বাতাসে উড়ে / on the wind
+q|বাচ্চারা কী করল?|What did the children do?|এসে সাহায্য করল / came to help|ময়লা ফেলল / dropped litter|চলে গেল / left
+q|লেখকের মতে শুরুটা কোথা থেকে?|Where does it begin, says the writer?|একটা কাপ কম ব্যবহার থেকে / using one cup less|বড় পরিকল্পনা থেকে / a grand plan|সরকারের আইন থেকে / a law
+f|모래사장|বালুর সৈকত|sandy beach
+f|비닐봉지|পলিথিন ব্যাগ|plastic bag
+f|거창하다|বিশাল হওয়া|to be grand
+f|어부|জেলে|fisherman
+f|바닷가|সাগরপাড়|seaside
+f|먹이|খাবার (প্রাণীর)|prey, feed
+f|충격적|ধাক্কা দেওয়ার মতো|shocking
+f|비하다|তুলনা করা|to compare
+f|차다|ভরা|to be filled
+f|덜|কম|less
+f|한|এক|one
+f|바다|সাগর|sea
+f|여름휴가|গরমের ছুটি|summer holiday
+f|버려지다|ফেলা হওয়া|to be thrown away
+f|시작되다|শুরু হওয়া|to begin
+F|놀이를|놀이
+f|양|পরিমাণ|amount
+F|돕기|돕다
+=R35|308|세대 차이를 넘어서|প্রজন্মের ফারাক পেরিয়ে|Beyond the generation gap
+t|같은 회사에서 일해도 이십 대와 오십 대의 생각은 다를 때가 많다.|একই অফিসে কাজ করলেও বিশের কোঠা আর পঞ্চাশের কোঠার মানুষের ভাবনা প্রায়ই আলাদা।|Even in the same company, people in their twenties and fifties often think differently.
+t|예를 들어 나이가 많은 직원들은 회식을 동료와 가까워지는 기회로 여긴다.|যেমন, বয়স্ক কর্মীরা অফিসের খাওয়াদাওয়াকে সহকর্মীদের কাছে আসার সুযোগ মনে করেন।|For example, older staff see a team dinner as a chance to grow closer to colleagues.
+t|반면에 젊은 직원들은 퇴근 후의 시간은 자기만의 것이라고 생각하는 편이다.|অন্যদিকে তরুণ কর্মীরা মনে করে ছুটির পরের সময়টা একান্ত নিজের।|Younger staff, by contrast, tend to think the time after work is their own.
+t|이러한 차이를 이해하지 못하면 서로를 오해하기 쉽다.|এই ফারাক না বুঝলে একে অন্যকে ভুল বোঝা সহজ।|If you do not understand these differences, it is easy to misunderstand each other.
+t|선배는 후배가 버릇없다고 느끼고, 후배는 선배가 답답하다고 느낀다.|বড়রা ভাবে ছোটরা বেয়াদব, আর ছোটরা ভাবে বড়রা সেকেলে।|Seniors feel juniors are rude, and juniors feel seniors are old-fashioned.
+t|하지만 조금만 깊이 들여다보면 양쪽 모두 나름의 이유가 있다.|কিন্তু একটু গভীরে দেখলে দুই পক্ষেরই নিজস্ব কারণ আছে।|But look a little deeper and both sides have reasons of their own.
+t|부모 세대는 어려운 시절을 함께 견디며 회사를 키워 왔기 때문에 단체를 중요하게 생각한다.|মা-বাবার প্রজন্ম কঠিন সময় একসাথে সহ্য করে কোম্পানি বড় করেছে, তাই দলকে গুরুত্ব দেয়।|The parents' generation built companies by enduring hard times together, so they value the group.
+t|젊은 세대는 경쟁이 치열한 환경에서 자랐기 때문에 개인의 시간과 노력을 정확하게 인정받기를 원한다.|তরুণ প্রজন্ম তীব্র প্রতিযোগিতার মধ্যে বড় হয়েছে, তাই নিজের সময় আর পরিশ্রমের সঠিক স্বীকৃতি চায়।|The younger generation grew up amid fierce competition, so they want their time and effort properly recognised.
+t|어느 한쪽이 옳고 다른 쪽이 틀린 것이 아니라 살아온 환경이 다른 것이다.|এক পক্ষ ঠিক আর অন্য পক্ষ ভুল, এমন না, বেড়ে ওঠার পরিবেশটাই আলাদা।|It is not that one side is right and the other wrong but that they have lived in different circumstances.
+t|내가 일하는 식당에서는 한 달에 한 번 함께 점심을 먹으면서 이야기하는 시간을 만들었다.|আমার রেস্টুরেন্টে মাসে একবার একসাথে দুপুরের খাবার খেতে খেতে কথা বলার সময় রাখা হয়েছে।|At the restaurant where I work, we made time once a month to talk over lunch.
+t|저녁 회식 대신 점심을 선택하니 젊은 직원들도 부담 없이 참여했다.|রাতের বদলে দুপুর বেছে নেওয়ায় তরুণ কর্মীরাও চাপ ছাড়াই এল।|Because we chose lunch instead of an evening dinner, younger staff joined without feeling pressured.
+t|사장님은 옛날 이야기를 들려주셨고, 우리는 새로운 기계 사용법을 가르쳐 드렸다.|বস পুরোনো দিনের গল্প শোনালেন, আর আমরা নতুন মেশিন চালানো শিখিয়ে দিলাম।|The boss told us stories of the old days, and we taught the boss how to use the new machine.
+t|차이는 없애야 할 것이 아니라 서로에게 배울 수 있는 기회이다.|ফারাক মুছে ফেলার জিনিস না, একে অন্যের কাছে শেখার সুযোগ।|Difference is not something to be removed but a chance to learn from one another.
+q|তরুণ কর্মীরা ছুটির পরের সময়কে কী মনে করে?|How do younger staff see the time after work?|একান্ত নিজের / as their own|কাজের অংশ / as part of work|দলের সময় / as group time
+q|বড়রা কেন দলকে গুরুত্ব দেয়?|Why does the older generation value the group?|কঠিন সময় একসাথে পার করেছে / they endured hard times together|তাদের বেতন বেশি / they earn more|তাদের সময় বেশি / they have more time
+q|রেস্টুরেন্টে কী করা হয়েছে?|What did the restaurant do?|মাসে একবার দুপুরে আড্ডা / a monthly lunch talk|রাতে বেশি খাওয়াদাওয়া / more evening dinners|বয়স অনুযায়ী দল / teams by age
+f|버릇없다|বেয়াদব হওয়া|to be rude
+f|나름|নিজস্ব ধরন|one's own way
+f|회식|অফিসের খাওয়াদাওয়া|team dinner
+f|들여다보다|ভেতরে তাকানো|to look into
+f|사용법|ব্যবহারের নিয়ম|how to use
+f|양쪽|দুই পক্ষ|both sides
+f|한쪽|এক পক্ষ|one side
+f|들려주다|শোনানো|to tell (a story)
+f|들다|(উদাহরণ) দেওয়া|to give (an example)
+f|선배|সিনিয়র|senior
+f|대|কোঠা (বয়স)|(age) range
+f|답답하다|দমবন্ধ লাগা, সেকেলে হওয়া|to be stifling
+f|기회|সুযোগ|chance
+f|예|উদাহরণ|example
+f|편|দিক, ধরন|side, tendency
+f|단체|দল|group
+f|시절|সময়, আমল|times, days
+f|자라다|বেড়ে ওঠা|to grow up
+f|여기다|মনে করা|to regard
+F|여긴다|여기다
+f|원하다|চাওয়া|to want
+F|오해하기|오해하다
+=R36|320|느리게 걷는 여행|ধীরে হাঁটার ভ্রমণ|Travelling on foot
+t|제주도에는 바닷가를 따라 걸을 수 있는 유명한 길이 있다.|জেজু দ্বীপে সাগরপাড় ধরে হাঁটার একটা বিখ্যাত পথ আছে।|On Jeju Island there is a famous trail along the coast.
+t|차로 달리면 한 시간이면 지나갈 거리를 사람들은 일부러 하루 종일 걷는다.|গাড়িতে এক ঘণ্টায় পার হওয়া যায় এমন পথ মানুষ ইচ্ছা করে সারাদিন হাঁটে।|People choose to spend all day walking a distance a car would cover in an hour.
+t|나는 졸업을 앞두고 앞날에 대한 걱정이 많아서 혼자 그 길을 찾아갔다.|গ্র্যাজুয়েশনের আগে ভবিষ্যৎ নিয়ে অনেক চিন্তা ছিল, তাই একা সেই পথে গেলাম।|With graduation ahead I had many worries about the future, so I went to that trail alone.
+t|첫날에는 빨리 도착하고 싶은 마음에 앞만 보고 걸었다.|প্রথম দিন তাড়াতাড়ি পৌঁছানোর তাড়ায় শুধু সামনে তাকিয়ে হেঁটেছি।|On the first day I wanted to arrive quickly, so I walked looking only ahead.
+t|그 바람에 발에 물집이 생겼고 풍경은 거의 기억나지 않았다.|তাতে পায়ে ফোসকা পড়ল, আর দৃশ্য প্রায় কিছুই মনে রইল না।|Because of that I got blisters, and I could hardly remember the scenery.
+t|저녁에 숙소에서 만난 할아버지는 내 발을 보시더니 웃으며 말씀하셨다.|সন্ধ্যায় থাকার জায়গায় দেখা হওয়া এক দাদু আমার পা দেখে হেসে বললেন।|An old man I met at the lodging that evening looked at my feet and said with a smile:
+t|"이 길은 끝까지 가려고 걷는 길이 아니라 쉬려고 걷는 길이야."|"এই পথ শেষ করার জন্য হাঁটার পথ না, জিরিয়ে নেওয়ার জন্য হাঁটার পথ।"|"This is not a path you walk to reach the end but a path you walk to rest."
+t|다음 날부터 나는 걸음을 늦추었다.|পরদিন থেকে আমি গতি কমালাম।|From the next day I slowed my steps.
+t|파도 소리를 듣다가 다리가 아프면 돌담 옆에 앉아 귤을 까 먹었다.|ঢেউয়ের শব্দ শুনতাম, পা ব্যথা হলে পাথরের দেয়ালের পাশে বসে কমলা ছাড়িয়ে খেতাম।|I listened to the waves, and when my legs hurt I sat by a stone wall and peeled tangerines.
+t|밭에서 일하던 아주머니와 인사를 나누기도 하고, 이름 모를 꽃을 한참 들여다보기도 했다.|ক্ষেতে কাজ করা আন্টির সাথে কথা বললাম, নাম না জানা ফুলও অনেকক্ষণ দেখলাম।|I exchanged greetings with a woman working in a field and looked for a long time at flowers I could not name.
+t|그러는 동안 복잡했던 머릿속이 조금씩 정리되었다.|এরই মধ্যে জট পাকানো মাথাটা একটু একটু করে গুছিয়ে এল।|Meanwhile my tangled mind slowly became clear.
+t|남들보다 늦을까 봐 불안했지만, 사람마다 걷는 속도가 다르다는 당연한 사실을 잊고 있었던 것이다.|অন্যদের চেয়ে পিছিয়ে পড়ার ভয় ছিল, কিন্তু একেকজনের গতি যে একেক রকম, এই সহজ সত্যটা ভুলে গিয়েছিলাম।|I had been anxious about falling behind, forgetting the obvious truth that each person walks at a different pace.
+t|여행에서 돌아온 지금도 마음이 급해질 때면 나는 그 길을 떠올린다.|ফিরে আসার পর এখনো মন অস্থির হলে সেই পথের কথা মনে করি।|Even now, back from the trip, I think of that trail whenever I feel rushed.
+t|조금 늦더라도 자기 속도로 걷는 사람은 결국 가고 싶은 곳에 닿는다.|একটু দেরি হলেও যে নিজের গতিতে হাঁটে, সে শেষে গন্তব্যে পৌঁছায়।|A person who walks at their own pace, even if a little late, reaches the place they want in the end.
+q|প্রথম দিন কী হয়েছিল?|What happened on the first day?|পায়ে ফোসকা, দৃশ্য মনে নেই / blisters and no memory of the view|বৃষ্টি হয়েছিল / it rained|পথ হারিয়েছিল / got lost
+q|দাদু কী বোঝালেন?|What did the old man mean?|পথটা জিরানোর জন্য / the path is for resting|তাড়াতাড়ি হাঁটতে হবে / walk faster|গাড়িতে যাওয়া ভালো / go by car
+q|লেখক কী শিখল?|What did the writer learn?|সবার গতি আলাদা / everyone has a different pace|আগে পৌঁছানোই বড় কথা / arriving first matters|একা ভ্রমণ খারাপ / travelling alone is bad
+f|제주도|জেজু দ্বীপ|Jeju Island
+f|물집|ফোসকা|blister
+f|돌담|পাথরের দেয়াল|stone wall
+f|귤|কমলালেবু|tangerine
+f|까다|খোসা ছাড়ানো|to peel
+f|앞날|ভবিষ্যৎ|the future
+f|늦추다|ধীর করা|to slow down
+f|바람|কারণে (খারাপ ফল)|because of (bad result)
+f|남|অন্য মানুষ|others
+f|앞두다|সামনে থাকা|to have ahead
+f|달리다|দৌড়ানো, ছোটা|to run, to drive fast
+f|거리|দূরত্ব|distance
+f|기억나다|মনে পড়া|to remember
+f|지나가다|পার হওয়া|to pass
+f|밭|ক্ষেত|field
+f|그러다|তেমন করা|to do so
+f|닿다|পৌঁছানো|to reach
+f|모르다|না জানা|to not know
+f|한참|অনেকক্ষণ|for a long time
+F|그러는|그러다
+f|찾아가다|খুঁজে যাওয়া|to go to, to visit
+=R37|332|소문의 힘|গুজবের শক্তি|The power of rumour
+t|"발 없는 말이 천 리 간다."라는 한국 속담이 있다.|একটা কোরিয়ান প্রবাদ আছে, "পা ছাড়া কথা হাজার লি যায়"।|There is a Korean proverb: "Words without feet travel a thousand ri."
+t|말은 발이 없어도 아주 멀리까지 빠르게 퍼진다는 뜻이다.|মানে কথার পা না থাকলেও খুব দূরে দ্রুত ছড়িয়ে যায়।|It means that words, though they have no feet, spread very far and fast.
+t|인터넷이 발달한 오늘날에는 천 리는 물론이고 지구 반대편까지 몇 초면 충분하다.|ইন্টারনেটের এই যুগে হাজার লি তো বটেই, পৃথিবীর উল্টো পাশে যেতেও কয়েক সেকেন্ডই যথেষ্ট।|Today, with the internet, a few seconds are enough to reach not just a thousand ri but the other side of the Earth.
+t|문제는 사실이 아닌 말일수록 더 빨리 퍼지는 경향이 있다는 것이다.|সমস্যা হলো, কথা যত মিথ্যা, তত দ্রুত ছড়ানোর ঝোঁক দেখা যায়।|The problem is that the less true something is, the faster it tends to spread.
+t|놀랍거나 화나게 하는 이야기는 사람들의 관심을 끌기 마련이다.|অবাক করা বা রাগানো গল্প মানুষের নজর কাড়বেই।|Stories that surprise or anger are bound to attract attention.
+t|얼마 전 우리 동네의 작은 식당도 거짓 소문 때문에 문을 닫을 뻔했다.|কিছুদিন আগে আমাদের পাড়ার ছোট রেস্টুরেন্টও মিথ্যা গুজবে বন্ধ হতে বসেছিল।|Not long ago a small restaurant in our neighbourhood almost closed because of a false rumour.
+t|누군가 인터넷에 그 식당의 음식에서 벌레가 나왔다는 글을 올린 것이다.|কেউ একজন ইন্টারনেটে লিখেছিল ওই রেস্টুরেন্টের খাবারে পোকা পাওয়া গেছে।|Someone had posted online that an insect was found in its food.
+t|사진 한 장 없는 글이었는데도 손님이 절반으로 줄었다.|একটা ছবিও ছিল না, তবু কাস্টমার অর্ধেক হয়ে গেল।|Though the post did not have a single photo, customers fell by half.
+t|나중에 그 글은 다른 식당과 착각해서 쓴 것으로 밝혀졌다.|পরে জানা গেল লেখাটা অন্য রেস্টুরেন্টের সাথে গুলিয়ে ফেলে লেখা।|Later it came out that the writer had confused it with another restaurant.
+t|글쓴이는 사과했지만 주인 부부가 받은 상처는 쉽게 아물지 않았다.|লেখক মাফ চেয়েছিল, কিন্তু মালিক দম্পতির মনের ক্ষত সহজে সারেনি।|The writer apologised, but the wound the owners suffered did not heal easily.
+t|소문을 듣고 발길을 끊었던 나 역시 책임이 없다고 할 수 없다.|গুজব শুনে যাওয়া বন্ধ করা আমিও দায় এড়াতে পারি না।|I too had stopped going after hearing the rumour, so I cannot say I bear no responsibility.
+t|그 뒤로 나는 어떤 소식을 전하기 전에 세 가지를 스스로에게 묻는다.|তারপর থেকে কোনো খবর ছড়ানোর আগে নিজেকে তিনটা প্রশ্ন করি।|Since then, before passing on any news, I ask myself three things.
+t|이것은 사실인가, 누가 말했는가, 그리고 꼭 전해야 하는 말인가.|এটা কি সত্যি, কে বলেছে, আর এটা কি বলতেই হবে?|Is it true, who said it, and must it be passed on?
+t|말에는 발이 없지만, 그 말을 옮기는 사람에게는 멈출 수 있는 힘이 있다.|কথার পা নেই, কিন্তু যে কথা বয়ে নেয় তার থামার শক্তি আছে।|Words have no feet, but the person who carries them has the power to stop.
+q|প্রবাদটার মানে কী?|What does the proverb mean?|কথা দ্রুত দূরে ছড়ায় / words spread far and fast|হাঁটা স্বাস্থ্যের জন্য ভালো / walking is healthy|কম কথা বলা ভালো / speak less
+q|রেস্টুরেন্ট নিয়ে লেখাটা কেমন ছিল?|What was the post like?|অন্য দোকানের সাথে গুলিয়ে লেখা / written by confusing it with another|ছবিসহ সত্যি / true, with photos|মালিকের লেখা / by the owner
+q|লেখক নিজেকে নিয়ে কী ভাবে?|How does the writer see their own part?|নিজেরও কিছু দায় আছে / shares some responsibility|কোনো দায় নেই / has none|মালিকের দোষ / it was the owner's fault
+f|리|লি (পুরোনো দূরত্বের মাপ)|ri (old unit of distance)
+f|아물다|(ক্ষত) সেরে যাওয়া|to heal
+f|글쓴이|লেখক|the writer
+f|발길|যাওয়া-আসা|visits, footsteps
+f|반대편|উল্টো পাশ|the opposite side
+f|경향|ঝোঁক|tendency
+f|말|কথা|words, speech
+f|마련|হবেই এমন|bound to
+f|끌다|টানা|to attract, to pull
+f|뻔하다|প্রায় হয়ে যাওয়া|to almost happen
+f|장|টা (কাগজ, ছবি)|sheet (counter)
+f|올리다|পোস্ট করা|to post, to put up
+f|벌레|পোকা|insect
+f|밝혀지다|জানা যাওয়া|to be revealed
+f|전하다|জানানো, পৌঁছানো|to pass on
+f|천|হাজার|thousand
+f|끊다|বন্ধ করা|to cut off, to stop
+f|사실|সত্যি|fact, truth
+f|옮기다|বয়ে নেওয়া|to carry, to move
+f|번지다|ছড়ানো|to spread
+F|끌기|끌다
+F|아닌|아니다
+=R38|344|일과 삶의 균형|কাজ আর জীবনের ভারসাম্য|Work and life in balance
+t|취업을 준비하는 학생들에게 어떤 회사에 가고 싶은지 물으면 대답이 예전과 많이 다르다.|চাকরির প্রস্তুতি নেওয়া ছাত্রদের কেমন কোম্পানিতে যেতে চায় জিজ্ঞেস করলে উত্তর আগের চেয়ে অনেক আলাদা।|Ask students preparing for work which company they want, and the answers differ greatly from the past.
+t|과거에는 월급이 많고 이름난 회사를 최고로 여겼다.|আগে বেশি বেতন আর নামকরা কোম্পানিকেই সেরা ধরা হতো।|In the past a famous company with high pay was seen as the best.
+t|그런데 요즘은 월급이 조금 적더라도 자기 생활을 지킬 수 있는 곳을 선택하겠다는 사람이 늘고 있다.|কিন্তু এখন বেতন একটু কম হলেও নিজের জীবন ঠিক রাখা যায় এমন জায়গা বেছে নেবে, এমন মানুষ বাড়ছে।|But now more people say they would choose a place where they can protect their own life, even for a little less pay.
+t|일과 삶의 균형을 중요하게 생각하기 시작한 것이다.|তারা কাজ আর জীবনের ভারসাম্যকে গুরুত্ব দিতে শুরু করেছে।|They have begun to value the balance between work and life.
+t|이에 대해 일부에서는 젊은이들이 힘든 일을 피하려고만 한다고 비판한다.|এ নিয়ে কেউ কেউ সমালোচনা করে যে তরুণরা শুধু কষ্টের কাজ এড়াতে চায়।|Some criticise this, saying young people only want to avoid hard work.
+t|그러나 충분히 쉬지 못한 사람은 일의 능률도 떨어질 수밖에 없다.|কিন্তু যথেষ্ট বিশ্রাম না পাওয়া মানুষের কাজের গতি কমবেই।|But a person who has not rested enough cannot help but work less efficiently.
+t|나 역시 한때 수업이 끝나자마자 일하러 가고, 새벽에 돌아와 과제를 하는 생활을 했다.|আমিও একসময় ক্লাস শেষ হতেই কাজে যেতাম, আর ভোরে ফিরে অ্যাসাইনমেন্ট করতাম।|I too once lived by going to work as soon as class ended and doing assignments after coming home at dawn.
+t|통장의 돈은 늘어났지만 웃는 날은 점점 줄어들었다.|অ্যাকাউন্টে টাকা বাড়ল, কিন্তু হাসির দিন কমতে থাকল।|My savings grew, but the days I smiled grew fewer.
+t|결국 과로로 쓰러지고 나서야 무엇이 잘못되었는지 깨달았다.|শেষে অতিরিক্ত খাটুনিতে পড়ে যাওয়ার পরই বুঝলাম কোথায় ভুল।|Only after I collapsed from overwork did I realise what was wrong.
+t|병원에 누워 있는 동안 벌어 놓은 돈의 대부분을 치료비로 써야 했다.|হাসপাতালে শুয়ে থাকতে থাকতে জমানো টাকার বেশির ভাগ চিকিৎসায় খরচ করতে হলো।|While I lay in hospital, I had to spend most of the money I had earned on treatment.
+t|그 후로 나는 일주일에 하루는 무슨 일이 있어도 쉬기로 원칙을 세웠다.|তারপর থেকে নিয়ম করেছি, যা-ই হোক সপ্তাহে একদিন বিশ্রাম নেব।|After that I set a rule to rest one day a week no matter what.
+t|신기하게도 쉬는 날이 생기자 공부도 일도 더 잘되었다.|অবাক ব্যাপার, ছুটির দিন হতেই পড়া আর কাজ দুটোই ভালো হতে লাগল।|Strangely, once I had a day off, both study and work went better.
+t|균형이란 일을 적게 하는 것이 아니라 오래 할 수 있게 만드는 것이라고 생각한다.|আমার মতে ভারসাম্য মানে কাজ কম করা না, বরং অনেক দিন করতে পারার ব্যবস্থা করা।|I think balance is not working less but making it possible to work for long.
+t|멀리 가려는 사람일수록 쉬는 법을 알아야 한다.|যে যত দূর যেতে চায়, তার তত বেশি বিশ্রাম নিতে জানা দরকার।|The farther a person wants to go, the more they must know how to rest.
+q|এখনকার তরুণরা কেমন কোম্পানি চায়?|What kind of company do young people want now?|যেখানে নিজের জীবন ঠিক থাকে / one that protects their own life|সবচেয়ে নামকরা / the most famous|বাসা থেকে দূরে / far from home
+q|লেখকের কী হয়েছিল?|What happened to the writer?|বেশি খেটে অসুস্থ হয়েছিল / collapsed from overwork|চাকরি হারিয়েছিল / lost a job|টাকা চুরি হয়েছিল / had money stolen
+q|লেখকের কাছে ভারসাম্য মানে কী?|What does balance mean to the writer?|অনেক দিন কাজ করতে পারা / being able to work for long|কাজ কম করা / working less|বেশি আয় করা / earning more
+f|능률|কাজের দক্ষতা|efficiency
+f|과로|অতিরিক্ত খাটুনি|overwork
+f|이름나다|নামকরা হওয়া|to be famous
+f|이|এই|this
+f|과제|অ্যাসাইনমেন্ট|assignment
+f|세우다|(নিয়ম) বানানো|to set up
+f|삶|জীবন|life
+f|치료비|চিকিৎসার খরচ|medical costs
+f|잘되다|ভালো হওয়া|to go well
+f|잘못되다|ভুল হওয়া|to go wrong
+f|쓰러지다|পড়ে যাওয়া|to collapse
+f|늘다|বাড়া|to increase
+f|곳|জায়গা|place
+f|법|উপায়|way
+f|원칙|নিয়ম|principle
+F|이에|이
+F|생기자|생기다
+F|생각하기|생각하다
+f|놓다|রাখা|to put, to keep
+=R39|356|기억을 담는 그릇|স্মৃতি রাখার পাত্র|A bowl that holds memories
+t|우리 집 부엌에는 이가 빠진 낡은 그릇이 하나 있다.|আমাদের রান্নাঘরে কিনারা ভাঙা একটা পুরোনো বাটি আছে।|In our kitchen there is an old bowl with a chipped rim.
+t|한국에 올 때 어머니께서 가방에 넣어 주신 것이다.|কোরিয়ায় আসার সময় মা ব্যাগে ভরে দিয়েছিলেন।|My mother put it in my bag when I came to Korea.
+t|무겁고 깨지기 쉬워서 처음에는 가져가지 않겠다고 했다.|ভারী আর সহজে ভাঙে, তাই প্রথমে বলেছিলাম নেব না।|It was heavy and easily broken, so at first I said I would not take it.
+t|한국에도 그릇은 얼마든지 있는데 왜 이런 것을 가져가야 하느냐고 짜증까지 냈다.|কোরিয়াতেও তো কত বাটি আছে, এটা কেন নিতে হবে বলে বিরক্তও হয়েছিলাম।|I even got annoyed, saying there were plenty of bowls in Korea, so why take this one?
+t|어머니는 아무 말씀 없이 옷 사이에 그릇을 넣고 가방을 닫으셨다.|মা কিছু না বলে কাপড়ের ভাঁজে বাটিটা রেখে ব্যাগ বন্ধ করলেন।|Without a word my mother put the bowl between my clothes and closed the bag.
+t|한국에서 맞은 첫 겨울, 나는 심한 감기에 걸려 사흘 동안 아무것도 먹지 못했다.|কোরিয়ায় প্রথম শীতে ভীষণ সর্দি-জ্বরে তিন দিন কিছুই খেতে পারিনি।|In my first winter in Korea I caught a bad cold and could eat nothing for three days.
+t|겨우 일어나 죽을 끓인 뒤 무심코 그 그릇에 담았다.|কোনোমতে উঠে জাউ রেঁধে না ভেবেই সেই বাটিতে ঢাললাম।|I barely got up, made rice porridge, and without thinking put it in that bowl.
+t|그 순간 어린 시절 아플 때마다 어머니가 이 그릇에 죽을 담아 주시던 기억이 떠올랐다.|সেই মুহূর্তে মনে পড়ল, ছোটবেলায় অসুখ হলেই মা এই বাটিতে জাউ দিতেন।|At that moment I remembered how my mother used to serve me porridge in this bowl whenever I was ill as a child.
+t|나는 숟가락을 든 채로 한참을 울었다.|আমি চামচ হাতে নিয়েই অনেকক্ষণ কাঁদলাম।|I cried for a long time with the spoon in my hand.
+t|어머니는 그릇을 주신 것이 아니라 당신이 옆에 없을 때 나를 돌봐 줄 마음을 넣어 주신 것이었다.|মা আসলে বাটি দেননি, নিজে পাশে না থাকলে আমাকে দেখে রাখার মনটাই ভরে দিয়েছিলেন।|My mother had not given me a bowl but had packed the heart that would look after me when she was not there.
+t|물건의 가치는 가격으로만 정해지는 것이 아니다.|জিনিসের মূল্য শুধু দাম দিয়ে ঠিক হয় না।|The value of a thing is not decided by its price alone.
+t|아무리 값비싼 그릇이라도 이 낡은 그릇을 대신할 수 없다.|যত দামি বাটিই হোক, এই পুরোনো বাটির জায়গা নিতে পারবে না।|However costly another bowl may be, it cannot take the place of this old one.
+t|언젠가 나에게도 먼 길을 떠나는 자식이 생긴다면, 나 역시 말없이 가방 속에 무언가를 넣어 줄 것이다.|কোনোদিন আমার সন্তানও দূরে যাওয়ার হলে আমিও চুপচাপ ব্যাগে কিছু একটা ভরে দেব।|If one day I have a child leaving on a long journey, I too will quietly put something in the bag.
+q|লেখক প্রথমে কেন বাটি নিতে চায়নি?|Why did the writer not want the bowl at first?|ভারী আর সহজে ভাঙে / heavy and fragile|দামি ছিল / it was costly|নোংরা ছিল / it was dirty
+q|লেখক কেন কাঁদল?|Why did the writer cry?|মায়ের যত্নের কথা মনে পড়ল / remembered the mother's care|বাটি ভেঙে গেল / the bowl broke|জাউ গরম ছিল / the porridge was hot
+q|লেখাটার মূল কথা কী?|What is the main idea?|জিনিসের মূল্য দামে না, স্মৃতিতে / value lies in memory, not price|দামি জিনিস কেনা উচিত / buy costly things|রান্না শেখা দরকার / learn to cook
+f|이가|কিনারা (দাঁত)|rim, tooth
+f|무심코|না ভেবে|without thinking
+f|사흘|তিন দিন|three days
+f|죽|জাউ|rice porridge
+f|당신|নিজে (সম্মান)|she herself (respectful)
+f|담다|(পাত্রে) রাখা|to put in, to hold
+f|맞다|(ঋতু) পাওয়া, স্বাগত জানানো|to greet, to meet
+f|짜증|বিরক্তি|annoyance
+f|자식|সন্তান|one's child
+f|채|সেই অবস্থায়|while still
+f|걸리다|(অসুখ) হওয়া|to catch (an illness)
+f|들다|হাতে নেওয়া|to hold
+f|빠지다|খসে যাওয়া|to be missing, to fall out
+f|값비싸다|দামি হওয়া|to be costly
+f|말없이|চুপচাপ|without a word
+f|길|পথ|road, journey
+f|무언가|কিছু একটা|something
+f|사이|মাঝখান|between
+f|깨지다|ভেঙে যাওয়া|to break
+f|마음|মন|heart
+F|깨지기|깨지다
+F|든|들다
+F|맞은|맞다
+=R40|368|꿈을 이루는 사람들|স্বপ্ন পূরণ করা মানুষেরা|People who make dreams come true
+t|한국에 처음 도착했을 때 내가 할 수 있는 말은 "안녕하세요"와 "감사합니다"뿐이었다.|কোরিয়ায় প্রথম নেমে আমি শুধু "안녕하세요" আর "감사합니다" বলতে পারতাম।|When I first arrived in Korea, all I could say was "hello" and "thank you".
+t|편의점에서 물 한 병을 사는 것조차 큰 모험처럼 느껴졌다.|কনভিনিয়েন্স স্টোর থেকে এক বোতল পানি কেনাও বড় অভিযানের মতো লাগত।|Even buying a bottle of water felt like a great adventure.
+t|그로부터 사 년이 지난 지금, 나는 한국 회사의 최종 면접을 앞두고 있다.|তার চার বছর পর, আজ আমি একটা কোরিয়ান কোম্পানির শেষ ইন্টারভিউয়ের সামনে।|Now, four years later, I am facing the final interview at a Korean company.
+t|돌이켜 보면 쉬운 날은 하루도 없었다.|ফিরে তাকালে সহজ দিন একটাও ছিল না।|Looking back, there was not a single easy day.
+t|식당에서 그릇을 닦으며 단어를 외웠고, 지하철에서 서서 문제집을 풀었다.|রেস্টুরেন্টে বাটি ধুতে ধুতে শব্দ মুখস্থ করেছি, মেট্রোতে দাঁড়িয়ে অনুশীলন বই করেছি।|I memorised words while washing dishes and did exercise books standing on the subway.
+t|시험에 떨어진 날에는 고향으로 돌아가고 싶은 마음이 굴뚝같았다.|পরীক্ষায় ফেল করার দিন দেশে ফিরে যেতে মন আকুল হয়ে উঠত।|On the days I failed an exam, I longed to go back home.
+t|그럴 때마다 나를 붙잡아 준 것은 주변 사람들이었다.|তখন প্রতিবার আমাকে ধরে রেখেছে আশেপাশের মানুষেরা।|Each time, it was the people around me who held on to me.
+t|발음을 하나하나 고쳐 준 친구, 명절마다 음식을 싸 주신 사장님, 전화로 웃어 주신 부모님이 계셨다.|উচ্চারণ একটা একটা করে শুধরে দেওয়া বন্ধু, উৎসবে খাবার বেঁধে দেওয়া বস, ফোনে হাসিমুখ মা-বাবা ছিলেন।|There was the friend who corrected my pronunciation sound by sound, the boss who packed me food every holiday, and my parents who smiled over the phone.
+t|사람들은 흔히 꿈은 혼자 이루는 것이라고 말한다.|মানুষ প্রায়ই বলে স্বপ্ন একাই পূরণ করতে হয়।|People often say that you achieve a dream alone.
+t|하지만 나는 꿈이란 여러 사람의 손이 함께 들어 올리는 것이라고 믿는다.|কিন্তু আমার বিশ্বাস, স্বপ্ন অনেকের হাত মিলে তুলে ধরা জিনিস।|But I believe a dream is something many hands lift together.
+t|면접에서 자신을 한마디로 소개하라는 질문을 받는다면 나는 이렇게 대답할 것이다.|ইন্টারভিউতে এক কথায় নিজের পরিচয় দিতে বললে আমি এভাবে বলব।|If I am asked at the interview to introduce myself in a word, I will answer like this.
+t|"저는 도움을 받을 줄 알고, 받은 도움을 갚을 줄 아는 사람입니다."|"আমি সাহায্য নিতে জানি, আর পাওয়া সাহায্য ফিরিয়ে দিতেও জানি।"|"I am a person who knows how to receive help and how to repay the help received."
+t|결과가 어떻게 되든지 나는 후회하지 않을 것이다.|ফল যা-ই হোক, আমি আফসোস করব না।|However it turns out, I will have no regrets.
+t|내일 아침에도 나는 새 단어 하나를 외우며 문을 나설 테니까.|কারণ কাল সকালেও আমি একটা নতুন শব্দ মুখস্থ করতে করতে দরজা দিয়ে বের হব।|Because tomorrow morning too I will step out of the door memorising one new word.
+q|এখন লেখক কীসের সামনে?|What is the writer facing now?|শেষ ইন্টারভিউ / a final interview|দেশে ফেরা / going home|পরীক্ষা / an exam
+q|কঠিন সময়ে কে ধরে রেখেছে?|Who held the writer up in hard times?|আশেপাশের মানুষ / the people around|টাকা / money|বই / books
+q|লেখকের কাছে স্বপ্ন কী?|What is a dream to the writer?|অনেকের হাতে তুলে ধরা জিনিস / something many hands lift|একা পূরণ করার জিনিস / something achieved alone|ভাগ্যের ব্যাপার / a matter of luck
+f|굴뚝|চিমনি (মন খুব চাওয়া)|chimney (a strong wish)
+f|굴뚝같다|মন খুব চাওয়া|to long for something
+f|문제집|অনুশীলন বই|exercise book
+f|모험|অভিযান|adventure
+f|돌이키다|ফিরে তাকানো|to look back
+f|최종|শেষ|final
+f|갚다|শোধ করা|to repay
+f|한마디|এক কথা|one word
+f|나서다|বের হওয়া|to step out
+f|싸다|বেঁধে দেওয়া|to wrap, to pack
+f|병|বোতল|bottle
+f|사|চার|four
+f|나|আমি|I
+f|풀다|সমাধান করা|to solve
+f|앞두다|সামনে থাকা|to have ahead
+f|주변|আশপাশ|surroundings
+f|붙잡다|ধরে রাখা|to hold on to
+f|명절|উৎসবের দিন|national holiday
+f|하나하나|একটা একটা করে|one by one
+f|올리다|তোলা|to lift
+f|들다|হাতে তোলা|to lift
+f|그|সেই|that
+F|그로부터|그
+F|그럴|그렇다
+F|싸|싸다
+F|들어|들다
