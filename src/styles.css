@@ -316,3 +316,15 @@ label.lab { display: block; font-weight: 500; margin-bottom: 6px; }
   .gl-line { gap: 6px; } .gl-words { gap: 4px 0; } .gl-words b { font-size: 19px; } .gl-tran, .kept { margin-left: 50px; } .reader > div { padding: 12px 0; } .parts li { grid-template-columns: minmax(60px, auto) 1fr; gap: 0 10px; } .parts .kind { justify-self: start; } .parts li > span:last-child { grid-column: 1 / -1; } .talk .bubble > div { max-width: 100%; padding: 10px 12px; }
 }
 .list > li:has(> .det) { flex-wrap: wrap; } .list > li > .det { flex-basis: 100%; margin: 0; }
+
+/* hearing words on repeat, and stops that bring lessons back */
+.loop ul { display: grid; gap: 8px; margin-top: 14px; } .loop li { border-radius: 16px; background: var(--surface); box-shadow: 0 0 0 1.5px var(--line) inset; transition: background .2s, box-shadow .2s; }
+.loop li button { width: 100%; padding: 11px 18px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 16px; align-items: baseline; line-height: 1.45; color: var(--ink); } .loop li b { font: 600 22px/1.4 var(--ko); } .loop li p { margin: 0; } .loop li .said, .loop li .en { grid-row: 2; } .loop li p[lang="bn"] { grid-column: 2; grid-row: 1; font-weight: 500; } .loop li .en { grid-column: 2; }
+.loop li.on { background: var(--butter-1); box-shadow: 0 0 0 2.5px var(--t7) inset; } .loop-ex { grid-column: 1 / -1; margin-top: 6px; font: 500 16px/1.5 var(--ko); color: var(--ink-2); } .loop.full .loop-bar { position: sticky; top: 70px; z-index: 2; } .loop-bar .btn { display: inline-flex; align-items: center; gap: 9px; }
+.old-tag { display: inline-flex; align-items: center; gap: 7px; font-size: 14px; color: var(--cobalt-7); margin-bottom: 10px; } .past { display: flex; gap: 10px; align-items: flex-start; margin: 0 0 18px; } .past svg { flex: none; margin-top: 4px; }
+.on-band { color: inherit; display: inline-flex; align-items: center; gap: 8px; min-height: 32px; font-weight: 500; } .btn svg { flex: none; }
+/* Both lines run into the revision stop, like a station they share. */
+.stop.rest { grid-column: 1 / -1; min-height: 76px; background: var(--t1); box-shadow: 0 0 0 2px var(--t2) inset; } .stop.rest::before { display: none; } .stop.rest .dot { border-color: var(--t2); color: var(--t7); } .stop.rest.gone { box-shadow: 0 0 0 2px var(--t7) inset; } .stop.rest.now .dot { background: var(--butter); border-color: var(--t7); } .stop.rest.done .dot { background: var(--t7); border-color: var(--t7); color: #fff; }
+.sign h1.bn-h { font: 800 clamp(30px, 6vw, 46px)/1.2 var(--bn); }
+@media (max-width: 860px) { .stop.rest { padding: 8px 12px 8px 2px; } }
+.loop li .said b { font-size: inherit; font-weight: 500; }

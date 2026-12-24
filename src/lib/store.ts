@@ -18,17 +18,17 @@ export interface State {
   sim: { best: number; served: number }
   board: { joined: boolean; key: string }
   /** What the learner wants inside lessons, and which helps are shown under a text. */
-  opt: Record<'write' | 'speak' | 'trace' | 'said' | 'mean' | 'tran', boolean>
+  opt: Record<'write' | 'speak' | 'trace' | 'more' | 'said' | 'mean' | 'tran', boolean>
   /** Free practice: the day each piece last earned XP, sentences being memorised, and job lessons whose words are confirmed. */
-  prac: { got: Record<string, string>; memo: Record<string, [step: number, due: number]>; words: Record<string, number> }
+  prac: { got: Record<string, string>; memo: Record<string, [step: number, due: number]>; words: Record<string, number>; /** Revision stops passed. */ rev: Record<string, number> }
   topik: { papers: Record<string, { L: number; R: number; at: number; a?: Record<string, number>; text?: boolean }>; now?: Sitting; types: Record<string, [right: number, total: number]>; drafts: Record<string, string> }
 }
 const KEY = 'doel-korean-v1'
 export const fresh = (): State => ({
   v: 1, name: '', avatar: 0, lang: 'bn', sound: true, rate: 0.9, goal: 100, xp: {}, done: {}, items: {},
   skill: { L: [0, 0], R: [0, 0], S: [0, 0], W: [0, 0] }, missions: {}, custom: [], shifts: [], limit: 10, checks: {},
-  sim: { best: 0, served: 0 }, board: { joined: false, key: '' }, opt: { write: true, speak: true, trace: false, said: true, mean: true, tran: true },
-  prac: { got: {}, memo: {}, words: {} }, topik: { papers: {}, types: {}, drafts: {} }
+  sim: { best: 0, served: 0 }, board: { joined: false, key: '' }, opt: { write: true, speak: true, trace: false, more: true, said: true, mean: true, tran: true },
+  prac: { got: {}, memo: {}, words: {}, rev: {} }, topik: { papers: {}, types: {}, drafts: {} }
 })
 /** Cards are stored as short number lists, so thousands of words fit in the browser. Older saves with full objects still open. */
 type Packed = [flags: number, miss: number, ...cards: (number[] | 0)[]]
@@ -44,7 +44,7 @@ export const unpack = (items: Record<string, Packed | ItemState>): State['items'
   cards.forEach((c, n) => { if (c) sk[SK[n]] = { due: c[0] * MIN, s: c[1], d: c[2], reps: c[3], lapses: c[4], state: c[5], last: c[6] * MIN } })
   return [id, { sk, miss, ...(flags & 1 ? { known: true } : {}), ...(flags & 2 ? { shaky: true } : {}) }]
 }))
-export const parse = (raw: string): State => { const s = JSON.parse(raw); return { ...fresh(), ...s, items: unpack(s.items ?? {}) } }
+export const parse = (raw: string): State => { const s = JSON.parse(raw), f = fresh(); return { ...f, ...s, opt: { ...f.opt, ...s.opt }, prac: { ...f.prac, ...s.prac }, items: unpack(s.items ?? {}) } }
 export const serialize = (s: Partial<State>) => JSON.stringify({ ...s, items: pack(s.items ?? {}) })
 function load(): State {
   try { const raw = localStorage.getItem(KEY); if (raw) return parse(raw) } catch { /* start fresh when storage is blocked */ }

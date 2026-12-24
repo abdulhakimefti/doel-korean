@@ -14,7 +14,7 @@ import '@fontsource-variable/noto-sans-kr/index.css'
 import './styles.css'
 import { dueItems } from './lib/srs'
 import { dayKey, streak, useStore } from './lib/store'
-import { Learn, LessonScreen, Placement, Review } from './screens/Learn'
+import { Learn, LessonScreen, Placement, Review, Revise } from './screens/Learn'
 import { Board, Hangul, Me, Welcome, Words } from './screens/More'
 import { Practice } from './screens/Practice'
 import { Topik } from './screens/Topik'
@@ -36,8 +36,8 @@ function App() {
   if (!s.name) return <Welcome />
   const go = (h: string) => { if (h === at) scrollTo(0, 0); else location.hash = `/${h}` }
   const [root, arg = ''] = at.split('/'), due = dueItems(s).length, today = s.xp[dayKey()] ?? 0
-  const screen = root === 'lesson' ? <LessonScreen key={arg} id={arg} go={go} /> : root === 'talk' ? <Talk key={arg} id={arg} go={go} /> : root === 'placement' ? <Placement go={go} /> : root === 'review' ? <Review go={go} /> : root === 'practice' ? <Practice arg={at.slice(9)} go={go} /> : root === 'work' ? <Work go={go} /> : root === 'topik' ? <Topik arg={arg} go={go} /> : root === 'shift' ? <Shift go={go} /> : root === 'board' ? <Board /> : root === 'words' ? <Words /> : root === 'phrases' ? <Phrases /> : root === 'student' ? <Student /> : root === 'hangul' ? <Hangul /> : root === 'me' ? <Me go={go} /> : <Learn go={go} />
-  const nav = (ids: readonly string[], cls: string) => NAV.filter(n => ids.includes(n[0])).map(([h, a, b, I]) => { const on = root === h || (h === '' && root === 'lesson') || (h === 'work' && root === 'talk'); return <button key={h} className={`${cls}${on ? ' on' : ''}`} aria-current={on ? 'page' : undefined} onClick={() => go(h)}><I />{tt(a, b)}{h === 'review' && due > 0 && (cls ? <span className="n">{num(due)}</span> : <i>{due > 99 ? num(99) + '+' : num(due)}</i>)}</button> })
+  const screen = root === 'lesson' ? <LessonScreen key={arg} id={arg} go={go} /> : root === 'revise' ? <Revise key={arg} id={arg} go={go} /> : root === 'talk' ? <Talk key={arg} id={arg} go={go} /> : root === 'placement' ? <Placement go={go} /> : root === 'review' ? <Review go={go} /> : root === 'practice' ? <Practice arg={at.slice(9)} go={go} /> : root === 'work' ? <Work go={go} /> : root === 'topik' ? <Topik arg={arg} go={go} /> : root === 'shift' ? <Shift go={go} /> : root === 'board' ? <Board /> : root === 'words' ? <Words /> : root === 'phrases' ? <Phrases /> : root === 'student' ? <Student /> : root === 'hangul' ? <Hangul /> : root === 'me' ? <Me go={go} /> : <Learn go={go} />
+  const nav = (ids: readonly string[], cls: string) => NAV.filter(n => ids.includes(n[0])).map(([h, a, b, I]) => { const on = root === h || (h === '' && (root === 'lesson' || root === 'revise')) || (h === 'work' && root === 'talk'); return <button key={h} className={`${cls}${on ? ' on' : ''}`} aria-current={on ? 'page' : undefined} onClick={() => go(h)}><I />{tt(a, b)}{h === 'review' && due > 0 && (cls ? <span className="n">{num(due)}</span> : <i>{due > 99 ? num(99) + '+' : num(due)}</i>)}</button> })
   return <div className="app">
     <nav className="side" aria-label={tt('মূল মেনু', 'Main menu')}><div className="brand"><Bird /><div><b>দোয়েল</b><span>Doel Korean</span></div></div>{nav(NAV.map(n => n[0]), 'nav')}</nav>
     <div className="main"><header className="top"><span className="logo"><Bird />দোয়েল</span><span className="stat" title={tt('স্ট্রিক', 'Streak')}><Flame color="#ff8a1f" fill="#ffd657" />{num(streak(s))}<span className="sr">{tt('দিনের স্ট্রিক', 'day streak')}</span></span><span className="stat" title={tt('আজকের লক্ষ্য', "Today's goal")}><Zap color="#7a1040" fill={today >= s.goal ? '#ffd657' : 'none'} />{num(today)} / {num(s.goal)}<span className="sr">XP</span></span></header><main>{screen}</main></div>

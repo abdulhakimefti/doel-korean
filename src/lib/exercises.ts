@@ -5,21 +5,23 @@ import { get } from './store'
 import type { Item, Lesson, Skill, Tri } from './types'
 
 export type Mode = 'hear' | 'read' | 'recall'
-export type Ex =
+export type Ex = Kind & { /** From an earlier lesson. */ old?: boolean }
+type Kind =
   | { k: 'teach'; item: Item }
   | { k: 'grammar'; lesson: Lesson }
   | { k: 'sound'; lesson: Lesson }
   | { k: 'trace'; item: Item }
   | { k: 'sents'; list: Item[] }
+  | { k: 'echo'; list: Item[] }
   | { k: 'gap'; item: Item; skill: 'R'; target: Tri; hole: number; right: string; options: string[] }
   | { k: 'pick'; mode: Mode; item: Item; skill: Skill; options: Item[] }
   | { k: 'type'; item: Item; skill: 'W'; dictation: boolean }
   | { k: 'build'; item: Item; skill: 'W' | 'L'; target: Tri; tiles: string[]; hear?: boolean }
   | { k: 'speak'; item: Item; skill: 'S'; target: Tri }
   | { k: 'dialog'; lesson: Lesson; skill: 'L' | 'R' }
-type Shown = 'teach' | 'grammar' | 'sound' | 'trace' | 'sents'
+type Shown = 'teach' | 'grammar' | 'sound' | 'trace' | 'sents' | 'echo'
 export type Graded = Exclude<Ex, { k: Shown }>
-export const isGraded = (e: Ex): e is Graded => !['teach', 'grammar', 'sound', 'trace', 'sents'].includes(e.k)
+export const isGraded = (e: Ex): e is Graded => !['teach', 'grammar', 'sound', 'trace', 'sents', 'echo'].includes(e.k)
 export const exItem = (e: Ex): Item | undefined => ('item' in e ? e.item : undefined)
 
 export function shuffle<T>(a: readonly T[], rnd = Math.random): T[] {
@@ -45,6 +47,7 @@ export function options(item: Item, n = 4, near: Item[] = byId.get(item.lesson)?
 export const pick = (item: Item, mode: Mode, near?: Item[]): Ex => ({ k: 'pick', mode, item, skill: mode === 'hear' ? 'L' : mode === 'read' ? 'R' : 'W', options: options(item, 4, near) })
 /** Typing and speaking can be switched off by the learner. Then the same word is asked by choosing. */
 export const typing = (item: Item, dictation = false): Ex => (get().opt.write ? { k: 'type', item, skill: 'W', dictation } : pick(item, dictation ? 'hear' : 'recall'))
+export const sentenceOf = (item: Item): Tri => sentence(item)
 const sentence = (item: Item): Tri => (item.bare ? item : item.ex ?? item)
 export const speaking = (item: Item): Ex => (get().opt.speak ? { k: 'speak', item, skill: 'S', target: sentence(item) } : pick(item, 'hear'))
 export function building(item: Item, target: Tri = sentence(item), hear = false): Ex {
@@ -77,8 +80,9 @@ function holeOf(item: Item): number {
   return ws.reduce((best, w, i) => (w.length > ws[best].length ? i : best), 0)
 }
 /** A sentence with one word missing. The wrong choices are the same kind of word from other sentences. */
-export function gap(item: Item, near: Item[]): Ex {
-  const target = sentence(item), hole = holeOf(item), ws = target.ko.split(' ').map(plain), out = [ws[hole]]
+export const gap = (item: Item, near: Item[]): Ex => gapAt(item, sentence(item), holeOf(item), near)
+export function gapAt(item: Item, target: Tri, hole: number, near: Item[]): Ex {
+  const ws = target.ko.split(' ').map(plain), out = [ws[hole]]
   const add = (o: Item) => { const w = plain(sentence(o).ko.split(' ')[holeOf(o)]); if (out.length < 4 && w && !ws.includes(w) && !out.includes(w) && !sameMeaning(o, item)) out.push(w) }
   shuffle(near.filter(o => o.id !== item.id)).forEach(add)
   while (out.length < 4) add(ITEMS[Math.floor(Math.random() * ITEMS.length)])
@@ -95,39 +99,57 @@ function closing(l: Lesson): Ex[] {
   return [{ k: 'sents', list }, ...list.map(i => gap(i, all)), ...shuffle(list).slice(0, 3).map((i, n) => building(i, sentence(i), n === 1))]
 }
 export type Knows = 'new' | 'once' | 'solid'
-/** The words of a job lesson before any sentence. A new word is shown, then asked in three ways, then once more at the end. A miss brings it back until it is right twice. */
-export function wordPlan(l: Lesson, knows: (id: string) => Knows = () => 'new'): Ex[] {
-  const ws = jobWords(l), fresh = ws.filter(w => knows(w.id) === 'new'), old = ws.filter(w => knows(w.id) === 'once'), out: Ex[] = []
+/** The words of a job lesson before any sentence. A new word is shown, then asked in three ways, comes back by ear after the next three, and once more at the end. A miss brings it back until it is right twice. */
+export function wordPlan(l: Lesson, knows: (id: string) => Knows = () => 'new', old: Old[] = []): Ex[] {
+  const ws = jobWords(l), fresh = ws.filter(w => knows(w.id) === 'new'), known = ws.filter(w => knows(w.id) === 'once'), out: Ex[] = [], more = get().opt.more
+  if (!fresh.length && !known.length) return []
+  const mixed = old.map(again)
+  out.push(...mixed.splice(0, 4))
   for (let i = 0; i < fresh.length; i += 3) {
     const set = fresh.slice(i, i + 3)
     for (const w of set) { out.push({ k: 'teach', item: w }); if (get().opt.trace) out.push({ k: 'trace', item: w }) }
     out.push(...shuffle(set).map(w => pick(w, 'read', ws)), ...shuffle(set).map(w => pick(w, 'hear', ws)), ...shuffle(set).map(w => pick(w, 'recall', ws)))
+    if (more && i) out.push(...shuffle(fresh.slice(i - 3, i)).map(w => pick(w, 'hear', ws)))
+    if (more && (i % 6 === 3 || i + 3 >= fresh.length)) out.push({ k: 'echo', list: fresh.slice(i - (i % 6), i + 3) })
+    out.push(...mixed.splice(0, 1))
   }
-  return [...out, ...shuffle([...fresh.map(w => (w.ko.length <= 5 ? typing(w) : pick(w, 'recall', ws))), ...old.map((w, i) => pick(w, i % 2 ? 'recall' : 'hear', ws))])]
+  return [...out, ...shuffle([...fresh.map(w => (w.ko.length <= 5 ? typing(w) : pick(w, 'recall', ws))), ...known.map((w, i) => pick(w, i % 2 ? 'recall' : 'hear', ws)), ...mixed])]
 }
-/** Teach in twos and check at once, then use the words in all four skills, and close with whole sentences. */
-export function lessonPlan(l: Lesson, known: (id: string) => boolean = () => false): Ex[] {
-  const out: Ex[] = []
-  const its = l.items
-  for (let i = 0; i < its.length; i += 2) {
-    const two = its.slice(i, i + 2)
-    two.forEach(it => { if (!known(it.id)) { out.push({ k: 'teach', item: it }); if (get().opt.trace && it.ko.length <= 5) out.push({ k: 'trace', item: it }) } })
-    out.push(...shuffle(two.map((it, j) => pick(it, j % 2 ? 'read' : 'hear'))))
-    if (i === 4 && l.grammar) {
-      out.push({ k: 'grammar', lesson: l })
-      l.grammar.examples.slice(0, 2).forEach((x, j) => out.push(building({ ...its[j], ex: x }, x)))
+/** A word from an earlier lesson. With a skill, that is the one due for review. */
+export interface Old { item: Item; skill?: Skill }
+const again = ({ item, skill }: Old, n: number): Ex => ({ ...(skill ? forSkill(item, skill) : pick(item, (['hear', 'recall', 'hear', 'read'] as const)[n % 4])), old: true })
+/** Teach in twos and check at once. Each pair returns after the next pair and again two pairs later, and is heard on repeat with its neighbours.
+ *  Old words come first and in between. Then every word is used in all four skills, and whole sentences close the lesson. */
+export function lessonPlan(l: Lesson, known: (id: string) => boolean = () => false, old: Old[] = [], bridge: Ex[] = []): Ex[] {
+  const out: Ex[] = [], its = l.items, more = get().opt.more, mixed = old.map(again), pairs: Item[][] = []
+  for (let i = 0; i < its.length; i += 2) pairs.push(its.slice(i, i + 2))
+  const back = (g: number, mode: Mode) => { if (more && pairs[g]) out.push(...shuffle(pairs[g].filter(i => !known(i.id))).map(i => pick(i, mode))) }
+  out.push(...mixed.splice(0, 4))
+  for (let g = 0; g < pairs.length + (more ? 3 : 0); g++) {
+    const two = pairs[g]
+    if (two) {
+      two.forEach(it => { if (!known(it.id)) { out.push({ k: 'teach', item: it }); if (get().opt.trace && it.ko.length <= 5) out.push({ k: 'trace', item: it }) } })
+      out.push(...shuffle(two.map((it, j) => pick(it, j % 2 ? 'read' : 'hear'))))
+      if (more) out.push(...shuffle(two.flatMap((it, j) => (known(it.id) ? [] : [pick(it, j % 2 ? 'hear' : 'read')]))))
+      if (g === 2 && l.grammar) {
+        out.push({ k: 'grammar', lesson: l })
+        l.grammar.examples.slice(0, 2).forEach((x, j) => out.push(building({ ...its[j], ex: x }, x)))
+      }
+      if (g === 1 && l.sound) out.push({ k: 'sound', lesson: l })
     }
-    if (i === 2 && l.sound) out.push({ k: 'sound', lesson: l })
+    back(g - 1, 'recall'); back(g - 3, 'hear')
+    if (more && two && (g % 3 === 2 || g === pairs.length - 1)) out.push({ k: 'echo', list: pairs.slice(g - (g % 3), g + 1).flat() })
+    if (two && g % 2) out.push(...mixed.splice(0, 1))
   }
-  // Long lessons practise twelve of their words again at the end; reviews bring the rest.
-  const mix = shuffle(its).slice(0, 12)
-  const third = Math.ceil(mix.length / 3)
+  // Without extra repetition, long lessons practise only twelve of their words again here; reviews bring the rest.
+  const mix = shuffle(its).slice(0, more ? its.length : 12), third = Math.ceil(mix.length / 3)
   out.push(...shuffle([
     ...mix.slice(0, third).map(i => (i.ko.length <= 7 ? typing(i) : building(i))),
     ...mix.slice(third, third * 2).map(speaking),
-    ...mix.slice(third * 2).map(i => pick(i, 'recall'))
+    ...mix.slice(third * 2).map(i => pick(i, 'recall')),
+    ...mixed
   ]))
-  out.push({ k: 'dialog', lesson: l, skill: l.kind === 'main' && l.n > 30 && l.n % 2 ? 'R' : 'L' })
+  out.push({ k: 'dialog', lesson: l, skill: l.kind === 'main' && l.n > 30 && l.n % 2 ? 'R' : 'L' }, ...bridge)
   out.push(...closing(l))
   return out
 }

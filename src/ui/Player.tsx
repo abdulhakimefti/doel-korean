@@ -1,29 +1,31 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
-import { Heart, Mic, Turtle, Volume2 as VolumeIcon, X } from 'lucide-react'
-import { canListen, hasKorean, hush, listen, play, speak } from '../lib/audio'
+import { Heart, Mic, RotateCcw, Turtle, Volume2 as VolumeIcon, X } from 'lucide-react'
+import { canListen, hasKorean, hush, listen, play, repeat, speak } from '../lib/audio'
 import { alsoRight, exItem, isGraded, type Ex } from '../lib/exercises'
 import { distance, norm, similarity } from '../lib/korean'
-import { answer, current, go, progress, start, type Outcome, type SessionMode } from '../lib/session'
+import { answer, current, dropRun, go, progress, savedRun, saveRun, start, type Outcome, type SessionMode } from '../lib/session'
 import { grade } from '../lib/srs'
 import { addXp, recordSkill } from '../lib/store'
 import type { Item, Tri } from '../lib/types'
 import { Explain, Gloss, Sounds, Spell } from './Break'
 import { Keyboard } from './Keyboard'
 import { Bar, Bird, Both, num, Say, tt } from './kit'
+import { Loop } from './Loop'
 import { Trace, traceable } from './Trace'
 
 interface Verdict { how: Outcome; note?: ReactNode }
-interface Props { plan: Ex[]; items: Item[]; mode: SessionMode; onExit: () => void; onEnd: (r: { passed: boolean; score: number; right: number; xp: number }) => void }
+interface Props { plan: Ex[]; items: Item[]; mode: SessionMode; /** Keep the place under this name when the learner leaves. */ save?: string; onExit: () => void; onEnd: (r: { passed: boolean; score: number; right: number; xp: number }) => void }
 
-export function Player({ plan, items, mode, onExit, onEnd }: Props) {
-  const [s, setS] = useState(() => start(plan, items, mode))
+export function Player({ plan, items, mode, save, onExit, onEnd }: Props) {
+  const [kept] = useState(() => (save ? savedRun(save) : undefined)), [s, setS] = useState(() => kept?.s ?? start(plan, items, mode))
   const [v, setV] = useState<Verdict>()
   const [quiet, setQuiet] = useState(false), [mute, setMute] = useState(false)
   const [leaving, setLeaving] = useState(false)
-  const cur = current(s), began = useRef(Date.now()), hits = useRef(0), earned = useRef(0), closed = useRef(false)
+  const cur = current(s), began = useRef(Date.now()), hits = useRef(kept?.hits ?? 0), earned = useRef(kept?.earned ?? 0), closed = useRef(false)
   const step = `${s.repair}-${s.phase}-${s.pos}-${s.total}`
   useEffect(() => { began.current = Date.now() }, [step])
   useEffect(() => () => hush(), [])
+  useEffect(() => { if (!save) return; if (s.phase === 'done' || s.phase === 'failed') dropRun(); else if (s.pos || s.total) saveRun({ key: save, at: Date.now(), s, hits: hits.current, earned: earned.current }) }, [s, save])
   useEffect(() => {
     if (closed.current || (s.phase !== 'done' && s.phase !== 'failed')) return
     closed.current = true
@@ -81,7 +83,7 @@ export function Player({ plan, items, mode, onExit, onEnd }: Props) {
         <div className="why"><h3>{v.how === 'wrong' ? tt('ঠিক হয়নি', 'Not quite') : cur.fix && !s.repair && s.needs[exItem(cur.ex)?.id ?? 'dialog']?.left === 1 && s.lives < 5 ? tt('ঠিক! লাইফ ফেরত পেলে', 'Right! You won a life back') : v.how === 'shaky' ? tt('ঠিক। আন্দাজ ছিল, তাই আবার আসবে', 'Right. It was a guess, so it will return') : tt('একদম ঠিক', 'Exactly right')}</h3>{v.note}</div>
         <button className={`btn ${v.how === 'wrong' ? 'bad' : 'good'}`} onClick={() => next()}>{tt('এগিয়ে যাও', 'Continue')}</button>
       </div></div>}
-      {leaving && <div className="overlay" role="dialog" aria-modal="true" onKeyDown={e => e.key === 'Escape' && setLeaving(false)}><h2>{tt('এখন বের হবে?', 'Leave now?')}</h2><p>{tt('এই লেসনটা আবার শুরু থেকে করতে হবে। শব্দের হিসাব থেকে যাবে।', 'This lesson will start again next time. Your word progress is kept.')}</p><div className="row"><button className="btn" autoFocus onClick={() => setLeaving(false)}>{tt('থাকি', 'Stay')}</button><button className="btn plain" onClick={onExit}>{tt('বের হই', 'Leave')}</button></div></div>}
+      {leaving && <div className="overlay" role="dialog" aria-modal="true" onKeyDown={e => e.key === 'Escape' && setLeaving(false)}><h2>{tt('এখন বের হবে?', 'Leave now?')}</h2><p>{save ? tt('পরে এসে ঠিক এখান থেকেই চালাতে পারবে।', 'You can come back and carry on from right here.') : tt('পরে আবার শুরু থেকে হবে। শব্দের হিসাব থেকে যাবে।', 'This will start again next time. Your word progress is kept.')}</p><div className="row"><button className="btn" autoFocus onClick={() => setLeaving(false)}>{tt('থাকি', 'Stay')}</button><button className="btn plain" onClick={onExit}>{tt('বের হই', 'Leave')}</button></div></div>}
     </div>
   )
 }
@@ -92,14 +94,15 @@ const Answer = ({ t, lesson }: { t: Tri; lesson?: string }) => <div className="r
 interface ExProps { ex: Ex; fix?: boolean; quiet: boolean; mute: boolean; done?: Verdict; judge: (h: Outcome, n?: ReactNode, asText?: boolean) => void; next: (h?: Outcome) => void; onQuiet: () => void; onMute: () => void }
 function Exercise(p: ExProps) {
   const { ex, fix } = p
-  return <div className="card">{fix && <p className="note small" style={{ marginBottom: 16 }}>{tt('ভুল ঠিক করার সুযোগ: দুবার ঠিক করলে লাইফ ফেরত।', 'Your chance to fix it: two right answers win the life back.')}</p>}
-    {ex.k === 'teach' ? <Teach item={ex.item} next={p.next} /> : ex.k === 'grammar' ? <Grammar {...p} ex={ex} /> : ex.k === 'sound' ? <Sound {...p} ex={ex} />
-      : ex.k === 'pick' ? <Pick {...p} ex={ex} /> : ex.k === 'type' ? <Typing {...p} ex={ex} /> : ex.k === 'build' ? <Build {...p} ex={ex} /> : ex.k === 'speak' ? <Speak {...p} ex={ex} /> : ex.k === 'trace' ? <Tracing {...p} ex={ex} /> : ex.k === 'sents' ? <Sents {...p} ex={ex} /> : ex.k === 'gap' ? <Gap {...p} ex={ex} /> : <Dialog {...p} ex={ex} />}</div>
+  return <div className="card">{fix && <p className="note small" style={{ marginBottom: 16 }}>{tt('ভুল ঠিক করার সুযোগ: দুবার ঠিক করলে লাইফ ফেরত।', 'Your chance to fix it: two right answers win the life back.')}</p>}{ex.old && !fix && <p className="old-tag"><RotateCcw size={16} />{tt('আগের লেসন থেকে', 'From an earlier lesson')}</p>}
+    {ex.k === 'teach' ? <Teach item={ex.item} quiet={p.quiet} next={p.next} /> : ex.k === 'grammar' ? <Grammar {...p} ex={ex} /> : ex.k === 'sound' ? <Sound {...p} ex={ex} />
+      : ex.k === 'pick' ? <Pick {...p} ex={ex} /> : ex.k === 'type' ? <Typing {...p} ex={ex} /> : ex.k === 'build' ? <Build {...p} ex={ex} /> : ex.k === 'speak' ? <Speak {...p} ex={ex} /> : ex.k === 'trace' ? <Tracing {...p} ex={ex} /> : ex.k === 'sents' ? <Sents {...p} ex={ex} /> : ex.k === 'echo' ? <Echo {...p} ex={ex} /> : ex.k === 'gap' ? <Gap {...p} ex={ex} /> : <Dialog {...p} ex={ex} />}</div>
 }
 type Of<K extends Ex['k']> = ExProps & { ex: Extract<Ex, { k: K }> }
 
-function Teach({ item, next }: { item: Item; next: ExProps['next'] }) {
-  useEffect(() => { void speak(item.ko) }, [item])
+function Teach({ item, quiet, next }: { item: Item; quiet: boolean; next: ExProps['next'] }) {
+  // Three times: normal, slow, normal.
+  useEffect(() => { if (!quiet) void repeat(item.ko) }, [item, quiet])
   const phrase = item.ko.includes(' ')
   return <>
     <div className="row" style={{ flexWrap: 'nowrap' }}><p className={`word ${item.ko.length > 7 ? 'long' : ''}`} lang="ko">{item.ko}</p><Say text={item.ko} /></div>
@@ -136,7 +139,8 @@ function Pick({ ex, quiet, done, judge, onQuiet }: Of<'pick'>) {
   const check = (guess: boolean) => {
     if (!sel) return
     const ok = sel.id === ex.item.id
-    if (ok && ex.mode !== 'hear') void speak(ex.item.ko)
+    // Every answer ends with the sound of the word, twice after a mistake.
+    if (!quiet) void repeat(ex.item.ko, ok ? 1 : 2)
     judge(!ok ? 'wrong' : guess ? 'shaky' : 'right', ok ? (hear ? <Answer t={ex.item} /> : undefined) : <><Answer t={ex.item} /><p className="small" style={{ marginTop: 8 }}>{tt('তুমি বেছেছ', 'You chose')}: <span lang="ko">{sel.ko}</span> = <span lang="bn">{sel.bn}</span></p></>)
   }
   useEffect(() => {
@@ -168,6 +172,7 @@ function Typing({ ex, quiet, done, judge }: Of<'type'>) {
     if (!twin && !hear && alsoRight(val, ex.item)) { setTwin(true); return }
     // One slip in a word gets a second try without losing a life.
     if (d === 1 && !close && norm(ex.item.ko).length > 1) return setClose(true)
+    if (!quiet) void repeat(ex.item.ko, 2)
     judge('wrong', <><Answer t={ex.item} /><p className="small" style={{ marginTop: 8 }}>{tt('তুমি লিখেছ', 'You wrote')}: <span lang="ko">{val}</span></p></>)
   }
   return <>
@@ -189,6 +194,7 @@ function Build({ ex, quiet, done, judge }: Of<'build'>) {
     const words = ex.target.ko.split(' '), sameWords = words.length === used.length && [...words].sort().join() === used.map(i => ex.tiles[i]).sort().join()
     // Korean order is flexible, so the right words in another order get a hint and one free retry.
     if (sameWords && !near) return setNear(true)
+    if (!quiet) void repeat(ex.target.ko, 2, 700)
     judge('wrong', <><Answer t={ex.target} />{sameWords && <p className="small" style={{ marginTop: 8 }}>{tt('শব্দ ঠিক, সাজানো ভুল। বাংলার মতোই ক্রিয়া শেষে বসে।', 'Right words, wrong order. As in Bangla, the verb goes last.')}</p>}</>)
   }
   const hear = ex.hear && !quiet && hasKorean()
@@ -252,9 +258,14 @@ function Sents({ ex, next }: Of<'sents'>) {
     {ex.list.map(i => { const t = i.ex ?? i; return <div className="exm" style={{ marginTop: 12 }} key={i.id}><Say text={t.ko} /><div><p lang="ko">{t.ko}</p><Both t={t} /><Explain t={t} lesson={i.lesson} /></div></div> })}
     <Foot><button className="btn" onClick={() => next('right')}>{tt('অনুশীলন করি', 'Practise them')}</button></Foot></>
 }
-function Gap({ ex, done, judge }: Of<'gap'>) {
+/** Listening on repeat: no question, no lives. The words of the last few minutes, again and again. */
+function Echo({ ex, quiet, next }: Of<'echo'>) {
+  return <><p className="ask">{tt('শোনো আর সাথে সাথে বলো', 'Listen and say each one along')}</p><Loop list={ex.list} quiet={quiet} />
+    <Foot><button className="btn" onClick={() => next('right')}>{tt('এগিয়ে যাও', 'Continue')}</button></Foot></>
+}
+function Gap({ ex, quiet, done, judge }: Of<'gap'>) {
   const [sel, setSel] = useState<string>(), ws = ex.target.ko.split(' '), right = ex.right
-  const check = () => { if (!sel) return; const ok = sel === right; if (ok) void speak(ex.target.ko); judge(ok ? 'right' : 'wrong', <Answer t={ex.target} lesson={ex.item.lesson} />) }
+  const check = () => { if (!sel) return; const ok = sel === right; if (!quiet) void repeat(ex.target.ko, ok ? 1 : 2, 700); judge(ok ? 'right' : 'wrong', <Answer t={ex.target} lesson={ex.item.lesson} />) }
   return <><p className="ask">{tt('খালি ঘরে কোন শব্দ বসবে?', 'Which word fills the gap?')}</p>
     <p className="word long" lang="ko">{ws.map((w, i) => <span key={i}>{i === ex.hole ? <>{w.slice(0, w.indexOf(right))}<span className={`hole${sel ? ' in' : ''}`}>{done ? right : sel ?? '\u2003\u2003'}</span>{w.slice(w.indexOf(right) + right.length)}</> : w}{' '}</span>)}</p>
     <Both t={ex.target} big />

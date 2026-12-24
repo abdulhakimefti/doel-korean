@@ -24,6 +24,12 @@ describe('strict lives', () => {
     s = go(s); while (s.repair) s = answer(s, 'right')
     expect(s.lives).toBe(3)
   })
+  it('keeps the rest of the lesson when a repair answer is wrong too', () => {
+    let s = start(lessonPlan(l), l.items, 'lesson'); while (s.phase === 'run') s = answer(s, isGraded(current(s)!.ex) && !current(s)!.fix ? 'wrong' : 'skip')
+    const rest = s.stash.length; expect(rest).toBeGreaterThan(20); s = go(s); s = answer(s, 'wrong'); s = answer(s, 'wrong'); expect(s.repair).toBe(true); expect(s.stash).toHaveLength(rest)
+    while (s.repair) s = s.phase === 'run' ? answer(s, 'right') : go(s)
+    expect(s.queue).toHaveLength(rest); expect(s.lives).toBe(3)
+  })
   it('does not pass below 80 percent until a final check is passed', () => {
     let n = 0, s = start(l.items.map(i => pick(i, 'read')), l.items, 'lesson')
     while (s.phase !== 'final-intro') s = s.phase === 'run' ? answer(s, !current(s)!.fix && n++ % 3 === 0 ? 'wrong' : 'right') : go(s)

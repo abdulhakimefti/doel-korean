@@ -54,7 +54,7 @@ export function answer(prev: Session, how: Outcome): Session {
         if (s.repair) ahead.push(a, ...(b ? [b] : []))
         else { ahead.splice(Math.min(2, ahead.length), 0, a); if (b) ahead.splice(Math.min(5, ahead.length), 0, b) }
         s.queue = [...past, ...ahead]
-        if (s.lives <= 0) {
+        if (!s.repair && s.lives <= 0) {
           const sets = Object.values(s.needs).map(n => fixesFor(n))
           return { ...s, phase: 'repair-intro', repair: true, stash: s.queue.slice(s.pos).filter(e => !e.fix), queue: [...sets.map(x => x[0]), ...sets.flatMap(x => x[1] ?? [])], pos: 0,
             needs: Object.fromEntries(Object.entries(s.needs).map(([k, n]) => [k, { ...n, left: n.item ? 2 : 1 }])) }
@@ -69,5 +69,13 @@ export function answer(prev: Session, how: Outcome): Session {
   }
   return s.pos >= s.queue.length ? finish(s) : s
 }
+/** One unfinished lesson is kept, so a call or a closed tab does not cost the whole lesson. It is not part of the main save. */
+const RUN = 'doel-run', KEEP = 3 * 86_400_000
+export interface Run { key: string; at: number; s: Session; hits: number; earned: number }
+export function savedRun(key: string, now = Date.now()): Run | undefined {
+  try { const r = JSON.parse(localStorage.getItem(RUN) ?? 'null') as Run | null; return r?.key === key && now - r.at < KEEP && Array.isArray(r.s?.queue) ? r : undefined } catch { return undefined }
+}
+export function saveRun(r: Run) { try { localStorage.setItem(RUN, JSON.stringify(r)) } catch { dropRun() } }
+export function dropRun() { try { localStorage.removeItem(RUN) } catch { /* nothing was kept */ } }
 export const go = (s: Session): Session => ({ ...s, phase: 'run' })
 export const progress = (s: Session) => (s.queue.length ? s.pos / s.queue.length : 1)

@@ -7,8 +7,20 @@ refresh()
 synth?.addEventListener?.('voiceschanged', refresh)
 export const hasKorean = () => { if (!voices.length) refresh(); return voices.length > 0 }
 
+let turn = 0
 /** Read Korean aloud. Resolves when finished; false means no Korean voice. */
-export function speak(text: string, opt: { rate?: number; who?: 'A' | 'B' } = {}): Promise<boolean> {
+export function speak(...a: Parameters<typeof say>) { turn++; return say(...a) }
+/** Say it again and again until something else is played. The middle one is slow. True when it was not cut short. */
+export async function repeat(text: string, times = 3, rest = 450): Promise<boolean> {
+  const mine = ++turn
+  for (let i = 0; i < times; i++) {
+    if (!(await say(text, i === 1 && times > 2 ? { rate: 0.6 } : {})) || turn !== mine) return false
+    await new Promise(r => setTimeout(r, rest))
+    if (turn !== mine) return false
+  }
+  return true
+}
+function say(text: string, opt: { rate?: number; who?: 'A' | 'B' } = {}): Promise<boolean> {
   if (!synth || !hasKorean()) return Promise.resolve(false)
   synth.cancel()
   return new Promise(done => {
@@ -23,7 +35,7 @@ export function speak(text: string, opt: { rate?: number; who?: 'A' | 'B' } = {}
     synth.speak(u)
   })
 }
-export const hush = () => synth?.cancel()
+export const hush = () => { turn++; synth?.cancel() }
 
 type Rec = { lang: string; interimResults: boolean; maxAlternatives: number; start(): void; abort(): void; onresult: ((e: any) => void) | null; onerror: ((e: any) => void) | null; onend: (() => void) | null }
 const RecCtor = typeof window !== 'undefined' ? ((window as any).SpeechRecognition ?? (window as any).webkitSpeechRecognition) as (new () => Rec) | undefined : undefined

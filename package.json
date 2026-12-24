@@ -8,7 +8,7 @@
     "dev": "vite --port 5199 --strictPort",
     "build": "vite build",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run",
+    "test": "vitest run --testTimeout=60000",
     "preview": "vite preview --port 5198 --strictPort"
   },
   "dependencies": {

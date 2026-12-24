@@ -10,10 +10,12 @@ import { norm } from '../lib/korean'
 import { dueSents, remember, sentByKey, sentsOf, type Sent } from '../lib/memo'
 import type { Fix } from '../lib/parse'
 import { nextLesson } from '../lib/progress'
+import { loopOf, stopById } from '../lib/revise'
 import { earn, recordSkill, useStore, type State } from '../lib/store'
 import type { Lesson, Line, Question, Skill, Tri } from '../lib/types'
 import { Explain, Gloss, Helps, Sounds } from '../ui/Break'
 import { Keyboard } from '../ui/Keyboard'
+import { Loop } from '../ui/Loop'
 import { Bird, Both, num, Page, Say, tt } from '../ui/kit'
 import { SayBack, Record } from '../ui/SayBack'
 import { Trace, traceable, type TraceMode } from '../ui/Trace'
@@ -39,6 +41,7 @@ export function Practice({ arg, go }: { arg: string; go: Go }) {
   if (part === 'speak') { const t = textById.get(id), l = byId.get(id); return t ? <Asking key={id} t={t} go={go} /> : l ? <Shadow key={id} l={l} go={go} /> : <Speaking go={go} /> }
   if (part === 'write') return id ? <Writing key={id} id={id} go={go} /> : <Writes go={go} />
   if (part === 'sent') { const l = byId.get(id); return id === 'due' ? <Drill key="due" back="practice/sent" go={go} list={dueSents().flatMap(k => sentByKey(k) ?? []).slice(0, 20)} /> : l ? <Sentences key={id} l={l} go={go} /> : <Sents go={go} /> }
+  if (part === 'loop') { const v = stopById.get(id), l = byId.get(id), ls = v?.lessons ?? (l && [l]); return ls ? <Looping key={id} ls={ls} go={go} /> : <Loops go={go} /> }
   return <Hub go={go} />
 }
 function Hub({ go }: { go: Go }) {
@@ -46,6 +49,7 @@ function Hub({ go }: { go: Go }) {
   const state: Record<string, string> = { read: `${num(count(READ))} / ${num(READ.length)}`, listen: `${num(count(HEAR))} / ${num(HEAR.length)}`, talk: `${num(count(TALKS))} / ${num(TALKS.length)}`, speak: `${num(count(ASK))} / ${num(ASK.length)}`, sent: tt(`${num(memo)}টা মুখস্থের খাতায়`, `${memo} being memorised`), write: '' }
   return <Page title={tt('অনুশীলন', 'Practice')} lead={tt('যে স্কিলে জোর দিতে চাও সেটা বেছে নাও। লেসনের সাথে মিলিয়ে, নিজের মতো করে।', 'Pick the skill you want to work on. It follows the lessons, at your own pace.')}>
     {due > 0 && <button className="note due" onClick={() => go('practice/sent/due')}><b>{tt(`${num(due)}টা বাক্য আজ আবার বলার দিন`, `${due} sentences to say again today`)}</b><ArrowRight size={20} /></button>}
+    <button className="note due" onClick={() => go('practice/loop')}><b>{tt('শুনে শুনে মুখস্থ: লেসনের শব্দ আর বাক্য বারবার বাজবে', 'Learn by ear: the words and sentences of a lesson on repeat')}</b><Headphones size={20} /></button>
     <div className="hub">{PARTS.map(([id, ko, bn, en, a, b, tone]) => <button key={id} className={`tone-${tone}`} onClick={() => go(`practice/${id}`)}><span className="hub-ko" lang="ko">{ko}</span><span><strong>{tt(bn, en)}</strong><span>{tt(a, b)}</span></span>{state[id] && <small>{state[id]}</small>}</button>)}</div>
   </Page>
 }
@@ -184,6 +188,14 @@ function Pairs() {
     <section className="sect"><h2>{tt('পাশাপাশি শোনো', 'Hear them side by side')}</h2><ul className="list">{PAIRS.map((g, i) => <li key={i} className="pair-row">{g.map(x => <span key={x.ko}><Say text={x.ko} rate={0.8} /><span><b lang="ko">{x.ko}</b><span className="small">{tt(x.bn, x.en)}</span></span></span>)}</li>)}</ul></section></>
 }
 
+/** Hands-free listening, round and round. */
+function Loops({ go }: { go: Go }) {
+  return <div className="page tone-wine"><Back to="practice" go={go}>{tt('অনুশীলন', 'Practice')}</Back><h1>{tt('শুনে শুনে মুখস্থ', 'Learn by ear')}</h1><p className="lead">{tt('লেসন বেছে নাও। প্রতিটা শব্দ তিনবার, তারপর তার বাক্য। থামানো পর্যন্ত ঘুরে ঘুরে চলবে।', 'Pick a lesson. Each word plays three times, then its sentence. It goes round until you stop it.')}</p><Lessons to="loop" go={go} /></div>
+}
+function Looping({ ls, go }: { ls: Lesson[]; go: Go }) {
+  const [list] = useState(() => loopOf(ls))
+  return <div className="page tone-wine"><Back to="practice/loop" go={go}>{tt('সব লেসন', 'All lessons')}</Back><h1>{ls.map(l => tt(l.bn, l.en)).join(' + ')}</h1><p className="lead">{tt('সাথে সাথে জোরে বলো। স্ক্রিন চালু রাখো, বন্ধ হলে কণ্ঠ থেমে যেতে পারে।', 'Say it aloud along with the voice. Keep the screen on; the voice may stop when it turns off.')}</p><NoVoice /><Loop list={list} full /></div>
+}
 function Sents({ go }: { go: Go }) {
   const s = useStore(), due = dueSents(s).length
   return <div className="page tone-forest"><Back to="practice" go={go}>{tt('অনুশীলন', 'Practice')}</Back><h1>{tt('বাক্য মুখস্থ', 'Sentences by heart')}</h1><p className="lead">{tt('লেসন বেছে নাও। বাক্য শোনো, শব্দ লুকিয়ে বলো, শেষে শুধু বাংলা দেখে। মুখস্থ বাক্য ঠিক দিনে আবার ফিরে আসবে।', 'Pick a lesson. Hear the sentence, say it with words hidden, then from the Bangla alone. It comes back on the right days.')}</p>
