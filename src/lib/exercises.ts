@@ -150,6 +150,14 @@ function mix(its: Item[], round: number, near?: Item[]): Ex[] {
   return shuffle(its).map((i, n) => kinds[get().way.focus][(n + round) % 3](i))
 }
 const rounds = () => (get().way.asks < 7 ? 1 : 2)
+/** Words that were forgotten: taught again and asked as often as new ones, with known words of the same lesson between them. */
+export function relearn(bad: Item[], near: Item[]): Ex[] {
+  const ids = new Set(bad.map(b => b.id)), out = drill(bad, () => false, shuffle(near.filter(n => !ids.has(n.id))).slice(0, 8).map((n, i) => pick(n, i % 2 ? 'recall' : 'hear', near)).reverse(), near)
+  // Nothing known to start with here: the forgotten word comes first.
+  const first = out.findIndex(e => e.k === 'teach'), lead = out.splice(0, first)
+  for (let r = 0; r < rounds(); r++) out.push(...shuffle([...mix(bad, r, near), ...(r ? [] : lead)]))
+  return out
+}
 export type Knows = 'new' | 'once' | 'solid'
 /** The words of a job lesson before any sentence. Words known a little are only checked at the end. A miss brings a word back until it is right twice. */
 export function wordPlan(l: Lesson, knows: (id: string) => Knows = () => 'new', old: Old[] = []): Ex[] {

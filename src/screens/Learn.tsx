@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react'
-import { ArrowLeft, ArrowRight, BriefcaseBusiness, Check, ChevronDown, Headphones, ListChecks, Lock, MessagesSquare, PenLine, Quote, RotateCcw, SlidersHorizontal } from 'lucide-react'
+import { ArrowLeft, ArrowRight, BriefcaseBusiness, CalendarCheck, Check, ChevronDown, Headphones, ListChecks, Lock, MessagesSquare, PenLine, Quote, RotateCcw, SlidersHorizontal } from 'lucide-react'
 import { byId, JOBS, MAIN, unitOf, UNITS, type Unit } from '../content'
 import { play } from '../lib/audio'
+import { daysTo, joinPlan, today } from '../lib/check'
 import { lessonPlan, forSkill, shuffle, testPlan, wordPlan, type Knows } from '../lib/exercises'
 import { jobWords } from '../lib/jobwords'
 import { countDone, isOpen, nextLesson, gated, ABILITIES } from '../lib/progress'
@@ -13,6 +14,7 @@ import type { Item, Lesson } from '../lib/types'
 import { Sounds } from '../ui/Break'
 import { Bird, num, Page, tt } from '../ui/kit'
 import { Player } from '../ui/Player'
+import { CheckChip, whenText } from './Check'
 import { Focus } from './Plan'
 
 const toneOf = (l: Lesson) => (l.kind === 'job' ? 'job' : unitOf(l.n).tone)
@@ -22,18 +24,24 @@ const restsAt = (all: Rest[]) => { const m = new Map<number, Rest[]>(); for (con
 const inUnit = (u: Unit) => MAIN.slice(u.from - 1, u.to).flatMap(m => { const j = jobAt.get(m.n); return j ? [m, j] : [m] })
 
 export function Learn({ go }: { go: (h: string) => void }) {
-  const s = useStore(), next = nextLesson(s), due = dueItems(s).length, gate = gated(due, s), rests = useMemo(() => restsAt(stopsFor(s.way)), [s.way]), rest = gate ? undefined : dueStop(s)
+  const s = useStore(), next = nextLesson(s), due = dueItems(s).length, gate = gated(due, s), rests = useMemo(() => restsAt(stopsFor(s.way)), [s.way]), checks = today(s), rest = gate || checks.length ? undefined : dueStop(s)
   const row = next ? (next.kind === 'main' ? MAIN : JOBS) : MAIN, i = next ? row.indexOf(next) : -1
   const here = unitOf(next?.at ?? 1) ?? UNITS[0], [level, setLevel] = useState(here.level), [shown, setShown] = useState<number | undefined>(here.from)
   return (
     <div className="page">
+      {checks.length > 0 && <section className="sign tone-forest">
+        <div className="sign-top"><div className="sign-no"><CalendarCheck size={34} /></div>
+          <div className="grow"><h1 className="bn-h">{tt('মুখস্থ টেস্ট', 'Memory test')}</h1><p className="bn">{checks.length > 1 ? tt(`আজ ${num(checks.length)}টা লেসন`, `${checks.length} lessons today`) : tt(checks[0].bn, checks[0].en)}</p><p className="small">{checks.length > 1 ? checks.map(l => tt(l.bn, l.en)).join(', ') : tt('দেখি কতটা মনে আছে', 'See how much has stayed')}</p></div>
+          <div className="go"><button className="btn wide" onClick={() => go(checks.length > 1 ? 'check' : `check/${checks[0].id}`)}>{checks.length > 1 ? tt('টেস্টগুলো দেখি', 'See the tests') : s.mem[checks[0].id].weak.length ? tt('ভুল শব্দ ঠিক করি', 'Repeat missed words') : tt('টেস্ট দিই', 'Take the test')}</button></div></div>
+        <div className="sign-band"><span>{s.way.hold ? tt('টেস্ট শেষ হলে নতুন লেসন', 'New lessons after the tests') : gate ? <button className="on-band" onClick={() => go('review')}>{tt('পরে করব, আগে ঝালাই', 'Later, review first')}<ArrowRight /></button> : next && <button className="on-band" onClick={() => go(`lesson/${next.id}`)}>{tt('পরে করব, আগে পরের লেসন', 'Later, next lesson first')}<ArrowRight /></button>}</span></div>
+      </section>}
       {rest && <section className="sign tone-cobalt">
         <div className="sign-top"><div className="sign-no"><RotateCcw size={34} /></div>
           <div className="grow"><h1 className="bn-h">{tt(`রিভিশন ${num(rest.n)}`, `Revision ${rest.n}`)}</h1><p className="bn">{rest.lessons.length > 1 ? tt(`শেষ ${num(rest.lessons.length)}টা লেসন একসাথে`, `The last ${rest.lessons.length} lessons together`) : tt('শেষ লেসনটা আরেকবার', 'The last lesson once more')}</p><p className="small">{rest.lessons.map(l => tt(l.bn, l.en)).join(', ')}</p></div>
           <div className="go"><button className="btn wide" onClick={() => go(`revise/${rest.id}`)}>{tt('রিভিশন শুরু', 'Start revision')}</button></div></div>
         <div className="sign-band"><span>{next && <button className="on-band" onClick={() => go(`lesson/${next.id}`)}>{tt('পরে করব, আগে পরের লেসন', 'Later, next lesson first')}<ArrowRight /></button>}</span></div>
       </section>}
-      {!rest && <section className={`sign tone-${next ? toneOf(next) : 'forest'}`}>
+      {!rest && !checks.length && <section className={`sign tone-${next ? toneOf(next) : 'forest'}`}>
         <div className="sign-top">
           <div className="sign-no">{next ? next.kind === 'job' ? <BriefcaseBusiness size={34} /> : next.n : <Check size={38} />}</div>
           <div className="grow"><h1 lang="ko">{next ? next.ko : '도착!'}</h1><p className="bn">{next ? next.bn : 'সব স্টেশন শেষ!'}</p><p className="en small">{next ? next.en : 'Every station done'}</p></div>
@@ -51,7 +59,7 @@ export function Learn({ go }: { go: (h: string) => void }) {
           <button className="unit-head" aria-expanded={on} onClick={() => setShown(on ? undefined : u.from)}><div><h2>{tt(u.bn, u.en)}</h2><p>{tt(`লেসন ${num(u.from)} থেকে ${num(u.to)}`, `Lessons ${u.from} to ${u.to}`)}, {num(countDone(s, ls.map(l => l.id)))} / {num(ls.length)}</p></div><p className="ko" lang="ko">{u.ko}</p><ChevronDown /></button>
           {on && <><div className="line-names"><span className="m">{tt('মূল লাইন', 'Main line')}</span>{jobs && <span className="j">{tt('কাজের লাইন', 'Job line')}</span>}</div>
           <div className={`stops${jobs ? '' : ' solo'}`}>
-            {MAIN.slice(u.from - 1, u.to).map((m, k) => { const j = jobAt.get(m.n); const vs = rests.get(m.n) ?? []; return [<Stop key={m.id} l={m} tone={u.tone} first={k === 0} last={m.n === u.to && !vs.length} go={go} now={!rest && next === m} />, j ? <Stop key={j.id} l={j} tone="job" first={j.n === 1} last={j.n === JOBS.length} go={go} now={!rest && next === j} /> : jobs && <span key={`${m.id}x`} />, ...vs.map(v => <RestStop key={v.id} v={v} tone={u.tone} now={rest === v} go={go} />)] })}
+            {MAIN.slice(u.from - 1, u.to).map((m, k) => { const j = jobAt.get(m.n); const vs = rests.get(m.n) ?? []; return [<Stop key={m.id} l={m} tone={u.tone} first={k === 0} last={m.n === u.to && !vs.length} go={go} now={!rest && !checks.length && next === m} />, j ? <Stop key={j.id} l={j} tone="job" first={j.n === 1} last={j.n === JOBS.length} go={go} now={!rest && !checks.length && next === j} /> : jobs && <span key={`${m.id}x`} />, ...vs.map(v => <RestStop key={v.id} v={v} tone={u.tone} now={rest === v} go={go} />)] })}
           </div></>}
         </section> })}
     </div>
@@ -104,7 +112,7 @@ export function LessonScreen({ id, go }: { id: string; go: (h: string) => void }
       set(s => ({ done: { ...s.done, [l.id]: { score: Math.max(r.score, s.done[l.id]?.score ?? 0), at: Date.now() } } }))
       // Every word of a passed lesson enters the review plan, even ones that were skipped as known.
       set(s => ({ items: { ...Object.fromEntries(l.items.map(i => [i.id, { sk: {}, miss: 0 }])), ...s.items } }))
-      addXp(bonus); play('done')
+      joinPlan(l.id); addXp(bonus); play('done')
     }
     setEnd({ ...r, xp: r.xp + bonus })
   }} />
@@ -123,15 +131,16 @@ function Sort({ l, start, kept, resume, go }: { l: Lesson; start: (m: Mode) => v
     <Focus kept={!!kept} />
     {words.length > 0 && <section className="sect"><h2>{tt(`১. ${num(words.length)}টা শব্দ`, `1. ${words.length} words`)} {sure && <Check size={22} className="v-yes" aria-label={tt('পাকা', 'confirmed')} />}</h2><ul className="list">{words.map(row)}</ul></section>}
     <section className="sect">{words.length > 0 && <h2>{tt(`২. ${num(l.items.length)}টা বাক্য`, `2. ${l.items.length} sentences`)}</h2>}<ul className="list">{l.items.map(row)}</ul></section>
-    <section className="sect"><h2>{tt('আলাদা করে অনুশীলন', 'Practise on its own')}</h2><div className="chips"><button className="chip" onClick={() => go(`practice/loop/${l.id}`)}><Headphones size={17} />{tt('শুধু শুনি, বারবার', 'Just listen, on repeat')}</button><button className="chip" onClick={() => go(`practice/sent/${l.id}`)}><Quote size={17} />{tt('বাক্য মুখস্থ', 'Memorise the sentences')}</button>{talk && <button className="chip" onClick={() => go(`practice/talk/${l.id}`)}><MessagesSquare size={17} />{tt('কথোপকথন', 'The talk')}</button>}<button className="chip" onClick={() => go(`practice/write/${l.id}`)}><PenLine size={17} />{tt('হাতে লেখা', 'Handwriting')}</button></div></section></div>
+    <section className="sect"><h2>{tt('আলাদা করে অনুশীলন', 'Practise on its own')}</h2><div className="chips"><button className="chip" onClick={() => go(`practice/loop/${l.id}`)}><Headphones size={17} />{tt('শুধু শুনি, বারবার', 'Just listen, on repeat')}</button><button className="chip" onClick={() => go(`practice/sent/${l.id}`)}><Quote size={17} />{tt('বাক্য মুখস্থ', 'Memorise the sentences')}</button>{talk && <button className="chip" onClick={() => go(`practice/talk/${l.id}`)}><MessagesSquare size={17} />{tt('কথোপকথন', 'The talk')}</button>}<button className="chip" onClick={() => go(`practice/write/${l.id}`)}><PenLine size={17} />{tt('হাতে লেখা', 'Handwriting')}</button></div></section><CheckChip l={l} go={go} /></div>
 }
 function Finish({ l, r, go, retry }: { l: Lesson; r: { passed: boolean; score: number; xp: number }; go: (h: string) => void; retry: () => void }) {
-  const s = useStore(), next = nextLesson(s), rest = dueStop(s)
+  const s = useStore(), next = nextLesson(s), rest = dueStop(s), mem = s.way.check === 'off' ? undefined : s.mem[l.id]
   const opened = ABILITIES.filter(a => a.needs.includes(l.id) && a.needs.every(n => s.done[n]))
   if (!r.passed) return <div className="player tone-wine"><div className="p-body"><div className="card stage"><Bird mood="sad" /><h1>{tt('এখনো না', 'Not yet')}</h1><p>{tt('টেস্টে ৩টা ভুল হয়েছে। লেসনটা করলে সব ঠিক হয়ে যাবে।', 'Three mistakes in the test. Take the lesson and it will all make sense.')}</p><button className="btn" onClick={retry}>{tt('লেসন করি', 'Take the lesson')}</button><button className="link" onClick={() => go('')}>{tt('ম্যাপে ফিরি', 'Back to the map')}</button></div></div></div>
   return <div className={`player tone-${toneOf(l)}`}><div className="p-body"><div className="card stage"><Bird mood="happy" /><h1>{tt('স্টেশন পার!', 'Station passed!')}</h1>
     <p style={{ fontSize: 19 }}><b>{num(Math.round(r.score * 100))}%</b> {tt('ঠিক', 'right')}, <b>{num(r.xp)}</b> XP, {tt('স্ট্রিক', 'streak')} <b>{num(streak(s))}</b> {tt('দিন', 'days')}</p>
     {opened.map(a => <p className="note" key={a.ko}>{tt('এখন তুমি পারবে', 'You can now')}: <b>{tt(a.bn, a.en)}</b></p>)}
+    {mem && !mem.won && mem.due > Date.now() && <p className="small">{tt('এই লেসনের মুখস্থ টেস্ট', 'Memory test of this lesson')}: <b>{whenText(daysTo(mem))}</b></p>}
     {rest && <><p className="note">{rest.lessons.length > 1 ? tt(`${num(rest.lessons.length)}টা লেসন হলো। এবার সেগুলো একসাথে ঝালাই করলে মনে থেকে যাবে।`, `That makes ${rest.lessons.length} lessons. Go over them together and they will stay.`) : tt('এখনই একবার ঝালাই করলে মনে থেকে যাবে।', 'Go over it once now and it will stay.')}</p><button className="btn" autoFocus onClick={() => go(`revise/${rest.id}`)}>{tt(`রিভিশন ${num(rest.n)}`, `Revision ${rest.n}`)}</button></>}
     {next && <button className={rest ? 'link' : 'btn'} autoFocus={!rest} onClick={() => go(`lesson/${next.id}`)}>{tt('পরের লেসন', 'Next lesson')}: {tt(next.bn, next.en)}</button>}<button className="link" onClick={() => go('')}>{tt('ম্যাপে ফিরি', 'Back to the map')}</button></div></div></div>
 }
@@ -146,6 +155,7 @@ export function Review({ go }: { go: (h: string) => void }) {
     {res !== undefined && <p className="note" style={{ marginBottom: 20 }}>{tt(`শেষ! ${num(res)}টা ঠিক হয়েছে।`, `Done! ${res} right answers.`)}</p>}
     {due.length ? <div className="stage" style={{ justifyItems: 'start', textAlign: 'left' }}><p className="big-ko">{num(due.length)} <span style={{ fontSize: 20, fontWeight: 400 }}>{tt('টা শব্দ অপেক্ষায়', 'words waiting')}</span></p><button className="btn" onClick={() => { setRes(undefined); setOn(due.slice(0, s.way.batch)) }}>{tt(`${num(Math.min(s.way.batch, due.length))}টা ঝালাই করি`, `Review ${Math.min(s.way.batch, due.length)}`)}</button></div>
       : <div><p>{Object.keys(s.done).length ? tt('এখন ঝালাইয়ের কিছু নেই। কাল আবার আসবে।', 'Nothing to review now. More will come tomorrow.') : tt('প্রথম লেসন শেষ করলে শব্দগুলো এখানে আসবে।', 'Finish your first lesson and its words will appear here.')}</p><button className="btn" style={{ marginTop: 16 }} onClick={() => go('')}>{tt('লেসনে যাই', 'Go to lessons')}</button></div>}
+    <section className="sect"><h2>{tt('মুখস্থ টেস্ট', 'Memory tests')}</h2><p style={{ marginBottom: 14 }}>{today(s).length ? tt(`আজ ${num(today(s).length)}টা লেসনের টেস্ট আছে।`, `${today(s).length} ${today(s).length === 1 ? 'lesson has a test' : 'lessons have tests'} today.`) : tt('শেষ করা লেসন ঠিক দিনে টেস্ট হয়ে ফিরে আসে।', 'Finished lessons come back as tests on the right days.')}</p><button className="btn plain" onClick={() => go('check')}><CalendarCheck size={20} />{tt('টেস্ট দেখি', 'See the tests')}</button></section>
     <section className="sect"><h2>{tt('নিজের রিভিশন', 'My own revision')}</h2><p style={{ marginBottom: 14 }}>{tt('কোন লেসন থেকে কোন লেসন, কতবার, কোন স্কিলে, সব নিজে বেছে নাও।', 'Choose from which lesson to which, how many times, and in which skills.')}</p><button className="btn plain" onClick={() => go('revise')}><ListChecks size={20} />{s.own.length ? tt(`আমার রিভিশন (${num(s.own.length)})`, `My revisions (${s.own.length})`) : tt('রিভিশন বানাও', 'Build a revision')}</button></section>
     <section className="sect"><h2>{tt('শুধু আমার ভুলগুলো', 'Only my mistakes')}</h2>{wrongOnes.length ? <><p style={{ marginBottom: 14 }}>{tt(`${num(weak.length)}টা শব্দ লাল বা কমলা ঘরে আছে।`, `${weak.length} words are in the red or orange box.`)}</p><button className="btn plain" onClick={() => { setRes(undefined); setOn(wrongOnes) }}>{tt('এগুলো অনুশীলন করি', 'Practise these')}</button></> : <p className="muted">{tt('লাল ঘর খালি। দারুণ!', 'The red box is empty. Nice!')}</p>}</section></Page>
 }

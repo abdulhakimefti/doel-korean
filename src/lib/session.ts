@@ -4,7 +4,7 @@ import type { Item } from './types'
 export const LIVES = 5, PASS = 0.8
 /** Lives at the start (0: mistakes cost none, but still come back) and the share of right answers a lesson needs. */
 export interface Rules { lives: number; pass: number }
-export type SessionMode = 'lesson' | 'review' | 'test'
+export type SessionMode = 'lesson' | 'review' | 'test' | /** A memory test: every question once, to the end, with no lives and no second tries. */ 'check'
 export type Outcome = 'right' | 'shaky' | 'wrong' | 'skip'
 export interface Entry { ex: Ex; fix?: boolean }
 interface Need { left: number; round: number; item?: Item; dialog?: Ex }
@@ -15,7 +15,7 @@ export interface Session {
   phase: 'run' | 'repair-intro' | 'final-intro' | 'done' | 'failed'; gained: boolean
 }
 export const start = (plan: Ex[], items: Item[], mode: SessionMode, rules: Rules = { lives: LIVES, pass: PASS }): Session => ({
-  mode, queue: plan.map(ex => ({ ex })), pos: 0, lives: mode === 'test' ? 3 : rules.lives, max: mode === 'test' ? 3 : rules.lives, pass: rules.pass, repair: false, stash: [], needs: {},
+  mode, queue: plan.map(ex => ({ ex })), pos: 0, lives: mode === 'test' ? 3 : mode === 'check' ? 0 : rules.lives, max: mode === 'test' ? 3 : mode === 'check' ? 0 : rules.lives, pass: rules.pass, repair: false, stash: [], needs: {},
   right: 0, total: 0, items, missed: [], phase: plan.length ? 'run' : 'done', gained: false
 })
 export const maxOf = (s: Session) => s.max ?? LIVES
@@ -51,7 +51,8 @@ export function answer(prev: Session, how: Outcome): Session {
     if (!ok) {
       if (!s.missed.includes(id)) s.missed = [...s.missed, id]
       if (!s.repair && maxOf(s)) s.lives--
-      if (s.mode === 'test') { if (s.lives <= 0) return { ...s, phase: 'failed' } }
+      if (s.mode === 'check') { /* only counted */ }
+      else if (s.mode === 'test') { if (s.lives <= 0) return { ...s, phase: 'failed' } }
       else {
         const need: Need = { left: exItem(cur.ex) ? 2 : 1, round: (s.needs[id]?.round ?? 0) + 1, item: exItem(cur.ex), dialog: exItem(cur.ex) ? undefined : cur.ex }
         s.needs = { ...s.needs, [id]: need }

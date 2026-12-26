@@ -1,5 +1,5 @@
-import { useMemo, useState, type ReactNode } from 'react'
-import { ArrowLeft, ArrowRight, Check, Headphones, Pencil, Play, Plus, RotateCcw, SlidersHorizontal, Trash2 } from 'lucide-react'
+import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { ArrowLeft, ArrowRight, CalendarCheck, Check, Headphones, Pencil, Play, Plus, RotateCcw, SlidersHorizontal, Trash2 } from 'lucide-react'
 import { MAIN, unitOf } from '../content'
 import { play } from '../lib/audio'
 import { isGraded, lessonPlan, wordPlan } from '../lib/exercises'
@@ -26,7 +26,7 @@ const NAMES: Record<Style, [string, string, string, string]> = {
 function One<T extends string | number>({ label, hint, all, v, on, show = x => (typeof x === 'number' ? num(x) : x) }: { label: string; hint?: string; all: readonly T[]; v: T; on: (x: T) => void; show?: (x: T) => ReactNode }) {
   return <div className="pick-row"><div><p className="lab">{label}</p>{hint && <p className="small muted">{hint}</p>}</div><div className="seg" role="group" aria-label={label}>{all.map(x => <button type="button" key={x} className={x === v ? 'on' : ''} aria-pressed={x === v} onClick={() => on(x)}>{show(x)}</button>)}</div></div>
 }
-const Flip = ({ on, flip, children }: { on: boolean; flip: () => void; children: ReactNode }) => <button type="button" className={`chip ${on ? 'on' : ''}`} aria-pressed={on} onClick={flip}>{on && <Check size={17} />}{children}</button>
+export const Flip = ({ on, flip, children }: { on: boolean; flip: () => void; children: ReactNode }) => <button type="button" className={`chip ${on ? 'on' : ''}`} aria-pressed={on} onClick={flip}>{on && <Check size={17} />}{children}</button>
 const times = (n: number) => tt(`${num(n)} বার`, `${n}×`)
 
 function StyleChips() {
@@ -47,10 +47,12 @@ function sizeOf(l: Lesson | undefined, w: Way): number {
   const words = jobWords(l)
   return [lessonPlan(l), ...(words.length ? [wordPlan(l)] : [])].reduce((n, p) => n + p.filter(isGraded).length, 0) + w.old
 }
-export function WayPage({ go }: { go: Go }) {
+export function WayPage({ go, part }: { go: Go; part?: string }) {
   const s = useStore(), w = s.way, next = nextLesson(s) ?? MAIN[0], now = styleOf(w), size = useMemo(() => sizeOf(next, w), [next, w, s.opt])
   const row = <K extends keyof typeof CHOICES>(k: K, label: string, hint?: string, show?: (x: Way[K]) => ReactNode) => <One label={label} hint={hint} all={CHOICES[k] as unknown as readonly (Way[K] & (string | number))[]} v={w[k] as Way[K] & (string | number)} on={x => setWay({ [k]: x } as Partial<Way>)} show={show as never} />
-  const flip = (k: 'echo' | 'gram' | 'talk') => () => setWay({ [k]: !w[k] })
+  // After the app has moved the new page to its top.
+  useEffect(() => { const t = setTimeout(() => part && document.getElementById(part)?.scrollIntoView({ block: 'start' }), 60); return () => clearTimeout(t) }, [part])
+  const flip = (k: 'echo' | 'gram' | 'talk' | 'hold') => () => setWay({ [k]: !w[k] })
   return <div className="page tone-plum"><button className="link" onClick={() => (history.length > 1 ? history.back() : go(''))}><ArrowLeft size={18} />{tt('ফিরে যাই', 'Back')}</button><h1>{tt('পড়ার নিয়ম', 'My way')}</h1>
     <p className="lead">{tt('কতবার রিপিট, কোন স্কিলে জোর, কখন রিভিশন, সব তুমি ঠিক করবে। বদলালে সাথে সাথে সেভ হয়।', 'How much repetition, which skill, when to revise: you decide. Changes are saved at once.')}</p>
     <div className="styles">{(Object.keys(STYLES) as Style[]).map(k => <button type="button" key={k} className={now === k ? 'on' : ''} aria-pressed={now === k} onClick={() => setWay(STYLES[k])}><b>{tt(NAMES[k][0], NAMES[k][1])}</b><span>{tt(NAMES[k][2], NAMES[k][3])}</span></button>)}</div>
@@ -75,6 +77,13 @@ export function WayPage({ go }: { go: Go }) {
       {row('batch', tt('এক ঝালাইয়ে কয়টা শব্দ', 'Words in one review'))}
       {row('gate', tt('কত শব্দ জমলে আগে ঝালাই', 'Review first when this many are due'), undefined, x => (x ? num(x) : tt('কখনো না', 'Never')))}
       <button className="btn plain" style={{ marginTop: 14 }} onClick={() => go('revise')}><RotateCcw size={19} />{tt('লেসন বেছে নিজের রিভিশন বানাও', 'Build a revision from chosen lessons')}</button></section>
+    <section className="sect" id="tests"><h2>{tt('মুখস্থ টেস্ট', 'Memory tests')}</h2>
+      {row('check', tt('কোন লেসনের টেস্ট আসবে', 'Which lessons are tested'), tt('শেষ করার পর, দিন গুনে', 'After you finish them, on set days'), x => (x === 'all' ? tt('সব নতুন লেসন', 'Every new lesson') : x === 'pick' ? tt('আমি বেছে দেব', 'Ones I choose') : tt('বন্ধ', 'Off')))}
+      {w.check !== 'off' && <>{row('rounds', tt('প্রতি লেসনে কয়বার টেস্ট', 'Tests for each lesson'), tt(`${[1, 2, 7, 15, 30].slice(0, w.rounds).map(num).join(', ')} দিন পরপর`, `After gaps of ${[1, 2, 7, 15, 30].slice(0, w.rounds).join(', ')} days`))}
+      {row('full', tt('কত পেলে পাস', 'Mark needed'), tt('কম পেলে ভুল শব্দ আবার, টেস্ট কাল আবার', 'Below it: repeat the missed words, same test tomorrow'), x => `${num(x)}%`)}
+      {row('most', tt('দিনে সর্বোচ্চ কয়টা টেস্ট', 'Most tests in a day'), undefined, x => (x ? num(x) : tt('সব', 'All')))}
+      <div className="pick-row"><div><p className="lab">{tt('নতুন লেসনের আগে', 'Before new lessons')}</p><p className="small muted">{tt('চালু করলে টেস্ট শেষ না করে মূল পাতা থেকে এগোনো যাবে না', 'When on, the home page waits until the tests are done')}</p></div><div className="chips"><Flip on={w.hold} flip={flip('hold')}>{tt('আগে টেস্ট, পরে নতুন লেসন', 'Tests first, then new lessons')}</Flip></div></div></>}
+      <button className="btn plain" style={{ marginTop: 14 }} onClick={() => go('check')}><CalendarCheck size={19} />{tt('আমার টেস্ট দেখি', 'See my tests')}</button></section>
     <section className="sect"><h2>{tt('নিয়ম আর লক্ষ্য', 'Rules and goal')}</h2>
       {row('lives', tt('লেসনে কয়টা লাইফ', 'Lives in a lesson'), tt('ছাড়া দিলেও ভুলগুলো ফিরে আসবে', 'Without lives, mistakes still come back'), x => (x ? num(x) : tt('লাইফ ছাড়া', 'No lives')))}
       {row('pass', tt('পাস করতে কত লাগবে', 'Needed to pass'), undefined, x => `${num(x)}%`)}
@@ -87,7 +96,7 @@ export function WayPage({ go }: { go: Go }) {
 }
 
 /* A revision of one's own */
-const titleOf = (l: Lesson) => (l.kind === 'main' ? `${num(l.n)}. ${tt(l.bn, l.en)}` : `${l.id}. ${tt(l.bn, l.en)}`)
+export const titleOf = (l: Lesson) => (l.kind === 'main' ? `${num(l.n)}. ${tt(l.bn, l.en)}` : `${l.id}. ${tt(l.bn, l.en)}`)
 const label = (o: Pick<Own, 'line' | 'from' | 'to'>) => { const ls = range(o), a = ls[0], b = ls.at(-1); return !a || !b ? '' : a === b ? titleOf(a) : tt(`${titleOf(a)} থেকে ${titleOf(b)}`, `${titleOf(a)} to ${titleOf(b)}`) }
 const blank = (): Own => { const ls = linesOf('both'); return { id: `own${Date.now()}`, name: '', line: 'both', from: ls.at(-5)?.id ?? ls[0]?.id ?? '', to: ls.at(-1)?.id ?? '', off: [], which: 'all', order: 'weak', size: 20, times: 3, ask: ['L', 'R', 'W'], sents: 6, talk: true, gram: false, echo: true, seen: [], rounds: 0, at: 0 } }
 
@@ -110,7 +119,7 @@ function Card({ o, go, edit }: { o: Own; go: Go; edit: () => void }) {
 }
 
 /** The lessons of a line in groups, so that a list of hundreds can still be searched by eye. */
-function LessonSelect({ id, name, ls, v, on }: { id: string; name: string; ls: Lesson[]; v: string; on: (x: string) => void }) {
+export function LessonSelect({ id, name, ls, v, on }: { id: string; name: string; ls: Lesson[]; v: string; on: (x: string) => void }) {
   const groups = useMemo(() => { const m = new Map<string, Lesson[]>(); for (const l of ls) { const u = unitOf(l.at), k = tt(`লেভেল ${num(u.level)}: ${u.bn}`, `Level ${u.level}: ${u.en}`); m.set(k, [...(m.get(k) ?? []), l]) } return [...m] }, [ls])
   return <div className="grow"><label className="lab" htmlFor={id}>{name}</label><select id={id} className="field" value={v} onChange={e => on(e.target.value)}>{groups.map(([k, list]) => <optgroup key={k} label={k}>{list.map(l => <option key={l.id} value={l.id}>{titleOf(l)}</option>)}</optgroup>)}</select></div>
 }

@@ -13,6 +13,7 @@ No account, no server, no keys. Progress stays in the browser.
 - By default a main lesson plays every new word at least ten times and asks it five times, spread out
 - Each lesson mixes in words from the lessons before it, some of them inside its new sentences
 - A revision stop after every three lessons (or 1, 2, 5, 10, or never), weak words first, and a listen-on-repeat player for any lesson
+- Memory tests: a finished lesson is tested after gaps of 1, 2, 7 and 15 days (3 to 5 tests), or every day if pinned. Full marks move it on; otherwise the missed words are repeated and the test returns the next day
 - Build your own revision: from any finished lesson to any other, all words or only weak or due ones, how many times, in which skills. Big ones are split into sittings and remember where you are
 - An unfinished lesson can be continued for three days
 - Job lessons teach the words first, again and again until they are right, and only then the sentences

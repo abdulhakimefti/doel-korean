@@ -19,12 +19,15 @@ export interface Way {
   path: 'both' | 'main'
   /** The repeat player: plays of each word, and seconds of silence to say it along. */
   loop: number; pause: number
+  /** Memory tests: which finished lessons get them, how many there are, the mark that counts as known, how many a day (0: all), and whether they come before new lessons. */
+  check: 'all' | 'pick' | 'off'; rounds: number; full: number; most: number; hold: boolean
 }
-export const WAY: Way = { asks: 5, hear: 3, after: 1, group: 2, focus: 'all', echo: true, gram: true, talk: true, sents: 5, old: 12, back: 3, every: 3, gate: 60, batch: 30, lives: 5, pass: 80, path: 'both', loop: 3, pause: 1 }
+export const WAY: Way = { asks: 5, hear: 3, after: 1, group: 2, focus: 'all', echo: true, gram: true, talk: true, sents: 5, old: 12, back: 3, every: 3, gate: 60, batch: 30, lives: 5, pass: 80, path: 'both', loop: 3, pause: 1, check: 'all', rounds: 4, full: 100, most: 5, hold: false }
 /** What each setting may be. Anything else in a saved file falls back to the default. */
 export const CHOICES = {
   asks: [2, 3, 4, 5, 6, 7, 8, 10, 12], hear: [1, 2, 3, 5, 7], after: [0, 1, 2, 3], group: [1, 2, 3, 4, 5], focus: ['all', 'L', 'R', 'S', 'W'], sents: [0, 3, 5, 8],
-  old: [0, 6, 12, 18, 24], back: [1, 3, 5, 10], every: [0, 1, 2, 3, 5, 10], gate: [30, 60, 120, 0], batch: [10, 20, 30, 50], lives: [3, 5, 8, 0], pass: [70, 80, 90], path: ['both', 'main'], loop: [1, 2, 3, 5, 10], pause: [0.5, 1, 2, 3]
+  old: [0, 6, 12, 18, 24], back: [1, 3, 5, 10], every: [0, 1, 2, 3, 5, 10], gate: [30, 60, 120, 0], batch: [10, 20, 30, 50], lives: [3, 5, 8, 0], pass: [70, 80, 90], path: ['both', 'main'], loop: [1, 2, 3, 5, 10], pause: [0.5, 1, 2, 3],
+  check: ['all', 'pick', 'off'], rounds: [3, 4, 5], full: [80, 90, 100], most: [3, 5, 10, 0]
 } as const
 export function tidy(w: unknown): Way {
   const out: Record<string, unknown> = { ...WAY }, from = (w && typeof w === 'object' ? w : {}) as Record<string, unknown>
@@ -41,6 +44,24 @@ export const STYLES: Record<Style, Partial<Way>> = {
   ear: { ...base, asks: 7, hear: 7, after: 3, focus: 'L', loop: 5 }
 }
 export const styleOf = (w: Way): Style | undefined => (Object.keys(STYLES) as Style[]).find(k => Object.entries(STYLES[k]).every(([f, v]) => w[f as keyof Way] === v))
+
+/** The memory tests of one lesson. */
+export interface Mem {
+  /** Tests passed, and the day of the next one. */
+  step: number; due: number
+  /** Words missed in the last test that were not repeated yet. */
+  weak: string[]
+  /** Tested every day, with this many good tests in a row. */
+  daily: boolean; run: number
+  /** When the last test was passed. 0 while tests are still to come. */
+  won: number
+  log: [at: number, percent: number][]
+}
+export function tidyMem(m: unknown): Record<string, Mem> {
+  const n = (x: unknown) => (typeof x === 'number' && Number.isFinite(x) && x >= 0 ? x : 0)
+  return Object.fromEntries(Object.entries(m && typeof m === 'object' ? (m as Record<string, Partial<Mem> | null>) : {}).filter(([, v]) => v && typeof v === 'object').map(([id, v]) => [id, {
+    step: Math.min(4, Math.floor(n(v!.step))), due: n(v!.due), weak: Array.isArray(v!.weak) ? v!.weak.filter(x => typeof x === 'string') : [], daily: v!.daily === true, run: n(v!.run), won: n(v!.won), log: (Array.isArray(v!.log) ? v!.log : []).filter(x => Array.isArray(x) && x.length === 2 && x.every(y => typeof y === 'number')) }]))
+}
 
 /** A revision the learner put together: from one lesson to another, done in sittings. */
 export interface Own {

@@ -14,7 +14,7 @@ import { Loop } from './Loop'
 import { Trace, traceable } from './Trace'
 
 interface Verdict { how: Outcome; note?: ReactNode }
-interface Props { plan: Ex[]; items: Item[]; mode: SessionMode; /** Keep the place under this name when the learner leaves. */ save?: string; onExit: () => void; onEnd: (r: { passed: boolean; score: number; right: number; xp: number }) => void }
+interface Props { plan: Ex[]; items: Item[]; mode: SessionMode; /** Keep the place under this name when the learner leaves. */ save?: string; onExit: () => void; onEnd: (r: { passed: boolean; score: number; right: number; xp: number; missed: string[] }) => void }
 
 export function Player({ plan, items, mode, save, onExit, onEnd }: Props) {
   const [kept] = useState(() => (save ? savedRun(save) : undefined)), [s, setS] = useState(() => kept?.s ?? start(plan, items, mode, { lives: get().way.lives, pass: get().way.pass / 100 }))
@@ -29,7 +29,7 @@ export function Player({ plan, items, mode, save, onExit, onEnd }: Props) {
   useEffect(() => {
     if (closed.current || (s.phase !== 'done' && s.phase !== 'failed')) return
     closed.current = true
-    onEnd({ passed: s.phase === 'done', score: s.total ? s.right / s.total : 1, right: hits.current, xp: earned.current })
+    onEnd({ passed: s.phase === 'done', score: s.total ? s.right / s.total : 1, right: hits.current, xp: earned.current, missed: s.missed })
   }, [s, onEnd])
 
   function judge(how: Outcome, note?: ReactNode, asText = quiet || !hasKorean()) {
@@ -78,7 +78,7 @@ export function Player({ plan, items, mode, save, onExit, onEnd }: Props) {
         <Bar v={progress(s)} label={tt('অগ্রগতি', 'Progress')} />
         {maxOf(s) > 0 && <span key={shown} className={`lives ${lost ? 'hurt' : s.gained ? 'pop' : ''}`} aria-label={tt(`${num(shown)} লাইফ`, `${shown} lives`)}><Heart />{num(shown)}</span>}
       </div>
-      <div className="p-body">{body ?? (cur && <Exercise key={step} ex={cur.ex} fix={cur.fix} quiet={quiet} mute={mute} done={v} judge={judge} next={next} onQuiet={() => setQuiet(true)} onMute={() => { setMute(true); next('skip') }} />)}</div>
+      <div className="p-body">{body ?? (cur && <Exercise key={step} ex={cur.ex} fix={cur.fix} quiet={quiet} mute={mute} exam={mode === 'check'} done={v} judge={judge} next={next} onQuiet={() => setQuiet(true)} onMute={() => { setMute(true); next('skip') }} />)}</div>
       {v && cur && <div className={`p-foot ${v.how === 'wrong' ? 'no' : 'ok'}`} role="status"><div>
         <div className="why"><h3>{v.how === 'wrong' ? tt('ঠিক হয়নি', 'Not quite') : cur.fix && !s.repair && s.needs[exItem(cur.ex)?.id ?? 'dialog']?.left === 1 && s.lives < maxOf(s) ? tt('ঠিক! লাইফ ফেরত পেলে', 'Right! You won a life back') : v.how === 'shaky' ? tt('ঠিক। আন্দাজ ছিল, তাই আবার আসবে', 'Right. It was a guess, so it will return') : tt('একদম ঠিক', 'Exactly right')}</h3>{v.note}</div>
         <button className={`btn ${v.how === 'wrong' ? 'bad' : 'good'}`} onClick={() => next()}>{tt('এগিয়ে যাও', 'Continue')}</button>
@@ -91,7 +91,7 @@ export function Player({ plan, items, mode, save, onExit, onEnd }: Props) {
 const Foot = ({ children }: { children: ReactNode }) => <div className="foot">{children}</div>
 const Answer = ({ t, lesson }: { t: Tri; lesson?: string }) => <div className="row" style={{ flexWrap: 'nowrap', alignItems: 'flex-start' }}><div style={{ minWidth: 0 }}><p lang="ko"><b>{t.ko}</b></p><Sounds ko={t.ko} /><p lang="bn">{t.bn}</p><p className="en small">{t.en}</p>{t.ko.includes(' ') && <Explain t={t} lesson={lesson} />}</div><Say text={t.ko} /></div>
 
-interface ExProps { ex: Ex; fix?: boolean; quiet: boolean; mute: boolean; done?: Verdict; judge: (h: Outcome, n?: ReactNode, asText?: boolean) => void; next: (h?: Outcome) => void; onQuiet: () => void; onMute: () => void }
+interface ExProps { ex: Ex; fix?: boolean; quiet: boolean; mute: boolean; /** No room for guesses in a memory test. */ exam?: boolean; done?: Verdict; judge: (h: Outcome, n?: ReactNode, asText?: boolean) => void; next: (h?: Outcome) => void; onQuiet: () => void; onMute: () => void }
 function Exercise(p: ExProps) {
   const { ex, fix } = p
   return <div className="card">{fix && <p className="note small" style={{ marginBottom: 16 }}>{get().way.lives ? tt('ভুল ঠিক করার সুযোগ: দুবার ঠিক করলে লাইফ ফেরত।', 'Your chance to fix it: two right answers win the life back.') : tt('ভুল ঠিক করার সুযোগ: দুবার ঠিক করলে হয়ে যাবে।', 'Your chance to fix it: get it right twice.')}</p>}{ex.old && !fix && <p className="old-tag"><RotateCcw size={16} />{tt('আগের লেসন থেকে', 'From an earlier lesson')}</p>}
@@ -132,7 +132,7 @@ function Sound({ ex, next }: Of<'sound'>) {
     <Foot><button className="btn" autoFocus onClick={() => next('right')}>{tt('বুঝেছি', 'Got it')}</button></Foot></>
 }
 
-function Pick({ ex, quiet, done, judge, onQuiet }: Of<'pick'>) {
+function Pick({ ex, quiet, exam, done, judge, onQuiet }: Of<'pick'>) {
   const [sel, setSel] = useState<Item>()
   const hear = ex.mode === 'hear' && !quiet && hasKorean()
   useEffect(() => { if (hear) void speak(ex.item.ko) }, [ex, hear])
@@ -155,7 +155,7 @@ function Pick({ ex, quiet, done, judge, onQuiet }: Of<'pick'>) {
       const c = done ? (o.id === ex.item.id ? ' yes' : o === sel ? ' no' : '') : o === sel ? ' sel' : ''
       return <button type="button" role="radio" aria-checked={o === sel} disabled={!!done} key={o.id} className={`opt${c}`} onClick={() => setSel(o)}>{ex.mode === 'recall' ? <b lang="ko">{o.ko}</b> : <><b lang="bn">{o.bn}</b><span className="en small">{o.en}</span></>}</button>
     })}</div>
-    {!done && <Foot>{hear && <button className="link" onClick={onQuiet}>{tt('এখন শুনতে পারছি না', "I can't listen now")}</button>}<button className="btn plain" disabled={!sel} onClick={() => check(true)}>{tt('আন্দাজে দিলাম', 'I guessed')}</button><button className="btn" disabled={!sel} onClick={() => check(false)}>{tt('চেক করো', 'Check')}</button></Foot>}
+    {!done && <Foot>{hear && <button className="link" onClick={onQuiet}>{tt('এখন শুনতে পারছি না', "I can't listen now")}</button>}{!exam && <button className="btn plain" disabled={!sel} onClick={() => check(true)}>{tt('আন্দাজে দিলাম', 'I guessed')}</button>}<button className="btn" disabled={!sel} onClick={() => check(false)}>{tt('চেক করো', 'Check')}</button></Foot>}
   </>
 }
 const SlowSay = ({ text }: { text: string }) => <button type="button" className="icon" aria-label={tt('আস্তে শোনো', 'Listen slowly')} onClick={() => speak(text, { rate: 0.55 })}><Turtle /></button>

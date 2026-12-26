@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import type { Skill } from './types'
-import { STYLES, tidy, tidyOwn, WAY, type Own, type Way } from './way'
+import { STYLES, tidy, tidyMem, tidyOwn, WAY, type Mem, type Own, type Way } from './way'
 
 export interface CardLite { due: number; s: number; d: number; reps: number; lapses: number; state: number; last: number }
 export interface ItemState { sk: Partial<Record<Skill, CardLite>>; miss: number; shaky?: boolean; known?: boolean }
@@ -23,6 +23,8 @@ export interface State {
   way: Way
   /** Revisions the learner made. */
   own: Own[]
+  /** Memory tests, by lesson. */
+  mem: Record<string, Mem>
   /** Free practice: the day each piece last earned XP, sentences being memorised, and job lessons whose words are confirmed. */
   prac: { got: Record<string, string>; memo: Record<string, [step: number, due: number]>; words: Record<string, number>; /** Revision stops passed, and lessons gone over completely in a revision of one's own. */ rev: Record<string, number> }
   topik: { papers: Record<string, { L: number; R: number; at: number; a?: Record<string, number>; text?: boolean }>; now?: Sitting; types: Record<string, [right: number, total: number]>; drafts: Record<string, string> }
@@ -31,7 +33,7 @@ const KEY = 'doel-korean-v1'
 export const fresh = (): State => ({
   v: 1, name: '', avatar: 0, lang: 'bn', sound: true, rate: 0.9, goal: 100, xp: {}, done: {}, items: {},
   skill: { L: [0, 0], R: [0, 0], S: [0, 0], W: [0, 0] }, missions: {}, custom: [], shifts: [], limit: 10, checks: {},
-  sim: { best: 0, served: 0 }, board: { joined: false, key: '' }, opt: { write: true, speak: true, trace: false, said: true, mean: true, tran: true }, way: { ...WAY }, own: [],
+  sim: { best: 0, served: 0 }, board: { joined: false, key: '' }, opt: { write: true, speak: true, trace: false, said: true, mean: true, tran: true }, way: { ...WAY }, own: [], mem: {},
   prac: { got: {}, memo: {}, words: {}, rev: {} }, topik: { papers: {}, types: {}, drafts: {} }
 })
 /** Cards are stored as short number lists, so thousands of words fit in the browser. Older saves with full objects still open. */
@@ -51,7 +53,7 @@ export const unpack = (items: Record<string, Packed | ItemState>): State['items'
 export const parse = (raw: string): State => {
   // "More repetition" was a single switch once. Someone who had turned it off keeps short lessons.
   const s = JSON.parse(raw), f = fresh(), { more, ...opt } = s.opt ?? {}, way = tidy(s.way ?? (more === false ? { ...WAY, ...STYLES.light } : WAY))
-  return { ...f, ...s, opt: { ...f.opt, ...opt }, way, own: tidyOwn(s.own), prac: { ...f.prac, ...s.prac }, items: unpack(s.items ?? {}) }
+  return { ...f, ...s, opt: { ...f.opt, ...opt }, way, own: tidyOwn(s.own), mem: tidyMem(s.mem), prac: { ...f.prac, ...s.prac }, items: unpack(s.items ?? {}) }
 }
 export const serialize = (s: Partial<State>) => JSON.stringify({ ...s, items: pack(s.items ?? {}) })
 function load(): State {
