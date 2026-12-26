@@ -2,17 +2,17 @@ import { JOBS, LESSONS, MAIN } from '../content'
 import type { State } from './store'
 import type { Lesson } from './types'
 
-/** Reviews pile up faster than they fade, so new lessons wait once this many are due. */
-export const REVIEW_GATE = 60
+/** Reviews pile up faster than they fade, so new lessons wait once this many are due. The learner sets the number. */
+export const gated = (due: number, s: State) => s.way.gate > 0 && due >= s.way.gate
 export function isOpen(l: Lesson, s: State): boolean {
   if (s.done[l.id]) return true
   if (l.kind === 'main') return l.n === 1 || !!s.done[MAIN[l.n - 2].id]
   const main = MAIN[Math.min(l.at, MAIN.length) - 1]
   return !!s.done[main.id] && (l.n === 1 || !!s.done[JOBS[l.n - 2].id])
 }
-/** Main and job lessons take turns. */
+/** Main and job lessons take turns, unless the learner wants the main line only. */
 export const nextLesson = (s: State): Lesson | undefined =>
-  JOBS.find(l => !s.done[l.id] && isOpen(l, s)) ?? MAIN.find(l => !s.done[l.id] && isOpen(l, s))
+  (s.way.path === 'main' ? undefined : JOBS.find(l => !s.done[l.id] && isOpen(l, s))) ?? MAIN.find(l => !s.done[l.id] && isOpen(l, s))
 export const countDone = (s: State, ids: string[]) => ids.filter(i => s.done[i]).length
 export const allDone = (s: State) => LESSONS.every(l => s.done[l.id])
 

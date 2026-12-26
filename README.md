@@ -9,9 +9,11 @@ No account, no server, no keys. Progress stays in the browser.
 - 5,431 words and 520 work phrases, each with Bangla and English, and a grammar point in 200 lessons
 - TOPIK II practice for levels 3 and 4: three timed mock tests (150 questions), 42 more questions by type, and three sets of writing tasks 51 to 54 with model answers
 - All four skills in every lesson: listening, reading, speaking, writing. Typing, speaking and handwriting can each be switched off
-- Heavy repetition, mostly by ear: in a main lesson every new word is played at least ten times and asked at least five times, spread out (can be turned down)
-- Each lesson mixes in words from the three lessons before it, some of them inside its new sentences
-- A revision stop after every three lessons, weak words first, and a listen-on-repeat player for any lesson
+- Every learner sets their own way of studying: how often a word is asked and played, how many come at once, which skill gets most questions, what lessons include, how many old words return, when to revise, lives, pass mark, goal and voice. Four ready styles to start from (light, balanced, by heart, by ear)
+- By default a main lesson plays every new word at least ten times and asks it five times, spread out
+- Each lesson mixes in words from the lessons before it, some of them inside its new sentences
+- A revision stop after every three lessons (or 1, 2, 5, 10, or never), weak words first, and a listen-on-repeat player for any lesson
+- Build your own revision: from any finished lesson to any other, all words or only weak or due ones, how many times, in which skills. Big ones are split into sittings and remember where you are
 - An unfinished lesson can be continued for three days
 - Job lessons teach the words first, again and again until they are right, and only then the sentences
 - Every lesson ends with sentences built from its own words

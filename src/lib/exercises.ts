@@ -94,63 +94,82 @@ export function lessonSentences(l: Lesson): Item[] {
   return l.items.filter(i => i.ex && i.ex.ko.includes(' '))
 }
 function closing(l: Lesson): Ex[] {
-  const all = lessonSentences(l), list = shuffle(all).slice(0, 5)
+  const all = lessonSentences(l), list = shuffle(all).slice(0, get().way.sents)
   if (!list.length) return []
-  return [{ k: 'sents', list }, ...list.map(i => gap(i, all)), ...shuffle(list).slice(0, 3).map((i, n) => building(i, sentence(i), n === 1))]
-}
-export type Knows = 'new' | 'once' | 'solid'
-/** The words of a job lesson before any sentence. A new word is shown, then asked in three ways, comes back by ear after the next three, and once more at the end. A miss brings it back until it is right twice. */
-export function wordPlan(l: Lesson, knows: (id: string) => Knows = () => 'new', old: Old[] = []): Ex[] {
-  const ws = jobWords(l), fresh = ws.filter(w => knows(w.id) === 'new'), known = ws.filter(w => knows(w.id) === 'once'), out: Ex[] = [], more = get().opt.more
-  if (!fresh.length && !known.length) return []
-  const mixed = old.map(again)
-  out.push(...mixed.splice(0, 4))
-  for (let i = 0; i < fresh.length; i += 3) {
-    const set = fresh.slice(i, i + 3)
-    for (const w of set) { out.push({ k: 'teach', item: w }); if (get().opt.trace) out.push({ k: 'trace', item: w }) }
-    out.push(...shuffle(set).map(w => pick(w, 'read', ws)), ...shuffle(set).map(w => pick(w, 'hear', ws)), ...shuffle(set).map(w => pick(w, 'recall', ws)))
-    if (more && i) out.push(...shuffle(fresh.slice(i - 3, i)).map(w => pick(w, 'hear', ws)))
-    if (more && (i % 6 === 3 || i + 3 >= fresh.length)) out.push({ k: 'echo', list: fresh.slice(i - (i % 6), i + 3) })
-    out.push(...mixed.splice(0, 1))
-  }
-  return [...out, ...shuffle([...fresh.map(w => (w.ko.length <= 5 ? typing(w) : pick(w, 'recall', ws))), ...known.map((w, i) => pick(w, i % 2 ? 'recall' : 'hear', ws)), ...mixed])]
+  return [{ k: 'sents', list }, ...list.map(i => gap(i, all)), ...shuffle(list).slice(0, Math.ceil(list.length * 0.6)).map((i, n) => building(i, sentence(i), n % 3 === 1))]
 }
 /** A word from an earlier lesson. With a skill, that is the one due for review. */
 export interface Old { item: Item; skill?: Skill }
 const again = ({ item, skill }: Old, n: number): Ex => ({ ...(skill ? forSkill(item, skill) : pick(item, (['hear', 'recall', 'hear', 'read'] as const)[n % 4])), old: true })
-/** Teach in twos and check at once. Each pair returns after the next pair and again two pairs later, and is heard on repeat with its neighbours.
- *  Old words come first and in between. Then every word is used in all four skills, and whole sentences close the lesson. */
-export function lessonPlan(l: Lesson, known: (id: string) => boolean = () => false, old: Old[] = [], bridge: Ex[] = []): Ex[] {
-  const out: Ex[] = [], its = l.items, more = get().opt.more, mixed = old.map(again), pairs: Item[][] = []
-  for (let i = 0; i < its.length; i += 2) pairs.push(its.slice(i, i + 2))
-  const back = (g: number, mode: Mode) => { if (more && pairs[g]) out.push(...shuffle(pairs[g].filter(i => !known(i.id))).map(i => pick(i, mode))) }
+
+type Ask = Mode | 'type' | 'dict' | 'say'
+export function put(i: Item, how: Ask, near?: Item[]): Ex {
+  if (how === 'say') return speaking(i)
+  if (how === 'type') return i.ko.length <= 7 && get().opt.write ? typing(i) : pick(i, 'recall', near)
+  if (how === 'dict') return i.ko.length <= 6 && get().opt.write ? typing(i, true) : pick(i, 'hear', near)
+  return pick(i, how, near)
+}
+/** The order in which one word is asked, for each skill the learner may want most of. */
+const ORDER: Record<'all' | Skill, Ask[]> = {
+  all: ['hear', 'read', 'recall', 'hear', 'recall', 'read', 'type', 'hear', 'recall', 'read', 'hear', 'recall'],
+  L: ['hear', 'read', 'hear', 'recall', 'hear', 'dict', 'hear', 'hear', 'recall', 'hear', 'dict', 'hear'],
+  R: ['read', 'hear', 'read', 'recall', 'read', 'read', 'recall', 'read', 'hear', 'read', 'recall', 'read'],
+  W: ['read', 'recall', 'type', 'hear', 'type', 'recall', 'type', 'dict', 'type', 'recall', 'type', 'type'],
+  S: ['hear', 'read', 'say', 'recall', 'say', 'hear', 'say', 'recall', 'say', 'hear', 'say', 'say']
+}
+/** Teach a few words, check them at once, and bring each group back after later ones, at growing distances. `extra` adds cards after a group. */
+function drill(its: Item[], known: (id: string) => boolean, mixed: Ex[], near?: Item[], extra: (g: number, last: boolean) => Ex[] = () => []): Ex[] {
+  const { asks, group, echo, focus } = get().way, out: Ex[] = [], groups: Item[][] = [], order = ORDER[focus], now = asks < 4 ? 1 : 2, end = asks < 7 ? 1 : 2
+  for (let i = 0; i < its.length; i += group) groups.push(its.slice(i, i + group))
+  const gaps = [1, 3, 5, 2, 7, 4, 9, 6].slice(0, asks - now - end).sort((a, b) => a - b)
+  let heard: Item[] = []
   out.push(...mixed.splice(0, 4))
-  for (let g = 0; g < pairs.length + (more ? 3 : 0); g++) {
-    const two = pairs[g]
-    if (two) {
-      two.forEach(it => { if (!known(it.id)) { out.push({ k: 'teach', item: it }); if (get().opt.trace && it.ko.length <= 5) out.push({ k: 'trace', item: it }) } })
-      out.push(...shuffle(two.map((it, j) => pick(it, j % 2 ? 'read' : 'hear'))))
-      if (more) out.push(...shuffle(two.flatMap((it, j) => (known(it.id) ? [] : [pick(it, j % 2 ? 'hear' : 'read')]))))
-      if (g === 2 && l.grammar) {
-        out.push({ k: 'grammar', lesson: l })
-        l.grammar.examples.slice(0, 2).forEach((x, j) => out.push(building({ ...its[j], ex: x }, x)))
-      }
-      if (g === 1 && l.sound) out.push({ k: 'sound', lesson: l })
+  for (let g = 0; g < groups.length + Math.max(0, ...gaps); g++) {
+    const set = groups[g], last = g === groups.length - 1
+    if (set) {
+      for (const it of set) if (!known(it.id)) { out.push({ k: 'teach', item: it }); if (get().opt.trace && it.ko.length <= 5) out.push({ k: 'trace', item: it }) }
+      out.push(...shuffle(set.map((it, j) => put(it, order[j % 2], near))))
+      if (now > 1) out.push(...shuffle(set.flatMap((it, j) => (known(it.id) ? [] : [put(it, order[1 - (j % 2)], near)]))))
+      out.push(...extra(g, last)); heard.push(...set)
     }
-    back(g - 1, 'recall'); back(g - 3, 'hear')
-    if (more && two && (g % 3 === 2 || g === pairs.length - 1)) out.push({ k: 'echo', list: pairs.slice(g - (g % 3), g + 1).flat() })
-    if (two && g % 2) out.push(...mixed.splice(0, 1))
+    gaps.forEach((far, r) => { if (groups[g - far]) out.push(...shuffle(groups[g - far].filter(i => !known(i.id))).map(i => put(i, order[now + r], near))) })
+    if (echo && set && (heard.length >= 6 || last)) { out.push({ k: 'echo', list: heard }); heard = [] }
+    if (g % 2) out.push(...mixed.splice(0, 1))
   }
-  // Without extra repetition, long lessons practise only twelve of their words again here; reviews bring the rest.
-  const mix = shuffle(its).slice(0, more ? its.length : 12), third = Math.ceil(mix.length / 3)
-  out.push(...shuffle([
-    ...mix.slice(0, third).map(i => (i.ko.length <= 7 ? typing(i) : building(i))),
-    ...mix.slice(third, third * 2).map(speaking),
-    ...mix.slice(third * 2).map(i => pick(i, 'recall')),
-    ...mixed
-  ]))
-  out.push({ k: 'dialog', lesson: l, skill: l.kind === 'main' && l.n > 30 && l.n % 2 ? 'R' : 'L' }, ...bridge)
-  out.push(...closing(l))
   return out
+}
+/** The last round of a lesson: every word once more, in the skills the learner wants. The second time round each word gets another kind of question. */
+function mix(its: Item[], round: number, near?: Item[]): Ex[] {
+  const long = (i: Item) => (i.ko.length <= 7 ? typing(i) : building(i)), kinds: Record<'all' | Skill, ((i: Item) => Ex)[]> = {
+    all: [long, speaking, i => pick(i, 'recall', near)],
+    L: [i => put(i, 'dict', near), i => pick(i, 'hear', near), i => building(i, sentence(i), true)],
+    R: [i => pick(i, 'read', near), i => pick(i, 'recall', near), building],
+    W: [long, i => put(i, 'type', near), i => pick(i, 'recall', near)],
+    S: [speaking, speaking, i => pick(i, 'recall', near)]
+  }
+  return shuffle(its).map((i, n) => kinds[get().way.focus][(n + round) % 3](i))
+}
+const rounds = () => (get().way.asks < 7 ? 1 : 2)
+export type Knows = 'new' | 'once' | 'solid'
+/** The words of a job lesson before any sentence. Words known a little are only checked at the end. A miss brings a word back until it is right twice. */
+export function wordPlan(l: Lesson, knows: (id: string) => Knows = () => 'new', old: Old[] = []): Ex[] {
+  const ws = jobWords(l), fresh = ws.filter(w => knows(w.id) === 'new'), known = ws.filter(w => knows(w.id) === 'once')
+  if (!fresh.length && !known.length) return []
+  const mixed = old.map(again), out = drill(fresh, () => false, mixed, ws)
+  for (let r = 0; r < rounds(); r++) out.push(...shuffle([...fresh.map((w, i) => (r || w.ko.length > 5 ? pick(w, r && i % 2 ? 'hear' : 'recall', ws) : typing(w))), ...(r ? [] : [...known.map((w, i) => pick(w, i % 2 ? 'recall' : 'hear', ws)), ...mixed])]))
+  return out
+}
+/** New words a few at a time, with old ones first and in between. Then every word is used in the skills the learner chose, and whole sentences close the lesson. */
+export function lessonPlan(l: Lesson, known: (id: string) => boolean = () => false, old: Old[] = [], bridge: Ex[] = []): Ex[] {
+  const { gram, talk } = get().way, its = l.items, mixed = old.map(again); let told = false, sounded = false
+  const out = drill(its, known, mixed, undefined, (g, last) => {
+    const more: Ex[] = []
+    if (l.grammar && gram && !told && (g === 2 || last)) { told = true; more.push({ k: 'grammar', lesson: l }, ...l.grammar.examples.slice(0, 2).map((x, j) => building({ ...its[j], ex: x }, x))) }
+    if (l.sound && !sounded && (g === 1 || last)) { sounded = true; more.push({ k: 'sound', lesson: l }) }
+    return more
+  })
+  for (let r = 0; r < rounds(); r++) out.push(...shuffle([...mix(r ? its.filter(i => !known(i.id)) : its, r), ...(r ? [] : mixed)]))
+  if (talk) out.push({ k: 'dialog', lesson: l, skill: l.kind === 'main' && l.n > 30 && l.n % 2 ? 'R' : 'L' })
+  return [...out, ...bridge, ...closing(l)]
 }
 export const testPlan = (items: Item[], n = 10): Ex[] => shuffle(items).slice(0, n).map((it, i) => [pick(it, 'recall'), pick(it, 'hear'), building(it)][i % 3])

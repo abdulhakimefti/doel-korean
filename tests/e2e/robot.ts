@@ -2,7 +2,7 @@
 import { ITEMS as TAUGHT, JOBS, LESSONS as EVERY, byId } from '../../src/content'
 import { lessonSentences } from '../../src/lib/exercises'
 import { jobWords } from '../../src/lib/jobwords'
-import { stopById } from '../../src/lib/revise'
+import { findStop } from '../../src/lib/revise'
 
 const ALL = [...TAUGHT, ...JOBS.flatMap(jobWords), ...JOBS.flatMap(lessonSentences)]
 
@@ -86,7 +86,7 @@ export async function course(ids: string[], miss = 0.15) {
 export async function revise(ids: string[], miss = 0.15) {
   const out: unknown[] = []
   for (const id of ids) {
-    if (!stopById.has(id)) { out.push([id, 'none']); continue }
+    if (!findStop(id) && !id.startsWith('own')) { out.push([id, 'none']); continue }
     location.hash = `/revise/${id}`; await wait(80)
     try { document.querySelector<HTMLButtonElement>('.page .btn')!.click(); await wait(40); out.push([id, await play('', miss, 3000)]) } catch (e) { out.push([id, String(e)]) }
   }

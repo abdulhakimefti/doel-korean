@@ -10,11 +10,11 @@ export const hasKorean = () => { if (!voices.length) refresh(); return voices.le
 let turn = 0
 /** Read Korean aloud. Resolves when finished; false means no Korean voice. */
 export function speak(...a: Parameters<typeof say>) { turn++; return say(...a) }
-/** Say it again and again until something else is played. The middle one is slow. True when it was not cut short. */
+/** Say it again and again until something else is played. Of three or more, every second one is slow. True when it was not cut short. */
 export async function repeat(text: string, times = 3, rest = 450): Promise<boolean> {
   const mine = ++turn
   for (let i = 0; i < times; i++) {
-    if (!(await say(text, i === 1 && times > 2 ? { rate: 0.6 } : {})) || turn !== mine) return false
+    if (!(await say(text, i % 2 && times > 2 ? { rate: 0.6 } : {})) || turn !== mine) return false
     await new Promise(r => setTimeout(r, rest))
     if (turn !== mine) return false
   }

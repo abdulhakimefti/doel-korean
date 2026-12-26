@@ -4,7 +4,8 @@ import { exItem, isGraded, lessonPlan, wordPlan, type Ex } from '../src/lib/exer
 import { jobWords } from '../src/lib/jobwords'
 import { before, bridges, dueStop, loopOf, oldFor, PATH, revisionPlan, STOPS, stopOpen, wordsOf } from '../src/lib/revise'
 import { grade } from '../src/lib/srs'
-import { fresh, get, parse, serialize, set } from '../src/lib/store'
+import { fresh, get, parse, serialize, set, setWay } from '../src/lib/store'
+import { STYLES, styleOf, WAY } from '../src/lib/way'
 
 beforeEach(() => set(fresh()))
 /** Finishes the first n lessons of the course, with every word answered. */
@@ -25,8 +26,8 @@ describe('repetition', () => {
     }
   })
   it('can be turned down', () => {
-    const long = MAIN.slice(0, 40).reduce((n, l) => n + lessonPlan(l).length, 0); set(s => ({ opt: { ...s.opt, more: false } }))
-    expect(MAIN.slice(0, 40).reduce((n, l) => n + lessonPlan(l).length, 0)).toBeLessThan(long * 0.75); expect(lessonPlan(MAIN[0]).some(e => e.k === 'echo')).toBe(false)
+    const long = MAIN.slice(0, 40).reduce((n, l) => n + lessonPlan(l).length, 0); setWay(STYLES.light)
+    expect(MAIN.slice(0, 40).reduce((n, l) => n + lessonPlan(l).length, 0)).toBeLessThan(long * 0.65); expect(lessonPlan(MAIN[0]).some(e => e.k === 'echo')).toBe(false)
   })
   it('teaches words marked as known neither again nor over and over', () => { const l = MAIN[4], p = lessonPlan(l, () => true); expect(p.some(e => e.k === 'teach')).toBe(false); expect(p.length).toBeLessThan(lessonPlan(l).length * 0.7) })
 })
@@ -62,7 +63,8 @@ describe('revision stops', () => {
   })
   it('put weak words first', () => { finish(3); const w = wordsOf(PATH[1])[3]; grade(w.id, 'R', 'miss'); const e = revisionPlan(STOPS[0])[0]; expect(e.k === 'echo' && e.list.some(i => i.ko === w.ko)).toBe(true) })
 })
-it('a save from before revision stops opens with extra repetition on', () => {
-  const f = fresh(), { more: _m, ...opt } = f.opt, { rev: _r, ...prac } = f.prac, s = parse(serialize({ ...f, opt: { ...opt, write: false }, prac: { ...prac, words: { J1: 5 } } } as never))
-  expect(s.opt.more).toBe(true); expect(s.opt.write).toBe(false); expect(s.prac.rev).toEqual({}); expect(s.prac.words.J1).toBe(5)
+it('a save from before these settings opens, and one with short lessons keeps them short', () => {
+  const { way: _w, own: _o, ...f } = fresh(), { rev: _r, ...prac } = f.prac, old = (more?: boolean) => parse(serialize({ ...f, opt: { ...f.opt, write: false, ...(more === undefined ? {} : { more }) }, prac: { ...prac, words: { J1: 5 } } } as never))
+  expect(old().way).toEqual(WAY); expect(old(true).way).toEqual(WAY); expect(styleOf(old(false).way)).toBe('light'); expect('more' in old(false).opt).toBe(false)
+  expect(old().opt.write).toBe(false); expect(old().prac.rev).toEqual({}); expect(old().prac.words.J1).toBe(5); expect(old().own).toEqual([])
 })

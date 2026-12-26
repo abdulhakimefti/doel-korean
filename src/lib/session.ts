@@ -2,19 +2,25 @@ import { exItem, isGraded, testPlan, variant, type Ex } from './exercises'
 import type { Item } from './types'
 
 export const LIVES = 5, PASS = 0.8
+/** Lives at the start (0: mistakes cost none, but still come back) and the share of right answers a lesson needs. */
+export interface Rules { lives: number; pass: number }
 export type SessionMode = 'lesson' | 'review' | 'test'
 export type Outcome = 'right' | 'shaky' | 'wrong' | 'skip'
 export interface Entry { ex: Ex; fix?: boolean }
 interface Need { left: number; round: number; item?: Item; dialog?: Ex }
 export interface Session {
   mode: SessionMode; queue: Entry[]; pos: number; lives: number; repair: boolean; stash: Entry[]
+  /** Missing in runs saved before these could be chosen. */ max?: number; pass?: number
   needs: Record<string, Need>; right: number; total: number; items: Item[]; missed: string[]
   phase: 'run' | 'repair-intro' | 'final-intro' | 'done' | 'failed'; gained: boolean
 }
-export const start = (plan: Ex[], items: Item[], mode: SessionMode): Session => ({
-  mode, queue: plan.map(ex => ({ ex })), pos: 0, lives: mode === 'test' ? 3 : LIVES, repair: false, stash: [], needs: {},
+export const start = (plan: Ex[], items: Item[], mode: SessionMode, rules: Rules = { lives: LIVES, pass: PASS }): Session => ({
+  mode, queue: plan.map(ex => ({ ex })), pos: 0, lives: mode === 'test' ? 3 : rules.lives, max: mode === 'test' ? 3 : rules.lives, pass: rules.pass, repair: false, stash: [], needs: {},
   right: 0, total: 0, items, missed: [], phase: plan.length ? 'run' : 'done', gained: false
 })
+export const maxOf = (s: Session) => s.max ?? LIVES
+/** Lives given back after a repair round. */
+export const regained = (s: Session) => Math.min(3, maxOf(s))
 export const current = (s: Session): Entry | undefined => s.queue[s.pos]
 const keyOf = (ex: Ex) => exItem(ex)?.id ?? 'dialog'
 const fixesFor = (n: Need, last?: Ex): Entry[] => {
@@ -25,13 +31,13 @@ const fixesFor = (n: Need, last?: Ex): Entry[] => {
 
 function finish(s: Session): Session {
   if (s.repair) {
-    const back = { ...s, repair: false, lives: 3, queue: s.stash, stash: [], pos: 0, needs: {} }
+    const back = { ...s, repair: false, lives: regained(s), queue: s.stash, stash: [], pos: 0, needs: {} }
     return back.queue.length ? back : finish(back)
   }
   const score = s.total ? s.right / s.total : 1
-  if (s.mode !== 'lesson' || score >= PASS) return { ...s, phase: 'done' }
+  if (s.mode !== 'lesson' || score >= (s.pass ?? PASS)) return { ...s, phase: 'done' }
   const weak = s.items.filter(i => s.missed.includes(i.id)), rest = s.items.filter(i => !s.missed.includes(i.id))
-  return { ...s, phase: 'final-intro', queue: testPlan([...weak, ...rest.slice(0, Math.max(0, 8 - weak.length))], 10).map(ex => ({ ex })), pos: 0, right: 0, total: 0, missed: [], lives: Math.max(s.lives, 3) }
+  return { ...s, phase: 'final-intro', queue: testPlan([...weak, ...rest.slice(0, Math.max(0, 8 - weak.length))], 10).map(ex => ({ ex })), pos: 0, right: 0, total: 0, missed: [], lives: Math.max(s.lives, regained(s)) }
 }
 
 /** Apply one answer. Pure, so the strict rules can be tested. */
@@ -44,7 +50,7 @@ export function answer(prev: Session, how: Outcome): Session {
     if (!cur.fix) s = { ...s, total: s.total + 1, right: s.right + (ok ? 1 : 0) }
     if (!ok) {
       if (!s.missed.includes(id)) s.missed = [...s.missed, id]
-      if (!s.repair) s.lives--
+      if (!s.repair && maxOf(s)) s.lives--
       if (s.mode === 'test') { if (s.lives <= 0) return { ...s, phase: 'failed' } }
       else {
         const need: Need = { left: exItem(cur.ex) ? 2 : 1, round: (s.needs[id]?.round ?? 0) + 1, item: exItem(cur.ex), dialog: exItem(cur.ex) ? undefined : cur.ex }
@@ -54,7 +60,7 @@ export function answer(prev: Session, how: Outcome): Session {
         if (s.repair) ahead.push(a, ...(b ? [b] : []))
         else { ahead.splice(Math.min(2, ahead.length), 0, a); if (b) ahead.splice(Math.min(5, ahead.length), 0, b) }
         s.queue = [...past, ...ahead]
-        if (!s.repair && s.lives <= 0) {
+        if (!s.repair && maxOf(s) && s.lives <= 0) {
           const sets = Object.values(s.needs).map(n => fixesFor(n))
           return { ...s, phase: 'repair-intro', repair: true, stash: s.queue.slice(s.pos).filter(e => !e.fix), queue: [...sets.map(x => x[0]), ...sets.flatMap(x => x[1] ?? [])], pos: 0,
             needs: Object.fromEntries(Object.entries(s.needs).map(([k, n]) => [k, { ...n, left: n.item ? 2 : 1 }])) }
@@ -64,7 +70,7 @@ export function answer(prev: Session, how: Outcome): Session {
       const left = s.needs[id].left - 1
       s.needs = { ...s.needs }
       if (left > 0) s.needs[id] = { ...s.needs[id], left }
-      else { delete s.needs[id]; if (!s.repair && s.lives < LIVES) { s.lives++; s.gained = true } }
+      else { delete s.needs[id]; if (!s.repair && s.lives < maxOf(s)) { s.lives++; s.gained = true } }
     }
   }
   return s.pos >= s.queue.length ? finish(s) : s

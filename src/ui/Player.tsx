@@ -3,9 +3,9 @@ import { Heart, Mic, RotateCcw, Turtle, Volume2 as VolumeIcon, X } from 'lucide-
 import { canListen, hasKorean, hush, listen, play, repeat, speak } from '../lib/audio'
 import { alsoRight, exItem, isGraded, type Ex } from '../lib/exercises'
 import { distance, norm, similarity } from '../lib/korean'
-import { answer, current, dropRun, go, progress, savedRun, saveRun, start, type Outcome, type SessionMode } from '../lib/session'
+import { answer, current, dropRun, go, maxOf, progress, regained, savedRun, saveRun, start, type Outcome, type SessionMode } from '../lib/session'
 import { grade } from '../lib/srs'
-import { addXp, recordSkill } from '../lib/store'
+import { addXp, get, recordSkill } from '../lib/store'
 import type { Item, Tri } from '../lib/types'
 import { Explain, Gloss, Sounds, Spell } from './Break'
 import { Keyboard } from './Keyboard'
@@ -17,7 +17,7 @@ interface Verdict { how: Outcome; note?: ReactNode }
 interface Props { plan: Ex[]; items: Item[]; mode: SessionMode; /** Keep the place under this name when the learner leaves. */ save?: string; onExit: () => void; onEnd: (r: { passed: boolean; score: number; right: number; xp: number }) => void }
 
 export function Player({ plan, items, mode, save, onExit, onEnd }: Props) {
-  const [kept] = useState(() => (save ? savedRun(save) : undefined)), [s, setS] = useState(() => kept?.s ?? start(plan, items, mode))
+  const [kept] = useState(() => (save ? savedRun(save) : undefined)), [s, setS] = useState(() => kept?.s ?? start(plan, items, mode, { lives: get().way.lives, pass: get().way.pass / 100 }))
   const [v, setV] = useState<Verdict>()
   const [quiet, setQuiet] = useState(false), [mute, setMute] = useState(false)
   const [leaving, setLeaving] = useState(false)
@@ -59,16 +59,16 @@ export function Player({ plan, items, mode, save, onExit, onEnd }: Props) {
     return () => { clearTimeout(t); removeEventListener('keydown', f) }
   })
 
-  const lost = v?.how === 'wrong' && !s.repair
+  const lost = v?.how === 'wrong' && !s.repair && maxOf(s) > 0
   const shown = Math.max(0, s.lives - (lost ? 1 : 0))
   let body: ReactNode = null
   if (s.phase === 'repair-intro') body = (
     <div className="card stage" key="ri"><Bird mood="sad" /><h1>{tt('মেরামত রাউন্ড', 'Repair round')}</h1>
-      <p>{tt('সব লাইফ শেষ। এখন শুধু তোমার ভুলগুলো আসবে। এগুলো ঠিক করলে ৩টা লাইফ ফেরত পাবে আর যেখানে থেমেছ সেখান থেকেই চলবে।', 'You are out of lives. Now you get only the ones you missed. Fix them to win back 3 lives and carry on where you stopped.')}</p>
+      <p>{tt(`সব লাইফ শেষ। এখন শুধু তোমার ভুলগুলো আসবে। এগুলো ঠিক করলে ${num(regained(s))}টা লাইফ ফেরত পাবে আর যেখানে থেমেছ সেখান থেকেই চলবে।`, `You are out of lives. Now you get only the ones you missed. Fix them to win back ${regained(s)} lives and carry on where you stopped.`)}</p>
       <button className="btn" autoFocus onClick={() => setS(go(s))}>{tt('ভুল ঠিক করি', 'Fix my mistakes')}</button></div>)
   else if (s.phase === 'final-intro') body = (
     <div className="card stage" key="fi"><Bird /><h1>{tt('আরেকবার যাচাই', 'One more check')}</h1>
-      <p>{tt('৮০% লাগবে, এবার তার কম হয়েছে। দুর্বল শব্দগুলো নিয়ে ছোট একটা টেস্ট দাও।', 'You need 80% and this time it was lower. Take a short test on the weak words.')}</p>
+      <p>{tt(`${num(Math.round((s.pass ?? 0.8) * 100))}% লাগবে, এবার তার কম হয়েছে। দুর্বল শব্দগুলো নিয়ে ছোট একটা টেস্ট দাও।`, `You need ${Math.round((s.pass ?? 0.8) * 100)}% and this time it was lower. Take a short test on the weak words.`)}</p>
       <button className="btn" autoFocus onClick={() => setS(go(s))}>{tt('টেস্ট শুরু', 'Start the test')}</button></div>)
 
   return (
@@ -76,11 +76,11 @@ export function Player({ plan, items, mode, save, onExit, onEnd }: Props) {
       <div className="p-top">
         <button className="icon" aria-label={tt('বন্ধ করো', 'Close')} onClick={() => setLeaving(true)}><X /></button>
         <Bar v={progress(s)} label={tt('অগ্রগতি', 'Progress')} />
-        <span key={shown} className={`lives ${lost ? 'hurt' : s.gained ? 'pop' : ''}`} aria-label={tt(`${num(shown)} লাইফ`, `${shown} lives`)}><Heart />{num(shown)}</span>
+        {maxOf(s) > 0 && <span key={shown} className={`lives ${lost ? 'hurt' : s.gained ? 'pop' : ''}`} aria-label={tt(`${num(shown)} লাইফ`, `${shown} lives`)}><Heart />{num(shown)}</span>}
       </div>
       <div className="p-body">{body ?? (cur && <Exercise key={step} ex={cur.ex} fix={cur.fix} quiet={quiet} mute={mute} done={v} judge={judge} next={next} onQuiet={() => setQuiet(true)} onMute={() => { setMute(true); next('skip') }} />)}</div>
       {v && cur && <div className={`p-foot ${v.how === 'wrong' ? 'no' : 'ok'}`} role="status"><div>
-        <div className="why"><h3>{v.how === 'wrong' ? tt('ঠিক হয়নি', 'Not quite') : cur.fix && !s.repair && s.needs[exItem(cur.ex)?.id ?? 'dialog']?.left === 1 && s.lives < 5 ? tt('ঠিক! লাইফ ফেরত পেলে', 'Right! You won a life back') : v.how === 'shaky' ? tt('ঠিক। আন্দাজ ছিল, তাই আবার আসবে', 'Right. It was a guess, so it will return') : tt('একদম ঠিক', 'Exactly right')}</h3>{v.note}</div>
+        <div className="why"><h3>{v.how === 'wrong' ? tt('ঠিক হয়নি', 'Not quite') : cur.fix && !s.repair && s.needs[exItem(cur.ex)?.id ?? 'dialog']?.left === 1 && s.lives < maxOf(s) ? tt('ঠিক! লাইফ ফেরত পেলে', 'Right! You won a life back') : v.how === 'shaky' ? tt('ঠিক। আন্দাজ ছিল, তাই আবার আসবে', 'Right. It was a guess, so it will return') : tt('একদম ঠিক', 'Exactly right')}</h3>{v.note}</div>
         <button className={`btn ${v.how === 'wrong' ? 'bad' : 'good'}`} onClick={() => next()}>{tt('এগিয়ে যাও', 'Continue')}</button>
       </div></div>}
       {leaving && <div className="overlay" role="dialog" aria-modal="true" onKeyDown={e => e.key === 'Escape' && setLeaving(false)}><h2>{tt('এখন বের হবে?', 'Leave now?')}</h2><p>{save ? tt('পরে এসে ঠিক এখান থেকেই চালাতে পারবে।', 'You can come back and carry on from right here.') : tt('পরে আবার শুরু থেকে হবে। শব্দের হিসাব থেকে যাবে।', 'This will start again next time. Your word progress is kept.')}</p><div className="row"><button className="btn" autoFocus onClick={() => setLeaving(false)}>{tt('থাকি', 'Stay')}</button><button className="btn plain" onClick={onExit}>{tt('বের হই', 'Leave')}</button></div></div>}
@@ -94,15 +94,15 @@ const Answer = ({ t, lesson }: { t: Tri; lesson?: string }) => <div className="r
 interface ExProps { ex: Ex; fix?: boolean; quiet: boolean; mute: boolean; done?: Verdict; judge: (h: Outcome, n?: ReactNode, asText?: boolean) => void; next: (h?: Outcome) => void; onQuiet: () => void; onMute: () => void }
 function Exercise(p: ExProps) {
   const { ex, fix } = p
-  return <div className="card">{fix && <p className="note small" style={{ marginBottom: 16 }}>{tt('ভুল ঠিক করার সুযোগ: দুবার ঠিক করলে লাইফ ফেরত।', 'Your chance to fix it: two right answers win the life back.')}</p>}{ex.old && !fix && <p className="old-tag"><RotateCcw size={16} />{tt('আগের লেসন থেকে', 'From an earlier lesson')}</p>}
+  return <div className="card">{fix && <p className="note small" style={{ marginBottom: 16 }}>{get().way.lives ? tt('ভুল ঠিক করার সুযোগ: দুবার ঠিক করলে লাইফ ফেরত।', 'Your chance to fix it: two right answers win the life back.') : tt('ভুল ঠিক করার সুযোগ: দুবার ঠিক করলে হয়ে যাবে।', 'Your chance to fix it: get it right twice.')}</p>}{ex.old && !fix && <p className="old-tag"><RotateCcw size={16} />{tt('আগের লেসন থেকে', 'From an earlier lesson')}</p>}
     {ex.k === 'teach' ? <Teach item={ex.item} quiet={p.quiet} next={p.next} /> : ex.k === 'grammar' ? <Grammar {...p} ex={ex} /> : ex.k === 'sound' ? <Sound {...p} ex={ex} />
       : ex.k === 'pick' ? <Pick {...p} ex={ex} /> : ex.k === 'type' ? <Typing {...p} ex={ex} /> : ex.k === 'build' ? <Build {...p} ex={ex} /> : ex.k === 'speak' ? <Speak {...p} ex={ex} /> : ex.k === 'trace' ? <Tracing {...p} ex={ex} /> : ex.k === 'sents' ? <Sents {...p} ex={ex} /> : ex.k === 'echo' ? <Echo {...p} ex={ex} /> : ex.k === 'gap' ? <Gap {...p} ex={ex} /> : <Dialog {...p} ex={ex} />}</div>
 }
 type Of<K extends Ex['k']> = ExProps & { ex: Extract<Ex, { k: K }> }
 
 function Teach({ item, quiet, next }: { item: Item; quiet: boolean; next: ExProps['next'] }) {
-  // Three times: normal, slow, normal.
-  useEffect(() => { if (!quiet) void repeat(item.ko) }, [item, quiet])
+  // As often as the learner wants, every second time slowly.
+  useEffect(() => { if (!quiet) void repeat(item.ko, get().way.hear) }, [item, quiet])
   const phrase = item.ko.includes(' ')
   return <>
     <div className="row" style={{ flexWrap: 'nowrap' }}><p className={`word ${item.ko.length > 7 ? 'long' : ''}`} lang="ko">{item.ko}</p><Say text={item.ko} /></div>
@@ -139,8 +139,8 @@ function Pick({ ex, quiet, done, judge, onQuiet }: Of<'pick'>) {
   const check = (guess: boolean) => {
     if (!sel) return
     const ok = sel.id === ex.item.id
-    // Every answer ends with the sound of the word, twice after a mistake.
-    if (!quiet) void repeat(ex.item.ko, ok ? 1 : 2)
+    // Every answer ends with the sound of the word, once more after a mistake.
+    if (!quiet) void repeat(ex.item.ko, get().way.after + (ok ? 0 : 1))
     judge(!ok ? 'wrong' : guess ? 'shaky' : 'right', ok ? (hear ? <Answer t={ex.item} /> : undefined) : <><Answer t={ex.item} /><p className="small" style={{ marginTop: 8 }}>{tt('তুমি বেছেছ', 'You chose')}: <span lang="ko">{sel.ko}</span> = <span lang="bn">{sel.bn}</span></p></>)
   }
   useEffect(() => {
@@ -167,12 +167,12 @@ function Typing({ ex, quiet, done, judge }: Of<'type'>) {
   const check = () => {
     if (!norm(val) || done) return
     const d = distance(val, ex.item.ko)
-    if (d === 0) { void speak(ex.item.ko); return judge('right') }
+    if (d === 0) { if (!quiet) void repeat(ex.item.ko, get().way.after); return judge('right') }
     // A different word with the same meaning is not a mistake. Ask for the one from this lesson.
     if (!twin && !hear && alsoRight(val, ex.item)) { setTwin(true); return }
     // One slip in a word gets a second try without losing a life.
     if (d === 1 && !close && norm(ex.item.ko).length > 1) return setClose(true)
-    if (!quiet) void repeat(ex.item.ko, 2)
+    if (!quiet) void repeat(ex.item.ko, get().way.after + 1)
     judge('wrong', <><Answer t={ex.item} /><p className="small" style={{ marginTop: 8 }}>{tt('তুমি লিখেছ', 'You wrote')}: <span lang="ko">{val}</span></p></>)
   }
   return <>

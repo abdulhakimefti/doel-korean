@@ -10,9 +10,9 @@ import { norm } from '../lib/korean'
 import { dueSents, remember, sentByKey, sentsOf, type Sent } from '../lib/memo'
 import type { Fix } from '../lib/parse'
 import { nextLesson } from '../lib/progress'
-import { loopOf, stopById } from '../lib/revise'
-import { earn, recordSkill, useStore, type State } from '../lib/store'
-import type { Lesson, Line, Question, Skill, Tri } from '../lib/types'
+import { findStop, loopOf, sitting } from '../lib/revise'
+import { earn, get, recordSkill, useStore, type State } from '../lib/store'
+import type { Item, Lesson, Line, Question, Skill, Tri } from '../lib/types'
 import { Explain, Gloss, Helps, Sounds } from '../ui/Break'
 import { Keyboard } from '../ui/Keyboard'
 import { Loop } from '../ui/Loop'
@@ -41,7 +41,7 @@ export function Practice({ arg, go }: { arg: string; go: Go }) {
   if (part === 'speak') { const t = textById.get(id), l = byId.get(id); return t ? <Asking key={id} t={t} go={go} /> : l ? <Shadow key={id} l={l} go={go} /> : <Speaking go={go} /> }
   if (part === 'write') return id ? <Writing key={id} id={id} go={go} /> : <Writes go={go} />
   if (part === 'sent') { const l = byId.get(id); return id === 'due' ? <Drill key="due" back="practice/sent" go={go} list={dueSents().flatMap(k => sentByKey(k) ?? []).slice(0, 20)} /> : l ? <Sentences key={id} l={l} go={go} /> : <Sents go={go} /> }
-  if (part === 'loop') { const v = stopById.get(id), l = byId.get(id), ls = v?.lessons ?? (l && [l]); return ls ? <Looping key={id} ls={ls} go={go} /> : <Loops go={go} /> }
+  if (part === 'loop') { const o = get().own.find(x => x.id === id), l = byId.get(id), ls = findStop(id)?.lessons ?? (l && [l]); return o ? <Looping key={id} title={o.name || tt('নিজের রিভিশন', 'My revision')} list={() => sitting(o)} back="revise" go={go} /> : ls ? <Looping key={id} title={ls.map(x => tt(x.bn, x.en)).join(' + ')} list={() => loopOf(ls)} back="practice/loop" go={go} /> : <Loops go={go} /> }
   return <Hub go={go} />
 }
 function Hub({ go }: { go: Go }) {
@@ -190,11 +190,11 @@ function Pairs() {
 
 /** Hands-free listening, round and round. */
 function Loops({ go }: { go: Go }) {
-  return <div className="page tone-wine"><Back to="practice" go={go}>{tt('অনুশীলন', 'Practice')}</Back><h1>{tt('শুনে শুনে মুখস্থ', 'Learn by ear')}</h1><p className="lead">{tt('লেসন বেছে নাও। প্রতিটা শব্দ তিনবার, তারপর তার বাক্য। থামানো পর্যন্ত ঘুরে ঘুরে চলবে।', 'Pick a lesson. Each word plays three times, then its sentence. It goes round until you stop it.')}</p><Lessons to="loop" go={go} /></div>
+  return <div className="page tone-wine"><Back to="practice" go={go}>{tt('অনুশীলন', 'Practice')}</Back><h1>{tt('শুনে শুনে মুখস্থ', 'Learn by ear')}</h1><p className="lead">{tt('লেসন বেছে নাও। প্রতিটা শব্দ কয়েকবার, তারপর তার বাক্য। থামানো পর্যন্ত ঘুরে ঘুরে চলবে।', 'Pick a lesson. Each word plays a few times, then its sentence. It goes round until you stop it.')}</p><Lessons to="loop" go={go} /></div>
 }
-function Looping({ ls, go }: { ls: Lesson[]; go: Go }) {
-  const [list] = useState(() => loopOf(ls))
-  return <div className="page tone-wine"><Back to="practice/loop" go={go}>{tt('সব লেসন', 'All lessons')}</Back><h1>{ls.map(l => tt(l.bn, l.en)).join(' + ')}</h1><p className="lead">{tt('সাথে সাথে জোরে বলো। স্ক্রিন চালু রাখো, বন্ধ হলে কণ্ঠ থেমে যেতে পারে।', 'Say it aloud along with the voice. Keep the screen on; the voice may stop when it turns off.')}</p><NoVoice /><Loop list={list} full /></div>
+function Looping({ title, list: make, back, go }: { title: string; list: () => Item[]; back: string; go: Go }) {
+  const [list] = useState(make)
+  return <div className="page tone-wine"><Back to={back} go={go}>{tt('ফিরে যাই', 'Back')}</Back><h1>{title}</h1><p className="lead">{tt('সাথে সাথে জোরে বলো। স্ক্রিন চালু রাখো, বন্ধ হলে কণ্ঠ থেমে যেতে পারে।', 'Say it aloud along with the voice. Keep the screen on; the voice may stop when it turns off.')}</p><NoVoice /><Loop list={list} full /></div>
 }
 function Sents({ go }: { go: Go }) {
   const s = useStore(), due = dueSents(s).length
